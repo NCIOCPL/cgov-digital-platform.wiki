@@ -59,6 +59,8 @@ Used to indicate how this page should be handled by both internal (sitewide sear
   * No restrictions
   * Exclude from sitemap and search
   * Exclude from sitemap, include in search
+* Default to "No Restrictions"
+
 ## Outstanding Questions/Issues
 ### Keywords
 Used for HHS syndication, currently under review if this should be a Syndication specific field.  
