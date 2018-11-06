@@ -21,7 +21,8 @@ Browser Title – Used as a part of the <title>
 ## Descriptions
 Description* - Used for dynamic listing pages, and meta-description
 * Required
-* No HTML allowed in this field
 * Max Characters: 320 (to be verified)
+* Validation Rules:
+  * No HTML allowed in this field
 
 Feature Card Description
