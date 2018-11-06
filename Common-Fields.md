@@ -51,7 +51,6 @@ Used as the "tail" of the URL. When building URL aliases for the page, the paren
   * When preceded by the parent section's pretty URL path, the full alias must be unique within the site
     * This includes validating against any microsite (future requirement)
 
-## SEO Fields
 ### Search Engine Restrictions
 Used to indicate how this page should be handled by both internal (sitewide search) and external (google) search engines.
 * Required
@@ -61,6 +60,12 @@ Used to indicate how this page should be handled by both internal (sitewide sear
   * Exclude from sitemap, include in search
 * Default to "No Restrictions"
 
+### Syndication
+Used to syndicate content out to HHS 
+* 2 choices (default depends - see the content type requirements for more information):
+  * Syndicate 
+  * Don't Syndicate
+
 ## Outstanding Questions/Issues
 ### Keywords
 Used for HHS syndication, currently under review if this should be a Syndication specific field.  
@@ -68,3 +73,8 @@ Used for HHS syndication, currently under review if this should be a Syndication
   * Can we control what field gets sent to HHS for Syndication? 
   * Should there be actually meta-keywords on our pages, or should we remove it altogether because its not used for Search Engines?  
   * Should there be a difference between the 2 fields (a syndication key words field, and a meta keywords field)
+### Public Use
+Currently defaulted to checked on Article pages, but not on other pages
+* Open Question
+  * Should all Articles just have this as part of their template, and not use a checkbox
+  * Content items that *could* have it would then get this field (like topic pages, blog pages, etc.)
