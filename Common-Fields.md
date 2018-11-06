@@ -1,3 +1,5 @@
+When we define display fallback rules below, ensure that you review the specific display element requirements to determine rules.
+
 ## Title Fields
 
 Page Title* - used as the H1 on the page, and used in some lists
@@ -19,10 +21,16 @@ Browser Title – Used as a part of the <title>
 * Max Characters: 75
 
 ## Descriptions
-Description* - Used for dynamic listing pages, and meta-description
+Description* - Used for all manual and dynamic lists (except compact list) , thumbnail cards, and meta-description
 * Required
-* Max Characters: 320 (to be verified)
+* Max Characters: 320
 * Validation Rules:
   * No HTML allowed in this field
 
-Feature Card Description
+Feature Card Description - Used for feature cards, and compact lists
+* Not required
+  * If this field is empty, nothing displays
+* Max Characters: 75
+* Validation Rules:
+  * No HTML allowed in this field
+
