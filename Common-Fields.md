@@ -40,6 +40,17 @@ Used for feature cards, and compact lists
 * Validation Rules:
   * No HTML allowed in this field
 
+## Other Fields
+### Pretty URL 
+Used as the "tail" of the URL
+* Not required
+* Max Characters: ?
+* Validation Rules:
+  * No capital letters
+  * Only allows 0-9, a-z, and - (dash)
+  * 
+
+## Outstanding Questions/Issues
 ### Keywords
 Used for HHS syndication, currently under review if this should be a Syndication specific field.  
 * Open Questions 
