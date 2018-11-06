@@ -12,9 +12,16 @@ Card Title – Used in feature and thumbnail cards
 * Not required
   * If this field is empty, on display, we should show the short title
 * Max Characters: 75
+
 Browser Title – Used as a part of the <title>
 * Not required
   * If this field is empty, on display, we should show the short title
 * Max Characters: 75
 
 ## Descriptions
+Description* - Used for dynamic listing pages, and meta-description
+* Required
+* No HTML allowed in this field
+* Max Characters: 320 (to be verified)
+
+Feature Card Description
