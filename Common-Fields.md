@@ -42,13 +42,14 @@ Used for feature cards, and compact lists
 
 ## Other Fields
 ### Pretty URL 
-Used as the "tail" of the URL
+Used as the "tail" of the URL. When building URL aliases for the page, the parent section's pretty URL path is pre-pended to this. If empty, then the page inherits the parent section's pretty URL path as its alias.
 * Not required
 * Max Characters: ?
 * Validation Rules:
   * No capital letters
   * Only allows 0-9, a-z, and - (dash)
-  * 
+  * When preceded by the parent section's pretty URL path, the full alias must be unique within the site
+
 
 ## Outstanding Questions/Issues
 ### Keywords
