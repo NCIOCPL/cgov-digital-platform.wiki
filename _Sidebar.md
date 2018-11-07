@@ -1,4 +1,4 @@
-* [Content Model](Content Model Overview)
+* [Content Model](Content-Model-Overview)
   * [Common Fields](Common-Fields)
 * [Drupal Implementation Design](Drupal-Design-Overview)
   * [Installation Profiles](Drupal-Design-Installation-Profiles)
