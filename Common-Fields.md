@@ -6,23 +6,27 @@ When we define display fallback rules below, ensure that you review the specific
 Used as the H1 on the page, and used in some lists
 * Required field
 * Max characters: 255 
+* Tooltip Text: Unique and descriptive Title (H1 heading) for the page. [Displays on: Lists, SEO best practice – 75 characters including spaces]
 
 ### Short Title* 
 Used in many lists, and on CTHP Research pages. Used for social media promotion. Fallback for other not-required title fields
 * Required field
 * Max characters: 100
+* Tooltip Text: Short title for the page. [Displays on: CTHP Research Cards, Social Media Sharing, Compact Lists, and when Browser Title or Card Title is blank. SEO best practice – 45 characters including spaces]
 
 ### Card Title
 Used in feature and thumbnail cards
 * Not required
   * If this field is empty, on display, we should show the short title
 * Max Characters: 100
+* Tooltip Text: Leave blank for feature card team to fill in as needed. [Displays on: Home or Landing page Feature Card. SEO best practice – 45 characters including spaces]
 
 ### Browser Title 
 Used as a part of the <title>
 * Not required
   * If this field is empty, on display, we should show the short title
 * Max Characters: 100
+* Tooltip Text: Abbreviated version of page title that will appear on browser tabs and in search engine results. Browser titles are appended with National Cancer Institute automatically. [Displays in: Site-wide and external search results. SEO best practice – 42 characters including spaces and excluding NCI]
 
 ## Descriptions
 ### Description*
@@ -39,6 +43,7 @@ Used for feature cards, and compact lists
 * Max Characters: 255
 * Validation Rules:
   * No HTML allowed in this field
+* Tooltip Text: Concise description for the page. [Displays on: Home/Landing page feature cards. SEO best practice – 75 characters including spaces]
 
 ## Other Fields
 ### Pretty URL 
