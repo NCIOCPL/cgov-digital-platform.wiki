@@ -17,7 +17,7 @@
   * PDQ Drug Info Summary
 * Mixed Use 
   * General (mix of navigational and content pages)
-  * Topic (mix of navigational and content pages)
+  * Topic (mix of navigational and content pages -- need to consider syndication and what gets shared out if syndicated -- anything that is layout based)
   * Cancer Research (mix of navigational and content pages)
   * App Module
   * Forms
