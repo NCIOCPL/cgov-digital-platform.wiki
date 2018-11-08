@@ -43,10 +43,10 @@
 * CTHP Guide Card
 * Raw HTML (need to define when we actually use this block)
 * Content Blocks
-* Lists (really this should be deprecated)
+* Managed Lists (really this should be deprecated)
+* Dynamic Lists
 
 ## Content Types to be Deprecated
 * Translation Image - no longer necessary since we can translate the text fields while using the same graphic
 * Linkable Multimedia - no longer in use? (need to check)
 * Utility Image - If an image is used in content, it should either be an image in our system or part of our theme (e.g. sprites)
-* 
