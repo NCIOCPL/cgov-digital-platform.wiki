@@ -42,6 +42,8 @@
 * CTHP Feature Card
 * CTHP Guide Card
 * Raw HTML (need to define when we actually use this block)
+* Content Blocks
+* Lists (really this should be deprecated)
 
 ## Content Types to be Deprecated
 * Translation Image - no longer necessary since we can translate the text fields while using the same graphic
