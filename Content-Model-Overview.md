@@ -31,8 +31,10 @@
   * File
   * Image Banner (new?)
 
+## Content Types to be revisited
+* Custom link - Does drupal have a concept for overrides?
 
-### Content Types to be Deprecated
+## Content Types to be Deprecated
 * Translation Image - no longer necessary since we can translate the text fields while using the same graphic
 * Linkable Multimedia - no longer in use? (need to check)
 * Utility Image - If an image is used in content, it should either be an image in our system or part of our theme (e.g. sprites)
