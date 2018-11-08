@@ -10,19 +10,19 @@ Used as the H1 on the page, and used in some lists
 ### Short Title* 
 Used in many lists, and on CTHP Research pages. Used for social media promotion. Fallback for other not-required title fields
 * Required field
-* Max characters: 75
+* Max characters: 100
 
 ### Card Title
 Used in feature and thumbnail cards
 * Not required
   * If this field is empty, on display, we should show the short title
-* Max Characters: 75
+* Max Characters: 100
 
 ### Browser Title 
 Used as a part of the <title>
 * Not required
   * If this field is empty, on display, we should show the short title
-* Max Characters: 75
+* Max Characters: 100
 
 ## Descriptions
 ### Description*
@@ -36,7 +36,7 @@ Used for all manual and dynamic lists (except compact list) , thumbnail cards, a
 Used for feature cards, and compact lists
 * Not required
   * If this field is empty, nothing displays
-* Max Characters: 75
+* Max Characters: 255
 * Validation Rules:
   * No HTML allowed in this field
 
@@ -44,7 +44,7 @@ Used for feature cards, and compact lists
 ### Pretty URL 
 Used as the "tail" of the URL. When building URL aliases for the page, the parent section's pretty URL path is pre-pended to this. If empty, then the page inherits the parent section's pretty URL path as its alias.
 * Not required
-* Max Characters: ?
+* Max Characters: 100
 * Validation Rules:
   * No capital letters
   * Only allows 0-9, a-z, and - (dash)
