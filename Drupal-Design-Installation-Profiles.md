@@ -10,7 +10,7 @@ The profile's initial configuration will be managed in modules. This configurati
 
 ### Structure
 * <profile_root>
-  * modules - 
+  * modules - Where the modules go
     * cgov_core - The platform's core module containing the common fields, entities, and configuration such as display modes. If something needs to be available to ALL sites, it goes here. Entities include:
       * Home Content Type
       * Landing Page Content Type
@@ -29,7 +29,8 @@ The profile's initial configuration will be managed in modules. This configurati
     * cgov_supporting_media - The platform's supporting items like Video Playlists & Image Carousels
     * cgov_application_module - Base constructs for building App modules.
     * cgov_form - Content forms for building contact us pages
-    * 
-
+  * themes - Where the core themes go.
+    * see (Themes Design) for more information
+  * 
 
 
