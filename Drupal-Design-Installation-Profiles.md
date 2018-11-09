@@ -30,7 +30,7 @@ The profile's initial configuration will be managed in modules. This configurati
     * cgov_application_module - Base constructs for building App modules.
     * cgov_form - Content forms for building contact us pages
   * themes - Where the core themes go.
-    * see (Themes Design) for more information
+    * see [Themes Design](Drupal-Design-Themes) for more information
   * 
 
 
