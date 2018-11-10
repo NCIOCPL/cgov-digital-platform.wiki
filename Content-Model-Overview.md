@@ -46,6 +46,7 @@
 * Managed Lists (really this should be deprecated)
 * Dynamic Lists
 * Linkable Multimedia (should be deprecated, but still in use for some CTHP Statistics cards)
+* Citations
 
 ## Content Types to be Deprecated
 * Translation Image - no longer necessary since we can translate the text fields while using the same graphic
