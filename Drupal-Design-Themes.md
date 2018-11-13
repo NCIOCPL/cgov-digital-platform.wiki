@@ -54,22 +54,38 @@ Theme Design
 ### cgov_common Theme
 ```
 module.exports = {
-	context: path.resolve(__dirname, "_src/Scripts/NCI"),
+	context: path.resolve(__dirname, "src"),
 	entry: {
-          'article': './src/main
+          'article': path.resolve(__dirname, 'src/main/article'),
         },
         resolve: {
           modules: [
-            //Assumption that the paths will be 
+            //Assumption that the paths will have absolute paths if
+            //modules array were inspected. 
             path.resolve(__dirname, 'src/modules'),
             path.resolve(__dirname, 'src/main'),
             path.resolve(__dirname, 'node_modules')
           ] 
         }
-
+}
 ```
 
 ### cgov_www Theme
 ```
-
+const parentConfig = require(path.join(__dirname, '../../../cgov_base/themes/cgov_common/webpack.config.js'));
+module.exports = {
+	context: path.resolve(__dirname, "src"),
+	entry: {
+          ...parentConfig.exports.entry,
+          'pdq_summary': './src/main/pdq_summary'
+        },
+        resolve: {
+          modules: [
+            ...parentConfig.resolve.modules,
+            path.resolve(__dirname, 'src/modules'),
+            path.resolve(__dirname, 'src/main'),
+            path.resolve(__dirname, 'node_modules'),            
+          ] 
+        }
+}
 ```
