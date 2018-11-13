@@ -74,19 +74,20 @@ Used to indicate how this page should be handled by both internal (sitewide sear
 * Default to "No Restrictions"
 
 ### Syndication
+### Syndicate?
 Used to syndicate content out to HHS 
 * 2 choices (default depends - see the content type requirements for more information):
   * Syndicate 
   * Don't Syndicate
 
+### Syndication Keywords
+Keywords that are used for HHS Syndication
+* Not required
+* Is this an open-ended taxonomy?
+* This would only be available on content types that are syndicated
 
 ## Outstanding Questions/Issues
-### Keywords
-Used for HHS syndication, currently under review if this should be a Syndication specific field.  
-* Open Questions 
-  * Can we control what field gets sent to HHS for Syndication? 
-  * Should there be actually meta-keywords on our pages, or should we remove it altogether because its not used for Search Engines?  
-  * Should there be a difference between the 2 fields (a syndication key words field, and a meta keywords field)
+
 ### Public Use
 Currently defaulted to checked on Article pages, but not on other pages
 * Open Question
