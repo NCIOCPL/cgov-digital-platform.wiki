@@ -29,12 +29,20 @@ Used as a part of the <title>
 * Tooltip Text: Abbreviated version of page title that will appear on browser tabs and in search engine results. Browser titles are appended with National Cancer Institute automatically. [Displays in: Site-wide and external search results. SEO best practice – 42 characters including spaces and excluding NCI]
 
 ## Descriptions
-### Description*
-Used for all manual and dynamic lists (except compact list) , thumbnail cards, and meta-description
+### Meta-Description*
+Used for SEO (this would be different from description, since it's for advertising our content within search engines)
 * Required
 * Max Characters: 320
 * Validation Rules:
   * No HTML allowed in this field
+
+### Listing Description
+Used for all manual and dynamic lists (except compact list) , and thumbnail cards
+* Not Required
+* Max Characters: 320
+* Validation Rules:
+  * No HTML allowed in this field
+  * If this field is empty, on display, we would use meta-description
 
 ### Feature Card Description
 Used for feature cards, and compact lists
