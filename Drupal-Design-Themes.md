@@ -16,8 +16,9 @@ Theme Design
           * **src** - Pre-built files. This should be removed from the final deployment artifact. (So if you need anything from here, it better get placed in *dist*. 
             * **main** - Top-level publishable CSS and JS files. These are the "entry points" defined in the webpack config.
               * **article** - The Article content type.
-                * `article.js` - 
-                * `article.scss` - 
+                * `article.js` - The Page Level JS file
+                * `article.scss` - The Page Level CSS file
+              * ...
             * **modules** - Reusable & shared modules
               * **accordion** - Accordion module
                 * `_accordion.scss`
@@ -39,7 +40,7 @@ Theme Design
               * pdq_summary.css
               * ...
           * **src** - Pre-built files. This should be removed from the final deployment artifact. (So if you need anything from here, it better get placed in *dist*. 
-            * **main** - Top-level publishable CSS and JS files. These are the "entry points" defined in the webpack config.
+            * **main** - Top-level publishable CSS and JS files. These are the "entry points" defined in the webpack config. This should only contain those entry points unique to this theme.
               * **pdq_summary** - The Article content type.
                 * `pdq_summary.js` - 
                 * `pdq_summary.scss` - 
@@ -52,6 +53,19 @@ Theme Design
 ## Example webpacks
 ### cgov_common Theme
 ```
+module.exports = {
+	context: path.resolve(__dirname, "_src/Scripts/NCI"),
+	entry: {
+          'article': './src/main
+        },
+        resolve: {
+          modules: [
+            //Assumption that the paths will be 
+            path.resolve(__dirname, 'src/modules'),
+            path.resolve(__dirname, 'src/main'),
+            path.resolve(__dirname, 'node_modules')
+          ] 
+        }
 
 ```
 
