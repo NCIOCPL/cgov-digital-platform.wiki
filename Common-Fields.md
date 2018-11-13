@@ -36,7 +36,7 @@ Used for SEO (this would be different from description, since it's for advertisi
 * Validation Rules:
   * No HTML allowed in this field
 
-### Listing Description
+### List Description
 Used for all manual and dynamic lists (except compact list) , and thumbnail cards
 * Not Required
 * Max Characters: 320
