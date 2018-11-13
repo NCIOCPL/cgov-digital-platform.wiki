@@ -1,8 +1,8 @@
 ## Content Types 
 * Navigational
-  * Home Page
-  * Landing Page
-  * Cancer Type Home Pages
+  * [Home Page](Content-Type-Home-Page)
+  * [Landing Page](Content-Type-Landing-Page)
+  * [Cancer Type Home Pages]((Content-Type-CTHP)
   * Blog Landing Page (Series page) (**special)
 * Content Pages 
   * Article
