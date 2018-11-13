@@ -10,6 +10,7 @@ The profile's initial configuration will be managed in modules. This configurati
 
 ### Structure
 * <profile_root>
+  * config/install - Where any config files that cannot be packaged as module configs go
   * modules - Where the modules go
     * cgov_core - The platform's core module containing the common fields, entities, and configuration such as display modes. If something needs to be available to ALL sites, it goes here. Entities include:
       * Home Content Type
