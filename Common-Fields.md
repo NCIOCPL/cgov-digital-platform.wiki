@@ -92,3 +92,4 @@ Currently defaulted to checked on Article pages, but not on other pages
 * Open Question
   * Should all Articles just have this as part of their template, and not use a checkbox
   * Content items that *could* have it would then get this field (like topic pages, blog pages, etc.)
+* When authored by someone other than a Government employee, then it's not available for Public Use
