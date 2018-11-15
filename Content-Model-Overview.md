@@ -5,7 +5,7 @@
   * [Cancer Type Home Pages](Content-Type-CTHP)
   * Blog Landing Page (Series page) (**special)
 * Content Pages 
-  * Article
+  * [Article](Content-Type-Article)
   * Factsheets
   * Blog Posts
   * Press Release
