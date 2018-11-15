@@ -53,7 +53,7 @@ Used for feature cards, and compact lists
   * No HTML allowed in this field
 * Tooltip Text: Concise description for the page. [Displays on: Home/Landing page feature cards. SEO best practice – 75 characters including spaces]
 
-## Other Fields
+## Other Common Fields
 ### Pretty URL 
 Used as the "tail" of the URL. When building URL aliases for the page, the parent section's pretty URL path is pre-pended to this. If empty, then the page inherits the parent section's pretty URL path as its alias.
 * Not required
