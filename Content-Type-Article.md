@@ -1,5 +1,5 @@
 ## What is it?
-An information-rich content page.  This content is usually shared...
+An information-rich content page that supports some structured information, like citations and inline feature cards. This content is likely to be useful to other websites/parties 
 
 ## Fields
 ### Common Fields
