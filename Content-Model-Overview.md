@@ -3,11 +3,11 @@
   * [Home Page](Content-Type-Home-Page)
   * [Landing Page](Content-Type-Landing-Page)
   * [Cancer Type Home Pages](Content-Type-CTHP)
-  * Blog Landing Page (Series page) (**special)
+  * [Blog Landing Page(Series page)](Content-Type-Blog-Series) (**special)
 * Content Pages 
   * [Article](Content-Type-Article)
-  * Factsheets
-  * Blog Posts
+  * [Factsheets](Content-Type-Factsheet)
+  * [Blog Posts](Content-Type-Blog-Posts) 
   * Press Release
 * Special Content Pages
   * Institution
