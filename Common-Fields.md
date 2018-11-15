@@ -66,6 +66,10 @@ Used as the "tail" of the URL. When building URL aliases for the page, the paren
 
 ### Date display mode
 
+### Intro Text
+
+### Body
+
 ### Content Series Tag
 
 ### Search Engine Restrictions
