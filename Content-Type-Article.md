@@ -13,7 +13,7 @@ An information-rich content page.  This content is usually shared...
 * [Feature Card Description](Common-Fields#Feature-Card-Description)
 * [Pretty URL](Common-Fields#Pretty-URL)
 * [Date Display Mode](Common-Fields#Date-display-mode)
-* [Intro Text)(Common-Fields#Intro-Text)
+* [Intro Text](Common-Fields#Intro-Text)
 * [Body Text](Common-Fields#Body)
 * [Content Series Tag](Common-Fields#Content-Series-Tag)
 * [Public Use Text](Common-Fields#Public-Use)
