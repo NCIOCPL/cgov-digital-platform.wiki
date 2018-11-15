@@ -64,6 +64,8 @@ Used as the "tail" of the URL. When building URL aliases for the page, the paren
   * When preceded by the parent section's pretty URL path, the full alias must be unique within the site
     * This includes validating against any microsite (future requirement)
 
+### Date display mode
+
 ### Search Engine Restrictions
 Used to indicate how this page should be handled by both internal (sitewide search) and external (google) search engines.
 * Required
