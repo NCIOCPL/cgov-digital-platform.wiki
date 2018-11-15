@@ -72,6 +72,14 @@ Used as the "tail" of the URL. When building URL aliases for the page, the paren
 
 ### Content Series Tag
 
+### Lead Image
+
+### Alternate Promotional Image
+
+### Related Resources
+
+### Citations
+
 ### Search Engine Restrictions
 Used to indicate how this page should be handled by both internal (sitewide search) and external (google) search engines.
 * Required
