@@ -66,6 +66,8 @@ Used as the "tail" of the URL. When building URL aliases for the page, the paren
 
 ### Date display mode
 
+### Content Series Tag
+
 ### Search Engine Restrictions
 Used to indicate how this page should be handled by both internal (sitewide search) and external (google) search engines.
 * Required
