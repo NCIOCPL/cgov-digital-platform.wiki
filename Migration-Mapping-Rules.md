@@ -1,6 +1,6 @@
 ## Descriptions
 * Meta-description goes to Meta-description
-  * If metadata is empty, push long description to meta-description
+  * If meta-description is empty, push long description to meta-description
 * Short description goes to Feature Card description
 * List description goes to list description if:
   * Long description was not used for the meta-description 
