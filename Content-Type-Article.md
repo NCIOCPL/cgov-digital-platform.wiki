@@ -1,4 +1,8 @@
-## What is it?
+## Naming
+**Display Name:** Article
+**Machine-readable Name:** cgov_article
+
+## Description
 An information-rich content page that supports some structured information, like citations and inline feature cards. This content is likely to be useful to other websites/parties 
 
 ## Fields
