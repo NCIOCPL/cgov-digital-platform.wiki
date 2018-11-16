@@ -7,12 +7,14 @@ Used as the H1 on the page, and used in some lists
 * Required field
 * Max characters: 255 
 * Tooltip Text: Unique and descriptive Title (H1 heading) for the page. [Displays on: Lists, SEO best practice – 75 characters including spaces]
+* *Translatable:* Yes
 
 ### Short Title* 
 Used in many lists, and on CTHP Research pages. Used for social media promotion. Fallback for other not-required title fields
 * Required field
 * Max characters: 100
 * Tooltip Text: Short title for the page. [Displays on: CTHP Research Cards, Social Media Sharing, Compact Lists, and when Browser Title or Card Title is blank. SEO best practice – 45 characters including spaces]
+* *Translatable:* Yes
 
 ### Card Title
 Used in feature and thumbnail cards
@@ -20,6 +22,7 @@ Used in feature and thumbnail cards
   * If this field is empty, on display, we should show the short title
 * Max Characters: 100
 * Tooltip Text: Leave blank for feature card team to fill in as needed. [Displays on: Home or Landing page Feature Card. SEO best practice – 45 characters including spaces]
+* *Translatable:* Yes
 
 ### Browser Title 
 Used as a part of the <title>
@@ -27,6 +30,7 @@ Used as a part of the <title>
   * If this field is empty, on display, we should show the short title
 * Max Characters: 100
 * Tooltip Text: Abbreviated version of page title that will appear on browser tabs and in search engine results. Browser titles are appended with National Cancer Institute automatically. [Displays in: Site-wide and external search results. SEO best practice – 42 characters including spaces and excluding NCI]
+* *Translatable:* Yes
 
 ## Descriptions
 ### Meta-Description*
@@ -35,6 +39,7 @@ Used for SEO (this would be different from description, since it's for advertisi
 * Max Characters: 320
 * Validation Rules:
   * No HTML allowed in this field
+* *Translatable:* Yes
 
 ### List Description
 Used for all manual and dynamic lists (except compact list) , and thumbnail cards
@@ -43,6 +48,7 @@ Used for all manual and dynamic lists (except compact list) , and thumbnail card
 * Validation Rules:
   * No HTML allowed in this field
   * If this field is empty, on display, we would use meta-description
+* *Translatable:* Yes
 
 ### Feature Card Description
 Used for feature cards, and compact lists
@@ -52,6 +58,7 @@ Used for feature cards, and compact lists
 * Validation Rules:
   * No HTML allowed in this field
 * Tooltip Text: Concise description for the page. [Displays on: Home/Landing page feature cards. SEO best practice – 75 characters including spaces]
+* *Translatable:* Yes
 
 ## Other Common Fields
 ### Pretty URL 
@@ -63,6 +70,7 @@ Used as the "tail" of the URL. When building URL aliases for the page, the paren
   * Only allows 0-9, a-z, and - (dash)
   * When preceded by the parent section's pretty URL path, the full alias must be unique within the site
     * This includes validating against any microsite (future requirement)
+* *Translatable:* Yes
 
 ### Date display mode
 
@@ -82,6 +90,7 @@ Used as the "tail" of the URL. When building URL aliases for the page, the paren
 * ordered list
 * glossification
 * insert table??
+* *Translatable:* Yes
 
 ### Content Series Tag
 
@@ -101,6 +110,7 @@ Used to indicate how this page should be handled by both internal (sitewide sear
   * Exclude from sitemap and search
   * Exclude from sitemap, include in search
 * Default to "No Restrictions"
+* *Translatable:* Yes(?)
 
 ### Syndication
 ### Syndicate?
@@ -108,12 +118,14 @@ Used to syndicate content out to HHS
 * 2 choices (default depends - see the content type requirements for more information):
   * Syndicate 
   * Don't Syndicate
+* *Translatable:* Yes(?)
 
 ### Syndication Keywords
 Keywords that are used for HHS Syndication
 * Not required
 * Is this an open-ended taxonomy?
 * This would only be available on content types that are syndicated
+* *Translatable:* Yes
 
 ## Outstanding Questions/Issues
 
