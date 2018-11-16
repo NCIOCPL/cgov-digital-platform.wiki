@@ -26,9 +26,8 @@ An information-rich content page that supports some structured information, like
 
 ### Unique Fields to This Content Type
 * Intro Text
-  * Introductory text for the page that displays above the body content
-  * No character limit
   * Uses same WYSIWYG as body field **<———(IS THIS RIGHT, BRYAN?)**
+  * Tooltip Text: Introductory text for the content on the page. [Displays above the body content; no character limit]
 
 ## Form Display Order
 How the fields should display on the form
