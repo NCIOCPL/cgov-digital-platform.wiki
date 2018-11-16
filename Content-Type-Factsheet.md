@@ -21,6 +21,9 @@ Factsheets are structured using questions and answers to create the page display
 ### Unique Fields to This Content Type
 * Questions and Answers (uses same WYSIWYG elements as body field)
 
+### LBB Questions
+* do we need to keep the Cgov Body slot?
+
 ## Form Display Order
 How the fields should display on the form
 
