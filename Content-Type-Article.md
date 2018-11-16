@@ -13,7 +13,6 @@ An information-rich content page that supports some structured information, like
 * [Feature Card Description](Common-Fields#Feature-Card-Description)
 * [Pretty URL](Common-Fields#Pretty-URL)
 * [Date Display Mode](Common-Fields#Date-display-mode)
-* [Intro Text](Common-Fields#Intro-Text)
 * [Body Text](Common-Fields#Body)
 * [Content Series Tag](Common-Fields#Content-Series-Tag)
 * [Lead Image](Common-Fields#Lead-Image)
@@ -26,7 +25,10 @@ An information-rich content page that supports some structured information, like
 * [Search Engine Restrictions](Common-Fields#Search-Engine-Restrictions)
 
 ### Unique Fields to This Content Type
-* Follow the format of the fields in content fields
+* Intro Text
+  * Introductory text for the page that displays above the body content
+  * No character limit
+  * Uses same WYSIWYG as body field **<———(IS THIS RIGHT, BRYAN?)**
 
 ## Form Display Order
 How the fields should display on the form
