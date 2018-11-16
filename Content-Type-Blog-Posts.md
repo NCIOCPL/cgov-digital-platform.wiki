@@ -1,4 +1,4 @@
-## What is it?
+## Description
 Allows a content editor to post an entry to a specific blog series.
 
 ## Fields
