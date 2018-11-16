@@ -1,1 +1,0 @@
-We are attempting to use GitFlow. We will merge develop into a release then into master at the end of each sprint. (As if it would be the final release)
