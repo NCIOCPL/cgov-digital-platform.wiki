@@ -66,8 +66,6 @@ Used as the "tail" of the URL. When building URL aliases for the page, the paren
 
 ### Date display mode
 
-### Intro Text
-
 ### Body
 (need to list out what's possible in the WYSIWYG:)
 * managed links
