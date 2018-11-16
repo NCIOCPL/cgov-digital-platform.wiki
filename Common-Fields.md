@@ -4,8 +4,9 @@ When we define display fallback rules below, ensure that you review the specific
 
 ### Page Title* 
 Used as the H1 on the page, and used in some lists
-* **Field Name:** field_page_title
+* **Field Name:** *This should be the Entity(node, media) Title*
 * **Label:** Page Title
+* **Type:** *This should be the Entity(node, media) Title*
 * **Required:** Yes
 * **Max characters:** 255
 * **Tooltip Text:** Unique and descriptive Title (H1 heading) for the page. [Displays on: Lists, SEO best practice – 75 characters including spaces]
@@ -14,8 +15,9 @@ Used as the H1 on the page, and used in some lists
 
 ### Short Title* 
 Used in many lists, and on CTHP Research pages. Used for social media promotion. Fallback for other not-required title fields
-* Field Name: field_short_title
-* Label: Short Title
+* **Field Name:** field_short_title
+* **Label:** Short Title
+* **Type:** Text (plain)
 * Required: Yes
 * Max characters: 100
 * Tooltip Text: Short title for the page. [Displays on: CTHP Research Cards, Social Media Sharing, Compact Lists, and when Browser Title or Card Title is blank. SEO best practice – 45 characters including spaces]
@@ -26,6 +28,7 @@ Used in many lists, and on CTHP Research pages. Used for social media promotion.
 Used in feature and thumbnail cards
 * **Field Name:** field_card_title
 * **Label:** Card Title
+* **Type:** Text (plain)
 * Not required
   * If this field is empty, on display, we should show the short title
 * Max Characters: 100
@@ -37,6 +40,7 @@ Used in feature and thumbnail cards
 Used as a part of the <title>
 * **Field Name:** field_browser_title
 * **Label:** Browser Title
+* **Type:** Text (plain)
 * Not required
   * If this field is empty, on display, we should show the short title
 * Max Characters: 100
@@ -49,7 +53,8 @@ Used as a part of the <title>
 Used for SEO (this would be different from description, since it's for advertising our content within search engines)
 * **Field Name:** field_page_description
 * **Label:** Meta Description
-* Required
+* **Type:** Text (plain)
+* **Required**: Yes
 * Max Characters: 320
 * Validation Rules:
   * No HTML allowed in this field
@@ -61,7 +66,8 @@ Used for SEO (this would be different from description, since it's for advertisi
 Used for all manual and dynamic lists (except compact list) , and thumbnail cards
 * **Field Name:** field_list_description
 * **Label:** List Description
-* Not Required
+* **Type:** Text (plain)
+* **Required**: NO
 * Max Characters: 320
 * Validation Rules:
   * No HTML allowed in this field
@@ -74,6 +80,7 @@ Used for all manual and dynamic lists (except compact list) , and thumbnail card
 Used for feature cards, and compact lists
 * **Field Name:** field_card_description
 * **Label:** Card Description
+* **Type:** Text (plain)
 * Not required
   * If this field is empty, nothing displays
 * Max Characters: 255
