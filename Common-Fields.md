@@ -69,6 +69,21 @@ Used as the "tail" of the URL. When building URL aliases for the page, the paren
 ### Intro Text
 
 ### Body
+(need to list out what's possible in the WYSIWYG:)
+* managed links
+* external links
+* insert pullquote
+* inline image
+* insert templates:
+  * inline feature card
+  * video player
+  * infographic
+  * list  
+* headings
+* bulleted list
+* ordered list
+* glossification
+* insert table??
 
 ### Content Series Tag
 
