@@ -3,5 +3,6 @@
   * [Migration](Migration-Mapping-Rules)
 * [Drupal Implementation Design](Drupal-Design-Overview)
   * [Installation Profiles](Drupal-Design-Installation-Profiles)
+  * [Layout Builder Approach](Drupal-Design-Layout-Builder)
 * Configuration Management
   * [Source Control](Source-Control)
