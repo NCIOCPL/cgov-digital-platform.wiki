@@ -18,10 +18,12 @@ VS Code takes care of the rest.
 1. Return to the `Preferences` dialog window (see earlier steps), select `Editor` > `Inspections`
 1. In the right panel, expand `PHP`
 1. Under `PHP`, expand `Quality Tools`
-1. Under `Quality Tools`, check the box next to `PHP Code Sniffer Validation` to turn on `phpcs`
+1. Under `Quality Tools`, select `PHP Code Sniffer Validation`
+1. Click the checkbox next to this selection to turn on the use of  the coding standards checking tool
 1. Optionally turn on `Show sniff name`
 1. Click the circular arrows icon next to the `Coding standard` field to refresh the list of available standards
 1. Select `Drupal` from the field's dropdown list
+1. Click `OK`
 1. Exit from `PhpStorm`
 1. Open `<repository-root>/.idea/inspectionProfiles/Project_Default.xml` in an editor
 1. Replace "Drupal" with "Drupal,DrupalPractice" in the `value` attribute of the `CODING_STANDARD` `option` element
