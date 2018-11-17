@@ -15,7 +15,7 @@ VS Code takes care of the rest.
 1. Click the ellipsis next to the `Configuration` field and enter the full path to `vendor/bin/phpcs` (`vendor\squizlabs\php_codesniffer\bin\phpcs.bat` in Windows) in the repository
 1. Click `Validate` to verify that the code sniffer script is found correctly
 1. Click `OK`
-1. Still within the `Preferences` dialog window, select `Editor` > `Inspections`
+1. Return to the `Preferences` dialog window (see earlier steps), select `Editor` > `Inspections`
 1. In the right panel, expand `PHP`
 1. Under `PHP`, expand `Quality Tools`
 1. Under `Quality Tools`, check the box next to `PHP Code Sniffer Validation` to turn on `phpcs`
