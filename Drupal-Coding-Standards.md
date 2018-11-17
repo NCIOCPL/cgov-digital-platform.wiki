@@ -7,3 +7,16 @@ This project follows [Drupal Coding Standards](https://www.drupal.org/docs/devel
 1. Click `Reload to Activate`
 
 ## PHPStorm
+
+## Test
+To verify that your IDE is correctly configured, add a new file `test.php` in the `blt/src` directory of the repository, with the following content:
+
+```
+<?php
+/**
+ * @file
+ * @author Klem Kadiddlehopper
+ */
+```
+
+Hover your mouse over the `@author` tag. If your editing environment is correctly configured, you should see a popup which says `[phpcs] @author tags are not usually used in Drupal, because over time multiple contributors will touch the code anyway` and the `@author` tag should have a squiggly underline beneath it.
