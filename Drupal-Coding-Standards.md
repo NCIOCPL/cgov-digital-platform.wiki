@@ -12,7 +12,7 @@ VS Code takes care of the rest.
 1. From the menu, select `File` > `Settings` (on Mac, `PhpStorm` > `Preferences`)
 1. In the `Preferences` dialog window, select `Languages & Frameworks` > `PHP` > `Code Sniffer`
 1. Set the `Configuration` dropdown field to `Local`
-1. Click the ellipsis next to the `Configuration` field and enter the full path to `vendor/bin/phpcs` (`vendor\bin\phpcs.bat` in Windows) in the repository
+1. Click the ellipsis next to the `Configuration` field and enter the full path to `vendor/bin/phpcs` (`vendor\squizlabs\php_codesniffer\bin\phpcs.bat` in Windows) in the repository
 1. Click `Validate` to verify that the code sniffer script is found correctly
 1. Click `OK`
 1. Still within the `Preferences` dialog window, select `Editor` > `Inspections`
