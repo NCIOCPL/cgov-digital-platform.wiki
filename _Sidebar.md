@@ -6,3 +6,4 @@
   * [Layout Builder Approach](Drupal-Design-Layout-Builder)
 * Configuration Management
   * [Source Control](Source-Control)
+  * [Drupal Coding Standards](Drupal-Coding-Standards)
