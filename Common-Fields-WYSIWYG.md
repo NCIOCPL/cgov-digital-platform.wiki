@@ -1,6 +1,8 @@
 ## WYSIWYG Fields
 
-### Full HTML Field
+### Simple
+### Streamlined
+### Full
 * Formatting
   * Bold
   * Italicize
