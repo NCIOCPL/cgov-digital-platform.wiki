@@ -13,25 +13,58 @@ The starting point of the Cancer.gov website. As an introductory page to the web
 * [Promotional Image](Common-Fields#Promotional-Image)
 * [Search Engine Restrictions](Common-Fields#Search-Engine-Restrictions)
 
-### Unique Fields to This Content Type
 
-* Public Archive
-  * Used in instances when content on the website is not being updated (i.e., government shutdown; server issues)
-  * Tooltip Text: If selected, a banner will appear at the top of the page indicating this content is no longer being updated.
-* Card Containers
-  * Home Page Feature Card Container
-  * Home Page Guide Card Container
-  * Follow Us RAW HTMl Content Block
-  * Home Page Multi Media Card Container
-  * Other NCI Sites Carousel Raw HTML Content Block
+## Layout Builder Regions
 * Hero Header/Banner
   * HTML block that displays provided text on top of the homepage hero banner image at desktop and tablet breakpoints
+  * Images (desktop and tablet) for the banner
+* Layouts:
+  * Primary Feature Card Row 
+    * All(?) Nodes displaying the feature card display mode
+    * Media types?
+    * Raw HTML block
+  * Secondary Feature Card Row
+    * All(?) Nodes displaying the feature card display mode
+    * Media types?
+    * Raw HTML block 
+  * Guide Card Row 
+    * Guide Card Block (header title, list of links, footer link)
+    * Raw HTML block 
+  * Multimedia Row 
+    * Multimedia Area:
+      * Infographic
+      * Video
+      * Video Carousel
+      * Raw HTML Block
+    * Feature Card Area:
+      * All(?) Nodes displaying the feature card display mode
+      * Raw HTML Block
+      * Media types?
+  * Thumbnail Row
+      * All(?) Nodes displaying the feature card display mode
+      * Raw HTML Block
+      * Media types?
+  * News & Events Row
+    * List Row
+      * Dynamic List (View)
+    * Raw HTML Block
+  
+Multimedia cards 
+For a video, the embedded video play appears, with the description below 
+For an infographic, the panoramic image is pulled, with a “Infographic” overlay 
+Thumbnail Cards (which display Title, Long Description and the Thumbnail image) 
+Raw HTML blocks  
+
+For Cancer Types landing page - this page is solely generated from Raw HTML blocks 
+Dynamic Lists (on the News & Events page, the dynamic list generates “Recent Press Releases”) 
+There are also different rules for what is allowed in each “row” on a home or landing page: 
+
+
 
 ## Form Display Order
 How the fields should display on the form
 
 ## Page Display
-
 
 ### Items to Discuss/Verify
 * Remove: 
