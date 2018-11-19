@@ -49,18 +49,6 @@ The starting point of the Cancer.gov website. As an introductory page to the web
       * Dynamic List (View)
     * Raw HTML Block
   
-Multimedia cards 
-For a video, the embedded video play appears, with the description below 
-For an infographic, the panoramic image is pulled, with a “Infographic” overlay 
-Thumbnail Cards (which display Title, Long Description and the Thumbnail image) 
-Raw HTML blocks  
-
-For Cancer Types landing page - this page is solely generated from Raw HTML blocks 
-Dynamic Lists (on the News & Events page, the dynamic list generates “Recent Press Releases”) 
-There are also different rules for what is allowed in each “row” on a home or landing page: 
-
-
-
 ## Form Display Order
 How the fields should display on the form
 
