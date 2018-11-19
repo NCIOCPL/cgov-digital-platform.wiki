@@ -1,5 +1,6 @@
 ## Naming
 **Display Name:** Article
+
 **Machine-readable Name:** cgov_article
 
 ## Description
