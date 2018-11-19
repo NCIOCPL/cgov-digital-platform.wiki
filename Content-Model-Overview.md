@@ -1,5 +1,6 @@
 ## Open Questions
 1. On This Page - how do we want this to work across pages from an editing standpoint?
+2. How do we want to handle the emergency banner/shut-down area? Are we using qualtrics for this?
 
 ## Content Types 
 * Navigational
