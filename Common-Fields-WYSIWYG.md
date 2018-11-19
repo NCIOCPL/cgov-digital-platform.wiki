@@ -19,6 +19,7 @@
   * Normal tables
   * Glossification
   * Managed list of links
+  * Tweet This
 * Links:
   * Managed links
   * External links
