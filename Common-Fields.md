@@ -161,9 +161,21 @@ Content dates are the dates which are displayed on the front-end. These differ f
 * insert table??
 * *Translatable:* Yes
 
-### Lead Image
+### Article Image
+This is used for the main image on an article content type (top right image), and will be used for promotional information unless the alternate promotional image is provided.  
+
+* **Field Name:** field_image_article
+* **Label:** Article Image
+* **Type:** Entity Reference
+  * Allows media:image
+* Required: No
+* Max characters: 100
+* Tooltip Text: Short title for the page. [Displays on: CTHP Research Cards, Social Media Sharing, Compact Lists, and when Browser Title or Card Title is blank. SEO best practice – 45 characters including spaces]
+* **Cardinality:** 1
+* **Translatable:** Yes
 
 ### Alternate Promotional Image
+This is used for promotion
 
 ### Related Resources
 
