@@ -16,6 +16,7 @@ An information-rich content page that supports some structured information, like
 * [Feature Card Description](Common-Fields#Feature-Card-Description)
 * [Pretty URL](Common-Fields#Pretty-URL)
 * [Date Display Mode](Common-Fields#Date-display-mode)
+* [Intro Text - TBD]
 * [Body - TBD]
 * [Lead Image](Common-Fields#Lead-Image)
 * [Promotional Image](Common-Fields#Promotional-Image)
