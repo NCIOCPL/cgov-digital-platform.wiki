@@ -4,6 +4,7 @@ The starting point of the Cancer.gov website. As an introductory page to the web
 ## Fields
 ### Common Fields
 * [Page Title](Common-Fields#Page-Title)
+  * Does not appear on the homepage, only on landing pages
 * [Short Title](Common-Fields#Short-Title)
 * [Card Title](Common-Fields#Card-Title)
 * [Browser Title](Common-Fields#Browser-Title)
@@ -19,7 +20,9 @@ The starting point of the Cancer.gov website. As an introductory page to the web
   * HTML block that displays provided text on top of the homepage hero banner image at desktop and tablet breakpoints
   * Images (desktop and tablet) for the banner
 * Layouts:
-  * Primary Feature Card Row 
+  * Primary Feature Card Row
+    * Field: Title
+      * To only be displayed on Mobile
     * All(?) Nodes displaying the feature card display mode
     * Media types?
     * Raw HTML block
@@ -28,9 +31,13 @@ The starting point of the Cancer.gov website. As an introductory page to the web
     * Media types?
     * Raw HTML block 
   * Guide Card Row 
+    * Field: Title
+      * To only be displayed on Desktop and Tablet only
     * Guide Card Block (header title, list of links, footer link)
     * Raw HTML block 
   * Multimedia Row 
+    * Field: Title
+      * To only be displayed on Mobile
     * Multimedia Area:
       * Infographic
       * Video
