@@ -181,14 +181,30 @@ This is used for promotional images
 * **Type:** Entity Reference
   * Allows media:image
 * Required: No
-  ** If not provided, the article image will be used.  
+  ** If not provided, the article image will be used if it is a content type that has an article image. Otherwise no image is displayed.
 * Tooltip Text: 
 * **Cardinality:** 1
 * **Translatable:** Yes
 
 ### Related Resources
+Users should be able to select any(?) nodes, select media types (videos, infographics, documents)
+* **Field Name:** field_related_resources
+* **Label:** Related Resources
+* **Type:** Link (TBD)
+* Required: No
+* Tooltip Text: 
+* **Cardinality:** Infinite
+* **Translatable:** Yes
 
 ### Citations
+This is used on articles, factsheets, and blogs.
+* **Field Name:** field_citation
+* **Label:** Related Resources
+* **Type:** Link (TBD)
+* Required: No
+* Tooltip Text: 
+* **Cardinality:** Infinite
+* **Translatable:** Yes
 
 ### Search Engine Restrictions
 Used to indicate how this page should be handled by both internal (sitewide search) and external (google) search engines.
