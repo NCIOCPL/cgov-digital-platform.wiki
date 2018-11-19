@@ -1,1 +1,23 @@
 ## WYSIWYG Fields
+
+### Full HTML Field
+* Formatting
+  * Bold
+  * Italicize
+  * Headings
+  * Bulleted list
+  * Ordered list
+* Embedded node:
+  * Inline feature card
+* Embedded media:
+  * Video player
+  * Infographic
+  * Images
+* Embedded things:
+  * Pull quotes
+  * Sortable tables
+  * Normal tables
+  * Glossification
+* Links:
+  * Managed links
+  * External links
