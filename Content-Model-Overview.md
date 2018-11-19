@@ -1,3 +1,6 @@
+# Open Questions
+1. On This Page - how do we want this to work across pages from an editing standpoint?
+
 ## Content Types 
 * Navigational
   * [Home Page](Content-Type-Home-Page)
