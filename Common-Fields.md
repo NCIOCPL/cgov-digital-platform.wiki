@@ -161,9 +161,6 @@ Content dates are the dates which are displayed on the front-end. These differ f
 * insert table??
 * *Translatable:* Yes
 
-### Content Series Tag
-
-
 ### Lead Image
 
 ### Alternate Promotional Image
@@ -202,6 +199,9 @@ Keywords that are used for HHS Syndication
 * *Translatable:* Yes
 
 ## Outstanding Questions/Issues
+
+### Content Series Tag
+Needed to create Dynamic Lists for Factsheets and possibly others (TBD).  This should be the legacy search filter used in a different way (cleaned up from what is currently there).  Allows us to sub-group content. It looks like we may not have dynamic lists anymore (other than Blogs or Press releases) -- need to check with Erin on DCEG needs.
 
 ### Public Use
 Currently defaulted to checked on Article pages, but not on other pages
