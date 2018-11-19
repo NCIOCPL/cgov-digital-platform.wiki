@@ -139,7 +139,7 @@ Content dates are the dates which are displayed on the front-end. These differ f
 * **Cardinality:** 1
 * **Translatable:** Yes
 
-## Suggest that we get rid of "Next Review Date"
+### Suggest that we get rid of "Next Review Date"
 
 ### Date display mode -- What should this actually do?  Do we just better define our date display rules, and remove the date display mode option?
 
@@ -162,6 +162,7 @@ Content dates are the dates which are displayed on the front-end. These differ f
 * *Translatable:* Yes
 
 ### Content Series Tag
+
 
 ### Lead Image
 
