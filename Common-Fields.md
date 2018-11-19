@@ -106,7 +106,24 @@ Used as the "tail" of the URL. When building URL aliases for the page, the paren
 ## Content Dates
 Content dates are the dates which are displayed on the front-end. These differ from system dates, as content owners do not usually set/modify the update date unless there were significant changes to the content. (e.g. information from new publications change treatment options)
 
+## Posted Date
+* **Field Name:** field_date_posted
+* **Label:** Posted Date
+* **Type:** Date
+* **Widget:** 
+* Required: Yes
+  * Defaults to current date/time
+* Tooltip Text: 
+* **Cardinality:** 1
+* **Translatable:** Yes
+
+## Reviewed Date
+
+## Updated Date
+## Suggest that we get rid of "Next Review Date"
+
 ### Date display mode
+
 
 ### Body
 (need to list out what's possible in the WYSIWYG:)
