@@ -143,24 +143,6 @@ Content dates are the dates which are displayed on the front-end. These differ f
 
 ### Date display mode -- What should this actually do?  Do we just better define our date display rules, and remove the date display mode option?
 
-### Body
-(need to list out what's possible in the WYSIWYG:)
-* managed links
-* external links
-* insert pullquote
-* inline image
-* insert templates:
-  * inline feature card
-  * video player
-  * infographic
-  * list  
-* headings
-* bulleted list
-* ordered list
-* glossification
-* insert table??
-* *Translatable:* Yes
-
 ### Article Image
 This is used for the main image on an article content type (top right image), and will be used for promotional information unless the alternate promotional image is provided.  
 
