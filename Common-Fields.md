@@ -90,23 +90,10 @@ Used for feature cards, and compact lists
 * **Cardinality:** 1
 * **Translatable:** Yes
 
-## Other Common Fields
-### Pretty URL 
-Used as the "tail" of the URL. When building URL aliases for the page, the parent section's pretty URL path is pre-pended to this. If empty, then the page inherits the parent section's pretty URL path as its alias.
-* Not required
-* Max Characters: 100
-* Validation Rules:
-  * No capital letters
-  * Only allows 0-9, a-z, and - (dash)
-  * When preceded by the parent section's pretty URL path, the full alias must be unique within the site
-    * This includes validating against any microsite (future requirement)
-* **Cardinality:** 1
-* **Translatable:** Yes
-
 ## Content Dates
 Content dates are the dates which are displayed on the front-end. These differ from system dates, as content owners do not usually set/modify the update date unless there were significant changes to the content. (e.g. information from new publications change treatment options)
 
-## Posted Date
+### Posted Date
 * **Field Name:** field_date_posted
 * **Label:** Posted Date
 * **Type:** Date
@@ -117,7 +104,7 @@ Content dates are the dates which are displayed on the front-end. These differ f
 * **Cardinality:** 1
 * **Translatable:** Yes
 
-## Reviewed Date
+### Reviewed Date
 * **Field Name:** field_date_reviewed
 * **Label:** Reviewed Date
 * **Type:** Date
@@ -128,7 +115,7 @@ Content dates are the dates which are displayed on the front-end. These differ f
 * **Cardinality:** 1
 * **Translatable:** Yes
 
-## Updated Date
+### Updated Date
 * **Field Name:** field_date_updated
 * **Label:** Updated Date
 * **Type:** Date
@@ -143,6 +130,7 @@ Content dates are the dates which are displayed on the front-end. These differ f
 
 ### Date display mode -- What should this actually do?  Do we just better define our date display rules, and remove the date display mode option?
 
+## Images
 ### Article Image
 This is used for the main image on an article content type (top right image), and will be used for promotional information unless the alternate promotional image is provided.  
 
@@ -168,6 +156,19 @@ This is used for promotional images
 * **Cardinality:** 1
 * **Translatable:** Yes
 
+## Other Common Fields
+### Pretty URL 
+Used as the "tail" of the URL. When building URL aliases for the page, the parent section's pretty URL path is pre-pended to this. If empty, then the page inherits the parent section's pretty URL path as its alias.
+* Not required
+* Max Characters: 100
+* Validation Rules:
+  * No capital letters
+  * Only allows 0-9, a-z, and - (dash)
+  * When preceded by the parent section's pretty URL path, the full alias must be unique within the site
+    * This includes validating against any microsite (future requirement)
+* **Cardinality:** 1
+* **Translatable:** Yes
+
 ### Related Resources
 Users should be able to select any(?) nodes, select media types (videos, infographics, documents)
 * **Field Name:** field_related_resources
@@ -190,7 +191,6 @@ Used to indicate how this page should be handled by both internal (sitewide sear
 * **Translatable:** Yes(?)
   * If the English version is do not index, should the Spanish content follow suit??
 
-### Syndication
 ### Syndicate?
 Used to syndicate content out to HHS 
 * 2 choices (default depends - see the content type requirements for more information):
