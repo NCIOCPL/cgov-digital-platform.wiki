@@ -25,7 +25,7 @@ An information-rich content page that supports some structured information, like
 * [Related Resources](Common-Fields#Related-Resources)
 * [Citations](Common-Fields#Citations)
 * [Public Use Text](Common-Fields#Public-Use)
-* [Syndicate](Common-Fields#Syndicate?)
+* [Syndicate](Common-Fields#Syndicate)
 * [Syndication Keywords](Common-Fields#Syndication-Keywords)
 * [Search Engine Restrictions](Common-Fields#Search-Engine-Restrictions)
 
