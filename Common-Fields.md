@@ -113,17 +113,35 @@ Content dates are the dates which are displayed on the front-end. These differ f
 * **Widget:** 
 * Required: Yes
   * Defaults to current date/time
-* Tooltip Text: 
+* Tooltip Text: Select which date to display. [Displays on page, beneath the body text. On lists, most recent date is displayed.]
 * **Cardinality:** 1
 * **Translatable:** Yes
 
 ## Reviewed Date
+* **Field Name:** field_date_reviewed
+* **Label:** Reviewed Date
+* **Type:** Date
+* **Widget:** 
+* Required: Yes
+  * Defaults to current date/time
+* Tooltip Text: Select which date to display. [Displays on page, beneath the body text. On lists, most recent date is displayed.]
+* **Cardinality:** 1
+* **Translatable:** Yes
 
 ## Updated Date
+* **Field Name:** field_date_updated
+* **Label:** Updated Date
+* **Type:** Date
+* **Widget:** 
+* Required: Yes
+  * Defaults to current date/time
+* Tooltip Text: Select which date to display. [Displays on page, beneath the body text. On lists, most recent date is displayed.]
+* **Cardinality:** 1
+* **Translatable:** Yes
+
 ## Suggest that we get rid of "Next Review Date"
 
-### Date display mode
-
+### Date display mode -- What should this actually do?  Do we just better define our date display rules, and remove the date display mode option?
 
 ### Body
 (need to list out what's possible in the WYSIWYG:)
