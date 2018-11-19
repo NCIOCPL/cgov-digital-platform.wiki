@@ -14,6 +14,7 @@
   * Infographic
   * Images
 * Embedded things:
+  * Call out box
   * Pull quotes
   * Sortable tables
   * Normal tables
