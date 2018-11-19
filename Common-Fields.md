@@ -169,13 +169,22 @@ This is used for the main image on an article content type (top right image), an
 * **Type:** Entity Reference
   * Allows media:image
 * Required: No
-* Max characters: 100
-* Tooltip Text: Short title for the page. [Displays on: CTHP Research Cards, Social Media Sharing, Compact Lists, and when Browser Title or Card Title is blank. SEO best practice – 45 characters including spaces]
+* Tooltip Text: 
 * **Cardinality:** 1
 * **Translatable:** Yes
 
-### Alternate Promotional Image
-This is used for promotion
+### Promotional Image
+This is used for promotional images
+
+* **Field Name:** field_image_promotional
+* **Label:** Promotional Image
+* **Type:** Entity Reference
+  * Allows media:image
+* Required: No
+  ** If not provided, the article image will be used.  
+* Tooltip Text: 
+* **Cardinality:** 1
+* **Translatable:** Yes
 
 ### Related Resources
 
