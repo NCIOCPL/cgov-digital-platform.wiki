@@ -10,7 +10,6 @@ The starting point of the Cancer.gov website. As an introductory page to the web
 * [Meta Description](Common-Fields#Meta-Description)
 * [List Description](Common-Fields#List-Description)
 * [Feature Card Description](Common-Fields#Feature-Card-Description)
-* [Body Text](Common-Fields#Body)
 * [Lead Image](Common-Fields#Lead-Image)
 * [Alternate Promo Image](Common-Fields#Alternate-Promotional-Image)
 * [Search Engine Restrictions](Common-Fields#Search-Engine-Restrictions)
