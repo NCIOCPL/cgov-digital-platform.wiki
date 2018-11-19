@@ -207,6 +207,14 @@ Keywords that are used for HHS Syndication
 * This would only be available on content types that are syndicated
 * *Translatable:* Yes
 
+## Content Fields
+### Intro Text
+* Uses the (WYSIWYG)[Common-Fields-WYSIWYG#Streamlined] as body field 
+* Tooltip Text: Introductory text for the content on the page. [Displays above the body content; no character limit]
+
+### Body
+* Uses the (WYSIWYG)[Common-Fields-WYSIWYG#Full] as body field 
+
 ## Outstanding Questions/Issues
 
 ### Content Series Tag
