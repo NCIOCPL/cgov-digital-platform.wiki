@@ -196,16 +196,6 @@ Users should be able to select any(?) nodes, select media types (videos, infogra
 * **Cardinality:** Infinite
 * **Translatable:** Yes
 
-### Citations
-This is used on articles, factsheets, and blogs.
-* **Field Name:** field_citation
-* **Label:** Related Resources
-* **Type:** Link (TBD)
-* Required: No
-* Tooltip Text: 
-* **Cardinality:** Infinite
-* **Translatable:** Yes
-
 ### Search Engine Restrictions
 Used to indicate how this page should be handled by both internal (sitewide search) and external (google) search engines.
 * Required
@@ -246,3 +236,13 @@ Currently defaulted to checked on Article pages, but not on other pages
   * Should all Articles just have this as part of their template, and not use a checkbox
   * Content items that *could* have it would then get this field (like topic pages, blog pages, etc.)
 * When authored by someone other than a Government employee, then it's not available for Public Use
+
+### Citations -- need to decide what to do with citations.
+This is used on articles, factsheets, and blogs.
+* **Field Name:** field_citation
+* **Label:** Related Resources
+* **Type:** Link (TBD)
+* Required: No
+* Tooltip Text: 
+* **Cardinality:** Infinite
+* **Translatable:** Yes
