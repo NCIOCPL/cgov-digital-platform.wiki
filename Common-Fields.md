@@ -191,7 +191,7 @@ Used to indicate how this page should be handled by both internal (sitewide sear
 * **Translatable:** Yes(?)
   * If the English version is do not index, should the Spanish content follow suit??
 
-### Syndicate?
+### Syndicate
 Used to syndicate content out to HHS 
 * 2 choices (default depends - see the content type requirements for more information):
   * Syndicate 
