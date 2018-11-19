@@ -18,6 +18,7 @@
   * Sortable tables
   * Normal tables
   * Glossification
+  * Managed list of links
 * Links:
   * Managed links
   * External links
