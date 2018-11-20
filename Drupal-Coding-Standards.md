@@ -45,9 +45,3 @@ To verify that your IDE is correctly configured, add a new file `test.php` in th
 ```
 
 Hover your mouse over the `@author` tag. If your editing environment is correctly configured, you should see a popup which says `@author tags are not usually used in Drupal, because over time multiple contributors will touch the code anyway`.
-
-## Global installation
-
-If you prefer to use `phpcs` without the project's `vendor` directory installed, follow the instructions on the [Installing Coder Sniffer](https://www.drupal.org/docs/8/modules/code-review-module/installing-coder-sniffer) page to install the tool globally and to register the `Drupal` and `DrupalPractice` coding standards. Then run the following command from any directory in the project's repository tree to install the `git` `pre-commit` hook used by the project:
-
-`git config --local core.hooksPath scripts/hooks`
