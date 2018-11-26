@@ -1,3 +1,7 @@
+## Naming
+* **Display Name:** Article
+* **Machine-readable Name:** cgov_article
+
 ## Description
 The starting point of the Cancer.gov website. As an introductory page to the website, the homepage (like landing landing pages) utilizes card containers to create a visually engaging page that helps users navigate to content of interest and content that meets their needs.
 
