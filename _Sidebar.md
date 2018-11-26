@@ -2,6 +2,7 @@
   * [Common Fields](Common-Fields)
   * [WYSIWYG Fields](Common-Fields-WYSIWYG)
   * [Migration Mapping Rules](Migration-Mapping-Rules)
+  * [Editorial Workflow](Editorial-Workflow)
 * [Drupal Implementation Design](Drupal-Design-Overview)
   * [Installation Profiles](Drupal-Design-Installation-Profiles)
   * [Layout Builder Approach](Drupal-Design-Layout-Builder)
