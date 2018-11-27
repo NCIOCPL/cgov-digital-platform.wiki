@@ -31,13 +31,16 @@ Layout API
 https://www.drupal.org/docs/8/api/layout-api
 
 ## Underlying Implementation
-By default, any layouts that don't specify a 'class' key use the default layout class (\Drupal\Core\Layout\LayoutDefault).
 
-However, it's possible to use a custom 'class' for a layout. This can be useful if, for example, you want your layout to have custom settings so that users can change the way the layout is rendered.
-
-(Note: You can specify a custom 'class' with layouts registered in both modules and themes, BUT the class itself **MUST be in a module**. Themes can't contain autoloadable class files.)
+### Layout Classes
+Under the hood layouts are plugins that implement the LayoutInterfact. By default, any layouts that don't specify a 'class' key in their configuration use the default layout class (\Drupal\Core\Layout\LayoutDefault).
 
 The LayoutDefault class doesn't actually do anything special beside generating the build array containing the attached libraries, layout, and templates defined in your layout config and verifying the regions defined in the layout actually exist. 
+
+It is possible to create a custom 'class' for a layout to attach additional settings however it worth nothing the following:
+
+While you can specify a custom 'class' with layouts registered in both modules and themes,the class itself **MUST be in a module**. Themes can't contain autoloadable class files.
+
 
 ## Layout Registration
 
