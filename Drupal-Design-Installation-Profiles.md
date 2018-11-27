@@ -32,16 +32,48 @@ The profile will be based on minimal, pulling in things from standard and lightn
 | options | core | standard | Field Type for **???** |
 | text | core | standard | Field Type for **text???** |
 
+# Required Themes
+seven (admin)
+
 ### Custom Modules
+A modules should follow the Drupal standards for a folder structure. When Parent Module is listed in the table below, then that child module will be placed in the parent module's `<parent>/modules` directory. **Content types should be broken out into their own modules to allow for easier configuration management.** If a content type will be used on every site, then its parent should be cgov_core.
+
 | Module      | Parent Module | Description  |
 | ----------- | ------------- | ------------ |
-| cgov_core | | Core module containing shared configuration (fields, workflow, etc) |
+| cgov_core | | Core module containing shared configuration (fields, workflow, display modes, etc) |
 | cgov_article | cgov_core | Article Content Type |
 | cgov_home_landing | cgov_core | Home and Landing Page Content Types |
+| cgov_blogs | TBD | This contains blog posts & series and all the functionality around them |
+| cgov_factsheet | TBD | This contains the factsheet, it is also TBD depending on requirements and if it can merge with article. **NOTE:** This may be cgov only, or it may go into core. |
+| cgov_infographic | TBD | Infographic |
+| cgov_events | TBD | event content types, and whatever they may need |
+| cgov_biography | TBD | biography content type |
+| cgov_supporting_media | TBD | The platform's supporting items like Video Playlists & Image Carousels |
+| cgov_application_module | TBD | Base constructs for building App modules. |
+| cgov_form | TBD | Content forms for building contact us pages |
+
+### Custom Themes
+| Theme       | Description |
+| ----------- | ----------- |
+| cgov_common | see [Themes Design](Drupal-Design-Themes) for more information |
+| cgov_admin  | Based on Seven, with no real changes. Allows us to name block configuration and install admin theme settings |
 
 
+## File Structure
+### Guidelines for platform-wide modules
+* All modules and themes should be preceeded with `cgov_` this allows us to find and enable those items easily.
+* All modules should have a `package` name of `CGov Digital Platform`
 
-#### from Contrib (possible candidates only at this point)
+### Structure
+The following folder will reside under docroot/profiles/custom
+* cgov_site - The main profile which will be installed on most sites, and the profile which other sites will inherit. This should be based on minimal, with some bits from standard and lightning...
+  * config/install - Where any config files that cannot be packaged as module configs go
+  * modules - Where the modules go, see [custom modules](#Custom-Modules) above.
+  * themes - Where the core themes go, see [custom themes](#Custom-Themes) above.
+
+## NOTES
+### Possible Contrib modules that could be used? Not loaded yet.
+Remove from list as they are added above
 - admin_toolbar, admin_toolbar_extras
 - permissions_filter - improve User->Permissions admin page
 - module_filter - improve Modules admin page
@@ -90,11 +122,6 @@ The profile will be based on minimal, pulling in things from standard and lightn
 - Security Kit - Harden site
 - Paranoia - Harden site
 - Image Effect - better image styling options
--
-
-### Required Themes
- - cgov_common (front-end)
- - seven (admin)
 
 ### Required Install Configs
 - system.action.user_add_role_action.administrator.yml
@@ -103,37 +130,3 @@ The profile will be based on minimal, pulling in things from standard and lightn
 - system.theme.yml
 - user.role.administrator.yml
 - user.settings.yml
-
-## File Structure
-### Guidelines for platform-wide modules
-* All modules and themes should be preceeded with `cgov_` this allows us to find and enable those items easily.
-* All modules should have a `package` name of `CGov Digital Platform`
-
-### Structure
-The following folder will reside under docroot/profiles/custom
-* cgov_site - The main profile which will be installed on most sites, and the profile which other sites will inherit. This should be based on minimal, with some bits from standard and lightning...
-  * config/install - Where any config files that cannot be packaged as module configs go
-  * modules - Where the modules go
-    * cgov_core - The platform's core module containing the common fields, entities, and configuration such as display modes. If something needs to be available to ALL sites, it goes here. Entities include:
-      * Home Content Type
-      * Landing Page Content Type
-      * Article CT
-      * General CT
-      * Topic Page CT
-      * Image Media
-      * Video Media
-      * Document Media
-      * Layout support, Dynamic List support
-    * cgov_blogs - This contains blog posts & series and all the functionality around them
-    * cgov_factsheet - This contains the factsheet. **NOTE:** This may be cgov only, or it may go into core.
-    * cgov_infographic - Infographic
-    * cgov_events - event content types, and whatever they may need
-    * cgov_biography - biography content type
-    * cgov_supporting_media - The platform's supporting items like Video Playlists & Image Carousels
-    * cgov_application_module - Base constructs for building App modules.
-    * cgov_form - Content forms for building contact us pages
-  * themes - Where the core themes go.
-    * cgov_common - see [Themes Design](Drupal-Design-Themes) for more information
-  *
-
-
