@@ -1,4 +1,10 @@
 # CancerGov Digital Platform Profile
+In the past when a Drupal site was developed, one would perform the initial installation, develop modules and configuration, push the code to production and then build the site content. Past the initial install, the profile was never used again. With the Acquia Cloud Pipelines CI/CD process, the profile is used for each build. High level process – composer install, site is installed from scratch (drush si) and BeHat tests are run against that instance; the resulting built artifacts are pushed to the artifact server, ready for deployment.  
+
+Additionally, Acquia Cloud Site Factory uses installation profiles when creating new sites. Spinning up a microsite will use the install profile to create the site. This will also allow us in the future to create different flavors of microsites.
+
+## Approach
+We will build our own profile based on vanilla Drupal core distribution, using Lightning as a reference. The reason is that while Lightning is very attractive, the update cycle does not align with this project and our proposed approach. We should use it as a reference in how it has built out a good editorial experience, but align to the Drupal core modules instead of deprecated third-party modules. (e.g. Panels) It should also be noted that the example, Panels, also does not support our requirements for workflow and translatability of content. 
 
 ## Configuration Management
 The profile's initial configuration will be managed in modules. This configuration is used only one time - when a site is installed. Additional changes after that point are not reflected in the configuration. When modifying the configuration, the module's config/install files must be updated to reflect the change *for new sites*, AS WELL AS modify the module's install file's update hook to modify *existing sites*.
@@ -32,9 +38,6 @@ The profile will be based on minimal, pulling in things from standard and lightn
 | options | core | standard | Field Type for **???** |
 | text | core | standard | Field Type for **text???** |
 
-# Required Themes
-seven (admin)
-
 ### Custom Modules
 A modules should follow the Drupal standards for a folder structure. When Parent Module is listed in the table below, then that child module will be placed in the parent module's `<parent>/modules` directory. **Content types should be broken out into their own modules to allow for easier configuration management.** If a content type will be used on every site, then its parent should be cgov_core.
 
@@ -51,6 +54,9 @@ A modules should follow the Drupal standards for a folder structure. When Parent
 | cgov_supporting_media | TBD | The platform's supporting items like Video Playlists & Image Carousels |
 | cgov_application_module | TBD | Base constructs for building App modules. |
 | cgov_form | TBD | Content forms for building contact us pages |
+
+### Required Themes
+* seven (admin)
 
 ### Custom Themes
 | Theme       | Description |
@@ -71,7 +77,22 @@ The following folder will reside under docroot/profiles/custom
   * modules - Where the modules go, see [custom modules](#Custom-Modules) above.
   * themes - Where the core themes go, see [custom themes](#Custom-Themes) above.
 
-## NOTES
+## Alternate Approaches Evaluated
+* **Use Lightning**
+  * BLOCKER - Lighting lags behind Drupal core, for example, it still uses Panelizer instead of Layout Builder, which the Lightning Layout module still being in a beta/alpha state. 
+  * Lightning comes with a number of opinions, some of which we do not agree with. Primarily the use of Panels and Panelizer for Landing Pages. In the PoC, we could not remove Panelizer without breaking the Acquia Pipeline process.  
+  * Lighting is the Acquia supported distribution, which means that alpha and beta modules fall under their security teams support. (as opposed to the Drupal security teams stance of not checking alpha and beta modules)  
+  * Lightning also has a number of implementations for providing a better editorial experience based on customer feedback.  
+* **Create a Lightning Sub-profile**
+  * Could disable core items, but the core requires a number of additional modules we would not want
+  * This was a possible route, however, we would still have update cycle lag
+* Create a Profile using Lightning Modules 
+  * Lightning Modules require Lightning Core, which forces patches on top of the Drupal core; if we need a different core, then we would encounter trouble. 
+* Use a minimal profile and just use <root>/config configuration to manage what is installed
+  * This is like creating our own, except it would not support Site Factory well. 
+  * There is no reason not to create our own profile at that point
+
+## ADDITIONAL NOTES
 ### Possible Contrib modules that could be used? Not loaded yet.
 Remove from list as they are added above
 - admin_toolbar, admin_toolbar_extras
