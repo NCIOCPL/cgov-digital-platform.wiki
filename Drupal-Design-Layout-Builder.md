@@ -23,6 +23,8 @@ The layout library module aims to demonstrate core functions applied to Layout B
 (Layout Builder Restrictions) [https://www.drupal.org/project/layout_builder_restrictions]
 Out of the box all blocks/layouts are displayed. There is an add on module with some movement behind it which allows you to restrict blocks and layouts for entities or groups of entities
 
+(Layout Discover Override)[https://www.drupal.org/project/layout_discovery_override]
+By default the Layout Discovery Module ships with default layouts that cannot be disabled. This module demonstrates one approach of limiting the layouts available to content authors.
 
 Layout API
 https://www.drupal.org/docs/8/api/layout-api
