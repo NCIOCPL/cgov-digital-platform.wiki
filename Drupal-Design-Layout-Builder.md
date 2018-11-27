@@ -11,6 +11,7 @@ With the addition of Layout Builder and the Layout API to core, comes an additio
 
 Layout Plugin is therefore no longer the recommended approach and, due to conflicts, Layout Plugin and Layout Discovery cannot both be enabled at the same time. 
 
+### Contrib Modules
 As per Drupal 8 community Standards, the Layout Builder module aims to provide core functionality, leaving other customization to contrib modules. 
 
 Modules to note include the following:
@@ -26,7 +27,7 @@ Out of the box all blocks/layouts are displayed. There is an add on module with 
 (Layout Discover Override)[https://www.drupal.org/project/layout_discovery_override]
 By default the Layout Discovery Module ships with default layouts that cannot be disabled. This module demonstrates one approach of limiting the layouts available to content authors.
 
-
+### Reference Links
 Layout API
 https://www.drupal.org/docs/8/api/layout-api
 
