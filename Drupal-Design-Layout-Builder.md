@@ -24,7 +24,7 @@ Layout Plugin is therefore no longer the recommended approach and, due to confli
 As per Drupal 8 community Standards, the Layout Builder module aims to provide core functionality, leaving other customization to contrib modules. 
 
 Modules to note include the following:
-(Layout Library)[https://www.drupal.org/project/layout_library]
+(Layout Library) [https://www.drupal.org/project/layout_library]
 The layout library module aims to demonstrate core functions applied to Layout Builder in order to achieve greater customization than provided by the core module.
     * Site builders can create and deploy pre-defined layouts for each entity-type and bundle combination.
     * Content editors can pick from existing layouts.
@@ -33,7 +33,7 @@ The layout library module aims to demonstrate core functions applied to Layout B
 (Layout Builder Restrictions) [https://www.drupal.org/project/layout_builder_restrictions]
 Out of the box all blocks/layouts are displayed. There is an add on module with some movement behind it which allows you to restrict blocks and layouts for entities or groups of entities
 
-(Layout Discover Override)[https://www.drupal.org/project/layout_discovery_override]
+(Layout Discover Override) [https://www.drupal.org/project/layout_discovery_override]
 By default the Layout Discovery Module ships with default layouts that cannot be disabled. This module demonstrates one approach of limiting the layouts available to content authors.
 
 ### Reference Links
@@ -63,6 +63,52 @@ For layout overrides, the layout is stored in a field on the content entity.
 Additional storage options should be feasible pening : https://www.drupal.org/project/drupal/issues/2976148
 
 ## Layout Registration
+
+### Layout Defintion Keys
+
+Each layout definition must have the following keys:
+
+**label**
+    The human-readable name of the layout.
+
+**category**
+    The human-readable category to which the layout belongs.
+
+**regions**
+    Array of regions in the layout. The keys are the regions' machine names and the
+    values are sub-arrays containing the following elements:
+   
+   **label:(required) ** The human-readable name of the region.
+
+**theme**
+    If specified, the theme hook which will be used to render this layout. It's
+    expected that the module or theme which registers the layout will also register this
+    theme hook. If you use this key, you cannot use template.
+
+**template**
+    If specified, the template to use to render the layout, relative to the given
+    path, without the .html.twig extension. If given, the template will be
+    automagically registered with the theme system. If you use this key, you cannot use
+    theme. 
+
+Each layout definition can also have the following optional keys:
+
+**default_region**
+    Machine-readable name of the default region.
+**icon_map**
+    YML structure to describe the icon used in the layout builder interface
+**description**
+    Optional description of the layout.
+**path**
+    Path (relative to the module or theme) to resources like icon or template.
+**library**
+    The asset library to load for this layout. If given, it's expected that the module
+    or theme which registers the layout has also registered the library in its
+    *.libraries.yml file. If you use this key, you cannot use the css key.
+
+## Registration Alternatives
+
+
 ### *layouts.yml file
 The simplest way to register a layout definition is to create a *.layouts.yml for the module or theme which gets automatically registered by Drupal. The layout specifies a twig template which which outputs the content of each region.
 
@@ -99,32 +145,7 @@ class AdvancedLayout4 extends LayoutDefault {
 }
 ```
 
-###
 
-Each layout definition must have the following keys:
-
-**label**
-    The human-readable name of the layout.
-
-**category**
-    The human-readable category to which the layout belongs.
-
-**regions**
-    Array of regions in the layout. The keys are the regions' machine names and the
-    values are sub-arrays containing the following elements:
-   
-   **label:(required) ** The human-readable name of the region.
-
-**theme**
-    If specified, the theme hook which will be used to render this layout. It's
-    expected that the module or theme which registers the layout will also register this
-    theme hook. If you use this key, you cannot use template.
-
-**template**
-    If specified, the template to use to render the layout, relative to the given
-    path, without the .html.twig extension. If given, the template will be
-    automagically registered with the theme system. If you use this key, you cannot use
-    theme. 
 
 ## Known Issues
 ### Translations
