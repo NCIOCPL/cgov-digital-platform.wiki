@@ -20,6 +20,8 @@ The layout library module aims to demonstrate core functions applied to Layout B
     * Content editors can pick from existing layouts.
     * Site admins can prevent content-editors from creating their own bespoke layouts but give them the ability to customize layouts on a per-content-item basis.
 
+(Layout Builder Restrictions) [https://www.drupal.org/project/layout_builder_restrictions]
+Out of the box all blocks/layouts are displayed. There is an add on module with some movement behind it which allows you to restrict blocks and layouts for entities or groups of entities
 
 
 Layout API
@@ -98,9 +100,10 @@ Additional storage options should be feasible pening : https://www.drupal.org/pr
 
 ##Known Issues
 ### Translations
+There is currently a blocker ticket and patch in place to allow layout overrides to work with translations: https://www.drupal.org/project/drupal/issues/2946333 Currently dependent upon: https://www.drupal.org/project/drupal/issues/3004536
 
-### Revisions
-
+### Workflow/Revisions
+Currently there are a number of open tickets regarding or related to revisions, and content moderation that affect LB. e.g When layout changes are saved, any existing pending revision (ie. draft) gets pushed to past-revision status in favor of a new revision that applys layout changes to the active revision. https://www.drupal.org/project/drupal/issues/2942675 (8.7 Blocker for table) as well as https://www.drupal.org/project/drupal/issues/2973860
 
 ## Required Patches for CGOV Implementation
 
