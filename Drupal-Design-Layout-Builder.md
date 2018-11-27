@@ -27,19 +27,19 @@ https://www.drupal.org/docs/8/api/layout-api
 
 ## Underlying Implementation
 
-### Layout Registration
+## Layout Registration
 
-## *layouts.yml file
+### *layouts.yml file
 The simplest way to register a layout definition is to create a *.layouts.yml for the module or theme which gets automatically registered by Drupal. The layout specifies a twig template which which outputs the content of each region.
 
 If you are using the same template to render multiple layouts templates can selected using hook theme in the module or theme. For example  After registering the .layouts.yml file use the machine name for the hook instead of the template name.
 
-## PHP Class with Annotations
+### PHP Class with Annotations
 If you have a one-off layout that uses a custom class, it can be easier register it in PHP with annotations
 To do this, you put a @Layout annotation above the layout class using the same keys as in the *.layouts.yml. 
 
 For example:
-'''
+``
 namespace Drupal\my_custom_module\Plugin\Layout;
 
 use Drupal\Core\Layout\LayoutDefault;
@@ -63,8 +63,9 @@ use Drupal\Core\Layout\LayoutDefault;
 class AdvancedLayout4 extends LayoutDefault {
   // Override any methods you'd like to customize here!
 }
-'''
+``
 
+###
 
 Each layout definition must have the following keys:
 
