@@ -9,31 +9,37 @@ There will be a main profile, cgov_site, that will be used for most (all?) sites
 ## cgov_site Profile Makeup
 The profile will be based on minimal, pulling in things from standard and lightning when needed. Below are the modules and configs which are required by the profile. The list should also identify what that item brings to the table.
 
-### Required Modules
-#### from Minimal profile
-- node
-- block
-- dblog
-- page_cache - anonymous user caching
-- dynamic_page_cache - authenticated user caching
-#### from Standard profile
-- toolbar - menu bar at top (replace with contrib Admin_Toolbar)
-- config - manage config settings
-- taxonomy
-- views_ui
-- field_ui
-- user - manage users
-- path - path aliases
-#### Field types
-- datetime
-- datetime_range
-- file
-- image
-- link
-- options
-- text
-#### from CGOV_Site profile
-- cgov_core
+### Required Core and Contrib Modules
+| Module        | Source        | Profile Source | Purpose  |
+| ------------- | ------------- | -----------| -------- |
+| node  | core  | minimal | basis for all content pages |
+| block  | core  | minimal  | basis for all blocks |
+| dblog  | core  | minimal  |  |
+| page_cache  | core  | minimal  | page caching for anonymous users |
+| dynamic_page_cache  | core  | minimal | page caching for authenticated users |
+| toolbar | core | standard | menu bar at top (replace with contrib Admin_Toolbar) |
+| config | core | standard | manage config settings |
+| taxonomy | core | standard |  |
+| views_ui | core | standard |  |
+| field_ui | core | standard |  |
+| user | core | standard | manage users |
+| path | core | standard | path aliases |
+| datetime | core | standard | Field Type for dates |
+| datetime_range | core | standard | Field Type for date ranges |
+| file | core | standard | Field Type for binary files |
+| image | core | standard | Field Type for image files |
+| link | core | standard | Field Type for url/title links |
+| options | core | standard | Field Type for **???** |
+| text | core | standard | Field Type for **text???** |
+
+### Custom Modules
+| Module      | Parent Module | Description  |
+| ----------- | ------------- | ------------ |
+| cgov_core | | Core module containing shared configuration (fields, workflow, etc) |
+| cgov_article | cgov_core | Article Content Type |
+| cgov_home_landing | cgov_core | Home and Landing Page Content Types |
+
+
 
 #### from Contrib (possible candidates only at this point)
 - admin_toolbar, admin_toolbar_extras
