@@ -47,8 +47,14 @@ It is possible to create a custom 'class' for a layout to attach additional sett
 While you can specify a custom 'class' with layouts registered in both modules and themes,the class itself **MUST be in a module**. Themes can't contain autoloadable class files.
 
 
-## Layout Registration
+### Storage
+Currently there appear to be two storage strategies:
+For default layouts, the layout is stored in an entity view display.
+For layout overrides, the layout is stored in a field on the content entity.
 
+Additional storage options should be feasible pening : https://www.drupal.org/project/drupal/issues/2976148
+
+## Layout Registration
 ### *layouts.yml file
 The simplest way to register a layout definition is to create a *.layouts.yml for the module or theme which gets automatically registered by Drupal. The layout specifies a twig template which which outputs the content of each region.
 
@@ -108,13 +114,6 @@ Each layout definition must have the following keys:
     path, without the .html.twig extension. If given, the template will be
     automagically registered with the theme system. If you use this key, you cannot use
     theme. 
-
-### Storage
-Currently there appear to be two storage strategies:
-For default layouts, the layout is stored in an entity view display.
-For layout overrides, the layout is stored in a field on the content entity.
-
-Additional storage options should be feasible pening : https://www.drupal.org/project/drupal/issues/2976148
 
 ## Known Issues
 ### Translations
