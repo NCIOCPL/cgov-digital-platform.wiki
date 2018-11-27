@@ -105,8 +105,10 @@ Each layout definition must have the following keys:
 
 **label**
     The human-readable name of the layout.
+
 **category**
     The human-readable category to which the layout belongs.
+
 **regions**
     Array of regions in the layout. The keys are the regions' machine names and the
     values are sub-arrays containing the following elements:
@@ -117,6 +119,7 @@ Each layout definition must have the following keys:
     If specified, the theme hook which will be used to render this layout. It's
     expected that the module or theme which registers the layout will also register this
     theme hook. If you use this key, you cannot use template.
+
 **template**
     If specified, the template to use to render the layout, relative to the given
     path, without the .html.twig extension. If given, the template will be
