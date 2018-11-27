@@ -14,6 +14,11 @@ At its core Layout Builder allows users to customize the display modes of render
 
 Compare this to the Field Layout module which allows users to configure the display and form display by arranging fields in columns.
 
+Layout Builder takes control over the rendering of an entity view mode. Normally in Drupal, a view mode is just a list of fields you want to display, and in which order. These simplistic lists of fields are usually passed to a theme template responsible for taking the raw field data and rendering it into the designed page.
+
+With Layout Builder, a view mode consists of multiple "sections" that can contain multiple "blocks." A "Section" references a specific "Layout" (2 column, 3 column, etc). Each field of the entity can be displayed via a new field_block.
+
+###Layout API
 Layout Builder currently is built upon the Drupal 8 Layout API. Before the Layout APIs integration's into core,   modules would register themselves using the API module (Layout Pugin)[https://www.drupal.org/project/layout_plugin] https://www.drupal.org/node/2578731
 
 With the addition of Layout Builder and the Layout API to core, comes an additional **Layout Discovery** module, which allows all modules or themes to register layouts, and for other modules to list the available layouts and render them. It includes a 'base hook' that allows template_preprocess_layout() to run for all layouts.
@@ -57,10 +62,16 @@ While you can specify a custom 'class' with layouts registered in both modules a
 
 ### Storage
 Currently there appear to be two storage strategies:
-For default layouts, the layout is stored in an entity view display.
-For layout overrides, the layout is stored in a field on the content entity.
 
-Additional storage options should be feasible pening : https://www.drupal.org/project/drupal/issues/2976148
+The default layout for a content type is stored in the third_party_settings for the specific view mode configuration. 
+
+For node-specific layout overrides, the overriding list of blocks in the section are stored within a layout_builder__layout field added to the content entity.
+
+The Layout Builder architecture throretically works with any entity type that supports Section Storage. Specifically, any entity that is "fieldable" is supported.
+
+Additional storage options should be feasible pending the following ticket: https://www.drupal.org/project/drupal/issues/2976148
+
+Reference: https://www.phase2technology.com/blog/creating-mega-menu-layout-builder
 
 ## Layout Registration
 
