@@ -26,11 +26,16 @@ Out of the box all blocks/layouts are displayed. There is an add on module with 
 (Layout Discover Override)[https://www.drupal.org/project/layout_discovery_override]
 By default the Layout Discovery Module ships with default layouts that cannot be disabled. This module demonstrates one approach of limiting the layouts available to content authors.
 
+
 Layout API
 https://www.drupal.org/docs/8/api/layout-api
 
 ## Underlying Implementation
+By default, any layouts that don't specify a 'class' key use the default layout class (\Drupal\Core\Layout\LayoutDefault).
 
+However, it's possible to use a custom 'class' for a layout. This can be useful if, for example, you want your layout to have custom settings so that users can change the way the layout is rendered.
+
+(Note: You can specify a custom 'class' with layouts registered in both modules and themes, BUT the class itself **MUST be in a module**. Themes can't contain autoloadable class files.)
 ## Layout Registration
 
 ### *layouts.yml file
