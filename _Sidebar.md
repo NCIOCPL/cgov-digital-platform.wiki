@@ -5,8 +5,9 @@
   * [Editorial Workflow](Editorial-Workflow)
 * [Drupal Implementation Design](Drupal-Design-Overview)
   * [Installation Profiles](Drupal-Design-Installation-Profiles)
-  * [Layout Builder Approach](Drupal-Design-Layout-Builder)
   * [Themes Design](Drupal-Design-Themes)
+  * [Layout Builder Approach](Drupal-Design-Layout-Builder)
+  * [Application Modules](Drupal-Design-App-Modules)
 * Configuration Management
   * [Source Control](Source-Control)
   * [Drupal Coding Standards](Drupal-Coding-Standards)
