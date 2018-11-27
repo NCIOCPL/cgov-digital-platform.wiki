@@ -16,7 +16,7 @@ Compare this to the Field Layout module which allows users to configure the disp
 
 Layout Builder currently is built upon the Drupal 8 Layout API. Before the Layout APIs integration's into core,   modules would register themselves using the API module (Layout Pugin)[https://www.drupal.org/project/layout_plugin] https://www.drupal.org/node/2578731
 
-With the addition of Layout Builder and the Layout API to core, comes an additional Layout Discovery module, which allows modules or themes to register layouts, and for other modules to list the available layouts and render them.
+With the addition of Layout Builder and the Layout API to core, comes an additional **Layout Discovery** module, which allows all modules or themes to register layouts, and for other modules to list the available layouts and render them. It includes a 'base hook' that allows template_preprocess_layout() to run for all layouts.
 
 Layout Plugin is therefore no longer the recommended approach and, due to conflicts, Layout Plugin and Layout Discovery cannot both be enabled at the same time. 
 
