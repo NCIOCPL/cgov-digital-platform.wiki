@@ -113,7 +113,7 @@ Each layout definition must have the following keys:
     Array of regions in the layout. The keys are the regions' machine names and the
     values are sub-arrays containing the following elements:
    
- label (required): The human-readable name of the region.
+   **label:(required) ** The human-readable name of the region.
 
 **theme**
     If specified, the theme hook which will be used to render this layout. It's
