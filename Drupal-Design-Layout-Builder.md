@@ -1,3 +1,11 @@
+# CGOV Layout Objectives and Criteria
+
+
+## Alternatives Considered (**🛑TODO: Rationale for exclusion**)
+ * Paragraphs
+ * Display Suite
+
+
 # Layout Builder
 ## Module Summary
 Layout Builder is the new experimental module in Drupal core which provides an alternate way to customize and configure layouts. 
