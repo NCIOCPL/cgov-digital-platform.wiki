@@ -14,3 +14,20 @@ Layout Plugin is therefore no longer the recommended approach and, due to confli
 
 Layout API
 https://www.drupal.org/docs/8/api/layout-api
+
+##Underlying Implementation
+
+### Layout Registration
+
+### Storage
+
+##Known Issues
+### Translations
+
+### Revisions
+
+
+## Required Patches for CGOV Implementation
+
+## CGOV Implementation Strategy
+
