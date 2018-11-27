@@ -36,6 +36,9 @@ By default, any layouts that don't specify a 'class' key use the default layout 
 However, it's possible to use a custom 'class' for a layout. This can be useful if, for example, you want your layout to have custom settings so that users can change the way the layout is rendered.
 
 (Note: You can specify a custom 'class' with layouts registered in both modules and themes, BUT the class itself **MUST be in a module**. Themes can't contain autoloadable class files.)
+
+The LayoutDefault class doesn't actually do anything special beside generating the build array containing the attached libraries, layout, and templates defined in your layout config and verifying the regions defined in the layout actually exist. 
+
 ## Layout Registration
 
 ### *layouts.yml file
