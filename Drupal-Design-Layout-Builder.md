@@ -41,7 +41,7 @@ If you have a one-off layout that uses a custom class, it can be easier register
 To do this, you put a @Layout annotation above the layout class using the same keys as in the *.layouts.yml. 
 
 For example:
-``
+```
 namespace Drupal\my_custom_module\Plugin\Layout;
 
 use Drupal\Core\Layout\LayoutDefault;
@@ -65,7 +65,7 @@ use Drupal\Core\Layout\LayoutDefault;
 class AdvancedLayout4 extends LayoutDefault {
   // Override any methods you'd like to customize here!
 }
-``
+```
 
 ###
 
