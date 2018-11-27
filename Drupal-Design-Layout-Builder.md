@@ -33,9 +33,12 @@ https://www.drupal.org/docs/8/api/layout-api
 ## Underlying Implementation
 
 ### Layout Classes
-Under the hood layouts are plugins that implement the LayoutInterfact. By default, any layouts that don't specify a 'class' key in their configuration use the default layout class (\Drupal\Core\Layout\LayoutDefault).
+Under the hood layouts are plugins that implement the LayoutInterface. By default, any layouts that don't specify a 'class' key in their configuration use the default layout class (\Drupal\Core\Layout\LayoutDefault).
 
 The LayoutDefault class doesn't actually do anything special beside generating the build array containing the attached libraries, layout, and templates defined in your layout config and verifying the regions defined in the layout actually exist. 
+
+The build array is an associative array keyed by region name, containing render arrays representing the content that should be placed in each region.
+
 
 It is possible to create a custom 'class' for a layout to attach additional settings however it worth nothing the following:
 
@@ -111,9 +114,11 @@ For layout overrides, the layout is stored in a field on the content entity.
 
 Additional storage options should be feasible pening : https://www.drupal.org/project/drupal/issues/2976148
 
-##Known Issues
+## Known Issues
 ### Translations
 There is currently a blocker ticket and patch in place to allow layout overrides to work with translations: https://www.drupal.org/project/drupal/issues/2946333 Currently dependent upon: https://www.drupal.org/project/drupal/issues/3004536
+
+
 
 ### Workflow/Revisions
 Currently there are a number of open tickets regarding or related to revisions, and content moderation that affect LB. e.g When layout changes are saved, any existing pending revision (ie. draft) gets pushed to past-revision status in favor of a new revision that applys layout changes to the active revision. https://www.drupal.org/project/drupal/issues/2942675 (8.7 Blocker for table) as well as https://www.drupal.org/project/drupal/issues/2973860
