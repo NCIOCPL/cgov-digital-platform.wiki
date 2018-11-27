@@ -1,4 +1,5 @@
-### Module Summary
+# Layout Builder
+## Module Summary
 Layout Builder is the new experimental module in Drupal core which provides an alternate way to customize and configure layouts. 
 
 At its core Layout Builder allows users to customize the display modes of rendered entities by placing fields and blocks in regions.
