@@ -1,5 +1,9 @@
 # CGOV Layout Objectives and Criteria
-
+* Custom layouts should be translatable, with each version able to render a different look and feel
+* Layout modifications should move through the workflow
+   * Modifications of layouts should ideally be tied to the revision 
+* The ability to create ad-hoc layouts for specific nodes
+* The ability to restrict content available for placement within layout "slots"
 # Layout Builder
 ## Module Summary
 Layout Builder is the new experimental module in Drupal core which provides an alternate way to customize and configure layouts. 
