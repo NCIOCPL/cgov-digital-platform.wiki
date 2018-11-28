@@ -23,13 +23,13 @@ Layout Plugin is therefore no longer the recommended approach and, due to confli
 As per Drupal 8 community Standards, the Layout Builder module aims to provide core functionality, leaving other customization to contrib modules. 
 
 Modules to note include the following:
-[Layout Library] (https://www.drupal.org/project/layout_library)
+[Layout Library](https://www.drupal.org/project/layout_library)
 The layout library module aims to demonstrate core functions applied to Layout Builder in order to achieve greater customization than provided by the core module.
     * Site builders can create and deploy pre-defined layouts for each entity-type and bundle combination.
     * Content editors can pick from existing layouts.
     * Site admins can prevent content-editors from creating their own bespoke layouts but give them the ability to customize layouts on a per-content-item basis.
 
-(Layout Builder Restrictions) [https://www.drupal.org/project/layout_builder_restrictions]
+(Layout Builder Restrictions)[https://www.drupal.org/project/layout_builder_restrictions]
 Out of the box all blocks/layouts are displayed. There is an add on module with some movement behind it which allows you to restrict blocks and layouts for entities or groups of entities.
 
 It uses ‘hook_plugin_filter_TYPE__CONSUMER_alter()’  which as of 8.6 is the preferred core Drupal way of filtering plugins at runtime.
