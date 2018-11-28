@@ -230,7 +230,7 @@ Currently defaulted to checked on Article pages, but not on other pages
 ### Citations -- need to decide what to do with citations.
 This is used on articles, factsheets, and blogs.
 * **Field Name:** field_citation
-* **Label:** Related Resources
+* **Label:** Citations
 * **Type:** Link (TBD)
 * Required: No
 * Tooltip Text: 
