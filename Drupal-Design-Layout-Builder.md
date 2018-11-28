@@ -25,9 +25,11 @@ As per Drupal 8 community Standards, the Layout Builder module aims to provide c
 Modules to note include the following:
 [Layout Library](https://www.drupal.org/project/layout_library)
 The layout library module aims to demonstrate core functions applied to Layout Builder in order to achieve greater customization than provided by the core module.
+
     * Site builders can create and deploy pre-defined layouts for each entity-type and bundle combination.
     * Content editors can pick from existing layouts.
     * Site admins can prevent content-editors from creating their own bespoke layouts but give them the ability to customize layouts on a per-content-item basis.
+
 
 (Layout Builder Restrictions)[https://www.drupal.org/project/layout_builder_restrictions]
 Out of the box all blocks/layouts are displayed. There is an add on module with some movement behind it which allows you to restrict blocks and layouts for entities or groups of entities.
