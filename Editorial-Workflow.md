@@ -1,12 +1,12 @@
 ## Roles & Permissions
 
-* Content Editor - Can:
+* Content Author- Can:
   * create content; 
   * can edit content; 
   * can submit content for review
   * can translate content
   * submit for archiving
-* Content Approver (Inherits perms from author)
+* Content Editor (Inherits perms from author)
   * approve content for publishing
   * approve content for archiving
 * Site Manager (inherits perms from approver)
