@@ -13,7 +13,7 @@ Layout Builder takes control over the rendering of an entity view mode. Normally
 With Layout Builder, a view mode consists of multiple "sections" that can contain multiple "blocks." A "Section" references a specific "Layout" (2 column, 3 column, etc). Each field of the entity can be displayed via a new field_block.
 
 ### Layout API
-Layout Builder currently is built upon the Drupal 8 Layout API. Before the Layout APIs integration's into core,   modules would register themselves using the API module (Layout Pugin)[https://www.drupal.org/project/layout_plugin] https://www.drupal.org/node/2578731
+Layout Builder currently is built upon the Drupal 8 Layout API. Before the Layout APIs integration's into core,   modules would register themselves using the API module [Layout Pugin](https://www.drupal.org/project/layout_plugin) https://www.drupal.org/node/2578731
 
 With the addition of Layout Builder and the Layout API to core, comes an additional **Layout Discovery** module, which allows all modules or themes to register layouts, and for other modules to list the available layouts and render them. It includes a 'base hook' that allows template_preprocess_layout() to run for all layouts.
 
@@ -23,7 +23,7 @@ Layout Plugin is therefore no longer the recommended approach and, due to confli
 As per Drupal 8 community Standards, the Layout Builder module aims to provide core functionality, leaving other customization to contrib modules. 
 
 Modules to note include the following:
-(Layout Library) [https://www.drupal.org/project/layout_library]
+[Layout Library] (https://www.drupal.org/project/layout_library)
 The layout library module aims to demonstrate core functions applied to Layout Builder in order to achieve greater customization than provided by the core module.
     * Site builders can create and deploy pre-defined layouts for each entity-type and bundle combination.
     * Content editors can pick from existing layouts.
@@ -34,7 +34,7 @@ Out of the box all blocks/layouts are displayed. There is an add on module with 
 
 It uses ‘hook_plugin_filter_TYPE__CONSUMER_alter()’  which as of 8.6 is the preferred core Drupal way of filtering plugins at runtime.
 
-(Layout Discover Override) [https://www.drupal.org/project/layout_discovery_override]
+[Layout Discover Override](https://www.drupal.org/project/layout_discovery_override)
 By default the Layout Discovery Module ships with default layouts that cannot be disabled. This module demonstrates one approach to limiting the layouts available to content authors.
 
 The Layout Discovery Override module achieves this by altering the core LayoutPluginManager class and modifies it to skip the layouts found in the Layout Discovery modules directory.
