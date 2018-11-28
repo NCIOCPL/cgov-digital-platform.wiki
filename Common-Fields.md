@@ -228,7 +228,7 @@ Currently defaulted to checked on Article pages, but not on other pages
 * When authored by someone other than a Government employee, then it's not available for Public Use
 
 ### Citations -- need to decide what to do with citations.
-This is used on articles, factsheets, and blogs.
+This is used on articles, factsheets, and blogs. Should we be able to pull automatically from PubMed?
 * **Field Name:** field_citation
 * **Label:** Citations
 * **Type:** Link (TBD)
