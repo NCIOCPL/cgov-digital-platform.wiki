@@ -1,11 +1,5 @@
 # CGOV Layout Objectives and Criteria
 
-
-## Alternatives Considered (**🛑TODO: Rationale for exclusion**)
- * Paragraphs
- * Display Suite
-
-
 # Layout Builder
 ## Module Summary
 Layout Builder is the new experimental module in Drupal core which provides an alternate way to customize and configure layouts. 
@@ -36,10 +30,14 @@ The layout library module aims to demonstrate core functions applied to Layout B
     * Site admins can prevent content-editors from creating their own bespoke layouts but give them the ability to customize layouts on a per-content-item basis.
 
 (Layout Builder Restrictions) [https://www.drupal.org/project/layout_builder_restrictions]
-Out of the box all blocks/layouts are displayed. There is an add on module with some movement behind it which allows you to restrict blocks and layouts for entities or groups of entities
+Out of the box all blocks/layouts are displayed. There is an add on module with some movement behind it which allows you to restrict blocks and layouts for entities or groups of entities.
+
+It uses ‘hook_plugin_filter_TYPE__CONSUMER_alter()’  which as of 8.6 is the preferred core Drupal way of filtering plugins at runtime.
 
 (Layout Discover Override) [https://www.drupal.org/project/layout_discovery_override]
-By default the Layout Discovery Module ships with default layouts that cannot be disabled. This module demonstrates one approach of limiting the layouts available to content authors.
+By default the Layout Discovery Module ships with default layouts that cannot be disabled. This module demonstrates one approach to limiting the layouts available to content authors.
+
+The Layout Discovery Override module achieves this by altering the core LayoutPluginManager class and modifies it to skip the layouts found in the Layout Discovery modules directory.
 
 ### Reference Links
 Layout API
@@ -169,4 +167,9 @@ Currently there are a number of open tickets regarding or related to revisions, 
 ## Required Patches for CGOV Implementation
 
 ## CGOV Implementation Strategy
+
+## Alternatives Considered (**🛑TODO: Rationale for exclusion**)
+ * Paragraphs
+ * Display Suite
+ * Panels 
 
