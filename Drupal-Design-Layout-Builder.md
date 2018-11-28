@@ -161,8 +161,9 @@ class AdvancedLayout4 extends LayoutDefault {
 ## Themeing
 
 🛑 https://www.drupal.org/project/drupal/issues/2982720:
-While theming with Layout Builder enabled, the fields in the content twig variable is overridden with the _layout_builder which wrap and encode the fields using a generated id as key. This makes the rendering of specific field require either a 'hack' by accessing the raw field value or some additional hooks/modules in order to render the field, making the process unoptimal. I also tried to render it manually by calling the FieldItemBase::view method, only to be stopped by a Twig_Sandbox_SecurityError.
+While theming with Layout Builder enabled, the fields in the content twig variable is overridden with the _layout_builder which wrap and encode the fields using a generated id as key. This makes the rendering of specific field require either a 'hack' by accessing the raw field value or some additional hooks/modules in order to render the field, making the process unoptimal.
 
+Because Layout Builder is now enabled on a per entity [basis](https://www.drupal.org/project/drupal/issues/2936358) this is only affects those entitys making use of Layout Builder.
 ## Known Issues
 ### Translations
 There is currently a blocker ticket and patch in place to allow layout overrides to work with translations: https://www.drupal.org/project/drupal/issues/2946333 Currently dependent upon: https://www.drupal.org/project/drupal/issues/3004536
