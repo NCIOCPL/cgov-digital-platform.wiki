@@ -3,7 +3,8 @@
 * Layout modifications should move through the workflow
    * Modifications of layouts should ideally be tied to the revision 
 * The ability to create ad-hoc layouts for specific nodes
-* The ability to restrict content available for placement within layout "slots"
+* The ability to restrict the types of content available for placement within the layout "slots"
+
 # Layout Builder
 ## Module Summary
 Layout Builder is the new experimental module in Drupal core which provides an alternate way to customize and configure layouts. 
