@@ -12,7 +12,7 @@ Layout Builder takes control over the rendering of an entity view mode. Normally
 
 With Layout Builder, a view mode consists of multiple "sections" that can contain multiple "blocks." A "Section" references a specific "Layout" (2 column, 3 column, etc). Each field of the entity can be displayed via a new field_block.
 
-###Layout API
+### Layout API
 Layout Builder currently is built upon the Drupal 8 Layout API. Before the Layout APIs integration's into core,   modules would register themselves using the API module (Layout Pugin)[https://www.drupal.org/project/layout_plugin] https://www.drupal.org/node/2578731
 
 With the addition of Layout Builder and the Layout API to core, comes an additional **Layout Discovery** module, which allows all modules or themes to register layouts, and for other modules to list the available layouts and render them. It includes a 'base hook' that allows template_preprocess_layout() to run for all layouts.
