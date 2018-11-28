@@ -16,7 +16,7 @@
 
 * Draft - Initial state for all new content
   * Transitions:
-    * 
+    * [ROLE] 
 * In Review - 
   * Transitions:
     * 
