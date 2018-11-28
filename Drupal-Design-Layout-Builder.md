@@ -1,4 +1,6 @@
 # CGOV Layout Objectives and Criteria
+* The system shall provide a mechanism for creating flexible layouts for pages
+* Content creators should be able to choose from a curated set of content types and blocks
 * Custom layouts should be translatable, with each version able to render a different look and feel
 * Layout modifications should move through the workflow
    * Modifications of layouts should ideally be tied to the revision 
@@ -62,7 +64,6 @@ It is possible to create a custom 'class' for a layout to attach additional sett
 
 While you can specify a custom 'class' with layouts registered in both modules and themes,the class itself **MUST be in a module**. Themes can't contain autoloadable class files.
 
-
 ### Storage
 Currently there appear to be two storage strategies:
 
@@ -70,7 +71,7 @@ The default layout for a content type is stored in the third_party_settings for 
 
 For node-specific layout overrides, the overriding list of blocks in the section are stored within a layout_builder__layout field added to the content entity.
 
-The Layout Builder architecture throretically works with any entity type that supports Section Storage. Specifically, any entity that is "fieldable" is supported.
+The Layout Builder architecture theoretically works with any entity type that supports Section Storage. Specifically, any entity that is "fieldable" is supported.
 
 Additional storage options should be feasible pending the following ticket: https://www.drupal.org/project/drupal/issues/2976148
 
@@ -78,7 +79,7 @@ Reference: https://www.phase2technology.com/blog/creating-mega-menu-layout-build
 
 ## Layout Registration
 
-### Layout Defintion Keys
+### Layout Definition Keys
 
 Each layout definition must have the following keys:
 
@@ -156,17 +157,14 @@ class AdvancedLayout4 extends LayoutDefault {
   // Override any methods you'd like to customize here!
 }
 ```
-
 ## Known Issues
 ### Translations
 There is currently a blocker ticket and patch in place to allow layout overrides to work with translations: https://www.drupal.org/project/drupal/issues/2946333 Currently dependent upon: https://www.drupal.org/project/drupal/issues/3004536
 
 ### Workflow/Revisions
-Currently there are a number of open tickets regarding or related to revisions, and content moderation that affect LB. e.g When layout changes are saved, any existing pending revision (ie. draft) gets pushed to past-revision status in favor of a new revision that applys layout changes to the active revision. https://www.drupal.org/project/drupal/issues/2942675 (8.7 Blocker for table) as well as https://www.drupal.org/project/drupal/issues/2973860
+Currently there are a number of open tickets regarding or related to revisions, and content moderation that affect LB. e.g When layout changes are saved, any existing pending revision (ie. draft) gets pushed to past-revision status in favor of a new revision that applies layout changes to the active revision. https://www.drupal.org/project/drupal/issues/2942675 (8.7 Blocker for table) as well as https://www.drupal.org/project/drupal/issues/2973860
 
 ## Required Patches for CGOV Implementation
-
-
 
 ## CGOV Implementation Strategy
 
