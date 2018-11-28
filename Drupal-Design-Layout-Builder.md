@@ -168,6 +168,10 @@ Because Layout Builder is now enabled on a per entity [basis](https://www.drupal
 ### Translations
 There is currently a blocker ticket and patch in place to allow layout overrides to work with translations: https://www.drupal.org/project/drupal/issues/2946333 Currently dependent upon: https://www.drupal.org/project/drupal/issues/3004536
 
+## Layout Template Suggestions
+https://www.drupal.org/project/drupal/issues/2911996:
+Layout discovery doesn't load layout suggestions unless the layout definition is prefixed with layout__ and the template with layout--.
+
 ### Workflow/Revisions
 Currently there are a number of open tickets regarding or related to revisions, and content moderation that affect LB. e.g When layout changes are saved, any existing pending revision (ie. draft) gets pushed to past-revision status in favor of a new revision that applies layout changes to the active revision. https://www.drupal.org/project/drupal/issues/2942675 (8.7 Blocker for table) as well as https://www.drupal.org/project/drupal/issues/2973860
 
