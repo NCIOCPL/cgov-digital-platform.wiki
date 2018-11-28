@@ -16,7 +16,9 @@
 
 * Draft - Initial state for all new content
   * Transitions:
-    * [ROLE] 
+    * [ROLE] (TO STATE) - DISPLAY NAME
+    * [Editor] (In Review) - Submit for Review
 * In Review - 
   * Transitions:
-    * 
+    * [Approver] (Published) - Approve for Publishing
+   
