@@ -218,7 +218,7 @@ Keywords that are used for HHS Syndication
 ### Dates:
 * Suggest that we get rid of "Next Review Date" - question for Becky?
 
-### Content Series Tag
+### Content Series Tag - may exist on Cancer.gov, but not used there.  Pending DCEG analysis for usage for now
 Needed to create Dynamic Lists.  This should be the legacy search filter used in a different way (cleaned up from what is currently there).  Allows us to sub-group content. It looks like we may not have dynamic lists anymore (other than Blogs or Press releases) -- need to check with Erin on DCEG needs.
 
 ### Public Use
