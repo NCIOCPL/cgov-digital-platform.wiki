@@ -126,9 +126,7 @@ Content dates are the dates which are displayed on the front-end. These differ f
 * **Cardinality:** 1
 * **Translatable:** Yes
 
-### Suggest that we get rid of "Next Review Date" - question for Becky?
-
-### Date display mode -- What should this actually do?  Do we just better define our date display rules, and remove the date display mode option?
+### Date display mode -- Keep as is with current rules
 
 ## Images
 ### Article Image
@@ -216,6 +214,9 @@ Keywords that are used for HHS Syndication
 * Uses the [WYSIWYG](Common-Fields-WYSIWYG#Full) as body field 
 
 ## Outstanding Questions/Issues
+
+### Dates:
+* Suggest that we get rid of "Next Review Date" - question for Becky?
 
 ### Content Series Tag
 Needed to create Dynamic Lists.  This should be the legacy search filter used in a different way (cleaned up from what is currently there).  Allows us to sub-group content. It looks like we may not have dynamic lists anymore (other than Blogs or Press releases) -- need to check with Erin on DCEG needs.
