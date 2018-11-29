@@ -1,0 +1,5 @@
+@startuml
+
+@[*] --> stateAlias : transOrCond <<stereotype1>>
+
+@enduml
