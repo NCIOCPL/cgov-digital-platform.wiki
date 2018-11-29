@@ -221,7 +221,7 @@ Keywords that are used for HHS Syndication
 ### Content Series Tag - may exist on Cancer.gov, but not used there.  Pending DCEG analysis for usage for now
 Needed to create Dynamic Lists.  This should be the legacy search filter used in a different way (cleaned up from what is currently there).  Allows us to sub-group content. It looks like we may not have dynamic lists anymore (other than Blogs or Press releases) -- need to check with Erin on DCEG needs.
 
-### Public Use
+### Public Use - Ask OGC what the actual rule is, and whether or not this is needed?
 Currently defaulted to checked on Article pages, but not on other pages
 * Open Question
   * Should all Articles just have this as part of their template, and not use a checkbox
