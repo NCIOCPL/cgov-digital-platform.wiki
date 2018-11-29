@@ -22,3 +22,4 @@
   * Transitions:
     * [Approver] (Published) - Approve for Publishing
    
+[[/images/diagrams/workflow/editorial-workflow/editorial-workflow.png|Editorial Workflow]]
