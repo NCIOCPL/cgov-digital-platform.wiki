@@ -190,7 +190,7 @@ Used to indicate how this page should be handled by both internal (sitewide sear
   * If the English version is do not index, should the Spanish content follow suit??
 
 ### Syndicate
-Used to syndicate content out to HHS 
+Used to syndicate content out to HHS - is this allowed for all microsites?
 * 2 choices (default depends - see the content type requirements for more information):
   * Syndicate 
   * Don't Syndicate
