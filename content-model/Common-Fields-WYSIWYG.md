@@ -1,7 +1,12 @@
 ## WYSIWYG Fields
 
-### Simple - Bold, Italicize only
-### Streamlined - Allows headings and managed links. should not allowed inline feature cards in Intro Text for example.
+### Simple
+* Formatting
+  * Bold
+  * Italicize
+### Streamlined
+* Allows headings and managed links
+* Should not allowed inline feature cards in Intro Text for example.
 ### Full
 * Formatting
   * Bold
