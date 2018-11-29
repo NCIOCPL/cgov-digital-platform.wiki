@@ -20,6 +20,7 @@
   * Video player
   * Infographic
   * Images
+  * Audio/podcast (OUT OF SCOPE for migration)
 * Embedded things:
   * Call out box
   * Pull quotes
