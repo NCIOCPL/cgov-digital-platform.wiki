@@ -212,12 +212,12 @@ Currently there are a number of open tickets regarding or related to revisions, 
 * Layouts will be registered within the cgov_common theme in the cgov_common.layouts.yml file
 
 Located under the following folder structure:
-`* profiles`
-    `* custom`
-        `* cgov_base`
-            `* themes`
-                `* cgov_common `
-                   `* cgov_base.layouts.yml `
+* profiles
+    * custom
+        * cgov_base
+            ``* themes``
+                ``* cgov_common ``
+                   ``* cgov_base.layouts.yml ``
 
 * Libraries associated with the layouts will be defined in the cgov_common.libraries.yml file
 
