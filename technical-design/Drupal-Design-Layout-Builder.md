@@ -215,9 +215,9 @@ Located under the following folder structure:
  * profiles
    * custom
      * cgov_base
-            ``* themes``
-                ``* cgov_common ``
-                   ``* cgov_base.layouts.yml ``
+       * themes
+         * cgov_common
+           * cgov_base.layouts.yml 
 
 * Libraries associated with the layouts will be defined in the cgov_common.libraries.yml file
 
