@@ -36,6 +36,67 @@ An information-rich content page that supports some structured information, like
 
 ## Form Display Order
 How the fields should display on the form
+### Option 1: Long List; Organized by Alike Fields
+* Page Title
+* Browser Title
+* Short Title
+* Card Title
+
+* Meta Description
+* List Description
+* Feature Card Description
+
+* Pretty URL (group with selecting site section?)
+
+* Intro Text
+* Body
+
+* Lead Image
+* Promotional Image
+
+* Dates (Posted, Updated, Reviewed)
+
+* Related Resources
+* Citations
+
+* Public Use Text
+* Syndicate
+* Syndication Keywords
+* Search Engine Restrictions
+
+### Option 2: Group Based on Usage (for the most part)
+(Browser Title & Meta Desc separated from SEO restrictions)
+
+**Main:**
+* Page Title
+* Browser Title
+* Short Title
+* Meta Description
+* List Description
+
+* Pretty URL (group with selecting site section?)
+
+* Intro Text
+* Body
+
+* Lead Image
+
+* Dates (Posted, Updated, Reviewed)
+
+* Related Resources
+* Citations
+
+**Promotion:**
+* Card Title
+* Feature Card Description
+* Promotional Image
+
+* Public Use Text
+* Syndicate
+* Syndication Keywords
+
+* Search Engine Restrictions
+
 
 ## Page Display
 
