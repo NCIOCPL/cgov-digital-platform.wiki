@@ -212,24 +212,44 @@ Currently there are a number of open tickets regarding or related to revisions, 
 * Layouts will be registered within the cgov_common theme in the cgov_common.layouts.yml file
 
 Located under the following folder structure:
-* profiles
-    * custom
-        * cgov_base
-            * themes
-                * cgov_common 
-                   * cgov_base.layouts.yml 
+`* profiles`
+    `* custom`
+        `* cgov_base`
+            `* themes`
+                `* cgov_common `
+                   `* cgov_base.layouts.yml `
 
 * Libraries associated with the layouts will be defined in the cgov_common.libraries.yml file
 
 
 * Layouts shall be stored in the layouts/ subfolder within the theme
 
-* profiles
-    * custom
-        * cgov_base
-            * themes
-                * cgov_common 
-                  * layouts
+`* profiles`
+    `* custom`
+        `* cgov_base`
+            `* themes`
+                `* cgov_common `
+                  `* layouts`
+
+
+Each page in drupal is composer of page regions. These define areas such as 'banner', 'footer', and 'sidebar' and can be considered the "C Clamp" around the main page content which lives in its own ''content' region. 
+
+
+Within the content region layout builder subdivides additional regions in which blocks of content can be placed. These blocks of content are typically composed of field data from the particular entity being loaded, but can contain other non-entity data as well. 
+
+These content "sub-regions" are what the Layout Builder defines as a layout.
+
+
+Multiple layouts can be added to the content regions. Layouts are stored in stackable content areas called "sections". Each section (which contains a layout), is able do be dragged and ordered by the user. 
+
+
+For Example:
+
+You have a content region contains two sections. 
+
+The first section makes use of the 'Two Column Layout', which defines two horizonally aligned sub-regions where blocks of content may be embedded. THe first sub-region fills 25% of the row. The Second sub-region fills the remaining 75%.
+
+The second section makes use of the 'Three Column Layout' which defines three equally distributed sub-regions where blocks may be placed.
 
     {% if content.first %}
       <div {{ region_attributes.first.addClass('layout__region', 'layout__region--first') }}>
