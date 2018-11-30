@@ -207,11 +207,11 @@ Keywords that are used for HHS Syndication
 
 ## Content Fields
 ### Intro Text
-* Uses the [WYSIWYG](Common-Fields-WYSIWYG#Streamlined) as body field 
+* Uses the [WYSIWYG](Common-Fields-WYSIWYG#Streamlined) as body field (Streamlined WYSIWYG)
 * Tooltip Text: Introductory text for the content on the page. [Displays above the body content; no character limit]
 
 ### Body
-* Uses the [WYSIWYG](Common-Fields-WYSIWYG#Full) as body field 
+* Uses the [WYSIWYG](Common-Fields-WYSIWYG#Full) as body field (Full WYSIWYG)
 
 ## Outstanding Questions/Issues
 
