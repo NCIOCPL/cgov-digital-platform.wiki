@@ -1,5 +1,15 @@
 This project follows [Drupal Coding Standards](https://www.drupal.org/docs/develop/standards/coding-standards) and uses the [PHP Code Sniffer](https://github.com/squizlabs/PHP_CodeSniffer) tool to help ensure that our own code conforms to those standards. Here are the instructions for hooking up two of the popular PHP IDEs to the tool, which is installed by `composer install` when you set up your development environment. These instructions assume you have cloned the [repository](git@github.com:bryanpizzillo/cgov-digital-platform.git), run `composer install`, and installed [Visual Studio Code](https://code.visualstudio.com/) or [PhpStorm](https://www.jetbrains.com/phpstorm/).
 
+_(N.B.: The code sniffer is looking at the code in the file system, not at what you have staged for commit. So if you do the following:_
+
+1. _edit your code in your IDE_
+1. _see that the IDE is reporting violations of the coding standards in your code_
+1. _stage the changes anyway (`git add ...`)_
+1. _fix the coding standard violation but do not stage those fixes_
+1. _commit what you staged in step 3_
+
+_... the `pre-commit` hook will not be able to prevent the commit from proceeding. Later on the pipeline will catch the problems and fail the build. You can avoid this annoyance by making sure you only commit code which your IDE determines is clean. If you do not use an IDE capable of checking for coding standards violations, you probably shouldn't commit staged code which differs from unstaged versions of that code in the file system._
+
 ## Visual Studio Code
 1. From the menu, select `View` > `Extensions`
 1. Type `phpcs`
