@@ -111,6 +111,31 @@ Each layout definition can also have the following optional keys:
     Machine-readable name of the default region.
 **icon_map**
     YML structure to describe the icon used in the layout builder interface
+
+i.e
+```
+   * @param string[][] $icon_map
+   *   A two-dimensional array representing the visual output of the layout.
+   *   For the following shape:
+   *   |------------------------------|
+   *   |                              |
+   *   |             100%             |
+   *   |                              |
+   *   |-------|--------------|-------|
+   *   |       |              |       |
+   *   |       |      50%     |  25%  |
+   *   |       |              |       |
+   *   |  25%  |--------------|-------|
+   *   |       |                      |
+   *   |       |         75%          |
+   *   |       |                      |
+   *   |------------------------------|
+   *   The corresponding array would be:
+   *   - ['top']
+   *   - ['first', 'second', 'second', 'third']
+   *   - ['first', 'bottom', 'bottom', 'bottom'].
+
+```
 **description**
     Optional description of the layout.
 **path**
@@ -160,6 +185,10 @@ class AdvancedLayout4 extends LayoutDefault {
 
 ## Themeing
 
+
+
+
+
 🛑 https://www.drupal.org/project/drupal/issues/2982720:
 While theming with Layout Builder enabled, the fields in the content twig variable is overridden with the _layout_builder which wrap and encode the fields using a generated id as key. This makes the rendering of specific field require either a 'hack' by accessing the raw field value or some additional hooks/modules in order to render the field, making the process unoptimal.
 
@@ -178,6 +207,24 @@ Currently there are a number of open tickets regarding or related to revisions, 
 ## Required Patches for CGOV Implementation
 
 ## CGOV Implementation Strategy
+
+
+* Layouts will be registered within the theme in the 
+
+* profiles
+
+    * custom
+        * cgov_base
+            * themes
+                *cgov_common -
+
+    {% if content.first %}
+      <div {{ region_attributes.first.addClass('layout__region', 'layout__region--first') }}>
+        {{ content.first }}
+      </div>
+    {% endif %}
+
+
 
 ## Alternatives Considered (**🛑TODO: Rationale for exclusion**)
  * Paragraphs
