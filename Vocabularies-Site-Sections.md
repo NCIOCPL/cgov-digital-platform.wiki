@@ -1,0 +1,53 @@
+## Naming
+* **Display Name:** Site Sections
+* **Machine-readable Name:** cgov_site_sections
+
+## Description
+Defines the sections of the web site
+
+## Fields
+### Navigation Name*
+This is the name field
+* **Field Name:** navigation_name
+* **Label:** Navigation Name
+* **Type:** Text (plain)
+* Required: Yes
+* Max characters: LINDSAY TBD
+* Tooltip Text: LINDSAY FILL THIS IN
+* **Cardinality:** 1
+* **Translatable:** Yes
+
+
+### Navigation Label Override 
+Used as an override to the Navigation Name, to be displayed in the left navigation
+* **Field Name:** navigation_label
+* **Label:** Navigation Label
+* **Type:** Text (plain)
+* Required: No
+* Max characters: LINDSAY TBD
+* Tooltip Text: LINDSAY FILL THIS IN
+* **Cardinality:** 1
+* **Translatable:** No
+
+### Pretty URL 
+Used as the "tail" of the URL. When building URL aliases for the section, the parent section's pretty URL path is pre-pended to this. If empty, then the page inherits the parent section's pretty URL path as its alias.
+* Not required
+* Max Characters: 100
+* Validation Rules:
+  * No capital letters
+  * Only allows 0-9, a-z, and - (dash)
+  * When preceded by the parent section's pretty URL path, the full alias must be unique within the site
+    * This includes validating against any microsite (future requirement)
+    * Note: will need to check if a page on the site already exists with this same pretty URL and lives within this parent section
+    * Further refinements will need to be made to previous rule 
+* **Cardinality:** 1
+* **Translatable:** No
+
+## Form Display Order
+How the fields should display on the form
+
+
+## Page Display
+
+## Note: Site Sections should NOT be translated
+
