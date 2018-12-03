@@ -31,9 +31,6 @@ An information-rich content page that supports some structured information, like
 
 ### Unique Fields to This Content Type
 
-## Layout Builder
-* Featured Content
-
 ## Form Display Order
 How the fields should display on the form
 ### Option 1: Long List; Organized by Alike Fields
