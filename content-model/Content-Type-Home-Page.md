@@ -20,6 +20,9 @@ The starting point of the Cancer.gov website. As an introductory page to the web
 
 
 ## Layout Builder Regions
+
+[[/images/diagrams/layout/home_and_landing/home_and_landing.png|Layout Builder Structure]]
+
 * Hero Header/Banner
   * HTML block that displays provided text on top of the homepage hero banner image at desktop and tablet breakpoints
   * Images (desktop and tablet) for the banner
@@ -65,6 +68,7 @@ How the fields should display on the form
 
 ## Page Display
 
+
 ### Items to Discuss/Verify
 * Remove: 
   * Date Display
@@ -74,3 +78,4 @@ How the fields should display on the form
   * Uses same WYSIWYG as body field 
   * Tooltip Text: Message that appears at the top of colo.cancer.gov. Only used for the homepage of Cancer.gov.
   * Co-location text (prepopulated into WYSIWYG): Some websites of the National Cancer Institute are temporarily unavailable. They will become available as soon as possible.
+

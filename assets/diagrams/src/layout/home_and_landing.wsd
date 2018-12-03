@@ -1,0 +1,27 @@
+@startuml
+class HomeAndLanding << content type >>
+class Content << region >>
+class Section
+class Layout
+class Component
+class FeatureCardRow {
+    title
+}
+class SecondaryCardRow {
+}
+class GuideCardRow {
+    title
+}
+class FeatureCard <<Component>> {
+
+}
+HomeAndLanding "1" -right-> "1" Content 
+Content "1" -right-> "0..*" Section
+Section "1" -right-> "1" Layout
+Layout "1" -right-> "0..*" Component
+Layout <|-- FeatureCardRow
+Layout <|-- SecondaryCardRow
+Layout <|-- GuideCardRow
+FeatureCardRow "1" --> "3" FeatureCard 
+SecondaryCardRow "1" --> "3" FeatureCard 
+@enduml
