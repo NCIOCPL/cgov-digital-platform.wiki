@@ -36,6 +36,9 @@
   * File
   * Image Banner (new?)
 
+## Vocabularies 
+* [Site Sections](Vocabularies-Site-Sections)
+
 ## Content Types to be revisited
 * Custom link - Does drupal have a concept for overrides?
 * External Link
