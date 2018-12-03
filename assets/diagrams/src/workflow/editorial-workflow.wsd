@@ -1,6 +1,7 @@
 @startuml
 
 [*] --> Draft : Create <<author>>
+Draft --> [*] : Trash (only if never published) <<author>
 Draft --> Review : Submit for Review <<author>>
 Review --> Draft : Back to Edit <<author>>
 Review --> Draft : Disapprove <<editor>>
@@ -16,5 +17,5 @@ Published --> PendingArchive : Send to Private Archive <<author>>
 PendingArchive --> PrivateArchive : Approve <<editor>>
 PendingArchive --> Published : Disapprove <<editor>
 PrivateArchive --> Draft : Move to Draft <<author>>
-
+PrivateArchive --> [*] : Delete <<unknown>>
 @enduml
