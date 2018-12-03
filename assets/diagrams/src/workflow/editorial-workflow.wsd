@@ -1,5 +1,20 @@
 @startuml
 
-@[*] --> stateAlias : transOrCond <<stereotype1>>
+[*] --> Draft : Create <<author>>
+Draft --> Review : Submit for Review <<author>>
+Review --> Draft : Back to Edit <<author>>
+Review --> Draft : Disapprove <<editor>>
+Review --> Published : Approve <<editor>>
+Draft --> Published : Quick Publish <<advanced editor>>
+Published --> Editing : Revise <<author>
+Editing --> ReviewP : Submit for Review <<author>>
+ReviewP --> Editing : Back to Edit <<author> 
+ReviewP --> Editing : Disapprove <<editor>>
+ReviewP --> Published : Approve <<author>>
+Editing --> Published : Quick Publish <<advanced editor>>
+Published --> PendingArchive : Send to Private Archive <<author>>
+PendingArchive --> PrivateArchive : Approve <<editor>>
+PendingArchive --> Published : Disapprove <<editor>
+PrivateArchive --> Draft : Move to Draft <<author>>
 
 @enduml
