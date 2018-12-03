@@ -10,5 +10,6 @@
   * [Application Modules](Drupal-Design-App-Modules)
 * Configuration Management
   * [Source Control](Source-Control)
+  * [Pipelines](Pipelines-Configuration)
   * [Drupal Coding Standards](Drupal-Coding-Standards)
   * [Drupal Naming Conventions](Drupal-Naming-Conventions)
