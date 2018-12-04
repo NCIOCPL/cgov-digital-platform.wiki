@@ -180,11 +180,12 @@ Users should be able to select any(?) nodes, select media types (videos, infogra
 ### Search Engine Restrictions
 Used to indicate how this page should be handled by both internal (sitewide search) and external (google) search engines.
 * Required
-* 3 choices:
-  * No restrictions
-  * Exclude from sitemap and search
-  * Exclude from sitemap, include in search (this comes from [NCISEO-151](https://tracker.nci.nih.gov/browse/NCISEO-151))
-* Default to "No Restrictions"
+* 2 choices:
+  * Include in search 
+  * Exclude from search
+* Default to "Include in Search"
+* App Modules should not show up in the sitemap. Its the job of the app module to "deal" with its own sitemap. See [NCISEO-151](https://tracker.nci.nih.gov/browse/NCISEO-151))
+
 * **Cardinality:** 1
 * **Translatable:** Yes(?)
   * If the English version is do not index, should the Spanish content follow suit??
