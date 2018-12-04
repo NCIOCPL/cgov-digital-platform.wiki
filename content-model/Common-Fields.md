@@ -183,7 +183,7 @@ Used to indicate how this page should be handled by both internal (sitewide sear
 * 3 choices:
   * No restrictions
   * Exclude from sitemap and search
-  * Exclude from sitemap, include in search (this comes from NCISEO-151)
+  * Exclude from sitemap, include in search (this comes from [NCISEO-151](https://tracker.nci.nih.gov/browse/NCISEO-151))
 * Default to "No Restrictions"
 * **Cardinality:** 1
 * **Translatable:** Yes(?)
