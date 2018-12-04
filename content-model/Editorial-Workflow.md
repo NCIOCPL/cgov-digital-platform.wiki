@@ -24,14 +24,19 @@
   * Update user password
   * View error logs
 
+
+## Validations on Transition - VICTORIA/LINDSAY TO DEFINE
+* If a content item is in review by an editor, and the author then edits and submits a new revision, the content editor should not be able to send the older revision to publish (error message with outdated revision)
+
+
 ## Workflow States and Transitions
 
-* Draft - Initial state for all new content
+* Draft - Initial state for all new content (editable)
   * Transitions:
     * [ROLE] (TO STATE) - DISPLAY NAME
     * [Editor] (In Review) - Submit for Review
-* In Review - 
+* In Review (view only) 
   * Transitions:
     * [Approver] (Published) - Approve for Publishing
-   
+
 [[/images/diagrams/workflow/editorial-workflow/editorial-workflow.png|Editorial Workflow]]
