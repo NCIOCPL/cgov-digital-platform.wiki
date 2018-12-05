@@ -78,8 +78,8 @@ Used for all manual and dynamic lists (except compact list) , and thumbnail card
 
 ### Feature Card Description
 Used for feature cards, and compact lists
-* **Field Name:** field_card_description
-* **Label:** Card Description
+* **Field Name:** field_feature_card_description
+* **Label:** Feature Card Description
 * **Type:** Text (plain)
 * Not required
   * If this field is empty, nothing displays
