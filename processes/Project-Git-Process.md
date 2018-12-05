@@ -1,5 +1,5 @@
 # Here is a high-level overview of our git process
-1. **All development should be done against a fork of the repo**
+1. **All development should be done against a fork of the repo** See [Working with your Fork](Working-with-your-Fork) below. 
 1. We will follow the [git-flow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow) pattern. Branches within this repository can be:
    * `master` is only used hold released software (*there can be only one*)
    * Story development is done against the `develop` branch (*there can be only one*)
