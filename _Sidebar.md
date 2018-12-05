@@ -9,7 +9,7 @@
   * [Layout Builder Approach](Drupal-Design-Layout-Builder)
   * [Application Modules](Drupal-Design-App-Modules)
 * Configuration Management
-  * [Source Control](Source-Control)
+  * [Source Control](Project-Git-Process)
   * [Pipelines](Pipelines-Configuration)
   * [Drupal Coding Standards](Drupal-Coding-Standards)
   * [Drupal Naming Conventions](Drupal-Naming-Conventions)
