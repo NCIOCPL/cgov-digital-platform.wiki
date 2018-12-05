@@ -1,4 +1,4 @@
-Here is a high-level overview of our git process:
+# Here is a high-level overview of our git process
 1. **All development should be done against a fork of the repo**
 1. We will follow the [git-flow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow) pattern. Branches within this repository can be:
    * `master` is only used hold released software (*there can be only one*)
@@ -34,3 +34,10 @@ Here is a high-level overview of our git process:
         * Updated Readme.md
 4. The `release->master`, `hotfix->master`, `feature->develop` pull requests should use the normal "Merge pull request" option. This will keep each of the individual commits that represent a ticket so that, if needed, that commit could be reverted, undoing the ticket.   
 
+# Working with your Fork
+## Setting it up
+1. Fork through the GitHub interface
+2. Clone your fork locally
+3. Set the upstream remote:
+   * Run `git remote add upstream https://github.com/nciocpl/cgov-digital-platform.git` to let the local repo know about the original source. (This will allow you to refresh your local develop from the original source)
+   * Run `git remote set-url --push upstream DISABLE` to protect you from accidentally pushing anything to the nciocpl repo
