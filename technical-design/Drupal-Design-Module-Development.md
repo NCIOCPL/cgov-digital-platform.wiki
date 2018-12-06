@@ -7,3 +7,10 @@ From web container:
 Export baseline:
 `drupal config:export --directory="./files-private/baseline-config" --remove-uuid --remove-config-hash`
 
+## Configuration Management
+If you see the error
+```
+Configuration objects (FILE LIST) provided by cgov_core already exist in active config  
+  uration   
+```
+It is most likely that you are copied out an exported configuration that is installed by another module. You should not include any configurations that are provided by other modules.
