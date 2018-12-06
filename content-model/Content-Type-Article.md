@@ -18,6 +18,7 @@ An information-rich content page that supports some structured information, like
 * [Posted Date](Common-Fields#Content-Dates)
 * [Updated Date](Common-Fields#Content-Dates)
 * [Reviewed Date](Common-Fields#Content-Dates)
+* [Date Display Mode](Common-Fields#Content-Dates)
 * [Intro Text](Common-Fields#Intro-Text)
 * [Body - TBD](Common-Fields#Body)
 * [Lead Image](Common-Fields#Lead-Image)
@@ -96,4 +97,4 @@ How the fields should display on the form
 
 
 ## Page Display
-
+* Date display rules - when more than one date is selected in Date Display Mode - use the most recent of the dates selected.  Display the label of that date, and that date.  If only one is selected, show that date.  If nothing is selected, no date displays.
