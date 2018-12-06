@@ -4,15 +4,17 @@
   * [WYSIWYG Fields](Common-Fields-WYSIWYG)
   * [Migration Mapping Rules](Migration-Mapping-Rules)
   * [Editorial Workflow](Editorial-Workflow)
-* [Drupal Implementation Design](Drupal-Design-Overview)
+* Drupal Implementation Design
+  * [Overview](Drupal-Design-Overview)
   * [Installation Profiles](Drupal-Design-Installation-Profiles)
   * [Themes Design](Drupal-Design-Themes)
   * [Layout Builder Approach](Drupal-Design-Layout-Builder)
   * [Translations](Drupal-Design-Multilingual)
   * [Application Modules](Drupal-Design-App-Modules)
   * [Workflow](Drupal-Design-Workflow)
-* Configuration Management
+* Our SOPs
   * [Source Control](Project-Git-Process)
+  * [Module Development](Drupal-Design-Module-Development)
   * [Pipelines](Pipelines-Configuration)
   * [Drupal Coding Standards](Drupal-Coding-Standards)
   * [Drupal Naming Conventions](Drupal-Naming-Conventions)
