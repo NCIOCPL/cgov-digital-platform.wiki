@@ -30,7 +30,7 @@
   * Infographic
   * Video
 * Supporting Media
-  * Images
+  * [Images](Media-Type-Images)
   * Video Carousel
   * Image Carousel
   * File
