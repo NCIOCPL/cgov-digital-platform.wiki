@@ -8,7 +8,9 @@
   * [Installation Profiles](Drupal-Design-Installation-Profiles)
   * [Themes Design](Drupal-Design-Themes)
   * [Layout Builder Approach](Drupal-Design-Layout-Builder)
+  * [Translations](Drupal-Design-Multilingual)
   * [Application Modules](Drupal-Design-App-Modules)
+  * [Workflow](Drupal-Design-Workflow)
 * Configuration Management
   * [Source Control](Project-Git-Process)
   * [Pipelines](Pipelines-Configuration)
