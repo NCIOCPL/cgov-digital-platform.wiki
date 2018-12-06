@@ -12,6 +12,7 @@ Image media type that includes appropriate crops for use on the page, in feature
 * Alt text
 * Credit
 * Accessible Text Version
+* The Actual Image + Crops (use cropping widget)
 * Title
   * Image name in system 
   * **Field Name:** *This should be the Entity(node, media) Title*
@@ -23,5 +24,7 @@ Image media type that includes appropriate crops for use on the page, in feature
   * **Cardinality:** 1
   * **Translatable:** Yes 
 
-
+### Additional Behaviors
+* If accessible text is provided, the text needs to become a page.
+* If there's no accessible text provided, display a 404 error.
 
