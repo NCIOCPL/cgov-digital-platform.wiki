@@ -1,8 +1,9 @@
 
 Content Translation:
-* https://www.drupal.org/project/drupal/issues/2599228 - Programmatically created translatable content type returns SQL error on content creation. 
+* https://www.drupal.org/project/drupal/issues/2599228 - Programmatically created translatable content type returns SQL error on content creation.
+  * This prevents the packaging of translated content types (Article and Landing) 
 
-Lighting Patches (8.6):
+## Lighting Patches (8.6):
 * 2869592 - Disabled update module shouldn't produce a status report warning 
   * https://www.drupal.org/files/issues/2869592-remove-update-warning-7.patch
 * 2885441 - EntityReferenceAutocompleteWidget should define its size setting as an integer
