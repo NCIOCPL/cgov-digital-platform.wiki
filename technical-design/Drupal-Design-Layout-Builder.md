@@ -214,7 +214,7 @@ Layouts will be registered within the cgov_common theme in the cgov_common.layou
 
 Layout registration is located in the following location:
  * profiles
-    * themes
+   * themes
      * custom
        * cgov
          * cgov_common
@@ -224,12 +224,12 @@ Layout registration is located in the following location:
 Libraries associated with the layouts will be defined in the cgov_common.libraries.yml file:
  * profiles
    * custom
-    * cgov_site
-     * themes
-      * custom
-       * cgov
-         * cgov_common
-          * ** cgov_common.libraries.yml **
+     * cgov_site
+       * themes
+         * custom
+           * cgov
+             * cgov_common
+               * ** cgov_common.libraries.yml **
 
 
 * Layouts shall be stored in the layouts / sub-folder within the theme
