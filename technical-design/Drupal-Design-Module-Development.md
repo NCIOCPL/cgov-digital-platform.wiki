@@ -1,13 +1,17 @@
 # Best Practices for Module Development
 
-## Managing Configuration
-Much of Drupal "development" is a combination of configuration changes via the Admin UI, and most of the time, little PHP development. **As you change configuration through the UI, it is persisted in the database and NOT the file system.** As a developer, when you make a configuration change, you must export it into the code base. Our approach for managing the configuration of the platform is to package the configuration into the discrete modules which represent a feature of the platform. For example:
+## Managing Module Configuration
+Much of the initial site buildout is a combination of configuration changes via the Admin UI, and most of the time, little PHP development. **As you change configuration through the UI, it is persisted in the database and NOT the file system.** As a developer, when you make a configuration change, you must export it into the code base. Our approach for managing the configuration of the platform is to package the configuration into the discrete modules which represent a feature of the platform. For example:
 * the Article content type module (cgov_article) contains only those configuration items needed by the Article content type. 
 * Configuration for common item, such as field storage for fields that are shared across types, are packaged up into the Core (cgov_core)
 
-**ONE IMPORTANT NOTE:** A seemingly small configuration change to an item may affect many configuration files!!
+**TWO IMPORTANT NOTES:** 
+* A seemingly small configuration change to an item may affect many configuration files!!
+* **CONFIGURATION CHANGES ONLY AFFECT NEW INSTALLATIONS**
 
 ### So How Can I Keep Track of What Changed?
+
+### I Made a Configuration Change to An Existing Module
 
 
 * Use [update hooks](https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Extension%21module.api.php/function/hook_update_N/8.6.x) for updating configuration or enabling functionality. 
