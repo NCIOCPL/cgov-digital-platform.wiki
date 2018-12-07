@@ -10,7 +10,7 @@
   * This prevents the packaging of translated content types (Article and Landing) 
 
 # NOTES
-# Lighting Patches (8.6):
+# Lightning Patches (8.6):
 These are the patches in the Drupal 8.6 version Lightning Core
 * 2869592 - Disabled update module shouldn't produce a status report warning 
   * https://www.drupal.org/files/issues/2869592-remove-update-warning-7.patch
