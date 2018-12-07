@@ -7,6 +7,7 @@ Image media type that includes appropriate crops for use on the page, in feature
 
 ### Common Media Fields
 * Caption 
+* Original Source
 
 ### Unique Fields to This Content Type
 * Alt text
