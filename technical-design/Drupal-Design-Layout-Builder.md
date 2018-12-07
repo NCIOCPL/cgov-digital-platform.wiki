@@ -185,7 +185,29 @@ class AdvancedLayout4 extends LayoutDefault {
 
 ## Themeing
 
+Each page in Drupal is composed of page regions. These define areas such as 'banner', 'footer', and 'sidebar' and can be considered the "C shell" around the main page content which lives in its own ''content' region. 
 
+Within the content region layout builder subdivides additional regions in which blocks of content can be placed. These blocks of content are typically composed of field data from the particular entity being loaded, but can contain other non-entity data as well. 
+
+These content "sub-regions" are what the Layout Builder defines as a layout.
+
+
+Multiple layouts can be added to the content regions. Layouts are stored in stackable content areas called "sections". Each section (which contains a layout), is able do be dragged and ordered by the user. 
+
+
+For Example:
+
+You have a content region contains two sections. 
+
+The first section makes use of the 'Two Column Layout', which defines two horizonally aligned sub-regions where blocks of content may be embedded. THe first sub-region fills 25% of the row. The Second sub-region fills the remaining 75%.
+
+The second section makes use of the 'Three Column Layout' which defines three equally distributed sub-regions where blocks may be placed.
+
+    {% if content.first %}
+      <div {{ region_attributes.first.addClass('layout__region', 'layout__region--first') }}>
+        {{ content.first }}
+      </div>
+    {% endif %}
 
 
 
@@ -218,7 +240,7 @@ Layout registration is located in the following location:
     * custom
       * cgov
          * cgov_common
-           * **cgov_common.layouts.yml **
+           * **cgov_common.layouts.yml**
 
 
 Libraries associated with the layouts will be defined in the cgov_common.libraries.yml file:
@@ -229,7 +251,7 @@ Libraries associated with the layouts will be defined in the cgov_common.librari
          * custom
            * cgov
              * cgov_common
-               * ** cgov_common.libraries.yml **
+               * **cgov_common.libraries.yml**
 
 
 * Layouts shall be stored in the layouts / sub-folder within the theme
@@ -246,30 +268,6 @@ e.g:
                    * layout_builder
                      * cgov_home_landing
                        * **feature-card-row.twig**
-
-Each page in Drupal is composed of page regions. These define areas such as 'banner', 'footer', and 'sidebar' and can be considered the "C shell" around the main page content which lives in its own ''content' region. 
-
-Within the content region layout builder subdivides additional regions in which blocks of content can be placed. These blocks of content are typically composed of field data from the particular entity being loaded, but can contain other non-entity data as well. 
-
-These content "sub-regions" are what the Layout Builder defines as a layout.
-
-
-Multiple layouts can be added to the content regions. Layouts are stored in stackable content areas called "sections". Each section (which contains a layout), is able do be dragged and ordered by the user. 
-
-
-For Example:
-
-You have a content region contains two sections. 
-
-The first section makes use of the 'Two Column Layout', which defines two horizonally aligned sub-regions where blocks of content may be embedded. THe first sub-region fills 25% of the row. The Second sub-region fills the remaining 75%.
-
-The second section makes use of the 'Three Column Layout' which defines three equally distributed sub-regions where blocks may be placed.
-
-    {% if content.first %}
-      <div {{ region_attributes.first.addClass('layout__region', 'layout__region--first') }}>
-        {{ content.first }}
-      </div>
-    {% endif %}
 
 
 
