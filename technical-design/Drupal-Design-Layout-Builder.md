@@ -215,8 +215,8 @@ Layouts will be registered within the cgov_common theme in the cgov_common.layou
 Layout registration is located in the following location:
  * profiles
    * themes
-     * custom
-       * cgov
+    * custom
+      * cgov
          * cgov_common
            * **cgov_common.layouts.yml **
 
