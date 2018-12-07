@@ -229,7 +229,7 @@ Libraries associated with the layouts will be defined in the cgov_common.librari
       * custom
        * cgov
          * cgov_common
-           * ** cgov_common.libraries.yml **
+          * ** cgov_common.libraries.yml **
 
 
 * Layouts shall be stored in the layouts / sub-folder within the theme
@@ -237,15 +237,15 @@ e.g:
  * profiles
    * custom
      * cgov_site
-      * themes
-       * custom
-         * cgov
-          * cgov_common
-            * templates
-              * layout
-               * layout_builder
-                 * cgov_home_landing
-                   * **feature-card-row.twig**
+       * themes
+         * custom
+           * cgov
+            * cgov_common
+              * templates
+                * layout
+                 * layout_builder
+                   * cgov_home_landing
+                     * **feature-card-row.twig**
 
 
 Each page in Drupal is composed of page regions. These define areas such as 'banner', 'footer', and 'sidebar' and can be considered the "C shell" around the main page content which lives in its own ''content' region. 
