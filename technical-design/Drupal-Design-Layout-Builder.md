@@ -273,8 +273,9 @@ e.g:
 # Restricting layout builder options
 
 Currently using the Layout Builder Restrictions module, additional restrictions can be placed on available layout slots:
-    * Blocks available for placement
-    * Layouts available for Section
+
+    *  Blocks available for placement
+    *  Layouts available for Section
 
 
 
