@@ -247,7 +247,6 @@ e.g:
                      * cgov_home_landing
                        * **feature-card-row.twig**
 
-
 Each page in Drupal is composed of page regions. These define areas such as 'banner', 'footer', and 'sidebar' and can be considered the "C shell" around the main page content which lives in its own ''content' region. 
 
 Within the content region layout builder subdivides additional regions in which blocks of content can be placed. These blocks of content are typically composed of field data from the particular entity being loaded, but can contain other non-entity data as well. 
