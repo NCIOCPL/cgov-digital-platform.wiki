@@ -277,10 +277,11 @@ Currently using the Layout Builder Restrictions module, additional restrictions 
     *  Blocks available for placement
     *  Layouts available for Section
 
+There is also currently an outstanding ticket which aims to allow third party settings for section components (https://www.drupal.org/project/drupal/issues/2942661) . Third party settings allow you to attach additional configuration to configuration entities.  In this case and option could be to limit the allowable sections or blocks.
 
 
-
-## Alternatives Considered (**🛑TODO: Rationale for exclusion**)
+## Alternatives to Layout Builder (**🛑TODO: Rationale for exclusion**)
+ The following alternatives were 
  * Paragraphs
  * Display Suite
  * Panels 
