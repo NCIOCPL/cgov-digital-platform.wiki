@@ -253,8 +253,7 @@ Libraries associated with the layouts will be defined in the cgov_common.librari
              * cgov_common
                * **cgov_common.libraries.yml**
 
-
-* Layouts shall be stored in the layouts / sub-folder within the theme
+Layouts shall be stored in the layouts / sub-folder within the theme
 e.g:
  * profiles
    * custom
@@ -268,6 +267,15 @@ e.g:
                    * layout_builder
                      * cgov_home_landing
                        * **feature-card-row.twig**
+
+
+
+# Restricting layout builder options
+
+Currently using the Layout Builder Restrictions module, additional restrictions can be placed on available layout slots:
+    * Blocks available for placement
+    * Layouts available for Section
+
 
 
 
