@@ -208,32 +208,48 @@ Currently there are a number of open tickets regarding or related to revisions, 
 
 ## CGOV Implementation Strategy
 
+As of now Layout Builder shall be used only for the Home and Landing and Page content type. 
 
-Layouts will be registered within the cgov_common theme in the cgov_common.layouts.yml file
+Layouts will be registered within the cgov_common theme in the cgov_common.layouts.yml file.
 
-Located under the following folder structure:
+Layout registration is located in the following location:
+ * profiles
+    * themes
+     * custom
+       * cgov
+         * cgov_common
+           * **cgov_common.layouts.yml **
+
+
+Libraries associated with the layouts will be defined in the cgov_common.libraries.yml file:
  * profiles
    * custom
-     * cgov_base
-       * themes
+    * cgov_site
+     * themes
+      * custom
+       * cgov
          * cgov_common
-           * cgov_base.layouts.yml 
-
- Libraries associated with the layouts will be defined in the cgov_common.libraries.yml file
+           * **cgov_common.libraries.yml **
 
 
-* Layouts shall be stored in the layouts/ subfolder within the theme
+* Layouts shall be stored in the layouts / sub-folder within the theme
+e.g:
+ * profiles
+  * custom
+    * cgov_site
+      * themes
+       * custom
+         * cgov
+          * cgov_common
+            * templates
+              * layout
+               * layout_builder
+                 * cgov_home_landing
+                   * feature-card-row.twig
+                 
+* **cgov_common.libraries.yml **
 
-`* profiles`
-    `* custom`
-        `* cgov_base`
-            `* themes`
-                `* cgov_common `
-                  `* layouts`
-
-
-Each page in drupal is composer of page regions. These define areas such as 'banner', 'footer', and 'sidebar' and can be considered the "C Clamp" around the main page content which lives in its own ''content' region. 
-
+Each page in Drupal is composed of page regions. These define areas such as 'banner', 'footer', and 'sidebar' and can be considered the "C shell" around the main page content which lives in its own ''content' region. 
 
 Within the content region layout builder subdivides additional regions in which blocks of content can be placed. These blocks of content are typically composed of field data from the particular entity being loaded, but can contain other non-entity data as well. 
 
