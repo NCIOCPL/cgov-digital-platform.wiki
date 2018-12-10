@@ -4,18 +4,12 @@ Documentation surrounding Pipelines can be found at https://docs.acquia.com/acqu
 # Important Files
 
 ## Project Code
-```
-  some
-  ├── common    - contains hooks that will be executed for _all_ environments.
-  ├── dev       - contains hooks that will be executed for _dev_ environment.
-  ├── prod      - contains hooks that will be executed for _prod_ environment.
-  └── test      - contains hooks that will be executed for _test_ environment.
-```
-**\<PROJECT_ROOT\>**
-  * **blt** - The BLT configuration folder. This matters because some of the pipelines commands use BLT to perform tasks.
-    * *blt.yml* - The main BLT configuration file.
-  * **hooks** - The folder that contains the Acquia Cloud Hooks. These fire off upon various activities that occur in the cloud. (e.g. Post Code Deployments). FYI, from the docs, it appears that this folder must be named `hooks` and at the root of the project.
-    * **common** - These hooks fire on every environment
+`\<PROJECT_ROOT\>`
+  * `blt` - The BLT configuration folder. This matters because some of the pipelines commands use BLT to perform tasks.
+    * `blt.yml` - The main BLT configuration file.
+    * `blt.dev.yml` - The configuration overrides for the dev environment
+  * `hooks` - The folder that contains the Acquia Cloud Hooks. These fire off upon various activities that occur in the cloud. (e.g. Post Code Deployments). FYI, from the docs, it appears that this folder must be named `hooks` and at the root of the project.
+    * `common` - These hooks fire on every environment
       * **post-code-deploy** - The hooks that fire when code has been deployed to the server. (Through a `pipelines-deploy` command, a drag-and-drop through the UI, or code switch in the UI)
         * *post-code-deploy.sh* 
     * ***\<ENV\>*** - Each Acquia Cloud environment can specify their own hooks. You make a folder name for the environment. (*I THINK*)
