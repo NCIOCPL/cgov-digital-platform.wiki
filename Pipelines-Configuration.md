@@ -4,6 +4,14 @@
 
 ## Cloud Hooks
 
+* common
+  * post-code-deploy
+    * post-code-deploy.sh - 
+    * slack.sh - Posts a message to slack noting a deployment has occurred. See server's ~/slack_settings.
+  * post-code-update
+    * post-code-update.sh - Script run upon git updates 
+    * slack.sh - Posts a message to slack noting a deployment has occurred. See server's ~/slack_settings.
+* dev
 
 ## Notes for now
 * To set the version of node you must modify:
