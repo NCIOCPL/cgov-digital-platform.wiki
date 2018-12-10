@@ -2,6 +2,9 @@
 * Meta-description goes to Meta-description
   * If meta-description is empty, push long description to meta-description
 * Short description goes to Feature Card description
-* Long description goes to list description if:
+* Long description goes to List description if:
   * Long description was not used for the meta-description 
-  * **AND **the long description is not the exact same text as the meta-description then
+  * **AND **the long description is not the exact same text as the meta-description
+* Exclude from Search goes to [Search-Engine-Restrictions](Common-Fields#Search-Engine-Restrictions)
+* Keywords goes to Syndication Keywords
+
