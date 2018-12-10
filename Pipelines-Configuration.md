@@ -1,5 +1,5 @@
 # Important Note
-*Acquia Cloud vs Acquia Cloud Site Factory (ACSF)*
+***Acquia Cloud vs Acquia Cloud Site Factory (ACSF)***
 
 Acquia Cloud is a collection of environments that make up a single (usually) website or web api. This contains the dev, qa, stage, and production environments. Our subscription is the Enterprise offering, so you may see Acquia Cloud Enterprise or ACE in documentation. 
 
@@ -8,17 +8,17 @@ Acquia Cloud Site Factory is a different offering that allows for the management
 *The same codebase can be used between ACE and ACSF, and as such we will use ACE for building and testing our code, via Pipelines, and ACSF for large scale testing and production sites hosting.
 
 # Concepts
+## Pipelines
+The Acquia Cloud Pipelines feature is a tool for developing, testing, and deploying websites or other applications to Acquia Cloud.
+
 ## Acquia Cloud CD
 Acquia Cloud CD is a service which provides the ability to provision new dev/test environments on demand through either the UI or via scripts, and remove them when no longer needed. These on-demand environments are referred to as ODEs. 
 
-**NOTE:** It is unclear what it actually means to spin up a CD environment. In our Pipelines configuration, which was based on the PoC, we have a pipelines-deploy step.
-
 **We have 10 CD environments.**
 
+**NOTE:** It is unclear what it actually means to spin up a CD environment. In our Pipelines configuration, which was based on the PoC, we have a `pipelines-deploy` step on pr-merged and pr-closed (actually, pre-closed). This does not create a brand new ODE visible to the front-end. 
 
-
-## Pipelines
-The Acquia Cloud Pipelines feature is a tool for developing, testing, and deploying websites or other applications to Acquia Cloud.
+The instructions at [Deploying the build artifact](https://docs.acquia.com/acquia-cloud/develop/pipelines/cli/workflows/#deploying-the-build-artifact) indicate that once an environment is tied to a piplines-build-xxx branch then it will automatically deploy. It does not mention the need for `pipeline-deploy` in the piplines configuration.
 
 ## Cloud Cloud Hooks
 [Acquia Cloud Hooks](https://docs.acquia.com/acquia-cloud/develop/api/cloud-hooks/) are scripts that run when various events occur within the Acquia Cloud environment. You can configure environment specific scripts, or common scripts that run no matter what the environment is. 
