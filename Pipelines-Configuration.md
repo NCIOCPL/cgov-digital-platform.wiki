@@ -41,10 +41,12 @@ TBD
 # Pipeline Configuration
 
 ## Hooks
-| Hook     | Type        | Env    | Description  |
-|----------|-------------|--------|--------------|
-| slack | post-code-deploy<br>post-code-update | All | Sends slack notification upon successful deployment |
-
+| Hook     | Type        | Location  | Description  |
+|----------|-------------|-----------|--------------|
+| slack.sh | post-code-deploy<br>post-code-update | common | Sends slack notification upon successful deployment |
+| site-install.sh | post-code-deploy<br>post-code-update | dev | Does a fresh site install - needs work |
+| post-code-deploy.sh | post-code-deploy | common | Inert post-code-deploy script -- usually does a db update which does not work for a fresh site. | 
+| post-code-update.sh | post-code-update | common | Inert post-code-deploy script -- usually does a db update, which does not work for a fresh site. | 
 
 # Important Files
 
