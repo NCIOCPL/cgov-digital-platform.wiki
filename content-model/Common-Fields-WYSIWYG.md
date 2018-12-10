@@ -16,6 +16,10 @@
   * Ordered list
 * Embedded node:
   * Inline feature card
+    * Feature card left, with image
+    * Feature card left, without image
+    * Feature card right, with image
+    * Feature card right, without image
 * Embedded media:
   * Video player
   * Infographic
@@ -24,6 +28,12 @@
 * Embedded things:
   * Call out box
   * Pull quotes
+    * Full-width with author/attribute
+    * Full-width without author/attribute
+    * Right-aligned with author/attribute
+    * Right-aligned without author/attribute
+    * Left-aligned with author/attribute
+    * Left-aligned without author/attribute
   * Sortable tables
   * Normal tables
   * Glossification
