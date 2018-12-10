@@ -62,39 +62,6 @@ How the fields should display on the form
 * Syndication Keywords
 * Search Engine Restrictions
 
-### Option 2: Group Based on Usage (for the most part)
-(Browser Title & Meta Desc separated from SEO restrictions)
-
-**Main:**
-* Page Title
-* Browser Title
-* Short Title
-* Meta Description
-* List Description
-
-* Pretty URL (group with selecting site section?)
-
-* Intro Text
-* Body
-
-* Lead Image
-
-* Dates (Posted, Updated, Reviewed)
-
-* Related Resources
-* Citations
-
-**Promotion:**
-* Card Title
-* Feature Card Description
-* Promotional Image
-
-* Public Use Text
-* Syndicate
-* Syndication Keywords
-
-* Search Engine Restrictions
-
 
 ## Page Display
 * Date display rules - when more than one date is selected in Date Display Mode - use the most recent of the dates selected.  Display the label of that date, and that date.  If only one is selected, show the label and the date.  If nothing is selected, no date displays.
