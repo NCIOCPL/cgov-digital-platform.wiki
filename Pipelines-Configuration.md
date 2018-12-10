@@ -11,6 +11,8 @@ Acquia Cloud Site Factory is a different offering that allows for the management
 ## Pipelines
 The Acquia Cloud Pipelines feature is a tool for developing, testing, and deploying websites or other applications to Acquia Cloud.
 
+Documentation surrounding Pipelines can be found at https://docs.acquia.com/acquia-cloud/develop/pipelines/.
+
 ## Acquia Cloud CD
 Acquia Cloud CD is a service which provides the ability to provision new dev/test environments on demand through either the UI or via scripts, and remove them when no longer needed. These on-demand environments are referred to as ODEs. 
 
@@ -36,7 +38,13 @@ For more information see [Cloud Hooks Readme](https://github.com/acquia/cloud-ho
 ## Acquia Cloud Site Factory Hooks
 TBD
 
-Documentation surrounding Pipelines can be found at https://docs.acquia.com/acquia-cloud/develop/pipelines/.
+# Pipeline Configuration
+
+## Hooks
+| Hook     | Type        | Env    | Description  |
+|----------|-------------|--------|--------------|
+| slack | post-code-deploy<br>post-code-update | All | Sends slack notification upon successful deployment |
+
 
 # Important Files
 
