@@ -1,4 +1,9 @@
-# Acquia Pipelines Configuration
+
+Documentation surrounding Pipelines can be found at https://docs.acquia.com/acquia-cloud/develop/pipelines/.
+
+# Important Files
+* **\<PROJECT_ROOT\>**
+  * **acquia**
 
 ## Pipeline Specific
 
