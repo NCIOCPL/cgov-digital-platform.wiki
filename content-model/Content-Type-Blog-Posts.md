@@ -11,6 +11,7 @@ Allows a content editor to post an entry to a specific blog series.
 * [List Description](Common-Fields#List-Description)
 * [Feature Card Description](Common-Fields#Feature-Card-Description)
 * [Pretty URL](Common-Fields#Pretty-URL)
+* [Intro Text](Common-Fields#Intro-Text)
 * [Body Text](Common-Fields#Body)
 * [Content Series Tag](Common-Fields#Content-Series-Tag)
 * [Lead Image](Common-Fields#Lead-Image)
@@ -25,9 +26,6 @@ Allows a content editor to post an entry to a specific blog series.
   * Tooltip Text: Select the Blog to which this Post will belong.
 * Author
   * Tooltip Text: Enter the full name of the post's author or enter the applicable NCI staff group, e.g. CRCHD Staff
-* Intro Text
-  * Uses same WYSIWYG as body field **<———(IS THIS RIGHT, BRYAN?)**
-  * Tooltip Text: Introductory text for the content on the page. [Displays above the body content; no character limit]
 * Blog Topics
   * Used to assign (tag) a blog post to an already created category for that blog
   * Tooltip Text: Select terms used to categorize blog posts.
