@@ -4,12 +4,13 @@ Documentation surrounding Pipelines can be found at https://docs.acquia.com/acqu
 # Important Files
 
 ## Project Code
+```
   some
   ├── common    - contains hooks that will be executed for _all_ environments.
   ├── dev       - contains hooks that will be executed for _dev_ environment.
   ├── prod      - contains hooks that will be executed for _prod_ environment.
   └── test      - contains hooks that will be executed for _test_ environment.
-
+```
 **\<PROJECT_ROOT\>**
   * **blt** - The BLT configuration folder. This matters because some of the pipelines commands use BLT to perform tasks.
     * *blt.yml* - The main BLT configuration file.
