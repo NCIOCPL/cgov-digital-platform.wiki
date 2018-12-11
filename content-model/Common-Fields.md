@@ -126,7 +126,7 @@ Content dates are the dates which are displayed on the front-end. These differ f
 * **Cardinality:** 1
 * **Translatable:** Yes
 
-### Date display mode -- Keep as is with current rules
+### Date display mode -- Keep as is with current rules (dependent on content type, see specific content type page for rules)
 
 ## Images
 ### Article Image
