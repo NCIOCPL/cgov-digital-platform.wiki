@@ -26,7 +26,7 @@
   * Images
   * Audio/podcast (OUT OF SCOPE for migration)
 * Embedded things:
-  * Call out box
+  * Call out box -- can we use another wysiwyg (streamlined version) for content authors to put in the content?
   * Pull quotes
     * Full-width with author/attribute
     * Full-width without author/attribute
