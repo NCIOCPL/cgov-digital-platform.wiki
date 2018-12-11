@@ -35,6 +35,10 @@
   * Image Carousel
   * File
   * Image Banner (new?)
+* Supporting Content Types
+  * Raw HTML Content Blocks
+  * Content Blocks
+
 
 ## Vocabularies 
 * [Site Sections](Vocabularies-Site-Sections)
@@ -49,12 +53,10 @@
 * Best Bets -- this should be defined outside of the content model exercise
 * CTHP Feature Card
 * CTHP Guide Card
-* Raw HTML (need to define when we actually use this block)
-* Content Blocks
 * Managed Lists (really this should be deprecated)
 * Dynamic Lists
 * Linkable Multimedia (should be deprecated, but still in use for some CTHP Statistics cards)
-* Citations
+* Citations - consider looking at 2 types of citations -- non PubMed, and Pub Med
 
 ## Content Types to be Deprecated
 * Translation Image - no longer necessary since we can translate the text fields while using the same graphic
