@@ -129,7 +129,7 @@ Content dates are the dates which are displayed on the front-end. These differ f
 ### Date display mode - Keep as is with current rules (dependent on content type, see specific content type page for rules)
 * **Field Name:** field_date_display_mode
 * **Label:** Date Display Mode
-* **Type:** Multi-select 
+* **Type:** List with multiple selections
 * **Widget:** 
 * Required: No
 * Tooltip Text: Select which date to display. [Displays on page, beneath the body text. On lists, most recent date is displayed.]
