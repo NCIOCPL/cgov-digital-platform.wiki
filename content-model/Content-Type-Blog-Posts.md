@@ -1,3 +1,7 @@
+## Open Questions
+* This should never happen (because governance) but if the lead image and the promotional image are different, which one will be pulled as the thumbnail on the blog series? 
+* Do we need to keep the Cgov Body slot? 
+
 ## Description
 Allows a content editor to post an entry to a specific blog series.
 
@@ -15,7 +19,7 @@ Allows a content editor to post an entry to a specific blog series.
 * [Body Text](Common-Fields#Body)
 * [Content Series Tag](Common-Fields#Content-Series-Tag)
 * [Lead Image](Common-Fields#Lead-Image)
-* [Alternate Promo Image](Common-Fields#Alternate-Promotional-Image)
+* [Promotional Image](Common-Fields#Promotional-Image)
 * [Public Use Text](Common-Fields#Public-Use)
 * [Search Engine Restrictions](Common-Fields#Search-Engine-Restrictions)
 * [Citations](Common-Fields#Citations)
@@ -31,11 +35,28 @@ Allows a content editor to post an entry to a specific blog series.
   * Tooltip Text: Select terms used to categorize blog posts.
 * Feature Cards (aka clickbait) **<---NEED TO VERIFY WITH BRYAN IF THIS IS A UNIQUE "FIELD"
 
-### LBB Questions
-* This should never happen (because governance) but if the lead image and the promotional image are different, which one will be pulled as the thumbnail on the blog series? 
-* do we need to keep the Cgov Body slot?
 
 ## Form Display Order
 How the fields should display on the form
+* Page Title
+* Browser Title
+* Short Title
+* Card Title
+* Meta Description
+* List Description
+* Feature Card Description
+* Blog Series
+* Author
+* Pretty URL (group with selecting site section?)
+* Intro Text
+* Body
+* Lead Image
+* Promotional Image
+* Blog Topics
+* Related Resources
+* Feature Cards (aka click bait)
+* Citations
+* Public Use Text
+* Search Engine Restrictions
 
 ## Page Display
