@@ -1,8 +1,8 @@
 ## Open Questions
 1. On This Page - how do we want this to work across pages from an editing standpoint?
    * Having a body field with repeating section may alleviate some of the issues, however other things to discuss are:
-     * Sometimes the first heading on the page is an H3 (H2 font size was "too big")
-     * Sometimes OTP shows both H2 and H3 (with H2s collapsing on mobile)
+     * Sometimes the first heading on the page is an H3 (H2 font size was "too big". Example: [all Cancer Causing Substances](https://www.cancer.gov/about-cancer/causes-prevention/risk/substances)
+     * Sometimes OTP shows both H2 and H3 (with H2s collapsing on mobile) Example: https://www.cancer.gov/about-cancer/coping/caregiver-support
 2. How do we want to handle the emergency banner/shut-down area? Are we using qualtrics for this?
 
 ## Content Types 
