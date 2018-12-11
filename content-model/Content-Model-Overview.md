@@ -42,6 +42,7 @@
 
 ## Vocabularies 
 * [Site Sections](Vocabularies-Site-Sections)
+  * Breadcrumbs, Section Nav, Main Nav
 
 ## Content Types to be revisited
 * Custom link - Does drupal have a concept for overrides?
