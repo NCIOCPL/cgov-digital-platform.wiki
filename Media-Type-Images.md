@@ -21,7 +21,7 @@ Image media type that includes appropriate crops for use on the page, in feature
   * **Type:** Text (plain)
   * Not required
   * Max Characters: 250
-  * Tooltip Text: Source of the image such as VOL id or link from stock photo site. [Does not display on front-end]
+  * Tooltip Text: Used to provide a source for the content, such as VOL id or link from external site. [Does not display on front-end]
   * **Cardinality:** 1
   * **Translatable:** Yes?? (if Spanish is using same image, wouldn't the source be the same?)
 
