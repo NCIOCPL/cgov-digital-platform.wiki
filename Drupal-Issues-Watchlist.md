@@ -9,6 +9,9 @@
 * https://www.drupal.org/project/drupal/issues/2599228 - Programmatically created translatable content type returns SQL error on content creation.
   * This prevents the packaging of translated content types (Article and Landing) 
 
+## WORKFLOW
+* https://www.drupal.org/project/drupal/issues/2953331 - Sort of the moderated content queue page by state is broken (we have turned off the sort until this bug is fixed)
+
 # NOTES
 # Lightning Patches (8.6):
 These are the patches in the Drupal 8.6 version Lightning Core
