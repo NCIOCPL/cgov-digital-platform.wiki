@@ -5,8 +5,6 @@
 ## Description
 Defines the sections of the website, which inform the URL. 
 
-in which this content should live. This will inform the URL.
-
 ## Fields
 ### Navigation Name*
 This is the name field
