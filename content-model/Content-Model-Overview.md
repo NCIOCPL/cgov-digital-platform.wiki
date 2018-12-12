@@ -24,7 +24,7 @@
   * PDQ Drug Info Summary
 * Mixed Use 
   * General (mix of navigational and content pages)
-  * Topic (mix of navigational and content pages -- need to consider syndication and what gets shared out if syndicated -- anything that is layout based)
+  * [Topic](Content-Type-Topic-Page) (mix of navigational and content pages -- need to consider syndication and what gets shared out if syndicated -- anything that is layout based)
     * Could we do away with topic by rethinking article page layout?  Or keep topic page but rename to "mini landing page"
   * [Cancer Research](Content-Type-Cancer-Research-Page) (mix of navigational and content pages)
   * App Module
