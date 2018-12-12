@@ -21,9 +21,9 @@
     * Feature card right, with image
     * Feature card right, without image
 * Embedded media:
-  * Video player
+  * [Video player](Media-Type-Video)
   * Infographic
-  * Images
+  * [Images](Media-Type-Images)
   * Audio/podcast (OUT OF SCOPE for migration)
 * Embedded things:
   * Call out box -- can we use another wysiwyg (streamlined version) for content authors to put in the content?
@@ -37,7 +37,14 @@
   * Sortable tables
   * Normal tables
   * Glossification
-  * Managed list of links
+  * Managed list of links (https://github.com/NCIOCPL/cgov-digital-platform/issues/113)
+    * List Item Title | Date | Description | Image
+    * List Item Title | Date | Description | No Image
+    * List Item Title | Date | No Description | Image
+    * List Item Title | Date | No Description | No Image
+    * List Item Title | Description | Image
+    * List Item Title | Description | No Image
+    * List Item Title | No Description | No Image
   * Tweet This
 * Links:
   * Managed links
