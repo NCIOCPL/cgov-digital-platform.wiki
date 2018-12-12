@@ -3,7 +3,9 @@
 * **Machine-readable Name:** cgov_site_sections
 
 ## Description
-Defines the sections of the web site
+Defines the sections of the website, which inform the URL. 
+
+in which this content should live. This will inform the URL.
 
 ## Fields
 ### Navigation Name*
@@ -12,8 +14,8 @@ This is the name field
 * **Label:** Navigation Name
 * **Type:** Text (plain)
 * Required: Yes
-* Max characters: LINDSAY TBD
-* Tooltip Text: LINDSAY FILL THIS IN
+* Max characters: 100
+* Tooltip Text: The name for this section of the site. This will inform the URL. [Displays in left navigation (if selected to display)]
 * **Cardinality:** 1
 * **Translatable:** Yes
 
@@ -24,8 +26,8 @@ Used as an override to the Navigation Name, to be displayed in the left navigati
 * **Label:** Navigation Label
 * **Type:** Text (plain)
 * Required: No
-* Max characters: LINDSAY TBD
-* Tooltip Text: LINDSAY FILL THIS IN
+* Max characters: 75
+* Tooltip Text: Left navigation label to override the Navigation Name. 
 * **Cardinality:** 1
 * **Translatable:** No
 
