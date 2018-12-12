@@ -1,0 +1,43 @@
+## Things to Discuss
+* Remove dates? If topic pages truly become "mini landing pages", we do not display dates. 
+* Remove syndication? (we don't syndicate landing pages)
+* Remove public use text? This doesn't display on landing pages... 
+* Intro Text Field:
+  * Remove the field and instead have the body appear above feature cards, OR
+  * Keep intro text field, but do not have it be styled like intro text used on Article and Blog Posts 
+    * https://www.cancer.gov/news-events/cancer-currents-blog/2018/geriatric-assessment-cancer-care-mohile
+    * https://www.cancer.gov/research/progress/discovery/HER2
+
+
+## Naming
+* **Display Name:** Topic Page (OR Mini Landing Page?)
+* **Machine-readable Name:** 
+
+## Description
+Act as a landing page for lower-level content, navigating users to sub-pages, either through text or thumbnail cards, which feature images and page descriptions. These pages can also feature timely content and announcements, either in a single call-out box or, if two items can be featured, using cards. 
+
+## Fields
+### Common Fields
+* [Page Title](Common-Fields#Page-Title)
+* [Short Title](Common-Fields#Short-Title)
+* [Card Title](Common-Fields#Card-Title)
+* [Browser Title](Common-Fields#Browser-Title)
+* [Meta Description](Common-Fields#Meta-Description)
+* [List Description](Common-Fields#List-Description)
+* [Feature Card Description](Common-Fields#Feature-Card-Description)
+* [Pretty URL](Common-Fields#Pretty-URL)
+* [Body - TBD](Common-Fields#Body)
+* [Lead Image](Common-Fields#Lead-Image)
+* [Promotional Image](Common-Fields#Promotional-Image)
+* [Related Resources](Common-Fields#Related-Resources)
+* [Search Engine Restrictions](Common-Fields#Search-Engine-Restrictions)
+
+### Unique Fields to This Content Type
+* Primary Feature Cards
+* Thumbnail Cards
+* Banner Image (aka Body Header slot)
+
+## Form Display Order
+How the fields should display on the form
+
+## Page Display
