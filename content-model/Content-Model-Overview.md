@@ -31,7 +31,7 @@
   * Forms
 * Multimedia Pages
   * Infographic
-  * Video
+  * [Video](Media-Type-Video)
 * Supporting Media
   * [Images](Media-Type-Images)
   * Video Carousel
