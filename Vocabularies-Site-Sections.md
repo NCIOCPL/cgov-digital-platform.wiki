@@ -43,6 +43,9 @@ Used as the "tail" of the URL. When building URL aliases for the section, the pa
 * **Cardinality:** 1
 * **Translatable:** No
 
+### Display in navigation (checkbox)
+### Set breadcrumb (current "nav landing page")
+
 ## Form Display Order
 How the fields should display on the form
 
