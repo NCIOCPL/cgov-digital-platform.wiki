@@ -4,10 +4,7 @@
 * Remove public use text? This doesn't display on landing pages... 
 * Intro Text Field:
   * Remove the field and instead have the body appear above feature cards, OR
-  * Keep intro text field, but do not have it be styled like intro text used on Article and Blog Posts 
-    * https://www.cancer.gov/news-events/cancer-currents-blog/2018/geriatric-assessment-cancer-care-mohile
-    * https://www.cancer.gov/research/progress/discovery/HER2
-
+  * Keep intro text field, but do not have it be styled like intro text used on [blog posts](https://www.cancer.gov/news-events/cancer-currents-blog/2018/geriatric-assessment-cancer-care-mohile) or [articles](https://www.cancer.gov/research/progress/discovery/HER2)
 
 ## Naming
 * **Display Name:** Topic Page (OR Mini Landing Page?)
