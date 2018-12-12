@@ -176,6 +176,8 @@ Used as the "tail" of the URL. When building URL aliases for the page, the paren
 * **Cardinality:** 1
 * **Translatable:** Yes
 
+### [Site Sections](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Vocabularies-Site-Sections)
+
 ### Related Resources
 Users should be able to select any(?) nodes, select media types (videos, infographics, documents)
 * **Field Name:** field_related_resources
