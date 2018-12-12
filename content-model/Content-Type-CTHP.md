@@ -19,7 +19,7 @@ Pathway to specific cancer type information.
 * [Body Text](Common-Fields#Body)
 * [Content Series Tag](Common-Fields#Content-Series-Tag)
 * [Lead Image](Common-Fields#Lead-Image)
-* [Alternate Promo Image](Common-Fields#Alternate-Promotional-Image)
+* [Promotional Image](Common-Fields#Promotional-Image)
 * [Public Use Text](Common-Fields#Public-Use)
 * [Syndicate](Common-Fields#Syndication)
 * [Syndication Keywords](Common-Fields#Syndication-Keywords)
