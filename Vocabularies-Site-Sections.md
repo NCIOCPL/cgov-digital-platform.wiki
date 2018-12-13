@@ -5,7 +5,7 @@
 ## Description
 Defines the sections of the website, which inform the URL. 
 
-## Fields
+## Local Fields
 ### Navigation Name*
 This is the name field
 * **Field Name:** navigation_name
