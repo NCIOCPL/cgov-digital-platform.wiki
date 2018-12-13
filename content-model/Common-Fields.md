@@ -100,7 +100,7 @@ Content dates are the dates which are displayed on the front-end. These differ f
 * **Widget:** 
 * Required: Yes
   * Defaults to current date/time
-* Tooltip Text: Select which date to display. [Displays on page, beneath the body text. On lists, most recent date is displayed.]
+* Tooltip Text: Date the content was posted. Defaults to today's date but can be overridden. [Display, Date]
 * **Cardinality:** 1
 * **Translatable:** Yes
 
@@ -111,7 +111,7 @@ Content dates are the dates which are displayed on the front-end. These differ f
 * **Widget:** 
 * Required: Yes
   * Defaults to current date/time
-* Tooltip Text: Select which date to display. [Displays on page, beneath the body text. On lists, most recent date is displayed.]
+* Tooltip Text: Date that the content was last reviewed by subject matter expert. Defaults to today's date but can be overridden. 
 * **Cardinality:** 1
 * **Translatable:** Yes
 
@@ -122,7 +122,7 @@ Content dates are the dates which are displayed on the front-end. These differ f
 * **Widget:** 
 * Required: Yes
   * Defaults to current date/time
-* Tooltip Text: Select which date to display. [Displays on page, beneath the body text. On lists, most recent date is displayed.]
+* Tooltip Text: Date that changes were published to body text of page.
 * **Cardinality:** 1
 * **Translatable:** Yes
 
