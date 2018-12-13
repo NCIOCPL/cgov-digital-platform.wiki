@@ -13,7 +13,7 @@ This is the name field
 * **Type:** Text (plain)
 * Required: Yes
 * Max characters: 100
-* Tooltip Text: The name for this section of the site. This will inform the URL. [Displays in left navigation (if selected to display)]
+* Tooltip Text: The name for this section of the site. [Displays in left navigation (if selected to display)]
 * **Cardinality:** 1
 * **Translatable:** Yes
 
