@@ -28,207 +28,209 @@
 
 * **Field Name:** 
 * **Label:** 
-* **Type:** 
+* **Type:** Text (plain)
 * **Required:** Yes
 * **Max characters:** 
 * **Tooltip Text:** 
-* **Cardinality:** 
-* **Translatable:** 
+* **Cardinality:** 1
+* **Translatable:** Yes
 
 #### First Name*
 
 * **Field Name:** 
 * **Label:** 
-* **Type:** 
+* **Type:** Text (plain)
 * **Required:** Yes
 * **Max characters:** 
 * **Tooltip Text:** 
-* **Cardinality:** 
-* **Translatable:** 
+* **Cardinality:** 1
+* **Translatable:** Yes
 
 #### Middle Name/Middle Initial 
 
 * **Field Name:** 
 * **Label:** 
-* **Type:** 
+* **Type:** Text (plain)
 * **Required:** No
 * **Max characters:** 
 * **Tooltip Text:** 
-* **Cardinality:** 
-* **Translatable:** 
+* **Cardinality:** 1
+* **Translatable:** Yes
 
 #### Last Name* 
 
 * **Field Name:** 
 * **Label:** 
-* **Type:** 
+* **Type:** Text (plain)
 * **Required:** Yes
 * **Max characters:** 
 * **Tooltip Text:** 
-* **Cardinality:** 
-* **Translatable:** 
+* **Cardinality:** 1
+* **Translatable:** Yes
 
 #### Prefix
 
 * **Field Name:** 
 * **Label:** 
-* **Type:** 
+* **Type:** Text (plain)
 * **Required:** No
 * **Max characters:** 
 * **Tooltip Text:** 
-* **Cardinality:** 
-* **Translatable:** 
+* **Cardinality:** 1
+* **Translatable:** Yes
 
 #### Suffix
 
 * **Field Name:** 
 * **Label:** 
-* **Type:** 
+* **Type:** Text (plain)
 * **Required:** No
 * **Max characters:** 
 * **Tooltip Text:** 
-* **Cardinality:** 
-* **Translatable:** 
+* **Cardinality:** 1
+* **Translatable:** Yes
 
 #### Title 1
 
 * **Field Name:** 
 * **Label:** 
-* **Type:** 
+* **Type:** Text (plain)
 * **Required:** No
 * **Max characters:** 
 * **Tooltip Text:** 
-* **Cardinality:** 
-* **Translatable:** 
+* **Cardinality:** 1
+* **Translatable:** Yes
 
 #### Title 2
 
 * **Field Name:** 
 * **Label:** 
-* **Type:** 
+* **Type:** Text (plain)
 * **Required:** No
 * **Max characters:** 
-* **Tooltip Text:** 
-* **Cardinality:** 
+* **Tooltip Text:** 1
+* **Cardinality:** Yes
 * **Translatable:** 
 
 #### Organization 1 Name
 
 * **Field Name:** 
 * **Label:** 
-* **Type:** 
+* **Type:** Text (plain)
 * **Required:** No
 * **Max characters:** 
 * **Tooltip Text:** 
-* **Cardinality:** 
-* **Translatable:** 
+* **Cardinality:** 1
+* **Translatable:** Yes
 
 #### Organization 1 URL
 
 * **Field Name:** 
 * **Label:** 
-* **Type:** 
+* **Type:** Text (plain)
 * **Required:** No
 * **Max characters:** 
 * **Tooltip Text:** 
-* **Cardinality:** 
-* **Translatable:** 
+* **Cardinality:** 1
+* **Translatable:** Yes
 
 #### Organization 2 Name
 
 * **Field Name:** 
 * **Label:** 
-* **Type:** 
+* **Type:** Text (plain)
 * **Required:** No
 * **Max characters:** 
 * **Tooltip Text:** 
-* **Cardinality:** 
-* **Translatable:** 
+* **Cardinality:** 1
+* **Translatable:** Yes
 
 #### Organization 2 URL
 
 * **Field Name:** 
 * **Label:** 
-* **Type:** 
+* **Type:** Text (plain)
 * **Required:** No
 * **Max characters:** 
 * **Tooltip Text:** 
-* **Cardinality:** 
-* **Translatable:** 
+* **Cardinality:** 1
+* **Translatable:** Yes
 
-#### Campus (dropdown list)
+#### Campus 
 
 * **Field Name:** 
 * **Label:** 
-* **Type:** 
+* **Type:** Dropdown
 * **Required:** No
 * **Max characters:** 
 * **Tooltip Text:** 
-* **Cardinality:** 
-* **Translatable:** 
+* **Cardinality:** 1
+* **Translatable:** Yes
 
-#### Building/Room Number (text field)
+#### Building/Room Number 
 
 * **Field Name:** 
 * **Label:** 
-* **Type:** 
+* **Type:** Text (plain)
 * **Required:** No
 * **Max characters:** 
 * **Tooltip Text:** 
-* **Cardinality:** 
-* **Translatable:** 
+* **Cardinality:** 1
+* **Translatable:** Yes
 
 #### Phone Number 
 
 * **Field Name:** 
 * **Label:** 
-* **Type:** 
+* **Type:** Text (plain)
 * **Required:** No
 * **Max characters:** 
 * **Tooltip Text:** 
-* **Cardinality:** 
-* **Translatable:** 
+* **Cardinality:** 1
+* **Translatable:** Yes
 
 #### Email Address 
 
 * **Field Name:** 
 * **Label:** 
-* **Type:** 
+* **Type:** Text (plain)
 * **Required:** No
 * **Max characters:** 
 * **Tooltip Text:** 
-* **Cardinality:** 
-* **Translatable:** 
+* **Cardinality:** 1
+* **Translatable:** Yes
 
 #### LinkedIn Profile handle 
 
 * **Field Name:** 
 * **Label:** 
-* **Type:** 
+* **Type:** Text (plain)
 * **Required:** No
 * **Max characters:** 
 * **Tooltip Text:** 
-* **Cardinality:** 
-* **Translatable:** 
+* **Cardinality:** 1
+* **Translatable:** Yes
 
 #### Twitter Profile handle 
 
 * **Field Name:** 
 * **Label:** 
-* **Type:** 
+* **Type:** Text (plain)
 * **Required:** No
 * **Max characters:** 
 * **Tooltip Text:** 
-* **Cardinality:** 
-* **Translatable:** 
+* **Cardinality:** 1
+* **Translatable:** Yes
 
 #### Scientific Publications (validated URL field)
 
 * **Field Name:** 
 * **Label:** 
-* **Type:** 
+* **Type:** Text (plain)
 * **Required:** No
 * **Max characters:** 
+* **Validation Rules**
+   * Valid URL
 * **Tooltip Text:** 
 * **Cardinality:** 
 * **Translatable:** 
