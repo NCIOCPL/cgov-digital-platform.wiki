@@ -14,46 +14,34 @@
 | Content Type    | Type       | Profile   |
 | --------------- | ---------- | --------- |
 | [Home Page](Content-Type-Home-Page) | Navigational | All |
+| [Landing Page](Content-Type-Landing-Page) | Navigational | All |
+| [Cancer Type Home Pages](Content-Type-CTHP) | Navigational | www |
+| [Blog Landing Page(Series page)](Content-Type-Blog-Series) (**special) | Navigational | All |
+| [Article](Content-Type-Article) | Content Type | All |
+| [Factsheets](Content-Type-Factsheet) -- this might be OBE | Content Type | All |
+| [Blog Posts](Content-Type-Blog-Posts) | Content Type | All |
+| Press Release | Content Type | www |
+| [Institution](Content-Type-Institution) | Content Type | www (?)|
+| [Biography](Content-Type-Biography) | Content Type | All |
+| Event (new!) | Content Type | All |
+| PDQ Cancer Info Summary | Content Type | www |
+| PDQ Drug Info Summary | Content Type | www |
+| General (mix of navigational and content pages) | Special Content Type | All |
+| [Topic](Content-Type-Topic-Page) (mix of navigational and content pages -- need to consider syndication and what gets shared out if syndicated -- anything that is layout based) | Special Content Type | All |
+| [Cancer Research](Content-Type-Cancer-Research-Page) (mix of navigational and content pages) | Special Content Type | www |
+| App Module | Special Content Type | All |
+| Forms | Special Content Type | All |
+| Infographic | Multimedia Pages | All |
+| [Video](Media-Type-Video) | Multimedia Pages | All |
+| [Images](Media-Type-Images) | Supporting Media | All |
+| [Video Carousel](Media-Type-Video-Carousel) | Supporting Media | All |
+| [Image Carousel](Media-Type-Image-Carousel) | Supporting Media | All |
+| [File](Media-Type-File) | Supporting Media | All |
+| Image Banner (new?) | Supporting Media | All |
+| Raw HTML Content Blocks | Supporting Content Types | All |
+| Content Blocks | Supporting Content Types | All |
 
-
-* Navigational
-  * [Home Page](Content-Type-Home-Page)
-  * [Landing Page](Content-Type-Landing-Page)
-  * [Cancer Type Home Pages](Content-Type-CTHP)
-  * [Blog Landing Page(Series page)](Content-Type-Blog-Series) (**special)
-* Content Pages 
-  * [Article](Content-Type-Article)
-  * [Factsheets](Content-Type-Factsheet)
-  * [Blog Posts](Content-Type-Blog-Posts) 
-  * Press Release
-* Special Content Pages
-  * [Institution](Content-Type-Institution)
-  * [Biography](Content-Type-Biography) (new!)
-  * Event (new!)
-  * PDQ Cancer Info Summary
-  * PDQ Drug Info Summary
-* Mixed Use 
-  * General (mix of navigational and content pages)
-  * [Topic](Content-Type-Topic-Page) (mix of navigational and content pages -- need to consider syndication and what gets shared out if syndicated -- anything that is layout based)
-    * Could we do away with topic by rethinking article page layout?  Or keep topic page but rename to "mini landing page"
-  * [Cancer Research](Content-Type-Cancer-Research-Page) (mix of navigational and content pages)
-  * App Module
-  * Forms
-* Multimedia Pages
-  * Infographic
-  * [Video](Media-Type-Video)
-* Supporting Media
-  * [Images](Media-Type-Images)
-  * Video Carousel
-  * Image Carousel
-  * File
-  * Image Banner (new?)
-* Supporting Content Types
-  * Raw HTML Content Blocks
-  * Content Blocks
-
-
-## Vocabularies 
+## Vocabularies - belongs to All sites
 * [Site Sections](Vocabularies-Site-Sections)
   * Breadcrumbs, Section Nav, Main Nav
 
