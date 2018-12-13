@@ -6,6 +6,7 @@
     * Set the interface detection to "Account administration pages language setting." and you can choose in your profile what language.
     * However, you MUST customize the Content Language Detection and select "URL" with "espanol" as the base for Spanish
       * Otherwise when you edit content it will be in the current language.
+* Something in the site install process reverts our choice of wanting language-url enabled for content translations. The config has it, and a `drush cex`-modify config-`drush cim` yields the proper selection.
 
 ## Translations
 A translation pack for each non-(US)English language will be downloaded (localize.drupal.org/download) to sites/default/files/translations. These must be kept up to date, which is a TBD thing. There are potentially some [security](https://localize.drupal.org/privacy-and-security) considerations when allowing Drupal to automatically download.
