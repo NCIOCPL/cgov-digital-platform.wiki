@@ -7,8 +7,8 @@
 
 ## Content Types 
 
-All = all sites (microsites and www.cancer.gov) aka cgov_site profile
-www = ONLY www.cancer.gov
+* All = all sites (microsites and www.cancer.gov) aka cgov_site profile
+* www = ONLY www.cancer.gov
 
 
 | Content Type    | Type       | Profile   |
