@@ -37,3 +37,5 @@ If you see the error
 Configuration objects (FILE LIST) provided by cgov_core already exist in active configuration   
 ```
 It is most likely that you are copied out an exported configuration that is installed by another module. You should not include any configurations that are provided by other modules.
+
+If the configuration is needed and is global, it can be put into the cgov_site install profile.  Otherwise use hook_install() to set.
