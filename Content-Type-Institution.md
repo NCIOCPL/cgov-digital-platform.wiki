@@ -35,7 +35,7 @@ A page to display cancer center information
 * **Type:** 
 * **Required:** No
 * **Max characters:** 
-* **Tooltip Text:** 
+* **Tooltip Text:** Name of the parent University or Institution.
 * **Cardinality:** 
 * **Translatable:** 
 
@@ -46,7 +46,7 @@ A page to display cancer center information
 * **Type:** 
 * **Required:** No
 * **Max characters:** 
-* **Tooltip Text:** 
+* **Tooltip Text:** Organization head's name.
 * **Cardinality:** 
 * **Translatable:** 
 
@@ -57,7 +57,7 @@ A page to display cancer center information
 * **Type:** 
 * **Required:** No
 * **Max characters:** 
-* **Tooltip Text:** 
+* **Tooltip Text:** Organization head's title.
 * **Cardinality:** 
 * **Translatable:** 
 
@@ -68,7 +68,7 @@ A page to display cancer center information
 * **Type:** 
 * **Required:** No
 * **Max characters:** 
-* **Tooltip Text:** 
+* **Tooltip Text:** Organization head's name.
 * **Cardinality:** 
 * **Translatable:** 
 
@@ -79,7 +79,7 @@ A page to display cancer center information
 * **Type:** 
 * **Required:** No
 * **Max characters:** 
-* **Tooltip Text:** 
+* **Tooltip Text:** Organization head's title.
 * **Cardinality:** 
 * **Translatable:** 
 
@@ -90,7 +90,7 @@ A page to display cancer center information
 * **Type:** 
 * **Required:** No
 * **Max characters:** 
-* **Tooltip Text:** 
+* **Tooltip Text:** Address of the institution.
 * **Cardinality:** 
 * **Translatable:** 
 
@@ -101,7 +101,7 @@ A page to display cancer center information
 * **Type:** 
 * **Required:** No
 * **Max characters:** 
-* **Tooltip Text:** 
+* **Tooltip Text:** Address of the institution, second line
 * **Cardinality:** 
 * **Translatable:** 
 
@@ -112,7 +112,7 @@ A page to display cancer center information
 * **Type:** 
 * **Required:** No
 * **Max characters:** 
-* **Tooltip Text:** 
+* **Tooltip Text:** City of the institution.
 * **Cardinality:** 
 * **Translatable:** 
 
@@ -123,7 +123,7 @@ A page to display cancer center information
 * **Type:** 
 * **Required:** No
 * **Max characters:** 
-* **Tooltip Text:** 
+* **Tooltip Text:** State where the Institution is located. 
 * **Cardinality:** 
 * **Translatable:** 
 
@@ -134,7 +134,7 @@ A page to display cancer center information
 * **Type:** 
 * **Required:** No
 * **Max characters:** 
-* **Tooltip Text:** 
+* **Tooltip Text:** Zip code of the institution 
 * **Cardinality:** 
 * **Translatable:** 
 
@@ -145,7 +145,7 @@ A page to display cancer center information
 * **Type:** 
 * **Required:** No
 * **Max characters:** 
-* **Tooltip Text:** 
+* **Tooltip Text:** Display name for the primary phone number of the institution. E.g. Main phone
 * **Cardinality:** 
 * **Translatable:** 
 
@@ -156,7 +156,7 @@ A page to display cancer center information
 * **Type:** 
 * **Required:** No
 * **Max characters:** 
-* **Tooltip Text:** 
+* **Tooltip Text:** Number of the primary phone number of the institution. (555) 555-5555 or 1-800-555-5555
 * **Cardinality:** 
 * **Translatable:** 
 
@@ -167,7 +167,7 @@ A page to display cancer center information
 * **Type:** 
 * **Required:** No
 * **Max characters:** 
-* **Tooltip Text:** 
+* **Tooltip Text:** Display name for the secondary phone number of the institution.
 * **Cardinality:** 
 * **Translatable:** 
 
@@ -178,7 +178,7 @@ A page to display cancer center information
 * **Type:** 
 * **Required:** No
 * **Max characters:** 
-* **Tooltip Text:** 
+* **Tooltip Text:** Number of the secondary phone number of the institution. (555) 555-5555 or 1-800-555-5555
 * **Cardinality:** 
 * **Translatable:** 
 
@@ -189,7 +189,7 @@ A page to display cancer center information
 * **Type:** 
 * **Required:** No
 * **Max characters:** 
-* **Tooltip Text:** 
+* **Tooltip Text:** Title for institutions website
 * **Cardinality:** 
 * **Translatable:** 
 
@@ -200,7 +200,7 @@ A page to display cancer center information
 * **Type:** 
 * **Required:** No
 * **Max characters:** 
-* **Tooltip Text:** 
+* **Tooltip Text:** URL of the institution. Include the http:// 
 * **Cardinality:** 
 * **Translatable:** 
 
