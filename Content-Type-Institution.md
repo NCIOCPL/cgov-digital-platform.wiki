@@ -29,22 +29,192 @@ A page to display cancer center information
 
 ### Unique Fields to This Content Type
 #### Parent University/Institution Name
+
+* **Field Name:** 
+* **Label:** 
+* **Type:** 
+* **Required:** No
+* **Max characters:** 
+* **Tooltip Text:** 
+* **Cardinality:** 
+* **Translatable:** 
+
 #### Organization Head 1 Name
+
+* **Field Name:** 
+* **Label:** 
+* **Type:** 
+* **Required:** No
+* **Max characters:** 
+* **Tooltip Text:** 
+* **Cardinality:** 
+* **Translatable:** 
+
 #### Organization Head 1 Title
+
+* **Field Name:** 
+* **Label:** 
+* **Type:** 
+* **Required:** No
+* **Max characters:** 
+* **Tooltip Text:** 
+* **Cardinality:** 
+* **Translatable:** 
+
 #### Organization Head 2 Name
+
+* **Field Name:** 
+* **Label:** 
+* **Type:** 
+* **Required:** No
+* **Max characters:** 
+* **Tooltip Text:** 
+* **Cardinality:** 
+* **Translatable:** 
+
 #### Organization Head 2 Title 
+
+* **Field Name:** 
+* **Label:** 
+* **Type:** 
+* **Required:** No
+* **Max characters:** 
+* **Tooltip Text:** 
+* **Cardinality:** 
+* **Translatable:** 
+
 #### Address Line 1
+
+* **Field Name:** 
+* **Label:** 
+* **Type:** 
+* **Required:** No
+* **Max characters:** 
+* **Tooltip Text:** 
+* **Cardinality:** 
+* **Translatable:** 
+
 #### Address Line 2
+
+* **Field Name:** 
+* **Label:** 
+* **Type:** 
+* **Required:** No
+* **Max characters:** 
+* **Tooltip Text:** 
+* **Cardinality:** 
+* **Translatable:** 
+
 #### City
+
+* **Field Name:** 
+* **Label:** 
+* **Type:** 
+* **Required:** No
+* **Max characters:** 
+* **Tooltip Text:** 
+* **Cardinality:** 
+* **Translatable:** 
+
 #### State (dropdown)
+
+* **Field Name:** 
+* **Label:** 
+* **Type:** 
+* **Required:** No
+* **Max characters:** 
+* **Tooltip Text:** 
+* **Cardinality:** 
+* **Translatable:** 
+
 #### Zip code
+
+* **Field Name:** 
+* **Label:** 
+* **Type:** 
+* **Required:** No
+* **Max characters:** 
+* **Tooltip Text:** 
+* **Cardinality:** 
+* **Translatable:** 
+
 #### Phone 1 Label
+
+* **Field Name:** 
+* **Label:** 
+* **Type:** 
+* **Required:** No
+* **Max characters:** 
+* **Tooltip Text:** 
+* **Cardinality:** 
+* **Translatable:** 
+
 #### Phone 1 Number
+
+* **Field Name:** 
+* **Label:** 
+* **Type:** 
+* **Required:** No
+* **Max characters:** 
+* **Tooltip Text:** 
+* **Cardinality:** 
+* **Translatable:** 
+
 #### Phone 2 Label
+
+* **Field Name:** 
+* **Label:** 
+* **Type:** 
+* **Required:** No
+* **Max characters:** 
+* **Tooltip Text:** 
+* **Cardinality:** 
+* **Translatable:** 
+
 #### Phone 2 Number
+
+* **Field Name:** 
+* **Label:** 
+* **Type:** 
+* **Required:** No
+* **Max characters:** 
+* **Tooltip Text:** 
+* **Cardinality:** 
+* **Translatable:** 
+
 #### Website Title 
+
+* **Field Name:** 
+* **Label:** 
+* **Type:** 
+* **Required:** No
+* **Max characters:** 
+* **Tooltip Text:** 
+* **Cardinality:** 
+* **Translatable:** 
+
 #### Website URL
+
+* **Field Name:** 
+* **Label:** 
+* **Type:** 
+* **Required:** No
+* **Max characters:** 
+* **Tooltip Text:** 
+* **Cardinality:** 
+* **Translatable:** 
+
 #### Institution Type (dropdown)
+
+* **Field Name:** 
+* **Label:** 
+* **Type:** 
+* **Required:** No
+* **Max characters:** 
+* **Tooltip Text:** 
+* **Cardinality:** 
+* **Translatable:** 
+
 
 ### Things to Discuss
 * Sort Title 
