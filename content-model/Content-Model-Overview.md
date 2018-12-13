@@ -6,6 +6,16 @@
 2. How do we want to handle the emergency banner/shut-down area? Are we using qualtrics for this?
 
 ## Content Types 
+
+All = all sites (microsites and www.cancer.gov) aka cgov_site profile
+www = ONLY www.cancer.gov
+
+
+| Content Type    | Type       | Profile   |
+| --------------- | ---------- | --------- |
+| [Home Page](Content-Type-Home-Page) | Navigational | All |
+
+
 * Navigational
   * [Home Page](Content-Type-Home-Page)
   * [Landing Page](Content-Type-Landing-Page)
