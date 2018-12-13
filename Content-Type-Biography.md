@@ -24,7 +24,7 @@
 * [Search Engine Restrictions](Common-Fields#Search-Engine-Restrictions)
 
 ### Unique Fields to This Content Type
-* System Title* 
+## System Title* 
 * **Field Name:** *This should be the Entity(node, media) Title*
 * **Label:** Page Title
 * **Type:** *This should be the Entity(node, media) Title*
