@@ -7,8 +7,6 @@ A page to display cancer center information
 
 ## Fields
 ### Common Fields
-* [Page Title](Common-Fields#Page-Title)
-  * Rename to Institution Name, but use as common field
 * [Short Title](Common-Fields#Short-Title)
 * [Card Title](Common-Fields#Card-Title)
 * [Browser Title](Common-Fields#Browser-Title)
@@ -28,9 +26,20 @@ A page to display cancer center information
 * [Search Engine Restrictions](Common-Fields#Search-Engine-Restrictions)
 
 ### Unique Fields to This Content Type
+#### Institution Name
+
+* **Field Name:** *This should be the Entity(node, media) Title*
+* **Label:** Institution Name
+* **Type:** *This should be the Entity(node, media) Title*
+* **Required:** Yes
+* **Max characters:** 255 
+* **Tooltip Text:** Name of the Institution. Acts as Title (H1 heading) for the page. [Displays on: Lists, SEO best practice – 75 characters including spaces]
+* **Cardinality:** 1
+* **Translatable:** No
+
 #### Parent University/Institution Name
 
-* **Field Name:** field_parent_university
+* **Field Name:** field_parent_institution 
 * **Label:** Parent University/Institution Name
 * **Type:** Text (plain)
 * **Required:** No
@@ -41,9 +50,9 @@ A page to display cancer center information
 
 #### Organization Head 1 Name
 
-* **Field Name:** 
-* **Label:** 
-* **Type:** 
+* **Field Name:** field_org_head_name_1
+* **Label:** Organization Head 1 Name
+* **Type:** Text (plain)
 * **Required:** No
 * **Max characters:** 
 * **Tooltip Text:** Organization head's name.
@@ -52,9 +61,9 @@ A page to display cancer center information
 
 #### Organization Head 1 Title
 
-* **Field Name:** 
-* **Label:** 
-* **Type:** 
+* **Field Name:** field_org_head_title_1
+* **Label:** Organization Head 1 Title
+* **Type:** Text (plain)
 * **Required:** No
 * **Max characters:** 
 * **Tooltip Text:** Organization head's title.
@@ -63,9 +72,9 @@ A page to display cancer center information
 
 #### Organization Head 2 Name
 
-* **Field Name:** 
-* **Label:** 
-* **Type:** 
+* **Field Name:** field_org_head_name_2
+* **Label:** Organization Head 2 Name
+* **Type:** Text (plain)
 * **Required:** No
 * **Max characters:** 
 * **Tooltip Text:** Organization head's name.
@@ -74,9 +83,9 @@ A page to display cancer center information
 
 #### Organization Head 2 Title 
 
-* **Field Name:** 
-* **Label:** 
-* **Type:** 
+* **Field Name:** field_org_head_title_2
+* **Label:** Organization Head 2 Title
+* **Type:** Text (plain)
 * **Required:** No
 * **Max characters:** 
 * **Tooltip Text:** Organization head's title.
@@ -85,9 +94,9 @@ A page to display cancer center information
 
 #### Address Line 1
 
-* **Field Name:** 
-* **Label:** 
-* **Type:** 
+* **Field Name:** field_address_1
+* **Label:** Address Line 1
+* **Type:** Text (plain)
 * **Required:** No
 * **Max characters:** 
 * **Tooltip Text:** Address of the institution.
@@ -95,10 +104,9 @@ A page to display cancer center information
 * **Translatable:** No
 
 #### Address Line 2
-
-* **Field Name:** 
-* **Label:** 
-* **Type:** 
+* **Field Name:** field_address_2
+* **Label:** Address Line 2
+* **Type:** Text (plain)
 * **Required:** No
 * **Max characters:** 
 * **Tooltip Text:** Address of the institution, second line
@@ -107,9 +115,9 @@ A page to display cancer center information
 
 #### City
 
-* **Field Name:** 
-* **Label:** 
-* **Type:** 
+* **Field Name:** field_city
+* **Label:** City
+* **Type:** Text (plain)
 * **Required:** No
 * **Max characters:** 
 * **Tooltip Text:** City of the institution.
@@ -118,9 +126,9 @@ A page to display cancer center information
 
 #### State (dropdown)
 
-* **Field Name:** 
-* **Label:** 
-* **Type:** 
+* **Field Name:** field_state
+* **Label:** State 
+* **Type:** Dropdown
 * **Required:** No
 * **Max characters:** 
 * **Tooltip Text:** State where the Institution is located. 
@@ -129,9 +137,9 @@ A page to display cancer center information
 
 #### Zip code
 
-* **Field Name:** 
-* **Label:** 
-* **Type:** 
+* **Field Name:** field_zip_code
+* **Label:** Zip Code
+* **Type:** Text (plain)
 * **Required:** No
 * **Max characters:** 
 * **Tooltip Text:** Zip code of the institution 
@@ -140,9 +148,9 @@ A page to display cancer center information
 
 #### Phone 1 Label
 
-* **Field Name:** 
-* **Label:** 
-* **Type:** 
+* **Field Name:** field_phone_label_1
+* **Label:** Phone 1 Label
+* **Type:** Text (plain)
 * **Required:** No
 * **Max characters:** 
 * **Tooltip Text:** Display name for the primary phone number of the institution. E.g. Main phone
@@ -151,9 +159,9 @@ A page to display cancer center information
 
 #### Phone 1 Number
 
-* **Field Name:** 
-* **Label:** 
-* **Type:** 
+* **Field Name:** field_phone_number_1
+* **Label:** Phone 1 Number
+* **Type:** Text (plain)
 * **Required:** No
 * **Max characters:** 
 * **Tooltip Text:** Number of the primary phone number of the institution. (555) 555-5555 or 1-800-555-5555
@@ -162,9 +170,9 @@ A page to display cancer center information
 
 #### Phone 2 Label
 
-* **Field Name:** 
-* **Label:** 
-* **Type:** 
+* **Field Name:** field_phone_label_2
+* **Label:** Phone 2 Label
+* **Type:** Text (plain)
 * **Required:** No
 * **Max characters:** 
 * **Tooltip Text:** Display name for the secondary phone number of the institution.
@@ -173,9 +181,9 @@ A page to display cancer center information
 
 #### Phone 2 Number
 
-* **Field Name:** 
-* **Label:** 
-* **Type:** 
+* **Field Name:** field_phone_number_2
+* **Label:** Phone 2 Number
+* **Type:** Text (plain)
 * **Required:** No
 * **Max characters:** 
 * **Tooltip Text:** Number of the secondary phone number of the institution. (555) 555-5555 or 1-800-555-5555
@@ -184,9 +192,9 @@ A page to display cancer center information
 
 #### Website Title 
 
-* **Field Name:** 
-* **Label:** 
-* **Type:** 
+* **Field Name:** field_website_title
+* **Label:** Website Title
+* **Type:** Text (plain)
 * **Required:** No
 * **Max characters:** 
 * **Tooltip Text:** Title for institutions website
@@ -195,20 +203,20 @@ A page to display cancer center information
 
 #### Website URL
 
-* **Field Name:** 
-* **Label:** 
-* **Type:** 
+* **Field Name:** field_website_url
+* **Label:** Website URL
+* **Type:** Text (plain)
 * **Required:** No
 * **Max characters:** 
 * **Tooltip Text:** URL of the institution. Include the http:// 
 * **Cardinality:** 1
 * **Translatable:** No
 
-#### Institution Type (dropdown)
+#### Institution Type 
 
-* **Field Name:** 
-* **Label:** 
-* **Type:** 
+* **Field Name:** field_institution_type 
+* **Label:** Institution Type 
+* **Type:** Dropdown
 * **Required:** No
 * **Max characters:** 
 * **Tooltip Text:** 
@@ -223,6 +231,8 @@ A page to display cancer center information
 * Longitude
 * Additional Phone Numbers (will not need in future iteration; depends on content timing)
 * Fax Number (same as additional phone number)
+* Whether to use cardinality or separate fields for multiple phone numbers and Org heads
+* Whether we can have eliminate some of the common fields (can short title and card title be prepopulated by Institution name?)
 
 ## Form Display Order
 
