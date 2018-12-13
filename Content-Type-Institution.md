@@ -30,9 +30,9 @@ A page to display cancer center information
 ### Unique Fields to This Content Type
 #### Parent University/Institution Name
 
-* **Field Name:** 
-* **Label:** 
-* **Type:** 
+* **Field Name:** field_parent_university
+* **Label:** Parent University/Institution Name
+* **Type:** Text (plain)
 * **Required:** No
 * **Max characters:** 
 * **Tooltip Text:** Name of the parent University or Institution.
