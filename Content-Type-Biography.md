@@ -232,8 +232,8 @@
 * **Validation Rules**
    * Valid URL
 * **Tooltip Text:** 
-* **Cardinality:** 
-* **Translatable:** 
+* **Cardinality:** 1
+* **Translatable:** Yes
 
 
 ## Other Things
