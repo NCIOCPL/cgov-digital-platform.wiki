@@ -17,8 +17,8 @@
   * [Blog Posts](Content-Type-Blog-Posts) 
   * Press Release
 * Special Content Pages
-  * Institution
-  * Biography (new!)
+  * [Institution](Content-Type-Institution)
+  * [Biography](Content-Type-Biography) (new!)
   * Event (new!)
   * PDQ Cancer Info Summary
   * PDQ Drug Info Summary
