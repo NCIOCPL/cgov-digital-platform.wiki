@@ -1,3 +1,5 @@
+This should provide documentation on the layout for microsites (e.g. linkback bar, microsite header, etc.)
+
 ## Available Content Types
 ### Homepage/Landing Page
 ### Topic/Mini-Landing Page
