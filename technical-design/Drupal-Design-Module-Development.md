@@ -15,10 +15,10 @@ The "easiest" way is to adhere to the following process:
 * Start your container, and get into a shell
 * Run `blt setup` to install a fresh instance
 * Export a baseline config
-  * `drupal config:export --directory="./files-private/baseline-config" --remove-uuid --remove-config-hash`
+  * `drupal config:export --directory="../files-private/baseline-config" --remove-uuid --remove-config-hash`
 * Make UI changes
 * Export the feature config
-  * `drupal config:export --directory="./files-private/feature-config" --remove-uuid --remove-config-hash`
+  * `drupal config:export --directory="../files-private/feature-config" --remove-uuid --remove-config-hash`
 * Diff the two folders to see what configuration changes occurred.
   * Always ignore core.extensions.yml - it contains information about which modules are enabled. You would have enabled the module in the site profile already.
 
