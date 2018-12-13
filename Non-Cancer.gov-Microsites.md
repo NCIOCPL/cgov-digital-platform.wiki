@@ -1,0 +1,20 @@
+## Available Content Types
+### Homepage/Landing Page
+### Topic/Mini-Landing Page
+### Article
+### General 
+### Blog Series + Blog Posts
+### Biography 
+### Events
+### Images
+### Image Carousel
+### Video
+### Video Carousel 
+### Infographic
+### File
+### Image Banner 
+### Raw HTML Content Blocks
+### Content Blocks
+### Site Sections 
+### Citations 
+### App modules? (ability to use, but not develop)
