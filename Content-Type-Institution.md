@@ -28,23 +28,23 @@ A page to display cancer center information
 * [Search Engine Restrictions](Common-Fields#Search-Engine-Restrictions)
 
 ### Unique Fields to This Content Type
-* Parent University/Institution Name
-* Organization Head 1 Name
-* Organization Head 1 Title
-* Organization Head 2 Name
-* Organization Head 2 Title 
-* Address Line 1
-* Address Line 2
-* City
-* State (dropdown)
-* Zip code
-* Phone 1 Label
-* Phone 1 Number
-* Phone 2 Label
-* Phone 2 Number
-* Website Title 
-* Website URL
-* Institution Type (dropdown)
+#### Parent University/Institution Name
+#### Organization Head 1 Name
+#### Organization Head 1 Title
+#### Organization Head 2 Name
+#### Organization Head 2 Title 
+#### Address Line 1
+#### Address Line 2
+#### City
+#### State (dropdown)
+#### Zip code
+#### Phone 1 Label
+#### Phone 1 Number
+#### Phone 2 Label
+#### Phone 2 Number
+#### Website Title 
+#### Website URL
+#### Institution Type (dropdown)
 
 ### Things to Discuss
 * Sort Title 
