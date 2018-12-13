@@ -37,8 +37,8 @@
 
 #### First Name*
 
-* **Field Name:** 
-* **Label:** 
+* **Field Name:** field_first_name
+* **Label:** First Name
 * **Type:** Text (plain)
 * **Required:** Yes
 * **Max characters:** 
@@ -48,8 +48,8 @@
 
 #### Middle Name/Middle Initial 
 
-* **Field Name:** 
-* **Label:** 
+* **Field Name:** field_middle_name
+* **Label:** Middle Name/Middle Initial 
 * **Type:** Text (plain)
 * **Required:** No
 * **Max characters:** 
@@ -59,8 +59,8 @@
 
 #### Last Name* 
 
-* **Field Name:** 
-* **Label:** 
+* **Field Name:** field_last_name
+* **Label:** Last Name
 * **Type:** Text (plain)
 * **Required:** Yes
 * **Max characters:** 
@@ -70,8 +70,8 @@
 
 #### Prefix
 
-* **Field Name:** 
-* **Label:** 
+* **Field Name:** field_prefix
+* **Label:** Prefix
 * **Type:** Text (plain)
 * **Required:** No
 * **Max characters:** 
@@ -81,8 +81,8 @@
 
 #### Suffix
 
-* **Field Name:** 
-* **Label:** 
+* **Field Name:** field_suffix
+* **Label:** Suffix
 * **Type:** Text (plain)
 * **Required:** No
 * **Max characters:** 
@@ -92,8 +92,8 @@
 
 #### Title 1
 
-* **Field Name:** 
-* **Label:** 
+* **Field Name:** field_title_1
+* **Label:** Title 1
 * **Type:** Text (plain)
 * **Required:** No
 * **Max characters:** 
@@ -103,8 +103,8 @@
 
 #### Title 2
 
-* **Field Name:** 
-* **Label:** 
+* **Field Name:** field_title_2
+* **Label:** Title 2
 * **Type:** Text (plain)
 * **Required:** No
 * **Max characters:** 
@@ -114,8 +114,8 @@
 
 #### Organization 1 Name
 
-* **Field Name:** 
-* **Label:** 
+* **Field Name:** field_org_name_1
+* **Label:** Organization 1 Name
 * **Type:** Text (plain)
 * **Required:** No
 * **Max characters:** 
@@ -125,8 +125,8 @@
 
 #### Organization 1 URL
 
-* **Field Name:** 
-* **Label:** 
+* **Field Name:** field_org_url_1
+* **Label:** Organization 1 URL
 * **Type:** Text (plain)
 * **Required:** No
 * **Max characters:** 
@@ -136,8 +136,8 @@
 
 #### Organization 2 Name
 
-* **Field Name:** 
-* **Label:** 
+* **Field Name:** field_org_name_2
+* **Label:** Organization 2 Name
 * **Type:** Text (plain)
 * **Required:** No
 * **Max characters:** 
@@ -147,8 +147,8 @@
 
 #### Organization 2 URL
 
-* **Field Name:** 
-* **Label:** 
+* **Field Name:** field_org_url_2
+* **Label:** Organization 2 URL
 * **Type:** Text (plain)
 * **Required:** No
 * **Max characters:** 
@@ -158,8 +158,8 @@
 
 #### Campus 
 
-* **Field Name:** 
-* **Label:** 
+* **Field Name:** field_campus
+* **Label:** Campus 
 * **Type:** Dropdown
 * **Required:** No
 * **Max characters:** 
@@ -169,8 +169,8 @@
 
 #### Building/Room Number 
 
-* **Field Name:** 
-* **Label:** 
+* **Field Name:** field_room_number
+* **Label:** Building/Room Number 
 * **Type:** Text (plain)
 * **Required:** No
 * **Max characters:** 
@@ -180,8 +180,8 @@
 
 #### Phone Number 
 
-* **Field Name:** 
-* **Label:** 
+* **Field Name:** field_phone_number
+* **Label:** Phone Number
 * **Type:** Text (plain)
 * **Required:** No
 * **Max characters:** 
@@ -191,8 +191,8 @@
 
 #### Email Address 
 
-* **Field Name:** 
-* **Label:** 
+* **Field Name:** field_email_address
+* **Label:** Email Address 
 * **Type:** Text (plain)
 * **Required:** No
 * **Max characters:** 
@@ -202,8 +202,8 @@
 
 #### LinkedIn Profile handle 
 
-* **Field Name:** 
-* **Label:** 
+* **Field Name:** field_linkedin_handle
+* **Label:** LinkedIn Profile handle 
 * **Type:** Text (plain)
 * **Required:** No
 * **Max characters:** 
@@ -213,8 +213,8 @@
 
 #### Twitter Profile handle 
 
-* **Field Name:** 
-* **Label:** 
+* **Field Name:** field_twitter_handle
+* **Label:** Twitter Profile handle 
 * **Type:** Text (plain)
 * **Required:** No
 * **Max characters:** 
@@ -222,10 +222,10 @@
 * **Cardinality:** 1
 * **Translatable:** Yes
 
-#### Scientific Publications (validated URL field)
+#### Scientific Publications 
 
-* **Field Name:** 
-* **Label:** 
+* **Field Name:** field_scientific_publications 
+* **Label:** Scientific Publications 
 * **Type:** Text (plain)
 * **Required:** No
 * **Max characters:** 
