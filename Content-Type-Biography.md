@@ -25,33 +25,33 @@
 
 ### Unique Fields to This Content Type
 #### System Title* 
-* **Field Name:** *This should be the Entity(node, media) Title*
-* **Label:** Page Title
-* **Type:** *This should be the Entity(node, media) Title*
-* **Required:** Yes
-* **Max characters:** 255
-* **Tooltip Text:** Unique and descriptive Title (H1 heading) for the page. [Displays on: Lists, SEO best practice – 75 characters including spaces]
-* **Cardinality:** 1
-* **Translatable:** Yes
+* **Field Name:** 
+* **Label:** 
+* **Type:** 
+* **Required:** 
+* **Max characters:** 
+* **Tooltip Text:** 
+* **Cardinality:** 
+* **Translatable:** 
 
-* First Name*
-* Middle Name/Middle Initial 
-* Last Name* 
-* Prefix
-* Suffix
-* Title 1
-* Title 2
-* Organization 1 Name
-* Organization 1 URL
-* Organization 2 Name
-* Organization 2 URL
-* Campus (dropdown list)
-* Building/Room Number (text field)
-* Phone Number 
-* Email Address 
-* LinkedIn Profile handle 
-* Twitter Profile handle 
-* Scientific Publications (validated URL field)
+#### First Name*
+#### Middle Name/Middle Initial 
+#### Last Name* 
+#### Prefix
+#### Suffix
+#### Title 1
+#### Title 2
+#### Organization 1 Name
+#### Organization 1 URL
+#### Organization 2 Name
+#### Organization 2 URL
+#### Campus (dropdown list)
+#### Building/Room Number (text field)
+#### Phone Number 
+#### Email Address 
+#### LinkedIn Profile handle 
+#### Twitter Profile handle 
+#### Scientific Publications (validated URL field)
 
 ## Other Things
 * Feature Cards (aka clickbait)
