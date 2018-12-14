@@ -9,7 +9,7 @@ PDQ Cancer Info Summary (Bob, Blair)
 
 Site structure (Adrian, Brian)
 * Create site section vocabulary [#173](https://github.com/NCIOCPL/cgov-digital-platform/issues/173)
-* Has multiple fields – see wiki
+  * Has multiple fields – see wiki
 * Create a common field for Pretty URL name [#174](https://github.com/NCIOCPL/cgov-digital-platform/issues/174)
 * Write code for validation (for pretty URL on content types themselves, as well as for site sections) [#175](https://github.com/NCIOCPL/cgov-digital-platform/issues/175)
 * Create a common field for Site Section [#176](https://github.com/NCIOCPL/cgov-digital-platform/issues/176)
