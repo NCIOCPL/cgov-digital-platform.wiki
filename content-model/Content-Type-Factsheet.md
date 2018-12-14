@@ -19,8 +19,16 @@ Factsheets are structured using questions and answers to create the page display
 * [Search Engine Restrictions](Common-Fields#Search-Engine-Restrictions)
 
 ### Unique Fields to This Content Type
-* Questions and Answers (uses same WYSIWYG elements as body field)
-
+#### Questions and Answers 
+(uses same WYSIWYG elements as body field)
+  * **Field Name:** 
+  * **Label:** 
+  * **Type:** 
+  * **Required**: 
+  * **Max Characters:** 
+  * **Tooltip Text:**
+  * **Cardinality:** 
+  * **Translatable:** 
 ### LBB Questions
 * do we need to keep the Cgov Body slot?
 
