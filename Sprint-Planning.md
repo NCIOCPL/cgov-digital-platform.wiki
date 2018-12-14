@@ -7,39 +7,39 @@ PDQ Cancer Info Summary (Bob, Blair)
 * Build RESTFUL APIs (sprint 5) [#167](https://github.com/NCIOCPL/cgov-digital-platform/issues/167)– come up with approach
 
 Site structure (Adrian, Brian)
-* Create site section vocabulary 
+* Create site section vocabulary [#173](https://github.com/NCIOCPL/cgov-digital-platform/issues/173)
 * Has multiple fields – see wiki
-* Create a common field for Pretty URL name
-* Write code for validation (for pretty URL on content types themselves, as well as for site sections)
+* Create a common field for Pretty URL name [#174](https://github.com/NCIOCPL/cgov-digital-platform/issues/174)
+* Write code for validation (for pretty URL on content types themselves, as well as for site sections)[#175](https://github.com/NCIOCPL/cgov-digital-platform/issues/175)
 * Create a common field for Site Section [#176](https://github.com/NCIOCPL/cgov-digital-platform/issues/176)
   * Use Janky Drupal dropdown list 
 * FUTURE TICKET: implement a better selector [#209](https://github.com/NCIOCPL/cgov-digital-platform/issues/209)
-* Attach common fields to content types (article, home & landing page)
-* Attach pretty url common field with the validator 
-* Attach site section common field 
-* Path auto (url generation, pretty url)
+* Attach common fields to content types (article, home & landing page) 
+* Attach pretty url common field with the validator [#182](https://github.com/NCIOCPL/cgov-digital-platform/issues/182)[#180](https://github.com/NCIOCPL/cgov-digital-platform/issues/180)
+* Attach site section common field [#183](https://github.com/NCIOCPL/cgov-digital-platform/issues/183)[#181](https://github.com/NCIOCPL/cgov-digital-platform/issues/181)
+* Path auto (url generation, pretty url)[#184](https://github.com/NCIOCPL/cgov-digital-platform/issues/184)
 
 Output page metadata 
-* SEO metadata (title, desc, etc.) – see common fields
-* Opengraph?
-* Internal NCI Search (content type, DTM analytics fields)
-* Href lang (maybe) 
+* SEO metadata (title, desc, etc.) – see common fields [#185](https://github.com/NCIOCPL/cgov-digital-platform/issues/185)
+* Opengraph?[#197](https://github.com/NCIOCPL/cgov-digital-platform/issues/197)
+* Internal NCI Search (content type, DTM analytics fields)[#196](https://github.com/NCIOCPL/cgov-digital-platform/issues/196)
+* Href lang (maybe) [#195](https://github.com/NCIOCPL/cgov-digital-platform/issues/195)
 
 Common Image fields for content types
-* Promo Image
-* Article Image
+* Promo Image [#169](https://github.com/NCIOCPL/cgov-digital-platform/issues/169)
+* Article Image [#170](https://github.com/NCIOCPL/cgov-digital-platform/issues/170)
 
 Build out APIs (Sarina)
 Site Wide Search + autosuggest (needs polishing) - dev, qa and potentially staging
 Best Bets (needs polishing) - dev, qa and potentially staging
 Dictionary API for Cancer Terms and Genetics Terms + autosuggest (needs to be created)
 
-Home/Landing Page rev 2
+Home/Landing Page rev 2 [#168](https://github.com/NCIOCPL/cgov-digital-platform/issues/168)
  
 Sprint 5:
 * Microsite buildout (demo site)
-* Cancer type homepages
-* Blog posts and blog series
+* Cancer type homepages [#152](https://github.com/NCIOCPL/cgov-digital-platform/issues/152)
+* Blog posts [#154](https://github.com/NCIOCPL/cgov-digital-platform/issues/154) and blog series [#153](https://github.com/NCIOCPL/cgov-digital-platform/issues/153)
  
 Build out APIs + loader:
 * Drug Dictionary + autosuggest
