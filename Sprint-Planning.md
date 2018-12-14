@@ -42,6 +42,7 @@ Sprint 5:
 * Cancer type homepages [#152](https://github.com/NCIOCPL/cgov-digital-platform/issues/152)
 * Blog posts [#154](https://github.com/NCIOCPL/cgov-digital-platform/issues/154) and blog series [#153](https://github.com/NCIOCPL/cgov-digital-platform/issues/153)
  
+
 Build out APIs + loader:
 * Drug Dictionary + autosuggest
 * Genetics Professional Search
