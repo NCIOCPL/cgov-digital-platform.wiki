@@ -35,13 +35,34 @@ Allows a content editor to post an entry to a specific blog series.
   * **Tooltip Text:** Select the Blog to which this Post will belong.
   * **Cardinality:** 
   * **Translatable:** 
-
 * Author
-  * Tooltip Text: Enter the full name of the post's author or enter the applicable NCI staff group, e.g. CRCHD Staff
+  * **Field Name:** 
+  * **Label:** 
+  * **Type:** 
+  * **Required:**
+  * **Max characters:**
+  * **Tooltip Text:** Enter the full name of the post's author or enter the applicable NCI staff group, e.g. CRCHD Staff
+  * **Cardinality:** 
+  * **Translatable:** 
 * Blog Topics
-  * Used to assign (tag) a blog post to an already created category for that blog
-  * Tooltip Text: Select terms used to categorize blog posts.
+Used to assign (tag) a blog post to an already created category for that blog
+  * **Field Name:** 
+  * **Label:** 
+  * **Type:** 
+  * **Required:**
+  * **Max characters:**
+  * **Tooltip Text:** Select terms used to categorize blog posts
+  * **Cardinality:** 
+  * **Translatable:** 
 * Feature Cards (aka clickbait) **<---NEED TO VERIFY WITH BRYAN IF THIS IS A UNIQUE "FIELD"
+  * **Field Name:** 
+  * **Label:** 
+  * **Type:** 
+  * **Required:**
+  * **Max characters:**
+  * **Tooltip Text:** 
+  * **Cardinality:** 
+  * **Translatable:** 
 
 
 ## Form Display Order
