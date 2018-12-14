@@ -1,3 +1,15 @@
+## Things to Discuss
+* Sort Title 
+  * name that overrides the Institution Name when results are sorted by name on https://www.cancer.gov/research/nci-role/cancer-centers/find)
+* Region (dropdown)
+  * this is a sort option on the [Find a Cancer Center page](https://www.cancer.gov/research/nci-role/cancer-centers/find). We should look at analytics data to see how many users filter by Region
+* Latitude and Longitude
+  * we are now using a static map. no longer needed?
+* Additional Phone Numbers (will not need in future iteration; depends on content timing)
+* Fax Number (same as additional phone number)
+* Whether to use cardinality or separate fields for multiple phone numbers and Org heads
+* Whether we can have eliminate some of the common fields (can short title and card title be prepopulated by Institution name?)
+
 ## Naming
 * **Display Name:** Institution
 * **Machine-readable Name:** cgov_institution 
@@ -222,17 +234,6 @@ A page to display cancer center information
 * **Tooltip Text:** 
 * **Cardinality:** 1
 * **Translatable:** No
-
-
-### Things to Discuss
-* Sort Title 
-* Region (dropdown)
-* Latitude 
-* Longitude
-* Additional Phone Numbers (will not need in future iteration; depends on content timing)
-* Fax Number (same as additional phone number)
-* Whether to use cardinality or separate fields for multiple phone numbers and Org heads
-* Whether we can have eliminate some of the common fields (can short title and card title be prepopulated by Institution name?)
 
 ## Form Display Order
 
