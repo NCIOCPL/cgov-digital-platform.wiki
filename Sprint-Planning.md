@@ -1,10 +1,10 @@
 Sprint 4 – 1/2 thru 1/18:
 
 PDQ Cancer Info Summary (Bob, Blair)
-* Define data structure of PDQ summary (Bob, Blair) – create ticket in this sprint
-* Build data structure
-* Define & Implement PDQ workflow
-* Build RESTFUL APIs (sprint 5) – come up with approach
+* Define data structure of PDQ summary (Bob, Blair) – create ticket in this sprint [#164](https://github.com/NCIOCPL/cgov-digital-platform/issues/164)
+* Build data structure [#165](https://github.com/NCIOCPL/cgov-digital-platform/issues/165)
+* Define & Implement PDQ workflow [#166](https://github.com/NCIOCPL/cgov-digital-platform/issues/166)
+* Build RESTFUL APIs (sprint 5) [#167](https://github.com/NCIOCPL/cgov-digital-platform/issues/167)– come up with approach
 
 Site structure (Adrian, Brian)
 * Create site section vocabulary 
