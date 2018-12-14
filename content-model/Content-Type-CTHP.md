@@ -26,10 +26,10 @@ Pathway to specific cancer type information.
 * [Search Engine Restrictions](Common-Fields#Search-Engine-Restrictions)
 
 ### Unique Fields to This Content Type
-* Audience Toggle
-* CTHP cards (currently slot)
-* CTHP Multimedia ?? (probably don't need anymore, right??)
-* Body slot ??
+#### Audience Toggle
+#### CTHP cards (currently slot)
+#### CTHP Multimedia ?? (probably don't need anymore, right??)
+#### Body slot ??
 
 ### LBB Notes
 Items to review (verify):
