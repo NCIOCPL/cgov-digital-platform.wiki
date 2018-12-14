@@ -40,7 +40,7 @@ Home/Landing Page rev 2 [#168](https://github.com/NCIOCPL/cgov-digital-platform/
  
 
 Sprint 5:
-* Microsite buildout (demo site)
+* Microsite buildout (demo site)[#217](https://github.com/NCIOCPL/cgov-digital-platform/issues/154) and blog series [#217](https://github.com/NCIOCPL/cgov-digital-platform/issues/153)
 * Cancer type homepages [#152](https://github.com/NCIOCPL/cgov-digital-platform/issues/152)
 * Blog posts [#154](https://github.com/NCIOCPL/cgov-digital-platform/issues/154) and blog series [#153](https://github.com/NCIOCPL/cgov-digital-platform/issues/153)
  
