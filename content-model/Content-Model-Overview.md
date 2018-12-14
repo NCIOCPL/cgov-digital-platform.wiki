@@ -20,7 +20,7 @@
 | [Article](Content-Type-Article) | Content Type | All |
 | [Factsheets](Content-Type-Factsheet) -- this might be OBE | Content Type | All |
 | [Blog Posts](Content-Type-Blog-Posts) | Content Type | All |
-| Press Release | Content Type | www |
+| [Press Release](Content-Type-Press-Release) | Content Type | www |
 | [Institution](Content-Type-Institution) | Content Type | www (?)|
 | [Biography](Content-Type-Biography) | Content Type | All |
 | Event (new!) | Content Type | All |
