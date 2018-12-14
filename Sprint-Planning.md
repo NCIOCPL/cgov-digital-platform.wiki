@@ -33,7 +33,7 @@ Common Image fields for content types
 Build out APIs (Sarina)
 
 * Site Wide Search + autosuggest (needs polishing) - dev, qa and potentially staging [#212](https://github.com/NCIOCPL/cgov-digital-platform/issues/212)
-* Best Bets (needs polishing) - dev, qa and potentially staging
+* Best Bets (needs polishing) - dev, qa and potentially staging [#213](https://github.com/NCIOCPL/cgov-digital-platform/issues/213)
 * Dictionary API for Cancer Terms and Genetics Terms + autosuggest (needs to be created)
 
 Home/Landing Page rev 2 [#168](https://github.com/NCIOCPL/cgov-digital-platform/issues/168)
