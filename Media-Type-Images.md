@@ -6,7 +6,7 @@
 Image media type that includes appropriate crops for use on the page, in feature cards, and social media sharing.
 
 ### Common Media Fields
-* #### Caption
+#### Caption
   * **Field Name:** field_caption
   * **Label:** Caption
   * **Type:** [simple wysiwyg](Common-Fields-WYSIWYG#simple)
@@ -15,7 +15,7 @@ Image media type that includes appropriate crops for use on the page, in feature
   * **Cardinality:** 1
   * **Translatable:** Yes
 
-* #### Original Source
+#### Original Source
   * **Field Name:** field_original_source
   * **Label:** Original Source
   * **Type:** Text (plain)
@@ -26,7 +26,7 @@ Image media type that includes appropriate crops for use on the page, in feature
   * **Translatable:** Yes?? (if Spanish is using same image, wouldn't the source be the same?)
 
 ### Unique Fields to This Content Type
-* #### Alt text
+#### Alt text
   * **Field Name:** field_alt_text
   * **Label:** Image Alt Text
   * **Type:** Text (plain)
@@ -34,7 +34,7 @@ Image media type that includes appropriate crops for use on the page, in feature
   * Tooltip Text: Description of the image to be used by screen readers. Should not be the same as caption. Images that are only decorative should not provide alt text.
   * **Translatable:** Yes
 
-* #### Credit
+#### Credit
   * **Field Name:** field_credit
   * **Label:** Photo Credit
   * **Type:** Text (plain)
@@ -43,7 +43,7 @@ Image media type that includes appropriate crops for use on the page, in feature
   * Tooltip Text: Enter full name of photographer or copyright owner, such as Jane Doe, Getty Images, or iStock.
   * **Translatable:** Yes
 
-* #### Accessible Text Version
+#### Accessible Text Version
   * **Field Name:** field_accessible_version
   * **Label:** Accessible Text Version
   * **Type:** Text (plain)
@@ -52,8 +52,8 @@ Image media type that includes appropriate crops for use on the page, in feature
   * Tooltip Text: Details to supplement alt text. [Used when an alt tag alone is not sufficient to describe a complex chart, diagram, and/or infographic]
   * **Translatable:** Yes
 
-* #### The Actual Image + Crops (use cropping widget)
-* #### Title
+#### The Actual Image + Crops (use cropping widget)
+#### Title
   * Image name in system 
   * **Field Name:** *This should be the Entity(node, media) Title*
   * **Label:** Image Name 
