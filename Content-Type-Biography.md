@@ -1,3 +1,5 @@
+**Need to discuss [Use of Feature Cards](Content-Type-Biography#Other-Things)**
+
 ## Naming
 * **Display Name:** Biography
 * **Machine-readable Name:** cgov_biography
