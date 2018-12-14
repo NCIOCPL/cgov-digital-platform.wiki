@@ -18,15 +18,71 @@ Like other navigational pages on Cancer.gov, the blog series does not display le
 * [Search Engine Restrictions](Common-Fields#Search-Engine-Restrictions)
 
 ### Unique Fields for This Content Type
-* Allow Comments (checkbox)
-* Blog Series Shortname
-* Number of Posts to Display
-* About Blog (streamlined WYSIWYG)
-* Feedburner URL
-* Feature Cards Header (aka clickbait header)
-  * This is the text that appears on blog posts in the blog series, above feature cards (see the bottom of [this Cancer Currents blog post](https://www.cancer.gov/news-events/cancer-currents-blog/2018/youth-vaping-high-nicotine-levels) as an example — the Feature Cards Header is "Recommended from NCI")
-  * Tooltip Text: Header that displays above feature cards added to the bottom of blog posts in this blog series
-* Banner Image (aka Body Header slot)
+#### Allow Comments 
+Used for SEO (this would be different from description, since it's for advertising our content within search engines)
+  * **Field Name:** 
+  * **Label:** 
+  * **Type:** Checkbox
+  * **Required**: 
+  * **Max Characters:** 
+  * **Tooltip Text:**
+  * **Cardinality:** 
+  * **Translatable:** 
+#### Blog Series Shortname
+  * **Field Name:** 
+  * **Label:** 
+  * **Type:** 
+  * **Required**: 
+  * **Max Characters:** 
+  * **Tooltip Text:**
+  * **Cardinality:** 
+  * **Translatable:** 
+#### Number of Posts to Display
+  * **Field Name:** 
+  * **Label:** 
+  * **Type:** 
+  * **Required**: 
+  * **Max Characters:** 
+  * **Tooltip Text:**
+  * **Cardinality:** 
+  * **Translatable:** 
+#### About Blog (streamlined WYSIWYG)
+  * **Field Name:** 
+  * **Label:** 
+  * **Type:** 
+  * **Required**: 
+  * **Max Characters:** 
+  * **Tooltip Text:**
+  * **Cardinality:** 
+  * **Translatable:** 
+#### Feedburner URL
+  * **Field Name:** 
+  * **Label:** 
+  * **Type:** 
+  * **Required**: 
+  * **Max Characters:** 
+  * **Tooltip Text:**
+  * **Cardinality:** 
+  * **Translatable:** 
+#### Feature Cards Header (aka clickbait header)
+This is the text that appears on blog posts in the blog series, above feature cards (see the bottom of [this Cancer Currents blog post](https://www.cancer.gov/news-events/cancer-currents-blog/2018/youth-vaping-high-nicotine-levels) as an example — the Feature Cards Header is "Recommended from NCI")
+  * **Field Name:** 
+  * **Label:** 
+  * **Type:** 
+  * **Required**: 
+  * **Max Characters:** 
+  * **Tooltip Text:** Header that displays above feature cards added to the bottom of blog posts in this blog series
+  * **Cardinality:** 
+  * **Translatable:** 
+#### Banner Image (aka Body Header slot)
+  * **Field Name:** 
+  * **Label:** 
+  * **Type:** 
+  * **Required**: 
+  * **Max Characters:** 
+  * **Tooltip Text:**
+  * **Cardinality:** 
+  * **Translatable:** 
 
 ## Form Display Order
 How the fields should display on the form
