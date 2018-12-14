@@ -26,7 +26,7 @@ Allows a content editor to post an entry to a specific blog series.
 * [Related Resources](Common-Fields#Related-Resources)
 
 ### Unique Fields for This Content Type
-* Blog Series
+#### Blog Series
   * **Field Name:** 
   * **Label:** 
   * **Type:** 
@@ -35,7 +35,7 @@ Allows a content editor to post an entry to a specific blog series.
   * **Tooltip Text:** Select the Blog to which this Post will belong.
   * **Cardinality:** 
   * **Translatable:** 
-* Author
+#### Author
   * **Field Name:** 
   * **Label:** 
   * **Type:** 
@@ -44,8 +44,8 @@ Allows a content editor to post an entry to a specific blog series.
   * **Tooltip Text:** Enter the full name of the post's author or enter the applicable NCI staff group, e.g. CRCHD Staff
   * **Cardinality:** 
   * **Translatable:** 
-* Blog Topics
-- Used to assign (tag) a blog post to an already created category for that blog
+#### Blog Topics
+Used to assign (tag) a blog post to an already created category for that blog
   * **Field Name:** 
   * **Label:** 
   * **Type:** 
@@ -54,7 +54,7 @@ Allows a content editor to post an entry to a specific blog series.
   * **Tooltip Text:** Select terms used to categorize blog posts
   * **Cardinality:** 
   * **Translatable:** 
-* Feature Cards (aka clickbait) **<---NEED TO VERIFY WITH BRYAN IF THIS IS A UNIQUE "FIELD"
+#### Feature Cards (aka clickbait) **<---NEED TO VERIFY WITH BRYAN IF THIS IS A UNIQUE "FIELD"
   * **Field Name:** 
   * **Label:** 
   * **Type:** 
