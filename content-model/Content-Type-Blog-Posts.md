@@ -45,7 +45,7 @@ Allows a content editor to post an entry to a specific blog series.
   * **Cardinality:** 
   * **Translatable:** 
 * Blog Topics
-Used to assign (tag) a blog post to an already created category for that blog
+- Used to assign (tag) a blog post to an already created category for that blog
   * **Field Name:** 
   * **Label:** 
   * **Type:** 
