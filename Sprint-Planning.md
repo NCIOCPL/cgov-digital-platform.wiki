@@ -10,19 +10,19 @@ Site structure (Adrian, Brian)
 * Create site section vocabulary [#173](https://github.com/NCIOCPL/cgov-digital-platform/issues/173)
 * Has multiple fields – see wiki
 * Create a common field for Pretty URL name [#174](https://github.com/NCIOCPL/cgov-digital-platform/issues/174)
-* Write code for validation (for pretty URL on content types themselves, as well as for site sections)[#175](https://github.com/NCIOCPL/cgov-digital-platform/issues/175)
+* Write code for validation (for pretty URL on content types themselves, as well as for site sections) [#175](https://github.com/NCIOCPL/cgov-digital-platform/issues/175)
 * Create a common field for Site Section [#176](https://github.com/NCIOCPL/cgov-digital-platform/issues/176)
   * Use Janky Drupal dropdown list 
 * FUTURE TICKET: implement a better selector [#209](https://github.com/NCIOCPL/cgov-digital-platform/issues/209)
 * Attach common fields to content types (article, home & landing page) 
 * Attach pretty url common field with the validator [#182](https://github.com/NCIOCPL/cgov-digital-platform/issues/182) & [#180](https://github.com/NCIOCPL/cgov-digital-platform/issues/180)
 * Attach site section common field [#183](https://github.com/NCIOCPL/cgov-digital-platform/issues/183) & [#181](https://github.com/NCIOCPL/cgov-digital-platform/issues/181)
-* Path auto (url generation, pretty url)[#184](https://github.com/NCIOCPL/cgov-digital-platform/issues/184)
+* Path auto (url generation, pretty url) [#184](https://github.com/NCIOCPL/cgov-digital-platform/issues/184)
 
 Output page metadata 
 * SEO metadata (title, desc, etc.) – see common fields [#185](https://github.com/NCIOCPL/cgov-digital-platform/issues/185)
-* Opengraph?[#197](https://github.com/NCIOCPL/cgov-digital-platform/issues/197)
-* Internal NCI Search (content type, DTM analytics fields)[#196](https://github.com/NCIOCPL/cgov-digital-platform/issues/196)
+* Opengraph? [#197](https://github.com/NCIOCPL/cgov-digital-platform/issues/197)
+* Internal NCI Search (content type, DTM analytics fields) [#196](https://github.com/NCIOCPL/cgov-digital-platform/issues/196)
 * Href lang (maybe) [#195](https://github.com/NCIOCPL/cgov-digital-platform/issues/195)
 
 Common Image fields for content types
