@@ -1,0 +1,69 @@
+## To Discuss/Verify
+These pages currently do not display public use or syndication text. Can we remove the following fields from the content type?
+* [Public Use Text](Common-Fields#Public-Use)
+* [Syndicate](Common-Fields#Syndicate)
+* [Syndication Keywords](Common-Fields#Syndication-Keywords)
+
+## Naming
+* **Display Name:** Cancer Research
+* **Machine-readable Name:** cgov_cancer_research
+
+## Description
+Serves as a listing page for research articles on a specific type of cancer, which may include news stories, blog posts, clinical trials, and descriptions of active studies. The first four articles are automatically pulled onto their parent cancer type homepage.
+
+## Fields
+### Common Fields
+* [Page Title](Common-Fields#Page-Title)
+* [Short Title](Common-Fields#Short-Title)
+* [Card Title](Common-Fields#Card-Title)
+* [Browser Title](Common-Fields#Browser-Title)
+* [Meta Description](Common-Fields#Meta-Description)
+* [List Description](Common-Fields#List-Description)
+* [Feature Card Description](Common-Fields#Feature-Card-Description)
+* [Pretty URL](Common-Fields#Pretty-URL)
+* [Posted Date](Common-Fields#Content-Dates)
+* [Updated Date](Common-Fields#Content-Dates)
+* [Reviewed Date](Common-Fields#Content-Dates)
+* [Date Display Mode](Common-Fields#Content-Dates)
+* [Body - TBD](Common-Fields#Body)
+* [Lead Image](Common-Fields#Lead-Image)
+* [Promotional Image](Common-Fields#Promotional-Image)
+* [Search Engine Restrictions](Common-Fields#Search-Engine-Restrictions)
+
+### Unique Fields to This Content Type
+#### Selected Research Pages
+Users should be able to select any(?) (article, general, blog post, press release) nodes, select file media type
+* **Field Name:** field_selected_research
+* **Label:** Selected Research Pages
+* **Type:** Link (TBD)
+* Required: No 
+* **Cardinality:** Infinite
+* **Translatable:** Yes
+
+## Form Display Order
+How the fields should display on the form
+
+* Page Title
+* Browser Title
+* Short Title
+* Card Title
+
+* Meta Description
+* List Description
+* Feature Card Description
+
+* Pretty URL (group with selecting site section?)
+
+* Body
+* Selected Research Pages
+
+* Dates (Posted, Updated, Reviewed)
+
+* Lead Image
+* Promotional Image
+
+* Search Engine Restrictions
+
+
+## Page Display
+* Date display rules - when more than one date is selected in Date Display Mode - use the most recent of the dates selected.  Display the label of that date, and that date.  If only one is selected, show the label and the date.  If nothing is selected, no date displays.
