@@ -11,9 +11,9 @@ Site structure (Adrian, Brian)
 * Has multiple fields – see wiki
 * Create a common field for Pretty URL name
 * Write code for validation (for pretty URL on content types themselves, as well as for site sections)
-* Create a common field for Site Section #176
+* Create a common field for Site Section [#176](https://github.com/NCIOCPL/cgov-digital-platform/issues/176)
   * Use Janky Drupal dropdown list 
-* FUTURE TICKET: implement a better selector #209
+* FUTURE TICKET: implement a better selector [#209](https://github.com/NCIOCPL/cgov-digital-platform/issues/209)
 * Attach common fields to content types (article, home & landing page)
 * Attach pretty url common field with the validator 
 * Attach site section common field 
