@@ -20,7 +20,7 @@
 * Attach site section common field [#183](https://github.com/NCIOCPL/cgov-digital-platform/issues/183) & [#181](https://github.com/NCIOCPL/cgov-digital-platform/issues/181)
 * Path auto (url generation, pretty url) [#184](https://github.com/NCIOCPL/cgov-digital-platform/issues/184)
 
-**Output page metadata **
+**Output page metadata**
 * SEO metadata (title, desc, etc.) – see common fields [#185](https://github.com/NCIOCPL/cgov-digital-platform/issues/185)
 * Opengraph? [#197](https://github.com/NCIOCPL/cgov-digital-platform/issues/197)
 * Internal NCI Search (content type, DTM analytics fields) [#196](https://github.com/NCIOCPL/cgov-digital-platform/issues/196)
