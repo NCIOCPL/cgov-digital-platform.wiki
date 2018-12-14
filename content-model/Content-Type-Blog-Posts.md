@@ -27,7 +27,15 @@ Allows a content editor to post an entry to a specific blog series.
 
 ### Unique Fields for This Content Type
 * Blog Series
-  * Tooltip Text: Select the Blog to which this Post will belong.
+  * **Field Name:** 
+  * **Label:** 
+  * **Type:** 
+  * **Required:**
+  * **Max characters:**
+  * **Tooltip Text:** Select the Blog to which this Post will belong.
+  * **Cardinality:** 
+  * **Translatable:** 
+
 * Author
   * Tooltip Text: Enter the full name of the post's author or enter the applicable NCI staff group, e.g. CRCHD Staff
 * Blog Topics
