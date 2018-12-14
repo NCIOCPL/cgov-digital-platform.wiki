@@ -36,6 +36,7 @@ Dictionary API for Cancer Terms and Genetics Terms + autosuggest (needs to be cr
 
 Home/Landing Page rev 2 [#168](https://github.com/NCIOCPL/cgov-digital-platform/issues/168)
  
+
 Sprint 5:
 * Microsite buildout (demo site)
 * Cancer type homepages [#152](https://github.com/NCIOCPL/cgov-digital-platform/issues/152)
