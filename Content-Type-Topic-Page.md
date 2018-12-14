@@ -30,9 +30,33 @@ Act as a landing page for lower-level content, navigating users to sub-pages, ei
 * [Search Engine Restrictions](Common-Fields#Search-Engine-Restrictions)
 
 ### Unique Fields to This Content Type
-* Primary Feature Cards
-* Thumbnail Cards
-* Banner Image (aka Body Header slot)
+#### Primary Feature Cards
+  * **Field Name:** 
+  * **Label:** 
+  * **Type:** 
+  * **Required**: 
+  * **Max Characters:** 
+  * **Tooltip Text:**
+  * **Cardinality:** 
+  * **Translatable:** 
+#### Thumbnail Cards
+  * **Field Name:** 
+  * **Label:** 
+  * **Type:** 
+  * **Required**: 
+  * **Max Characters:** 
+  * **Tooltip Text:**
+  * **Cardinality:** 
+  * **Translatable:** 
+#### Banner Image (aka Body Header slot)
+  * **Field Name:** 
+  * **Label:** 
+  * **Type:** 
+  * **Required**: 
+  * **Max Characters:** 
+  * **Tooltip Text:**
+  * **Cardinality:** 
+  * **Translatable:** 
 
 ## Form Display Order
 How the fields should display on the form
