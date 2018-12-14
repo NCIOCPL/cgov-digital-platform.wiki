@@ -15,7 +15,7 @@ Site structure (Adrian, Brian)
   * Use Janky Drupal dropdown list 
 * FUTURE TICKET: implement a better selector [#209](https://github.com/NCIOCPL/cgov-digital-platform/issues/209)
 * Attach common fields to content types (article, home & landing page) 
-* Attach pretty url common field with the validator [#182](https://github.com/NCIOCPL/cgov-digital-platform/issues/182) &[#180](https://github.com/NCIOCPL/cgov-digital-platform/issues/180)
+* Attach pretty url common field with the validator [#182](https://github.com/NCIOCPL/cgov-digital-platform/issues/182) & [#180](https://github.com/NCIOCPL/cgov-digital-platform/issues/180)
 * Attach site section common field [#183](https://github.com/NCIOCPL/cgov-digital-platform/issues/183) & [#181](https://github.com/NCIOCPL/cgov-digital-platform/issues/181)
 * Path auto (url generation, pretty url)[#184](https://github.com/NCIOCPL/cgov-digital-platform/issues/184)
 
