@@ -47,4 +47,4 @@ Sprint 5:
 
 Build out APIs + loader:
 * Drug Dictionary + autosuggest [#215](https://github.com/NCIOCPL/cgov-digital-platform/issues/215)
-* Genetics Professional Search
+* Genetics Professional Search [#216](https://github.com/NCIOCPL/cgov-digital-platform/issues/216)
