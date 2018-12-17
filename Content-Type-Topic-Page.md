@@ -31,8 +31,8 @@ Act as a landing page for lower-level content, navigating users to sub-pages, ei
 
 ### Unique Fields to This Content Type
 #### Primary Feature Cards
-  * **Field Name:** 
-  * **Label:** 
+  * **Field Name:** field.primary.feature.cards
+  * **Label:** Primary Feature Cards
   * **Type:** 
   * **Required**: 
   * **Max Characters:** 
@@ -40,8 +40,8 @@ Act as a landing page for lower-level content, navigating users to sub-pages, ei
   * **Cardinality:** 
   * **Translatable:** 
 #### Thumbnail Cards
-  * **Field Name:** 
-  * **Label:** 
+  * **Field Name:** field.thumbnail.cards
+  * **Label:** Thumbnail Cards
   * **Type:** 
   * **Required**: 
   * **Max Characters:** 
@@ -49,8 +49,8 @@ Act as a landing page for lower-level content, navigating users to sub-pages, ei
   * **Cardinality:** 
   * **Translatable:** 
 #### Banner Image (aka Body Header slot)
-  * **Field Name:** 
-  * **Label:** 
+  * **Field Name:** field.banner.image
+  * **Label:** Banner Image
   * **Type:** 
   * **Required**: 
   * **Max Characters:** 
