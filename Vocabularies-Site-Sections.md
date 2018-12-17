@@ -11,9 +11,9 @@ This is the name field
 * **Field Name:** navigation_name
 * **Label:** Navigation Name
 * **Type:** Text (plain)
-* Required: Yes
-* Max characters: 100
-* Tooltip Text: The name for this section of the site. This should be a unique title. [Displays in left navigation (if selected to display)]
+* **Required:** Yes
+* **Max characters:** 100
+* **Tooltip Text:** The name for this section of the site. This should be a unique title. [Displays in left navigation (if selected to display)]
 * **Cardinality:** 1
 * **Translatable:** Yes
 
@@ -23,17 +23,21 @@ Used as an override to the Navigation Name, to be displayed in the left navigati
 * **Field Name:** navigation_label
 * **Label:** Navigation Label
 * **Type:** Text (plain)
-* Required: No
-* Max characters: 75
-* Tooltip Text: Left navigation label to override the Navigation Name. 
+* **Required:** No
+* **Max characters:** 75
+* **Tooltip Text:** Left navigation label to override the Navigation Name. 
 * **Cardinality:** 1
 * **Translatable:** No
 
 ### Pretty URL 
 Used as the "tail" of the URL. When building URL aliases for the section, the parent section's pretty URL path is pre-pended to this. If empty, then the page inherits the parent section's pretty URL path as its alias.
-* Not required
-* Max Characters: 100
-* Validation Rules:
+
+* **Field Name:** 
+* **Label:** Pretty URL
+* **Type:**
+* **Max Characters:** 100
+* **Required:** No
+* **Validation Rules:**
   * No capital letters
   * Only allows 0-9, a-z, and - (dash)
   * When preceded by the parent section's pretty URL path, the full alias must be unique within the site
