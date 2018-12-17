@@ -20,8 +20,8 @@ Like other navigational pages on Cancer.gov, the blog series does not display le
 ### Unique Fields for This Content Type
 #### Allow Comments 
 Used for SEO (this would be different from description, since it's for advertising our content within search engines)
-  * **Field Name:** 
-  * **Label:** 
+  * **Field Name:** field.allow.comments
+  * **Label:** Allow Comments 
   * **Type:** Checkbox
   * **Required**: 
   * **Max Characters:** 
@@ -29,8 +29,8 @@ Used for SEO (this would be different from description, since it's for advertisi
   * **Cardinality:** 
   * **Translatable:** 
 #### Blog Series Shortname
-  * **Field Name:** 
-  * **Label:** 
+  * **Field Name:** field.blog.series.shortname
+  * **Label:** Blog Series Shortname
   * **Type:** 
   * **Required**: 
   * **Max Characters:** 
@@ -38,26 +38,26 @@ Used for SEO (this would be different from description, since it's for advertisi
   * **Cardinality:** 
   * **Translatable:** 
 #### Number of Posts to Display
-  * **Field Name:** 
-  * **Label:** 
+  * **Field Name:** field.num.display.posts
+  * **Label:** Number of Posts to Display
   * **Type:** 
   * **Required**: 
   * **Max Characters:** 
   * **Tooltip Text:**
   * **Cardinality:** 
   * **Translatable:** 
-#### About Blog (streamlined WYSIWYG)
-  * **Field Name:** 
-  * **Label:** 
-  * **Type:** 
+#### About Blog
+  * **Field Name:** field.about.blog
+  * **Label:** About Blog
+  * **Type:** Streamlined WYSIWYG
   * **Required**: 
   * **Max Characters:** 
   * **Tooltip Text:**
   * **Cardinality:** 
   * **Translatable:** 
 #### Feedburner URL
-  * **Field Name:** 
-  * **Label:** 
+  * **Field Name:** field.feedburner.url
+  * **Label:** Feedburner URL
   * **Type:** 
   * **Required**: 
   * **Max Characters:** 
@@ -66,8 +66,8 @@ Used for SEO (this would be different from description, since it's for advertisi
   * **Translatable:** 
 #### Feature Cards Header (aka clickbait header)
 This is the text that appears on blog posts in the blog series, above feature cards (see the bottom of [this Cancer Currents blog post](https://www.cancer.gov/news-events/cancer-currents-blog/2018/youth-vaping-high-nicotine-levels) as an example — the Feature Cards Header is "Recommended from NCI")
-  * **Field Name:** 
-  * **Label:** 
+  * **Field Name:** field.feature.cards.header
+  * **Label:** Feature Cards Header
   * **Type:** 
   * **Required**: 
   * **Max Characters:** 
@@ -75,8 +75,8 @@ This is the text that appears on blog posts in the blog series, above feature ca
   * **Cardinality:** 
   * **Translatable:** 
 #### Banner Image (aka Body Header slot)
-  * **Field Name:** 
-  * **Label:** 
+  * **Field Name:** field.banner.image
+  * **Label:** Banner Image 
   * **Type:** 
   * **Required**: 
   * **Max Characters:** 
