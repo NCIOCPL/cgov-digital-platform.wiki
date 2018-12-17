@@ -31,7 +31,7 @@ Act as a landing page for lower-level content, navigating users to sub-pages, ei
 
 ### Unique Fields to This Content Type
 #### Primary Feature Cards
-  * **Field Name:** field.primary.feature.cards
+  * **Field Name:** field_primary_feature_cards
   * **Label:** Primary Feature Cards
   * **Type:** 
   * **Required**: 
@@ -40,7 +40,7 @@ Act as a landing page for lower-level content, navigating users to sub-pages, ei
   * **Cardinality:** 
   * **Translatable:** 
 #### Thumbnail Cards
-  * **Field Name:** field.thumbnail.cards
+  * **Field Name:** field_thumbnail_cards
   * **Label:** Thumbnail Cards
   * **Type:** 
   * **Required**: 
@@ -49,7 +49,7 @@ Act as a landing page for lower-level content, navigating users to sub-pages, ei
   * **Cardinality:** 
   * **Translatable:** 
 #### Banner Image (aka Body Header slot)
-  * **Field Name:** field.banner.image
+  * **Field Name:** field_banner_image
   * **Label:** Banner Image
   * **Type:** 
   * **Required**: 
