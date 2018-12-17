@@ -54,7 +54,7 @@ Image media type that includes appropriate crops for use on the page, in feature
 
 #### The Actual Image + Crops (use cropping widget)
 #### Title
-  * Image name in system 
+Image name in system 
   * **Field Name:** *This should be the Entity(node, media) Title*
   * **Label:** Image Name 
   * **Type:** *This should be the Entity(node, media) Title*
