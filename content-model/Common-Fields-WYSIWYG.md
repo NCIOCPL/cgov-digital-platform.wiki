@@ -5,8 +5,14 @@
   * Bold
   * Italicize
 ### Streamlined
-* Allows headings and managed links
-* Should not allowed inline feature cards in Intro Text for example.
+* Formatting
+  * Bold
+  * Italicize
+  * Headings
+  * Bulleted list
+  * Ordered list
+* Allows managed links
+
 ### Full
 * Formatting
   * Bold
