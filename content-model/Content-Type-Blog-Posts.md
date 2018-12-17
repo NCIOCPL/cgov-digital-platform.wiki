@@ -28,7 +28,7 @@ Allows a content editor to post an entry to a specific blog series.
 ### Unique Fields for This Content Type
 #### Blog Series
   * **Field Name:** field.blog.series
-  * **Label:** 
+  * **Label:** Blog Series
   * **Type:** 
   * **Required:**
   * **Max characters:**
@@ -36,8 +36,8 @@ Allows a content editor to post an entry to a specific blog series.
   * **Cardinality:** 
   * **Translatable:** 
 #### Author
-  * **Field Name:** field.blog.author
-  * **Label:** 
+  * **Field Name:** field.author
+  * **Label:** Author
   * **Type:** 
   * **Required:**
   * **Max characters:**
@@ -47,7 +47,7 @@ Allows a content editor to post an entry to a specific blog series.
 #### Blog Topics
 Used to assign (tag) a blog post to an already created category for that blog
   * **Field Name:** field.blog.topics
-  * **Label:** 
+  * **Label:** Blog Topics
   * **Type:** 
   * **Required:**
   * **Max characters:**
@@ -56,7 +56,7 @@ Used to assign (tag) a blog post to an already created category for that blog
   * **Translatable:** 
 #### Feature Cards (aka clickbait) **<---NEED TO VERIFY WITH BRYAN IF THIS IS A UNIQUE "FIELD"
   * **Field Name:** field.feature.cards
-  * **Label:** 
+  * **Label:** Feature Cards 
   * **Type:** 
   * **Required:**
   * **Max characters:**
