@@ -92,7 +92,8 @@
 * **Cardinality:** 1
 * **Translatable:** Yes
 
-#### Title (create as a repeating field so users can enter multiple titles)
+#### Title 
+Create as a repeating field so users can enter multiple titles
 
 * **Field Name:** field_title
 * **Label:** Title 
