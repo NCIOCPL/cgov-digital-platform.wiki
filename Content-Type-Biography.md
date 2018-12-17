@@ -92,27 +92,16 @@
 * **Cardinality:** 1
 * **Translatable:** Yes
 
-#### Title 1
+#### Title (create as a repeating field so users can enter multiple titles)
 
-* **Field Name:** field_title_1
-* **Label:** Title 1
+* **Field Name:** field_title
+* **Label:** Title 
 * **Type:** Text (plain)
 * **Required:** No
 * **Max characters:** 
 * **Tooltip Text:** 
-* **Cardinality:** 1
+* **Cardinality:** Multi
 * **Translatable:** Yes
-
-#### Title 2
-
-* **Field Name:** field_title_2
-* **Label:** Title 2
-* **Type:** Text (plain)
-* **Required:** No
-* **Max characters:** 
-* **Tooltip Text:** 1
-* **Cardinality:** Yes
-* **Translatable:** 
 
 #### Organization 1 Name
 
