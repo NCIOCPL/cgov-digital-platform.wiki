@@ -53,6 +53,7 @@ Used as the "tail" of the URL. When building URL aliases for the section, the pa
 
 
 **The "landing page" for a section will be the page in the system that has that site section and no pretty URL.**
+  * Pages that do not have their own site section (will be assigned to their parent site section) will (by default of not having a site section) not show in navigation. If the pretty URL is left blank, the system should provide a validation error for Pretty URL Name -- pretty URL must be unique within the folder and not include any HTML encoded characters) 
 
 ## Form Display Order
 How the fields should display on the form
