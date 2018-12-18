@@ -62,3 +62,9 @@ How the fields should display on the form
 
 ## Note: Site Sections should NOT be translated
 
+## Navigation Rules
+* If a Site Section does not have a "Landing Page" then the Site Section will not show in any navigation.
+  * Additionally none of its children will not show in navigation as well.
+* 
+
+## BreadCrumb Rules
