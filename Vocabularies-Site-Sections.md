@@ -53,6 +53,9 @@ Used as the "tail" of the URL. When building URL aliases for the section, the pa
  * How many levels deep should be shown
  * This does not appear in section navigation
 
+
+**The "landing page" for a section will be the page in the system that has that site section and no pretty URL.**
+
 ## Form Display Order
 How the fields should display on the form
 
