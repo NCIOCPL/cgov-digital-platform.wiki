@@ -48,7 +48,7 @@ Used as the "tail" of the URL. When building URL aliases for the section, the pa
 * **Translatable:** No
 
 ### Set breadcrumb (current "nav landing page")
-### Is main section? (defines how the section starts drawing)
+### Start section navigation here (defines how the section starts drawing)
  * How many levels deep should be shown (max 5?)
 
 
