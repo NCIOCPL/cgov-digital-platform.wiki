@@ -49,8 +49,7 @@ Used as the "tail" of the URL. When building URL aliases for the section, the pa
 
 ### Set breadcrumb (current "nav landing page")
 ### Is main section? (defines how the section starts drawing)
- * How many levels deep should be shown
- * This does not appear in section navigation
+ * How many levels deep should be shown (max 5?)
 
 
 **The "landing page" for a section will be the page in the system that has that site section and no pretty URL.**
