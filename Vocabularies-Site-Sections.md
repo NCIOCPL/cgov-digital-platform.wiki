@@ -47,9 +47,8 @@ Used as the "tail" of the URL. When building URL aliases for the section, the pa
 * **Cardinality:** 1
 * **Translatable:** No
 
-### Display in navigation (checkbox)
 ### Set breadcrumb (current "nav landing page")
-### Section navigation starts here (defines how the section starts drawing)
+### Is main section? (defines how the section starts drawing)
  * How many levels deep should be shown
  * This does not appear in section navigation
 
