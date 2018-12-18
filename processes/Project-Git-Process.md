@@ -1,7 +1,7 @@
 # Here is a high-level overview of our git process
 1. **All development should be done against a fork of the repo** See [Working with your Fork](Working-with-your-Fork) below. 
 1. We will follow the [git-flow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow) pattern. Branches within this repository can be:
-   * `master` is only used hold released software (*there can be only one*)
+   * `master` is only used to hold released software (*there can be only one*)
    * Story development is done against the `develop` branch (*there can be only one*)
    * A `release/vX.Y.Z` branch will be created from develop when dev is complete and QA starts in preparation of a release 
       * Bug fixes found in the release code will be applied to that release branch
