@@ -49,8 +49,9 @@ Used as the "tail" of the URL. When building URL aliases for the section, the pa
 
 ### Display in navigation (checkbox)
 ### Set breadcrumb (current "nav landing page")
-### Section navigation starts here
-    * With ability to then say how many levels deep should be shown
+### Section navigation starts here (defines how the section starts drawing)
+ * How many levels deep should be shown
+ * This does not appear in section navigation
 
 ## Form Display Order
 How the fields should display on the form
