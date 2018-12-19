@@ -20,3 +20,7 @@
      field is attached to a node type.
 1. Click the "Save settings" button.
    * At this point, you'll be back to the type's list of fields.
+1. Export the updated configuration.
+   * From inside the `web` container, run the command: 
+`drupal config:export --directory="../files-private/feature-config" --remove-uuid --remove-config-hash`
+   * **NOTE:** This is *almost* the same command as before, but the directory argument is changed.
