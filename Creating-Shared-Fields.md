@@ -36,3 +36,32 @@ Creating shared fields has two major parts. First the field's configuration is c
 
 # Preserving the field configuration
 
+The configuration export step places a collection of YAML files in `$GIT_ROOT/files-private/feature-config`.  You can compare this with the set in `$GIT_ROOT/files-private/baseline-config` to see what's changed.
+
+For the example of creating "My Text Field" (see above), the `feature-config` directory will contain a new file  `field.storage.node.field_intro_text.yml`. This is the field's storage definition. (There will also be some other new and modified files associated with the new "Junk Type" node type as well connecting the node type with the field, but those are a separate discussion.)
+
+1. Copy `field.storage.node.field_intro_text.yml` to the `$GIT_ROOT/docroot/profiles/custom/cgov_site/modules/custom/cgov_core/config/install/` directory.
+1. Edit the new file to resemble the structure
+   ```
+    langcode: en
+    status: true
+    dependencies:
+      module:
+        - node
+        - text
+      enforced:
+        module:
+          - cgov_core
+    id: node.field_intro_text
+    field_name: field_intro_text
+    entity_type: node
+    type: text_long
+    settings: {  }
+    module: text
+    locked: false
+    cardinality: 1
+    translatable: true
+    indexes: {  }
+    persist_with_no_fields: true
+    custom_storage: false
+   ```
