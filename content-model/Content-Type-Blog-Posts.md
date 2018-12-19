@@ -20,7 +20,7 @@ Allows a content editor to post an entry to a specific blog series.
 * [Content Series Tag](Common-Fields#Content-Series-Tag)
 * [Lead Image](Common-Fields#Lead-Image)
 * [Promotional Image](Common-Fields#Promotional-Image)
-* [Public Use Text](Common-Fields#Public-Use)
+* [Public Use Text](Common-Fields#Public-Use) - Defaults to Checked
 * [Search Engine Restrictions](Common-Fields#Search-Engine-Restrictions)
 * [Citations](Common-Fields#Citations)
 * [Related Resources](Common-Fields#Related-Resources)
