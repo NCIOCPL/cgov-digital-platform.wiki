@@ -12,10 +12,10 @@ Defines the sections of the website, which inform the URL.
   * A site section is equivalent to a folder or navon in Percussion
 
 ## Local Fields
-### Navigation Name*
+### Site Section Name*
 This is the name field
-* **Field Name:** navigation_name
-* **Label:** Navigation Name
+* **Field Name:** This is the system title field
+* **Label:** Site Section Name
 * **Type:** Text (plain)
 * **Required:** Yes
 * **Max characters:** 100
