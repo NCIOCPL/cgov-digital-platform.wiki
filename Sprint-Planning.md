@@ -42,10 +42,17 @@ Press Releases [#155](https://github.com/NCIOCPL/cgov-digital-platform/issues/15
 
 ## Sprint 5 1/21 - 2/1:
 * Microsite buildout (demo site) [#217](https://github.com/NCIOCPL/cgov-digital-platform/issues/217) 
-* Cancer type homepages [#152](https://github.com/NCIOCPL/cgov-digital-platform/issues/152)
-* Blog posts [#154](https://github.com/NCIOCPL/cgov-digital-platform/issues/154) and blog series [#153](https://github.com/NCIOCPL/cgov-digital-platform/issues/153)
- 
+* Blogs [#154](https://github.com/NCIOCPL/cgov-digital-platform/issues/154) and blog series [#153](https://github.com/NCIOCPL/cgov-digital-platform/issues/153)
+* Cancer type homepages [#152](https://github.com/NCIOCPL/cgov-digital-platform/issues/152 
 
 **Build out APIs + loader:**
 * Drug Dictionary + autosuggest [#215](https://github.com/NCIOCPL/cgov-digital-platform/issues/215)
 * Genetics Professional Search [#216](https://github.com/NCIOCPL/cgov-digital-platform/issues/216)
+
+## Sprint 6 2/4 - 2/15
+## Sprint 7 2/18 - 3/1
+## Sprint 8 3/4 - 3/15
+## Sprint 9 3/18 - 3/29
+## Sprint 10 4/1 - 4/12
+
+Go-Live is 5/1.
