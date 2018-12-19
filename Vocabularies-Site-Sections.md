@@ -125,3 +125,4 @@ How the fields should display on the form
 ### Mobile Navigation Rules
 
 ### BreadCrumb Rules
+* Do not display empty site sections in the breadcrumbs - Breadcrumbs only shows actual pages assigned to site section
