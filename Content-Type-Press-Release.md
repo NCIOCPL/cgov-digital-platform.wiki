@@ -35,8 +35,8 @@
 * [Lead Image](Common-Fields#Lead-Image)
 * [Promotional Image](Common-Fields#Promotional-Image)
 * [Citations](Common-Fields#Citations)
-* [Public Use Text](Common-Fields#Public-Use)
-* [Syndicate](Common-Fields#Syndicate)
+* [Public Use Text](Common-Fields#Public-Use) - Default to unchecked
+* [Syndicate](Common-Fields#Syndicate) - Default to unchecked
 * [Syndication Keywords](Common-Fields#Syndication-Keywords)
 * [Search Engine Restrictions](Common-Fields#Search-Engine-Restrictions)
 
