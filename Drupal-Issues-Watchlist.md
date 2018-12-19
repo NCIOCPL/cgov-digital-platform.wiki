@@ -16,6 +16,10 @@
 ## WORKFLOW
 * https://www.drupal.org/project/drupal/issues/2953331 - Sort of the moderated content queue page by state is broken (we have turned off the sort until this bug is fixed)
 
+## Fields
+* https://www.drupal.org/project/drupal/issues/784672 - Allow text field to enforce a specific text format
+  * This is needed so that we can set the caption field to only allow simple html, and intro text to use our streamlined, etc. 
+
 # NOTES
 # Lightning Patches (8.6):
 These are the patches in the Drupal 8.6 version Lightning Core
