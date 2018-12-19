@@ -130,12 +130,14 @@ Content dates are the dates which are displayed on the front-end. These differ f
 * **Field Name:** field_date_display_mode
 * **Label:** Date Display Mode
 * **Type:** List with multiple selections
+  * Posted Date
+  * Reviewed Date
+  * Updated Date
 * **Widget:** 
 * Required: No
 * Tooltip Text: Select which date to display. [Displays on page, beneath the body text. On lists, most recent date is displayed.]
 * **Cardinality:** 1
 * **Translatable:** Yes
-
 
 ## Images
 ### Article Image
