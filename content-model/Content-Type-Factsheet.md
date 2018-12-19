@@ -1,3 +1,5 @@
+**THIS IS NOW OBE because Factsheets and Articles will be one and the same**
+
 ## Description
 Factsheets are structured using questions and answers to create the page display. The questions are used for ON THIS PAGE (OTP) anchor links. Known as "Facts and Questions" content type in Percussion. [Example Page](https://www.cancer.gov/research/areas/clinical-trials)
 
