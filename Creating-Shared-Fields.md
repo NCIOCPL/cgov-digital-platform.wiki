@@ -1,3 +1,7 @@
+Creating shared fields has two major parts. First the field's configuration is created, and then it's added to the `cgov_core` installation profile in order to make it available when the CancerGov Drupal instance is set up.
+
+# Creating the field configuration
+
 1. Export a baseline config
    * From inside the `web` container, run the command: 
      ```
@@ -13,8 +17,9 @@
    1. Confirm the deletion.
 1. Click the "Add field" button.
 1. Choose a type for the new field.
-1. Enter the label.
-   * **Note:** The label becomes the default "Machine name", you can edit this as needed.
+1. Enter the label (e.g. "My Text Field").
+   * **Note:** The label becomes the default "Machine name", you can edit this as needed. If the label was
+     "My Text Field" then the field's machine name would be `my_text_field`. You'll need this below.
 1. Click the "Save and continue" button.
 1. Set other field settings as needed.
 1. Click the "Save field settings" button.
@@ -28,3 +33,6 @@
      drupal config:export --directory="../files-private/feature-config" --remove-uuid --remove-config-hash`
      ```
    * **NOTE:** This is *almost* the same command as before, but the directory argument is changed.
+
+# Preserving the field configuration
+
