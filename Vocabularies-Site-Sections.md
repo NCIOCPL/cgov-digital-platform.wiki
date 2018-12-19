@@ -14,9 +14,9 @@ Defines the sections of the website, which inform the URL.
 ## Local Fields
 ### Site Section Name*
 This is the name field
-* **Field Name:** This is the system title field
+* **Field Name:** *This should be the Entity(node, media) Title*
 * **Label:** Site Section Name
-* **Type:** Text (plain)
+* **Type:** *This should be the Entity(node, media) Title*
 * **Required:** Yes
 * **Max characters:** 100
 * **Tooltip Text:** The name for this section of the site. This should be a unique title. [Displays in left navigation (if selected to display)]
