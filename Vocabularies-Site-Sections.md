@@ -53,7 +53,6 @@ Used as the "tail" of the URL. When building URL aliases for the section, the pa
 * **Cardinality:** 1
 * **Translatable:** No
 
-### Set breadcrumb (current "nav landing page")
 
 ### Section Nav Root
 * **Field Name:** 
@@ -72,6 +71,9 @@ Used as the "tail" of the URL. When building URL aliases for the section, the pa
 * **Max Characters:** 
 * **Required:** 
 * **Validation Rules:**
+   * If section is set as nav root, default to dipslay 5 levels deeper
+      * User has the ability to edit this number to be less than 5
+   * If section is not set as nav root, do not show this option to set # of levels to display
 * **Cardinality:**
 * **Translatable:** 
 
@@ -82,15 +84,20 @@ Used as the "tail" of the URL. When building URL aliases for the section, the pa
 * **Max Characters:** 
 * **Required:** 
 * **Validation Rules:**
+   * Default to none selected
+   * Options:
+      * Hide in Main Nav
+      * Hide in Section Nav
+      * Hide in Mobile Nav
 * **Cardinality:**
 * **Translatable:** 
 
-### Landing Page
+### Landing Page *
 * **Field Name:** 
 * **Label:** Landing Page
 * **Type:**
 * **Max Characters:** 
-* **Required:** 
+* **Required:** Yes
 * **Validation Rules:**
 * **Cardinality:**
 * **Translatable:** 
@@ -98,6 +105,8 @@ Used as the "tail" of the URL. When building URL aliases for the section, the pa
 ### Main Nav Root - set one time, per microsite
 
 ### Megamanu Contents
+
+### Set Breadcrumb Root (current "nav landing page")
 
 ### For site section:
 * Section Nav Root (a checkbox).  This starts the section navigation at the selected root.  Should default to being unchecked
