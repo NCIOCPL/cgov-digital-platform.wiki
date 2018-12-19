@@ -20,8 +20,8 @@ Pathway to specific cancer type information.
 * [Content Series Tag](Common-Fields#Content-Series-Tag)
 * [Lead Image](Common-Fields#Lead-Image)
 * [Promotional Image](Common-Fields#Promotional-Image)
-* [Public Use Text](Common-Fields#Public-Use)
-* [Syndicate](Common-Fields#Syndication)
+* [Public Use Text](Common-Fields#Public-Use) - Default to unchecked
+* [Syndicate](Common-Fields#Syndication) - Default to unchecked
 * [Syndication Keywords](Common-Fields#Syndication-Keywords)
 * [Search Engine Restrictions](Common-Fields#Search-Engine-Restrictions)
 
