@@ -106,7 +106,7 @@ Used as the "tail" of the URL. When building URL aliases for the section, the pa
 
 ### Megamanu Contents
 
-### Set Breadcrumb Root (current "nav landing page")
+### Set Breadcrumb Root
 
 ### For site section:
 * Section Nav Root (a checkbox).  This starts the section navigation at the selected root.  Should default to being unchecked
