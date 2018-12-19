@@ -65,3 +65,9 @@ For the example of creating "My Text Field" (see above), the `feature-config` di
     persist_with_no_fields: true
     custom_storage: false
    ```
+   * The changes you are making are:
+     * Add the `enforced:` property to note that the field is controlled by `cgov_core`.
+     * Change the `persist_with_no_fields` value to `true` so the field won't be immediately deleted because
+       it's not being used by any node types.
+1. Add a test for the existence of the field to `CGovFieldStorageTest`, located in
+   `docroot/profiles/custom/cgov_site/modules/custom/cgov_core/tests/src/Kernel/FieldStorage/`
