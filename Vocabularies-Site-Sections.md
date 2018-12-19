@@ -8,6 +8,8 @@ Defines the sections of the website, which inform the URL.
 * Megamenu is what shows up when you hover
 * Section Nav is desktop left nav / tongue on mobile
 * Mobile navigation = hamburger
+* Site sections is the complete taxonomy
+  * A site section is equivalent to a folder or navon in Percussion
 
 ## Local Fields
 ### Navigation Name*
@@ -52,8 +54,9 @@ Used as the "tail" of the URL. When building URL aliases for the section, the pa
 * **Translatable:** No
 
 ### Set breadcrumb (current "nav landing page")
-### Start section navigation here (defines how the section starts drawing)
- * How many levels deep should be shown (max 5?)
+### For site section:
+* Section Nav Root (a checkbox).  This starts the section navigation at the selected root.  Should default to being unchecked
+* How many levels deep should be shown (default to 5, change be changed to less than 5).  
 
 **The "landing page" for a section will be the page in the system that has that site section and no pretty URL.**
   * Pages that do not have their own site section (will be assigned to their parent site section) will (by default of not having a site section) not show in navigation. If the pretty URL is left blank, the system should provide a validation error for Pretty URL Name -- pretty URL must be unique within the folder and not include any HTML encoded characters) 
