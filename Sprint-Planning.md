@@ -44,12 +44,11 @@ Press Releases [#155](https://github.com/NCIOCPL/cgov-digital-platform/issues/15
 * Microsite buildout (demo site) [#217](https://github.com/NCIOCPL/cgov-digital-platform/issues/217) 
 * Blogs [#154](https://github.com/NCIOCPL/cgov-digital-platform/issues/154) and blog series [#153](https://github.com/NCIOCPL/cgov-digital-platform/issues/153)
 * Cancer type homepages [#152](https://github.com/NCIOCPL/cgov-digital-platform/issues/152 
+* Front end display of all types of navigation
 
 **Build out APIs + loader:**
 * Drug Dictionary + autosuggest [#215](https://github.com/NCIOCPL/cgov-digital-platform/issues/215)
 * Genetics Professional Search [#216](https://github.com/NCIOCPL/cgov-digital-platform/issues/216)
-
-* Front end display of all types of navigation
 
 ## Sprint 6 2/4 - 2/15
 ## Sprint 7 2/18 - 3/1
