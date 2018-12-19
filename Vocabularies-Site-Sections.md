@@ -57,60 +57,84 @@ Used as the "tail" of the URL. When building URL aliases for the section, the pa
 ### Section Nav Root
 * **Field Name:** 
 * **Label:** Section Nav Root
-* **Type:**
+* **Type:** Checkbox
 * **Max Characters:** 
-* **Required:** 
+* **Required:** No
 * **Validation Rules:**
+  * Defaults to not checked
 * **Cardinality:**
 * **Translatable:** 
 
 ### Number of Levels to Display
 * **Field Name:** 
 * **Label:** Number of Levels to Display
-* **Type:**
+* **Type:** Text box
 * **Max Characters:** 
-* **Required:** 
+* **Required:** Yes (if section nav root is checked)
 * **Validation Rules:**
-   * If section is set as nav root, default to dipslay 5 levels deeper
+   * Only allows numbers of 1-5
+   * If section is set as nav root, default to display 5 levels deep
       * User has the ability to edit this number to be less than 5
    * If section is not set as nav root, do not show this option to set # of levels to display
-* **Cardinality:**
+* **Cardinality:** 1
 * **Translatable:** 
 
 ### Show in Navigation
 * **Field Name:** 
 * **Label:** Show in Navigation
-* **Type:**
+* **Type:** List of check boxes (allows for more than one to be checked)
 * **Max Characters:** 
-* **Required:** 
+* **Required:** No
 * **Validation Rules:**
-   * Default to none selected
+   * Default to nothing selected
    * Options:
       * Hide in Main Nav
       * Hide in Section Nav
       * Hide in Mobile Nav
-* **Cardinality:**
+* **Cardinality:** 1
 * **Translatable:** 
 
 ### Landing Page *
 * **Field Name:** 
 * **Label:** Landing Page
-* **Type:**
+* **Type:** Site structure Dropdown (out of the box) unless we have a fancier option
 * **Max Characters:** 
 * **Required:** Yes
 * **Validation Rules:**
-* **Cardinality:**
+* **Cardinality:** 1
 * **Translatable:** 
 
-### Main Nav Root - set one time, per microsite
-
-### Megamanu Contents
+### Main Nav Root
+* **Field Name:** 
+* **Label:** Main Nav Root
+* **Type:** Checkbox
+* **Max Characters:** 
+* **Required:** No
+* **Validation Rules:**
+  * Defaults to not checked
+* **Cardinality:**
+* **Translatable:**
+ 
+### Megamenu Contents
+* **Field Name:** 
+* **Label:** Megamenu Content
+* **Type:** Entity Reference
+  * Allows content block
+* **Required:** No
+* **Validation Rules:**
+  * Defaults to not checked
+* **Cardinality:** 1
+* **Translatable:** 
 
 ### Set Breadcrumb Root
-
-### For site section:
-* Section Nav Root (a checkbox).  This starts the section navigation at the selected root.  Should default to being unchecked
-* How many levels deep should be shown (default to 5, change be changed to less than 5).  
+* **Field Name:** 
+* **Label:** Set Breadcrumb Root
+* **Type:** Site structure Dropdown (out of the box) unless we have a fancier option
+* **Required:** No
+* **Validation Rules:**
+  * Defaults to not checked
+* **Cardinality:** 1
+* **Translatable:** 
 
 **The "landing page" for a section will be the page in the system that has that site section and no pretty URL.**
   * Pages that do not have their own site section (will be assigned to their parent site section) will (by default of not having a site section) not show in navigation. If the pretty URL is left blank, the system should provide a validation error for Pretty URL Name -- pretty URL must be unique within the folder and not include any HTML encoded characters) 
