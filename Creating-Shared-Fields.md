@@ -52,8 +52,8 @@ For the example of creating "My Text Field" (see above), the `feature-config` di
       enforced:
         module:
           - cgov_core
-    id: node.field_intro_text
-    field_name: field_intro_text
+    id: node.field_my_text_field
+    field_name: field_my_text_field
     entity_type: node
     type: text_long
     settings: {  }
