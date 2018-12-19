@@ -56,14 +56,42 @@ Used as the "tail" of the URL. When building URL aliases for the section, the pa
 ### Set breadcrumb (current "nav landing page")
 
 ### Section Nav Root
+* **Field Name:** 
+* **Label:** 
+* **Type:**
+* **Max Characters:** 
+* **Required:** 
+* **Validation Rules:**
+* **Cardinality:**
+* **Translatable:** 
 
 ### Number of Levels to Display
+* **Field Name:** 
+* **Label:** 
+* **Type:**
+* **Max Characters:** 
+* **Required:** 
+* **Validation Rules:**
+* **Cardinality:**
+* **Translatable:** 
 
 ### Show in Navigation
+* **Field Name:** 
+* **Label:** 
+* **Type:**
+* **Max Characters:** 
+* **Required:** 
+* **Validation Rules:**
+* **Cardinality:**
+* **Translatable:** 
 
 ### Show in Megamenu?
 
 ### Landing Page
+
+### Main Nav Root - set one time, per microsite
+
+### Megamanu Contents
 
 ### For site section:
 * Section Nav Root (a checkbox).  This starts the section navigation at the selected root.  Should default to being unchecked
