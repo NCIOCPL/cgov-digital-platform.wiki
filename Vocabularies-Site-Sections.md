@@ -57,7 +57,7 @@ Used as the "tail" of the URL. When building URL aliases for the section, the pa
 
 ### Section Nav Root
 * **Field Name:** 
-* **Label:** 
+* **Label:** Section Nav Root
 * **Type:**
 * **Max Characters:** 
 * **Required:** 
@@ -67,7 +67,7 @@ Used as the "tail" of the URL. When building URL aliases for the section, the pa
 
 ### Number of Levels to Display
 * **Field Name:** 
-* **Label:** 
+* **Label:** Number of Levels to Display
 * **Type:**
 * **Max Characters:** 
 * **Required:** 
@@ -77,7 +77,7 @@ Used as the "tail" of the URL. When building URL aliases for the section, the pa
 
 ### Show in Navigation
 * **Field Name:** 
-* **Label:** 
+* **Label:** Show in Navigation
 * **Type:**
 * **Max Characters:** 
 * **Required:** 
@@ -85,9 +85,15 @@ Used as the "tail" of the URL. When building URL aliases for the section, the pa
 * **Cardinality:**
 * **Translatable:** 
 
-### Show in Megamenu?
-
 ### Landing Page
+* **Field Name:** 
+* **Label:** Landing Page
+* **Type:**
+* **Max Characters:** 
+* **Required:** 
+* **Validation Rules:**
+* **Cardinality:**
+* **Translatable:** 
 
 ### Main Nav Root - set one time, per microsite
 
