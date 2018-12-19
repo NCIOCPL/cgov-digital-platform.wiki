@@ -190,22 +190,30 @@ Users should be able to select any(?) nodes, select media types (videos, infogra
 
 ### Search Engine Restrictions
 Used to indicate how this page should be handled by both internal (sitewide search) and external (google) search engines.
-* Required
-* 2 choices:
-  * Include in search 
-  * Exclude from search
-* Default to "Include in Search"
+* **Field Name:** field_search_engine_restrictions
+* **Label:** Search Engine Restrictions
+* **Type:** List with multiple selections
+  * Include in search (default value)
+  * Exclude from Search
+* Required: Yes
+* Validations:
+  * Multiple options
+* Tooltip Text: 
 * App Modules should not show up in the sitemap. Its the job of the app module to "deal" with its own sitemap. See [NCISEO-151](https://tracker.nci.nih.gov/browse/NCISEO-151))
-
 * **Cardinality:** 1
 * **Translatable:** Yes(?)
   * If the English version is do not index, should the Spanish content follow suit??
 
 ### Syndicate
 Used to syndicate content out to HHS - is this allowed for all microsites?
-* 2 choices (default depends - see the content type requirements for more information):
-  * Syndicate 
+* **Field Name:** field_syndicate
+* **Label:** Syndicate
+* **Type:** List with multiple selections (default depends on content type, see each content type)
+  * Syndicate
   * Don't Syndicate
+* Required: Yes
+* Validations:
+  * Multiple options
 * **Cardinality:** 1
 * **Translatable:** Yes(?)
   * Should content editors have the option to only Syndicate English and not Spanish for a certain item?
@@ -217,6 +225,18 @@ Keywords that are used for HHS Syndication
 * This would only be available on content types that are syndicated
 * *Translatable:* Yes
 
+### Public Use 
+Used to display whether the information on the page is considered to be for public use/reuse.  For articles and blog posts, this should be default to checked. 
+* **Field Name:** field_public_use
+* **Label:** Public Use?
+* **Type:** Checkbox
+* Required: No
+* Validations:
+  * If this is checked, the Public Reuse text should then appear on the page
+* Tooltip Text: 
+* **Cardinality:** Infinite
+* **Translatable:** Yes
+
 ## Content Fields
 ### Intro Text
 * Uses the [WYSIWYG](Common-Fields-WYSIWYG#Streamlined) as body field (Streamlined WYSIWYG)
@@ -225,20 +245,11 @@ Keywords that are used for HHS Syndication
 ### Body
 * Uses the [WYSIWYG](Common-Fields-WYSIWYG#Full) as body field (Full WYSIWYG)
 
-## Outstanding Questions/Issues
 
-### Dates:
-* Suggest that we get rid of "Next Review Date" - question for Becky?
+## Outstanding Questions/Issues
 
 ### Content Series Tag - may exist on Cancer.gov, but not used there.  Pending DCEG analysis for usage for now
 Needed to create Dynamic Lists.  This should be the legacy search filter used in a different way (cleaned up from what is currently there).  Allows us to sub-group content. It looks like we may not have dynamic lists anymore (other than Blogs or Press releases) -- need to check with Erin on DCEG needs.
-
-### Public Use - Ask OGC what the actual rule is, and whether or not this is needed?
-Currently defaulted to checked on Article pages, but not on other pages
-* Open Question
-  * Should all Articles just have this as part of their template, and not use a checkbox
-  * Content items that *could* have it would then get this field (like topic pages, blog pages, etc.)
-* When authored by someone other than a Government employee, then it's not available for Public Use
 
 ### Citations -- need to decide what to do with citations.
 This is used on articles, factsheets, and blogs. Should we be able to pull automatically from PubMed?
