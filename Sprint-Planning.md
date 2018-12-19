@@ -36,6 +36,8 @@
 * Dictionary API for Cancer Terms and Genetics Terms + autosuggest (needs to be created) [#214](https://github.com/NCIOCPL/cgov-digital-platform/issues/214)
 
 Home/Landing Page rev 2 [#168](https://github.com/NCIOCPL/cgov-digital-platform/issues/168)
+
+Press Releases [#155](https://github.com/NCIOCPL/cgov-digital-platform/issues/155)
  
 
 ## Sprint 5 1/21 - 2/1:
