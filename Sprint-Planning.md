@@ -49,6 +49,8 @@ Press Releases [#155](https://github.com/NCIOCPL/cgov-digital-platform/issues/15
 * Drug Dictionary + autosuggest [#215](https://github.com/NCIOCPL/cgov-digital-platform/issues/215)
 * Genetics Professional Search [#216](https://github.com/NCIOCPL/cgov-digital-platform/issues/216)
 
+* Front end display of all types of navigation
+
 ## Sprint 6 2/4 - 2/15
 ## Sprint 7 2/18 - 3/1
 ## Sprint 8 3/4 - 3/15
