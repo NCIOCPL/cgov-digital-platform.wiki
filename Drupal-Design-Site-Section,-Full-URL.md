@@ -6,7 +6,7 @@ At a high level, each visitable page in the system will contain a URL path gener
 Items in the system will be assigned to a section which is driven by taxonomy. This taxonomy controls not just the section hierarchy but also the visibility of items when rendering. Movible Nav, Desktop Nav, and Breadcrumbs potentially could each be configure differently. 
 
 ## Field Setup and Validation
-**Create Site Section Vocabulary**#173 
+**Create Site Section Vocabulary** #173 
 
 **Approach:**
 * Creates an Out of the box Drupal taxonomy with the fields listed.
@@ -20,7 +20,7 @@ Key Consideration: Full list of fields  is still TBD
 * Create a common Pretty URL Field with the standard Cgov approach
 https://github.com/NCIOCPL/cgov-digital-platform/wiki/Creating-Shared-Fields
 
-**Validation for Pretty URL and Site Structure**#175 
+**Validation for Pretty URL and Site Structure** #175 
 
 **Approach:** A custom validation constraint will be created on a field by field basis. 
 
