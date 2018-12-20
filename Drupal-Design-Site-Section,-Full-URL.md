@@ -43,51 +43,49 @@ Enable the Path Auto Module
 
 Using custom tokens and hook_token we will generate the full path alias. E.g:
 
-` /**`
- `* Implements hook_tokens().`
- `*/`
-`function nci_base_tokens($type, $tokens, array $data, array $options, BubbleableMetadata $bubbleable_metadata) {`
+`
 
-  `$replacements = [];`
+          function nci_base_tokens($type, $tokens, array $data, array $options, BubbleableMetadata  $bubbleable_metadata)        {
 
-  `if ($type == 'array' && !empty($data['array']) && is_array($data['array'])) {`
+      $replacements = [];
 
-    `$array = $data['array'];`
+      if ($type == 'array' && !empty($data['array']) && is_array($data['array'])) {
 
-    `foreach ($tokens as $name => $original) {`
-      `switch ($name) {`
-        `case 'nci-join-path':`
+    $array = $data['array'];
 
-          `$values = [];`
-          `foreach (token_element_children($array) as $key) {`
-            `\Drupal::logger('NCI BASE')->notice('Processing nci-join-path Token');`
-            `$term = \Drupal::entityTypeManager()->getStorage('taxonomy_term')->load($key);`
-            `$value = $term->get('field_url_name')->value;`
-            `$values[] = $value;`
-          `}`
-          `$replacements[$original] = implode('/', $values);`
+    foreach ($tokens as $name => $original) {
+      switch ($name) {
+        case 'nci-join-path':
 
-          `break;`
+          $values = [];
+          foreach (token_element_children($array) as $key) {
+            \Drupal::logger('NCI BASE')->notice('Processing nci-join-path Token');
+            $term = \Drupal::entityTypeManager()->getStorage('taxonomy_term')->load($key);
+            $value = $term->get('field_url_name')->value;
+            $values[] = $value;
+          }
+          $replacements[$original] = implode('/', $values);
 
-        `case 'tail':`
-          `$tail = array_shift($array, TRUE);`
-          `$replacements[$original] = token_render_array($tail, $options);`
+          break;
 
-          `break;`
-      `}`
-    `}`
-  `}`
-  `return $replacements;`
-`}`
+        case 'tail':
+          $tail = array_shift($array, TRUE);
+          $replacements[$original] = token_render_array($tail, $options);
+
+          break;
+      }
+         }
+      } return $replacements;
+    }
+
+
+
  
 
 
 
 Key Consideration:
 * To what degree are we parsing the tail of the URL. Are we keeping” the, and, a and etc..”
-
-
-
 
 ## Attaching Fields
 The following tickets all relate to attaching the fields created above to entities within the system. The approach will be the same.
