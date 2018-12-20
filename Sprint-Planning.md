@@ -5,12 +5,9 @@
 * Ability to Create Pretty URL for "Node" Type
 
 * Create site section vocabulary [#173](https://github.com/NCIOCPL/cgov-digital-platform/issues/173)
-  * Has multiple fields – see wiki
 * Create a common field for Pretty URL name [#174](https://github.com/NCIOCPL/cgov-digital-platform/issues/174)
 * Write code for validation (for pretty URL on content types themselves, as well as for site sections) [#175](https://github.com/NCIOCPL/cgov-digital-platform/issues/175)
 * Create a common field for Site Section [#176](https://github.com/NCIOCPL/cgov-digital-platform/issues/176)
-  * Use Janky Drupal dropdown list 
-     * FUTURE TICKET: implement a better selector [#209](https://github.com/NCIOCPL/cgov-digital-platform/issues/209)
 * Attach common fields to content types (article, home & landing page) [#210](https://github.com/NCIOCPL/cgov-digital-platform/issues/210) & [#211](https://github.com/NCIOCPL/cgov-digital-platform/issues/211)
 * Attach pretty url common field with the validator [#182](https://github.com/NCIOCPL/cgov-digital-platform/issues/182) & [#180](https://github.com/NCIOCPL/cgov-digital-platform/issues/180)
 * Attach site section common field [#183](https://github.com/NCIOCPL/cgov-digital-platform/issues/183) & [#181](https://github.com/NCIOCPL/cgov-digital-platform/issues/181)
@@ -18,8 +15,8 @@
 
 **Sitewide Search**
 * Autosuggest
-* Sitewide Search API Integration
-* Best Bets API 
+* Sitewide Search API Integration [#212](https://github.com/NCIOCPL/cgov-digital-platform/issues/212)
+* Best Bets API [#213](https://github.com/NCIOCPL/cgov-digital-platform/issues/213)
 
 **Content Types**
 * Cancer Types with A-Z List
@@ -64,15 +61,11 @@
 * Build RESTFUL APIs (sprint 5) [#167](https://github.com/NCIOCPL/cgov-digital-platform/issues/167)
   * Come up with approach
 
-
-
 **Common Image fields for content types**
 * Promo Image [#169](https://github.com/NCIOCPL/cgov-digital-platform/issues/169)
 * Article Image [#170](https://github.com/NCIOCPL/cgov-digital-platform/issues/170)
 
 **Build out APIs (Sarina)**
-* Site Wide Search + autosuggest (needs polishing) - dev, qa and potentially staging [#212](https://github.com/NCIOCPL/cgov-digital-platform/issues/212)
-* Best Bets (needs polishing) - dev, qa and potentially staging [#213](https://github.com/NCIOCPL/cgov-digital-platform/issues/213)
 * Dictionary API for Cancer Terms and Genetics Terms + autosuggest (needs to be created) [#214](https://github.com/NCIOCPL/cgov-digital-platform/issues/214)
 
 Home/Landing Page rev 2 [#168](https://github.com/NCIOCPL/cgov-digital-platform/issues/168)
