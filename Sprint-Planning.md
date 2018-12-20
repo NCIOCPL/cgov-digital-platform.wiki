@@ -52,6 +52,29 @@ Press Releases [#155](https://github.com/NCIOCPL/cgov-digital-platform/issues/15
 
 ## Sprint 6 2/4 - 2/15
 ## Sprint 7 2/18 - 3/1
+** Content Type**
+* Biography
+* Event
+* Infographic
+* Video
+
+**PDQ**
+* Drug Info Summaries
+
+**Redirects**
+* 301 Redirects
+* 302 Redirects
+* Promo URLs
+* Redirect Map
+
+**Caching**
+* Caching
+* Server-Level Caching
+* CDN Caching (Akamai)
+* Browser Caching
+* Application-Level Caching
+* Test Caching (clearing cache, performance, etc.)
+
 ## Sprint 8 3/4 - 3/15
 **Supporting Content**
 * Video Carousel [#221](https://github.com/NCIOCPL/cgov-digital-platform/issues/221)
@@ -61,6 +84,7 @@ Press Releases [#155](https://github.com/NCIOCPL/cgov-digital-platform/issues/15
 * Video Player
 * Infographic
   * Images
+
 **WYSIWYG Functionality - Links**
 * Managed links
 * External Links
