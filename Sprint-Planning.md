@@ -20,7 +20,7 @@
 **Content Types** (Adrian/Brendan)
 * Cancer Types Landing page with A-Z List
 * Spanish Grants Landing page
-* Landing Page Components (feature cards, guide cards, image banner)
+* Landing Page Components (feature cards [#308](https://github.com/NCIOCPL/cgov-digital-platform/issues/308), guide cards [#309](https://github.com/NCIOCPL/cgov-digital-platform/issues/309), image banner [#310](https://github.com/NCIOCPL/cgov-digital-platform/issues/310))
 * Article [#116](https://github.com/NCIOCPL/cgov-digital-platform/issues/116)
 
 **Press Release** (Brian)
