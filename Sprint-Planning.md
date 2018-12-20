@@ -45,8 +45,9 @@
 * Back to Top [#314](https://github.com/NCIOCPL/cgov-digital-platform/issues/314)
 * Footer [#315](https://github.com/NCIOCPL/cgov-digital-platform/issues/315)
 
-### Other Display Elements (Bryan)
+### Display Elements (Bryan)
 * On This Page (Automated) - have the block
+* Page Options [#306](https://github.com/NCIOCPL/cgov-digital-platform/issues/306)
 
 ### SEO & Metadata (Bryan)
 * Open Graph Tags [#197](https://github.com/NCIOCPL/cgov-digital-platform/issues/197)
