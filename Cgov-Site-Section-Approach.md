@@ -14,7 +14,7 @@ Items in the system will be assigned to a section which is driven by taxonomy. T
 
 Key Consideration: Full list of fields  is still TBD
 
-**Create Pretty URL**#174 
+**Create Pretty URL** #174 
 
 ** Approach:**
 * Create a common Pretty URL Field with the standard Cgov approach
@@ -27,7 +27,7 @@ https://github.com/NCIOCPL/cgov-digital-platform/wiki/Creating-Shared-Fields
 https://www.drupal.org/docs/8/api/entity-validation-api/providing-a-custom-validation-constraint
 
 
-**Create Site Section**#176
+**Create Site Section** #176
 
 **Approach:**
 The Site Section will be a Drupal drop down list  populated by taxonomy from #173 that contains the Site Section Name to be displayed it the left navigation.
@@ -90,7 +90,7 @@ Key Consideration:
 
 
 ## Attaching Fields
-The following tickets all relate to attaching the fields created above to entities within the system. Theapproach will be the same.
+The following tickets all relate to attaching the fields created above to entities within the system. The approach will be the same.
 
 **Approach:**  Attach the fields to the content type withe the standard Cgov approach https://github.com/NCIOCPL/cgov-digital-platform/wiki/Creating-Shared-Fields
 
