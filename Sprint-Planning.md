@@ -12,28 +12,29 @@
 * Attach site section common field [#183](https://github.com/NCIOCPL/cgov-digital-platform/issues/183) & [#181](https://github.com/NCIOCPL/cgov-digital-platform/issues/181)
 * Path auto (url generation, pretty url) [#184](https://github.com/NCIOCPL/cgov-digital-platform/issues/184)
 
-**Sitewide Search** (Sarina)
+### Sitewide Search (Sarina)
 * Autosuggest [#290](https://github.com/NCIOCPL/cgov-digital-platform/issues/290)
 * Sitewide Search API Integration [#212](https://github.com/NCIOCPL/cgov-digital-platform/issues/212)
 * Best Bets API [#213](https://github.com/NCIOCPL/cgov-digital-platform/issues/213)
 
-**Content Types** (Adrian/Brendan)
+### Content Types (Adrian/Brendan)
 * Cancer Types Landing page with A-Z List
 * Spanish Grants Landing page
 * Landing Page Components (feature cards [#308](https://github.com/NCIOCPL/cgov-digital-platform/issues/308), guide cards [#309](https://github.com/NCIOCPL/cgov-digital-platform/issues/309), image banner [#310](https://github.com/NCIOCPL/cgov-digital-platform/issues/310))
 * Article [#116](https://github.com/NCIOCPL/cgov-digital-platform/issues/116)
 
-**Press Release** (Brian)
+### Press Release (Brian)
 * Press Release Content Type [#155](https://github.com/NCIOCPL/cgov-digital-platform/issues/155)
 * Press Release Listings Page (and listing by year) [#297](https://github.com/NCIOCPL/cgov-digital-platform/issues/297)
 * Press Release RSS Feed [#298](https://github.com/NCIOCPL/cgov-digital-platform/issues/298)
 * Listing Block for landing pages [#299](https://github.com/NCIOCPL/cgov-digital-platform/issues/299)
 * Contact Us Block [#300](https://github.com/NCIOCPL/cgov-digital-platform/issues/300)
 
-**WYSIWYG Functionality - Embedded Node** (Bryan)
+### WYSIWYG Functionality - Embedded Node (Bryan)
 * Inline Feature Card [#301](https://github.com/NCIOCPL/cgov-digital-platform/issues/301)
 
-**Microsite Demo Assets** (Adrian/ Brendan) ([Built out in #111](https://github.com/NCIOCPL/cgov-digital-platform/issues/111))
+### Microsite Demo Assets 
+(Adrian/ Brendan) ([Built out in #111](https://github.com/NCIOCPL/cgov-digital-platform/issues/111))
 * Banner [#302](https://github.com/NCIOCPL/cgov-digital-platform/issues/302)
 * Utility Bar [#303](https://github.com/NCIOCPL/cgov-digital-platform/issues/303)
 * Back to Top [#304](https://github.com/NCIOCPL/cgov-digital-platform/issues/304)
