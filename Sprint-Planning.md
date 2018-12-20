@@ -1,5 +1,49 @@
 ## Sprint 4: 1/2 - 1/18
 
+**Navigation Structure**
+* Ability to Create Hierarchical Site Structure
+* Ability to Create Pretty URL for "Node" Type
+
+**Sitewide Search**
+* Autosuggest
+* Sitewide Search API Integration
+* Best Bets API 
+
+**Content Types**
+* Cancer Types with A-Z List
+* Spanish Grants page
+* Landing Page Components (feature cards, guide cards, image banner)
+* Article
+
+**Press Release**
+* Press Release
+* Press Release Content Type
+* Press Release Listings Page (and listing by year)_
+* Press Release RSS Feed
+* Listing Block for landing pages
+* Contact Us Block
+
+**WYSIWYG Functionality - Embedded Node**
+* Inline Feature Card
+
+**Common Display Elements**
+* Banner
+* Utility Bar
+* Back to Top
+* Footer
+* Page Options (Print, Email, Facebook, Twitter, Pinterest, Font Resizer)
+
+**Other Display Elements**
+* On This Page (Automated)
+
+**SEO & Metadata**
+* Open Graph Tags
+* SEO Metadata
+* href lang (metadata toggle between English & Spanish)
+* NCI Search Metadata
+* Canonical URL
+* DTM Analytics Metadata
+
 **PDQ Cancer Info Summary (Bob, Blair)**
 * Define data structure of PDQ summary (Bob, Blair) – create ticket in this sprint [#164](https://github.com/NCIOCPL/cgov-digital-platform/issues/164)
 * Build data structure [#165](https://github.com/NCIOCPL/cgov-digital-platform/issues/165)
