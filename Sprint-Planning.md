@@ -25,12 +25,12 @@
 * Article [#116](https://github.com/NCIOCPL/cgov-digital-platform/issues/116)
 
 **Press Release**
-* Press Release [#155](https://github.com/NCIOCPL/cgov-digital-platform/issues/155)
-* Press Release Content Type
-* Press Release Listings Page (and listing by year)_
-* Press Release RSS Feed
-* Listing Block for landing pages
-* Contact Us Block
+* Press Release 
+* Press Release Content Type [#155](https://github.com/NCIOCPL/cgov-digital-platform/issues/155)
+* Press Release Listings Page (and listing by year) [#297](https://github.com/NCIOCPL/cgov-digital-platform/issues/297)
+* Press Release RSS Feed [#298](https://github.com/NCIOCPL/cgov-digital-platform/issues/298)
+* Listing Block for landing pages [#299](https://github.com/NCIOCPL/cgov-digital-platform/issues/299)
+* Contact Us Block [#300](https://github.com/NCIOCPL/cgov-digital-platform/issues/300)
 
 **WYSIWYG Functionality - Embedded Node**
 * Inline Feature Card
