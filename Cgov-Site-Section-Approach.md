@@ -1,5 +1,4 @@
 **Create Site Section Vocabulary**#173 
-
 Approach: Creates an Out of the box Drupal taxonomy with the fields listed.
 
 Key Consideration: Full list of fields  is still TBD
@@ -27,9 +26,53 @@ The Site Section will be a Drupal drop down list  populated by taxonomy from #17
 
 
 **Create Path Auto** #184
-Approach: Enable the Path Auto Module
+Approach: 
+
+Enable the Path Auto Module
+
+Using custom tokens and hook_token we will generate the full path alias. E.g:
+
+`/**
+ * Implements hook_tokens().
+ */
+function nci_base_tokens($type, $tokens, array $data, array $options, BubbleableMetadata $bubbleable_metadata) {
+
+  $replacements = [];
+
+  if ($type == 'array' && !empty($data['array']) && is_array($data['array'])) {
+
+    $array = $data['array'];
+
+    foreach ($tokens as $name => $original) {
+      switch ($name) {
+        case 'nci-join-path':
+
+          $values = [];
+          foreach (token_element_children($array) as $key) {
+            \Drupal::logger('NCI BASE')->notice('Processing nci-join-path Token');
+            $term = \Drupal::entityTypeManager()->getStorage('taxonomy_term')->load($key);
+            $value = $term->get('field_url_name')->value;
+            $values[] = $value;
+          }
+          $replacements[$original] = implode('/', $values);
+
+          break;
+
+        case 'tail':
+          $tail = array_shift($array, TRUE);
+          $replacements[$original] = token_render_array($tail, $options);
+
+          break;
+      }
+    }
+  }
+  return $replacements;
+}`
+
 Key Consideration:
 			To what degree are we parsing the tail of the URL. Are we keeping” the, and, a and etc..”
+
+
 
 
 ## Attaching Fields
