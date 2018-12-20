@@ -32,7 +32,7 @@ Enable the Path Auto Module
 
 Using custom tokens and hook_token we will generate the full path alias. E.g:
 
-`/**
+```/**
  * Implements hook_tokens().
  */
 function nci_base_tokens($type, $tokens, array $data, array $options, BubbleableMetadata $bubbleable_metadata) {
@@ -67,7 +67,7 @@ function nci_base_tokens($type, $tokens, array $data, array $options, Bubbleable
     }
   }
   return $replacements;
-}`
+}```
 
 Key Consideration:
 			To what degree are we parsing the tail of the URL. Are we keeping” the, and, a and etc..”
