@@ -39,7 +39,12 @@
 * Back to Top [#304](https://github.com/NCIOCPL/cgov-digital-platform/issues/304)
 * Footer [#305](https://github.com/NCIOCPL/cgov-digital-platform/issues/305)
 
-**www.cancer.gov Demo Assets** 
+**www.cancer Demo Assets** 
+* Banner [#312](https://github.com/NCIOCPL/cgov-digital-platform/issues/312)
+* Utility Bar [#313](https://github.com/NCIOCPL/cgov-digital-platform/issues/313)
+* Back to Top [#314](https://github.com/NCIOCPL/cgov-digital-platform/issues/314)
+* Footer [#315](https://github.com/NCIOCPL/cgov-digital-platform/issues/315)
+
 
 **Other Display Elements** (Bryan)
 * On This Page (Automated) - have the block
