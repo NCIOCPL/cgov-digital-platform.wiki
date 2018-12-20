@@ -53,6 +53,21 @@ Press Releases [#155](https://github.com/NCIOCPL/cgov-digital-platform/issues/15
 ## Sprint 6 2/4 - 2/15
 ## Sprint 7 2/18 - 3/1
 ## Sprint 8 3/4 - 3/15
+**Supporting Content**
+* Video Carousel [#221](https://github.com/NCIOCPL/cgov-digital-platform/issues/221)
+* File [#233](https://github.com/NCIOCPL/cgov-digital-platform/issues/233)
+
+**WYSIWYG Functionality** 
+* **Embedded Media**
+  * Video Player
+  * Infographic
+  * Images
+* **Links**
+  * Managed links
+  * External Links
+
+Microsite Buildout - DCEG
+
 ## Sprint 9 3/18 - 3/29
 **Forms**
 * Form Content Type [#218](https://github.com/NCIOCPL/cgov-digital-platform/issues/218)
