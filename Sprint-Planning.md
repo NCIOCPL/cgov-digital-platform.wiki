@@ -57,14 +57,13 @@ Press Releases [#155](https://github.com/NCIOCPL/cgov-digital-platform/issues/15
 * Video Carousel [#221](https://github.com/NCIOCPL/cgov-digital-platform/issues/221)
 * File [#233](https://github.com/NCIOCPL/cgov-digital-platform/issues/233)
 
-**WYSIWYG Functionality** 
-* **Embedded Media**
-  * Video Player
-  * Infographic
+**WYSIWYG Functionality - Embedded Media** 
+* Video Player
+* Infographic
   * Images
-* **Links**
-  * Managed links
-  * External Links
+**WYSIWYG Functionality - Links**
+* Managed links
+* External Links
 
 Microsite Buildout - DCEG
 
