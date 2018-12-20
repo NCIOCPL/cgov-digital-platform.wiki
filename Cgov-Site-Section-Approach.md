@@ -92,7 +92,7 @@ Key Consideration:
 ## Attaching Fields
 The following tickets all relate to attaching the fields created above to entities within the system. Theapproach will be the same.
 
-Approach:  Attach the fields to the content type withe the standard Cgov approach https://github.com/NCIOCPL/cgov-digital-platform/wiki/Creating-Shared-Fields
+**Approach:**  Attach the fields to the content type withe the standard Cgov approach https://github.com/NCIOCPL/cgov-digital-platform/wiki/Creating-Shared-Fields
 
 * Attach Site Section to Home/Landing Page Type with Validation#183 
 
