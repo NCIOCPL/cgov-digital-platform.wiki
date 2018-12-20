@@ -1,6 +1,6 @@
 ## Sprint 4: 1/2 - 1/18
 
-**Navigation Structure (Adrian, Brian)**
+**Navigation Structure (Adrian)**
 * Ability to Create Hierarchical Site Structure
 * Ability to Create Pretty URL for "Node" Type
 * Create site section vocabulary [#173](https://github.com/NCIOCPL/cgov-digital-platform/issues/173)
@@ -30,18 +30,19 @@
 * Listing Block for landing pages [#299](https://github.com/NCIOCPL/cgov-digital-platform/issues/299)
 * Contact Us Block [#300](https://github.com/NCIOCPL/cgov-digital-platform/issues/300)
 
-**WYSIWYG Functionality - Embedded Node**
+**WYSIWYG Functionality - Embedded Node** (Bryan)
 * Inline Feature Card [#301](https://github.com/NCIOCPL/cgov-digital-platform/issues/301)
 
-**Common Display Elements** (Adrian/ Brendan)
+**Microsite Demo Assets** (Adrian/ Brendan) ([Built out in #111](https://github.com/NCIOCPL/cgov-digital-platform/issues/111)
 * Banner [#302](https://github.com/NCIOCPL/cgov-digital-platform/issues/302)
 * Utility Bar [#303](https://github.com/NCIOCPL/cgov-digital-platform/issues/303)
 * Back to Top [#304](https://github.com/NCIOCPL/cgov-digital-platform/issues/304)
 * Footer [#305](https://github.com/NCIOCPL/cgov-digital-platform/issues/305)
-* Page Options (Print, Email, Facebook, Twitter, Pinterest, Font Resizer) [#306](https://github.com/NCIOCPL/cgov-digital-platform/issues/306)
 
-**Other Display Elements**
-* On This Page (Automated)
+**www.cancer.gov Demo Assets** 
+
+**Other Display Elements** (Bryan)
+* On This Page (Automated) - have the block
 
 **SEO & Metadata** (Bryan)
 * Open Graph Tags [#197](https://github.com/NCIOCPL/cgov-digital-platform/issues/197)
