@@ -102,7 +102,7 @@ Press Releases [#155](https://github.com/NCIOCPL/cgov-digital-platform/issues/15
 **Originally on Wiki - not in scope Doc
 * Front end display of all types of navigation
 
-**Build out APIs + loader:**
+Build out APIs + loader:
 * Drug Dictionary + autosuggest [#215](https://github.com/NCIOCPL/cgov-digital-platform/issues/215)
 * Genetics Professional Search [#216](https://github.com/NCIOCPL/cgov-digital-platform/issues/216)**
 
