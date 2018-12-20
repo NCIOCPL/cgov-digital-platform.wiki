@@ -7,6 +7,18 @@ Which fields should be included? In addition to fields used in POC, the system c
 * audience
 * meta keywords
 
+###Fields currently in POC:
+**Each summary has**
+* CDR ID
+* Title
+* URL
+* Collection of sections.
+
+**Each section is in turn composed of**
+* Section Title
+* Section ID
+* HTML
+
 ## Naming
 * **Display Name:** PDQ Summary
 * **Machine-readable Name:** pdq_summary
