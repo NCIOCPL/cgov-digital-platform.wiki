@@ -96,7 +96,7 @@ The following tickets all relate to attaching the fields created above to entiti
 * Attach Pretty URL to Article Content Type with Validation#180 
 
 
-* Dependencies/blockers
+**Dependencies/blockers:**
 	#173, #174, #176, #184
 
 
