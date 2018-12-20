@@ -13,12 +13,12 @@ Contains the content of a single PDQ Cancer Information Summary.
 
 ### Unique Fields to This Content Type
 
-* **CDR ID:** cdr_id
+* **CDR ID** Database identifier from the CDR
 
 #### Sections
 
-This is a collection of sections, each composed of a
+This is a collection of top-level sections (displayed as individual pages), each composed of a
 
-* **Section Title:** section_title
-* **Section ID:** section_id
-* **HTML:** section_html
+* **Section Title:** The title for this section
+* **Section ID:** Unique (within this document) identifier for this section
+* **HTML:** The actual markup for the section
