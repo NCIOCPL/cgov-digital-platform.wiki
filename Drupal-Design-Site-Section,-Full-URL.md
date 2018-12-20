@@ -43,43 +43,43 @@ Enable the Path Auto Module
 
 Using custom tokens and hook_token we will generate the full path alias. E.g:
 
-``  /**
- * Implements hook_tokens().
- */
-function nci_base_tokens($type, $tokens, array $data, array $options, BubbleableMetadata $bubbleable_metadata) {
+` /**`
+ `* Implements hook_tokens().`
+ `*/`
+`function nci_base_tokens($type, $tokens, array $data, array $options, BubbleableMetadata $bubbleable_metadata) {`
 
-  $replacements = [];
+  `$replacements = [];`
 
-  if ($type == 'array' && !empty($data['array']) && is_array($data['array'])) {
+  `if ($type == 'array' && !empty($data['array']) && is_array($data['array'])) {`
 
-    $array = $data['array'];
+    `$array = $data['array'];`
 
-    foreach ($tokens as $name => $original) {
-      switch ($name) {
-        case 'nci-join-path':
+    `foreach ($tokens as $name => $original) {`
+      `switch ($name) {`
+        `case 'nci-join-path':`
 
-          $values = [];
-          foreach (token_element_children($array) as $key) {
-            \Drupal::logger('NCI BASE')->notice('Processing nci-join-path Token');
-            $term = \Drupal::entityTypeManager()->getStorage('taxonomy_term')->load($key);
-            $value = $term->get('field_url_name')->value;
-            $values[] = $value;
-          }
-          $replacements[$original] = implode('/', $values);
+          `$values = [];`
+          `foreach (token_element_children($array) as $key) {`
+            `\Drupal::logger('NCI BASE')->notice('Processing nci-join-path Token');`
+            `$term = \Drupal::entityTypeManager()->getStorage('taxonomy_term')->load($key);`
+            `$value = $term->get('field_url_name')->value;`
+            `$values[] = $value;`
+          `}`
+          `$replacements[$original] = implode('/', $values);`
 
-          break;
+          `break;`
 
-        case 'tail':
-          $tail = array_shift($array, TRUE);
-          $replacements[$original] = token_render_array($tail, $options);
+        `case 'tail':`
+          `$tail = array_shift($array, TRUE);`
+          `$replacements[$original] = token_render_array($tail, $options);`
 
-          break;
-      }
-    }
-  }
-  return $replacements;
-}
-  ``
+          `break;`
+      `}`
+    `}`
+  `}`
+  `return $replacements;`
+`}`
+ 
 
 
 
