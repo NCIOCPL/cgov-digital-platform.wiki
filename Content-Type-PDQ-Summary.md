@@ -1,3 +1,11 @@
+## Discussion
+Which fields should be included? In addition to fields used in POC, the system currently uses the following:
+* Short title
+* Long Description
+* dates modified and published
+* summary_type
+* audience
+* meta keywords
 
 ## Naming
 * **Display Name:** PDQ Summary
