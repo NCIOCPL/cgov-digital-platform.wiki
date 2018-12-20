@@ -54,15 +54,14 @@
 * SEO Metadata [#185](https://github.com/NCIOCPL/cgov-digital-platform/issues/185)
 * href lang (metadata toggle between English & Spanish) [#195](https://github.com/NCIOCPL/cgov-digital-platform/issues/195)
 * NCI Search Metadata [#196](https://github.com/NCIOCPL/cgov-digital-platform/issues/196)
-* Canonical URL
-* DTM Analytics Metadata 
+* Canonical URL [#322](https://github.com/NCIOCPL/cgov-digital-platform/issues/321)
+* DTM Analytics Metadata [#321](https://github.com/NCIOCPL/cgov-digital-platform/issues/321)
 
 ### PDQ Cancer Info Summary (Bob, Blair)
 * Define data structure of PDQ summary (Bob, Blair) – create ticket in this sprint [#164](https://github.com/NCIOCPL/cgov-digital-platform/issues/164)
 * Build data structure [#165](https://github.com/NCIOCPL/cgov-digital-platform/issues/165)
 * Define & Implement PDQ workflow [#166](https://github.com/NCIOCPL/cgov-digital-platform/issues/166)
 * Build RESTFUL APIs (sprint 5) [#167](https://github.com/NCIOCPL/cgov-digital-platform/issues/167)
-  * Come up with approach
 
 ### Common Image fields for content types (Bryan)
 * Promo Image [#169](https://github.com/NCIOCPL/cgov-digital-platform/issues/169)
