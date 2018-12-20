@@ -100,11 +100,11 @@ Press Releases [#155](https://github.com/NCIOCPL/cgov-digital-platform/issues/15
 * Content Mapping
 
 **Originally on Wiki - not in scope Doc**
-*** Front end display of all types of navigation**
+**Front end display of all types of navigation**
 
 **Build out APIs + loader:**
-*** Drug Dictionary + autosuggest [#215](https://github.com/NCIOCPL/cgov-digital-platform/issues/215)**
-*** Genetics Professional Search [#216](https://github.com/NCIOCPL/cgov-digital-platform/issues/216)**
+**Drug Dictionary + autosuggest [#215](https://github.com/NCIOCPL/cgov-digital-platform/issues/215)**
+**Genetics Professional Search [#216](https://github.com/NCIOCPL/cgov-digital-platform/issues/216)**
 
 ## Sprint 6: 2/4 - 2/15
 **Content Types**
