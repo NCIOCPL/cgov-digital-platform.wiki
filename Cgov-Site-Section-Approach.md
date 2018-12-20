@@ -1,8 +1,9 @@
 **Create Site Section Vocabulary**#173 
-Approach: Creates an Out of the box Drupal taxonomy with the fields listed.
+Approach: 
+* Creates an Out of the box Drupal taxonomy with the fields listed.
+* The Cgov YAML Content Module will be used to define a base taxonomy we can use for testing the site structure
 
 Key Consideration: Full list of fields  is still TBD
-
 
 **Create Pretty URL**#174 
 
@@ -72,10 +73,6 @@ function nci_base_tokens($type, $tokens, array $data, array $options, Bubbleable
 
 
 
-
-
-
-
 Key Consideration:
 			To what degree are we parsing the tail of the URL. Are we keeping” the, and, a and etc..”
 
@@ -92,6 +89,7 @@ Attach Site Section to Article Type with Validation#181
 Attach Pretty URL to Home/Landing Page Content Type with Validation #182
 Attach Pretty URL to Article Content Type with Validation#180 
 
-
+* Dependencies/blockers
+	#173
 
 
