@@ -18,8 +18,8 @@
 * Best Bets API [#213](https://github.com/NCIOCPL/cgov-digital-platform/issues/213)
 
 ### Content Types (Adrian/Brendan)
-* Cancer Types Landing page with A-Z List
-* Spanish Grants Landing page
+* Cancer Types Landing page with A-Z List [#330](https://github.com/NCIOCPL/cgov-digital-platform/issues/330)
+* Spanish Grants Landing page [#332](https://github.com/NCIOCPL/cgov-digital-platform/issues/332)
 * Landing Page Components (feature cards [#308](https://github.com/NCIOCPL/cgov-digital-platform/issues/308), guide cards [#309](https://github.com/NCIOCPL/cgov-digital-platform/issues/309), image banner [#310](https://github.com/NCIOCPL/cgov-digital-platform/issues/310))
 * Article [#116](https://github.com/NCIOCPL/cgov-digital-platform/issues/116)
 
@@ -46,7 +46,7 @@
 * Footer [#315](https://github.com/NCIOCPL/cgov-digital-platform/issues/315)
 
 ### Display Elements (Bryan)
-* On This Page (Automated) - have the block
+* On This Page (Automated) - have the block [#329](https://github.com/NCIOCPL/cgov-digital-platform/issues/329)
 * Page Options [#306](https://github.com/NCIOCPL/cgov-digital-platform/issues/306)
 
 ### SEO & Metadata (Bryan)
