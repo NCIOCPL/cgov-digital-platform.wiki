@@ -21,5 +21,6 @@
   * [Drupal Coding Standards](Drupal-Coding-Standards)
   * [Drupal Naming Conventions](Drupal-Naming-Conventions)
 * [Development](Development)
+  * [Coding Standards](Coding-Standards)
   * [Creating Shared Fields](Creating-Shared-Fields)
   * [Tools](Development-Tools)
