@@ -43,7 +43,6 @@ Press Releases [#155](https://github.com/NCIOCPL/cgov-digital-platform/issues/15
 ## Sprint 5 1/21 - 2/1:
 * Microsite buildout (demo site) [#217](https://github.com/NCIOCPL/cgov-digital-platform/issues/217) 
 * Blogs [#154](https://github.com/NCIOCPL/cgov-digital-platform/issues/154) and blog series [#153](https://github.com/NCIOCPL/cgov-digital-platform/issues/153)
-* Cancer type homepages [#152](https://github.com/NCIOCPL/cgov-digital-platform/issues/152)
 * Front end display of all types of navigation
 
 **Build out APIs + loader:**
@@ -51,8 +50,46 @@ Press Releases [#155](https://github.com/NCIOCPL/cgov-digital-platform/issues/15
 * Genetics Professional Search [#216](https://github.com/NCIOCPL/cgov-digital-platform/issues/216)
 
 ## Sprint 6 2/4 - 2/15
+**Content Types**
+* Landing Page - News & Events Layout
+* Institution
+* General (mix of navigational and content pages)
+
+**Cancer Type Home Pages**
+* Cancer type homepages [#152](https://github.com/NCIOCPL/cgov-digital-platform/issues/152)
+* Guide Cards
+* Feature Cards (Clickbait)
+* Research Cards
+* Overview "Card"
+* Cancer Research Page
+
+**PDQ**
+* Patient and Health Professional Summary Presentation
+* Spanish Summaries
+* CDR Integration
+
+**Supporting Content**
+* PubMed Citations
+* Non-PubMed Citations
+
+**Common Display Elements**
+* Microsite Name "Area" (not www)
+* Linkback Bar (not www)
+
+**Other Display Elements**
+* Proactive Chat Modal
+* Homepage and Social Media Delighter
+* High Charts
+* Exit Disclaimer (External Links)
+* Reference Tool Tips
+
+
+
+
+
+
 ## Sprint 7 2/18 - 3/1
-** Content Type**
+**Content Type**
 * Biography
 * Event
 * Infographic
