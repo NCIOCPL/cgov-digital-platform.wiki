@@ -43,7 +43,7 @@ Enable the Path Auto Module
 
 Using custom tokens and hook_token we will generate the full path alias. E.g:
 
-``/**
+``  /**
  * Implements hook_tokens().
  */
 function nci_base_tokens($type, $tokens, array $data, array $options, BubbleableMetadata $bubbleable_metadata) {
@@ -79,7 +79,7 @@ function nci_base_tokens($type, $tokens, array $data, array $options, Bubbleable
   }
   return $replacements;
 }
-``
+  ``
 
 
 
