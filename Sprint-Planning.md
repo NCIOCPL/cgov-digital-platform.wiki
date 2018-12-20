@@ -25,7 +25,6 @@
 * Article [#116](https://github.com/NCIOCPL/cgov-digital-platform/issues/116)
 
 **Press Release**
-* Press Release 
 * Press Release Content Type [#155](https://github.com/NCIOCPL/cgov-digital-platform/issues/155)
 * Press Release Listings Page (and listing by year) [#297](https://github.com/NCIOCPL/cgov-digital-platform/issues/297)
 * Press Release RSS Feed [#298](https://github.com/NCIOCPL/cgov-digital-platform/issues/298)
@@ -33,14 +32,14 @@
 * Contact Us Block [#300](https://github.com/NCIOCPL/cgov-digital-platform/issues/300)
 
 **WYSIWYG Functionality - Embedded Node**
-* Inline Feature Card
+* Inline Feature Card [#301](https://github.com/NCIOCPL/cgov-digital-platform/issues/301)
 
 **Common Display Elements**
-* Banner
-* Utility Bar
-* Back to Top
-* Footer
-* Page Options (Print, Email, Facebook, Twitter, Pinterest, Font Resizer)
+* Banner [#302](https://github.com/NCIOCPL/cgov-digital-platform/issues/302)
+* Utility Bar [#303](https://github.com/NCIOCPL/cgov-digital-platform/issues/303)
+* Back to Top [#304](https://github.com/NCIOCPL/cgov-digital-platform/issues/304)
+* Footer [#305](https://github.com/NCIOCPL/cgov-digital-platform/issues/305)
+* Page Options (Print, Email, Facebook, Twitter, Pinterest, Font Resizer) [#306](https://github.com/NCIOCPL/cgov-digital-platform/issues/306)
 
 **Other Display Elements**
 * On This Page (Automated)
