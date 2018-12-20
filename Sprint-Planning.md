@@ -14,7 +14,7 @@
 * Path auto (url generation, pretty url) [#184](https://github.com/NCIOCPL/cgov-digital-platform/issues/184)
 
 **Sitewide Search**
-* Autosuggest
+* Autosuggest [#290](https://github.com/NCIOCPL/cgov-digital-platform/issues/290)
 * Sitewide Search API Integration [#212](https://github.com/NCIOCPL/cgov-digital-platform/issues/212)
 * Best Bets API [#213](https://github.com/NCIOCPL/cgov-digital-platform/issues/213)
 
