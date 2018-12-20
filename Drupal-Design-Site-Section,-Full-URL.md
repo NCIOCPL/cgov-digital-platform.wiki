@@ -80,12 +80,7 @@ Using custom tokens and hook_token we will generate the full path alias. E.g:
 
 
 
- 
 
-
-
-Key Consideration:
-* To what degree are we parsing the tail of the URL. Are we keeping” the, and, a and etc..”
 
 ## Attaching Fields
 The following tickets all relate to attaching the fields created above to entities within the system. The approach will be the same.
