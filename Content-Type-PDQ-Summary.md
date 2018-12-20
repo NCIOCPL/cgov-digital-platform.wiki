@@ -7,7 +7,7 @@ Which fields should be included? In addition to fields used in POC, the system c
 * audience
 * meta keywords
 
-###Fields currently in POC:
+### Fields currently in POC:
 **Each summary has**
 * CDR ID
 * Title
