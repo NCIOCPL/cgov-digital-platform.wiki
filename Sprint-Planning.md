@@ -3,7 +3,6 @@
 **Navigation Structure (Adrian, Brian)**
 * Ability to Create Hierarchical Site Structure
 * Ability to Create Pretty URL for "Node" Type
-
 * Create site section vocabulary [#173](https://github.com/NCIOCPL/cgov-digital-platform/issues/173)
 * Create a common field for Pretty URL name [#174](https://github.com/NCIOCPL/cgov-digital-platform/issues/174)
 * Write code for validation (for pretty URL on content types themselves, as well as for site sections) [#175](https://github.com/NCIOCPL/cgov-digital-platform/issues/175)
@@ -13,18 +12,18 @@
 * Attach site section common field [#183](https://github.com/NCIOCPL/cgov-digital-platform/issues/183) & [#181](https://github.com/NCIOCPL/cgov-digital-platform/issues/181)
 * Path auto (url generation, pretty url) [#184](https://github.com/NCIOCPL/cgov-digital-platform/issues/184)
 
-**Sitewide Search**
+**Sitewide Search** (Sarina)
 * Autosuggest [#290](https://github.com/NCIOCPL/cgov-digital-platform/issues/290)
 * Sitewide Search API Integration [#212](https://github.com/NCIOCPL/cgov-digital-platform/issues/212)
 * Best Bets API [#213](https://github.com/NCIOCPL/cgov-digital-platform/issues/213)
 
-**Content Types**
-* Cancer Types with A-Z List
-* Spanish Grants page
+**Content Types** (Adrian/Brendan)
+* Cancer Types Landing page with A-Z List
+* Spanish Grants Landing page
 * Landing Page Components (feature cards, guide cards, image banner)
 * Article [#116](https://github.com/NCIOCPL/cgov-digital-platform/issues/116)
 
-**Press Release**
+**Press Release** (Brian)
 * Press Release Content Type [#155](https://github.com/NCIOCPL/cgov-digital-platform/issues/155)
 * Press Release Listings Page (and listing by year) [#297](https://github.com/NCIOCPL/cgov-digital-platform/issues/297)
 * Press Release RSS Feed [#298](https://github.com/NCIOCPL/cgov-digital-platform/issues/298)
@@ -34,7 +33,7 @@
 **WYSIWYG Functionality - Embedded Node**
 * Inline Feature Card [#301](https://github.com/NCIOCPL/cgov-digital-platform/issues/301)
 
-**Common Display Elements**
+**Common Display Elements** (Adrian/ Brendan)
 * Banner [#302](https://github.com/NCIOCPL/cgov-digital-platform/issues/302)
 * Utility Bar [#303](https://github.com/NCIOCPL/cgov-digital-platform/issues/303)
 * Back to Top [#304](https://github.com/NCIOCPL/cgov-digital-platform/issues/304)
@@ -44,7 +43,7 @@
 **Other Display Elements**
 * On This Page (Automated)
 
-**SEO & Metadata**
+**SEO & Metadata** (Bryan)
 * Open Graph Tags [#197](https://github.com/NCIOCPL/cgov-digital-platform/issues/197)
 * SEO Metadata [#185](https://github.com/NCIOCPL/cgov-digital-platform/issues/185)
 * href lang (metadata toggle between English & Spanish) [#195](https://github.com/NCIOCPL/cgov-digital-platform/issues/195)
@@ -60,14 +59,11 @@
 * Build RESTFUL APIs (sprint 5) [#167](https://github.com/NCIOCPL/cgov-digital-platform/issues/167)
   * Come up with approach
 
-**Common Image fields for content types**
+**Common Image fields for content types** (Bryan)
 * Promo Image [#169](https://github.com/NCIOCPL/cgov-digital-platform/issues/169)
 * Article Image [#170](https://github.com/NCIOCPL/cgov-digital-platform/issues/170)
 
-**Build out APIs (Sarina)**
-* Dictionary API for Cancer Terms and Genetics Terms + autosuggest (needs to be created) [#214](https://github.com/NCIOCPL/cgov-digital-platform/issues/214)
-
-Home/Landing Page rev 2 [#168](https://github.com/NCIOCPL/cgov-digital-platform/issues/168)
+Home/Landing Page rev 2 [#168](https://github.com/NCIOCPL/cgov-digital-platform/issues/168) (Adrian/Brendan)
 
  
 
