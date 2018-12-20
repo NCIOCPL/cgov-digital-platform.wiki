@@ -22,7 +22,7 @@
 * Cancer Types with A-Z List
 * Spanish Grants page
 * Landing Page Components (feature cards, guide cards, image banner)
-* Article
+* Article [#116](https://github.com/NCIOCPL/cgov-digital-platform/issues/116)
 
 **Press Release**
 * Press Release [#155](https://github.com/NCIOCPL/cgov-digital-platform/issues/155)
