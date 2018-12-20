@@ -13,8 +13,10 @@
 * https://www.drupal.org/project/drupal/issues/2666998 - Profile override config language.types.yml might not be imported correctly during installation
   * When Interface Translation (locale) is enabled, it handles Interface and Content negotiations the same. Workaround was to do it in code in install hook.
 
-## WORKFLOW
+## Workflow
 * https://www.drupal.org/project/drupal/issues/2953331 - Sort of the moderated content queue page by state is broken (we have turned off the sort until this bug is fixed)
+* https://www.drupal.org/project/drupal/issues/3021222 - Available states determined incorrectly for new content translations
+  * When an English content item is published, its new translation will not be able to be saved as a draft. We will investigate to see if we can come up with a patch. Temporary workaround would be to adopt a modified (simpler) workflow which does not distinguish between editing/review of content before and after it has been published.
 
 ## Fields
 * https://www.drupal.org/project/drupal/issues/784672 - Allow text field to enforce a specific text format
