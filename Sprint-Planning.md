@@ -43,7 +43,7 @@ Press Releases [#155](https://github.com/NCIOCPL/cgov-digital-platform/issues/15
 ## Sprint 5 1/21 - 2/1:
 * Microsite buildout (demo site) [#217](https://github.com/NCIOCPL/cgov-digital-platform/issues/217) 
 * Blogs [#154](https://github.com/NCIOCPL/cgov-digital-platform/issues/154) and blog series [#153](https://github.com/NCIOCPL/cgov-digital-platform/issues/153)
-* Cancer type homepages [#152](https://github.com/NCIOCPL/cgov-digital-platform/issues/152 
+* Cancer type homepages [#152](https://github.com/NCIOCPL/cgov-digital-platform/issues/152)
 * Front end display of all types of navigation
 
 **Build out APIs + loader:**
