@@ -1,4 +1,3 @@
-# EARLY DRAFT
 
 ## Naming
 * **Display Name:** PDQ Summary
