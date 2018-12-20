@@ -94,10 +94,14 @@ The following tickets all relate to attaching the fields created above to entiti
 
 Approach:  Attach the fields to the content type withe the standard Cgov approach https://github.com/NCIOCPL/cgov-digital-platform/wiki/Creating-Shared-Fields
 
-Attach Site Section to Home/Landing Page Type with Validation#183 
-Attach Site Section to Article Type with Validation#181 
-Attach Pretty URL to Home/Landing Page Content Type with Validation #182
-Attach Pretty URL to Article Content Type with Validation#180 
+* Attach Site Section to Home/Landing Page Type with Validation#183 
+
+* Attach Site Section to Article Type with Validation#181 
+
+* Attach Pretty URL to Home/Landing Page Content Type with Validation #182
+
+* Attach Pretty URL to Article Content Type with Validation#180 
+
 
 * Dependencies/blockers
 	#173, #174, #176, #184
