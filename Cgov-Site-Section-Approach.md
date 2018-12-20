@@ -67,7 +67,9 @@ function nci_base_tokens($type, $tokens, array $data, array $options, Bubbleable
     }
   }
   return $replacements;
-}```
+}`
+
+
 
 Key Consideration:
 			To what degree are we parsing the tail of the URL. Are we keeping” the, and, a and etc..”
