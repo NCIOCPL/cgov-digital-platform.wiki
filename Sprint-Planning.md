@@ -41,15 +41,72 @@ Press Releases [#155](https://github.com/NCIOCPL/cgov-digital-platform/issues/15
  
 
 ## Sprint 5 1/21 - 2/1:
-* Microsite buildout (demo site) [#217](https://github.com/NCIOCPL/cgov-digital-platform/issues/217) 
-* Blogs [#154](https://github.com/NCIOCPL/cgov-digital-platform/issues/154) and blog series [#153](https://github.com/NCIOCPL/cgov-digital-platform/issues/153)
+**Navigation Structure**
+* Mega Menu
+* Section Navigation
+* Desktop/Tablet Menu/Navigation
+* Mobile Menu/Navigation
+* Breadcrumbs on Desktop and Tablet
+
+**Application Modules - Sitewide Search**
+* Results Page
+* Best Bets Display
+* Definition Match
+
+**Content Types**
+* Mini Landing Page (Topic Page content type will migrate into this)
+
+**Blogs**
+* Blogs
+* Blog Definition
+* Blog Post Content Type [#154](https://github.com/NCIOCPL/cgov-digital-platform/issues/154) 
+* Feature Cards (Clickbait)
+* Blog Navigation (Prev/Next)
+* Topic Taxonomy
+* Blog Landing Page (Blog Series)[#153](https://github.com/NCIOCPL/cgov-digital-platform/issues/153)
+* Featured Posts
+* Blog Archive 
+* Blog Category
+* Blog RSS Feeds
+* Blog Commenting (Disqus)
+
+**Supporting Content**
+* Image Content Type
+
+**Common Display Elements**
+* Main Nav/Megamenu
+* Notification Area
+* Global Search Bar
+* Mobile Site Navigation
+* Section Navigation
+* Mobile Section Navigation
+
+**SEO & Metadata**
+* Favicon
+
+**Microsite Buildout**
+* Demo Microsite [#217](https://github.com/NCIOCPL/cgov-digital-platform/issues/217) 
+* Demo Cancer.gov site
+
+**Security and Access**
+* NIH Login Authentication
+* NIH Federated Login
+* Single Sign On (SSO)
+* Drupal-managed Roles and Permissions
+
+**Migration Framework**
+* Migration Framework
+* Migration Scripts
+* Content Mapping
+
+**Originally on Wiki - not in scope Doc**
 * Front end display of all types of navigation
 
 **Build out APIs + loader:**
 * Drug Dictionary + autosuggest [#215](https://github.com/NCIOCPL/cgov-digital-platform/issues/215)
 * Genetics Professional Search [#216](https://github.com/NCIOCPL/cgov-digital-platform/issues/216)
 
-## Sprint 6 2/4 - 2/15
+## Sprint 6: 2/4 - 2/15
 **Content Types**
 * Landing Page - News & Events Layout
 * Institution
@@ -73,8 +130,8 @@ Press Releases [#155](https://github.com/NCIOCPL/cgov-digital-platform/issues/15
 * Non-PubMed Citations
 
 **Common Display Elements**
-* Microsite Name "Area" (not www)
-* Linkback Bar (not www)
+* Microsite Name "Area"(not www)
+* Linkback Bar(not www)
 
 **Other Display Elements**
 * Proactive Chat Modal
@@ -83,12 +140,7 @@ Press Releases [#155](https://github.com/NCIOCPL/cgov-digital-platform/issues/15
 * Exit Disclaimer (External Links)
 * Reference Tool Tips
 
-
-
-
-
-
-## Sprint 7 2/18 - 3/1
+## Sprint 7: 2/18 - 3/1
 **Content Type**
 * Biography
 * Event
@@ -112,7 +164,7 @@ Press Releases [#155](https://github.com/NCIOCPL/cgov-digital-platform/issues/15
 * Application-Level Caching
 * Test Caching (clearing cache, performance, etc.)
 
-## Sprint 8 3/4 - 3/15
+## Sprint 8: 3/4 - 3/15
 **Supporting Content**
 * Video Carousel [#221](https://github.com/NCIOCPL/cgov-digital-platform/issues/221)
 * File [#233](https://github.com/NCIOCPL/cgov-digital-platform/issues/233)
@@ -120,7 +172,7 @@ Press Releases [#155](https://github.com/NCIOCPL/cgov-digital-platform/issues/15
 **WYSIWYG Functionality - Embedded Media** 
 * Video Player
 * Infographic
-  * Images
+* Images
 
 **WYSIWYG Functionality - Links**
 * Managed links
@@ -128,7 +180,7 @@ Press Releases [#155](https://github.com/NCIOCPL/cgov-digital-platform/issues/15
 
 Microsite Buildout - DCEG
 
-## Sprint 9 3/18 - 3/29
+## Sprint 9: 3/18 - 3/29
 **Forms**
 * Form Content Type [#218](https://github.com/NCIOCPL/cgov-digital-platform/issues/218)
 * Contact Us [#236](https://github.com/NCIOCPL/cgov-digital-platform/issues/236)
@@ -139,11 +191,12 @@ Microsite Buildout - DCEG
 * XML Sitemap Generation
 * Robots.txt
 
-Microsite Buildout - Cancer.gov
+**Microsite Buildout**
+* Cancer.gov
 
-CDR Publish Preview
+**CDR**
+* Publish Preview
 
-
-## Sprint 10 4/1 - 4/12
+## Sprint 10: 4/1 - 4/12
 
 Go-Live is 5/1.
