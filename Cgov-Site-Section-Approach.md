@@ -8,7 +8,7 @@ Items in the system will be assigned to a section which is driven by taxonomy. T
 ## Field Setup and Validation
 **Create Site Section Vocabulary**#173 
 
-**Approach: **
+**Approach:**
 * Creates an Out of the box Drupal taxonomy with the fields listed.
 * The Cgov YAML Content Module will be used to define a base taxonomy we can use for testing the site structure
 
@@ -16,7 +16,7 @@ Key Consideration: Full list of fields  is still TBD
 
 **Create Pretty URL**#174 
 
-** Approach: **
+** Approach:**
 * Create a common Pretty URL Field with the standard Cgov approach
 https://github.com/NCIOCPL/cgov-digital-platform/wiki/Creating-Shared-Fields
 
