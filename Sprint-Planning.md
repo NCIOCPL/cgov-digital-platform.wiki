@@ -33,7 +33,7 @@
 **WYSIWYG Functionality - Embedded Node** (Bryan)
 * Inline Feature Card [#301](https://github.com/NCIOCPL/cgov-digital-platform/issues/301)
 
-**Microsite Demo Assets** (Adrian/ Brendan) ([Built out in #111](https://github.com/NCIOCPL/cgov-digital-platform/issues/111)
+**Microsite Demo Assets** (Adrian/ Brendan) ([Built out in #111](https://github.com/NCIOCPL/cgov-digital-platform/issues/111))
 * Banner [#302](https://github.com/NCIOCPL/cgov-digital-platform/issues/302)
 * Utility Bar [#303](https://github.com/NCIOCPL/cgov-digital-platform/issues/303)
 * Back to Top [#304](https://github.com/NCIOCPL/cgov-digital-platform/issues/304)
@@ -50,7 +50,7 @@
 * href lang (metadata toggle between English & Spanish) [#195](https://github.com/NCIOCPL/cgov-digital-platform/issues/195)
 * NCI Search Metadata [#196](https://github.com/NCIOCPL/cgov-digital-platform/issues/196)
 * Canonical URL
-* DTM Analytics Metadata
+* DTM Analytics Metadata 
 
 
 **PDQ Cancer Info Summary (Bob, Blair)**
@@ -65,8 +65,6 @@
 * Article Image [#170](https://github.com/NCIOCPL/cgov-digital-platform/issues/170)
 
 Home/Landing Page rev 2 [#168](https://github.com/NCIOCPL/cgov-digital-platform/issues/168) (Adrian/Brendan)
-
- 
 
 ## Sprint 5: 1/21 - 2/1
 **Navigation Structure**
