@@ -1,4 +1,4 @@
-## Sprint 4 – 1/2 thru 1/18:
+## Sprint 4: 1/2 - 1/18
 
 **PDQ Cancer Info Summary (Bob, Blair)**
 * Define data structure of PDQ summary (Bob, Blair) – create ticket in this sprint [#164](https://github.com/NCIOCPL/cgov-digital-platform/issues/164)
@@ -40,7 +40,7 @@ Home/Landing Page rev 2 [#168](https://github.com/NCIOCPL/cgov-digital-platform/
 Press Releases [#155](https://github.com/NCIOCPL/cgov-digital-platform/issues/155)
  
 
-## Sprint 5 1/21 - 2/1:
+## Sprint 5: 1/21 - 2/1
 **Navigation Structure**
 * Mega Menu
 * Section Navigation
