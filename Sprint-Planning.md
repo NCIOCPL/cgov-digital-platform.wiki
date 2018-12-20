@@ -1,6 +1,6 @@
 ## Sprint 4: 1/2 - 1/18
 
-**Navigation Structure (Adrian)**
+### Navigation Structure (Adrian)
 * Ability to Create Hierarchical Site Structure
 * Ability to Create Pretty URL for "Node" Type
 * Create site section vocabulary [#173](https://github.com/NCIOCPL/cgov-digital-platform/issues/173)
