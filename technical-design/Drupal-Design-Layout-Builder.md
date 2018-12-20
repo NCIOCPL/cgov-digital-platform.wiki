@@ -226,6 +226,13 @@ Layout discovery doesn't load layout suggestions unless the layout definition is
 ### Workflow/Revisions
 Currently there are a number of open tickets regarding or related to revisions, and content moderation that affect LB. e.g When layout changes are saved, any existing pending revision (ie. draft) gets pushed to past-revision status in favor of a new revision that applies layout changes to the active revision. https://www.drupal.org/project/drupal/issues/2942675 (8.7 Blocker for table) as well as https://www.drupal.org/project/drupal/issues/2973860
 
+There is talk of moving per entity layout overrides into an entity form to better support content moderation, and for the ability to attach to a workflow state. 
+
+https://www.drupal.org/project/drupal/issues/3004536
+https://www.drupal.org/project/drupal/issues/2973382
+https://www.drupal.org/project/drupal/issues/2973382#comment-12816101
+
+
 ## Required Patches for CGOV Implementation
 
 ## CGOV Implementation Strategy
