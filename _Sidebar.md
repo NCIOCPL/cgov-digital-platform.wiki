@@ -13,7 +13,7 @@
   * [Application Modules](Drupal-Design-App-Modules)
   * [Workflow](Drupal-Design-Workflow)
   * [Navigation: Site Section, Breadcrumbs, URL](Drupal-Design:-Site-Section,-Full-URL)
-`[Navigation: Drupal Design](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Drupal-Design:-Site-Section,-Full-URL)`
+  * [Navigation: Drupal Design](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Drupal-Design:-Site-Section,-Full-URL)
 * Our SOPs
   * [Source Control](Project-Git-Process)
   * [Module Development](Drupal-Design-Module-Development)
