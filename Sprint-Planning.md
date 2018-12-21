@@ -22,6 +22,7 @@
 * Spanish Grants Landing page [#332](https://github.com/NCIOCPL/cgov-digital-platform/issues/332)
 * Landing Page Components (feature cards [#308](https://github.com/NCIOCPL/cgov-digital-platform/issues/308), guide cards [#309](https://github.com/NCIOCPL/cgov-digital-platform/issues/309), image banner [#310](https://github.com/NCIOCPL/cgov-digital-platform/issues/310))
 * Article [#116](https://github.com/NCIOCPL/cgov-digital-platform/issues/116)
+* Article Date [#129](https://github.com/NCIOCPL/cgov-digital-platform/issues/129)
 
 ### Press Release (Brian)
 * Press Release Content Type [#155](https://github.com/NCIOCPL/cgov-digital-platform/issues/155)
@@ -58,14 +59,15 @@
 * DTM Analytics Metadata [#321](https://github.com/NCIOCPL/cgov-digital-platform/issues/321)
 
 ### PDQ Cancer Info Summary (Bob, Blair)
-* Define data structure of PDQ summary (Bob, Blair) – create ticket in this sprint [#164](https://github.com/NCIOCPL/cgov-digital-platform/issues/164)
+* Define data structure of PDQ summary (Bob, Blair) – create ticket in this sprint [#164](https://github.com/NCIOCPL/cgov-digital-platform/issues/164), [#257](https://github.com/NCIOCPL/cgov-digital-platform/issues/257), [#258](https://github.com/NCIOCPL/cgov-digital-platform/issues/258) 
 * Build data structure [#165](https://github.com/NCIOCPL/cgov-digital-platform/issues/165)
 * Define & Implement PDQ workflow [#166](https://github.com/NCIOCPL/cgov-digital-platform/issues/166)
 * Build RESTFUL APIs (sprint 5) [#167](https://github.com/NCIOCPL/cgov-digital-platform/issues/167)
 
 ### Common Image fields for content types (Bryan)
-* Promo Image [#169](https://github.com/NCIOCPL/cgov-digital-platform/issues/169)
-* Article Image [#170](https://github.com/NCIOCPL/cgov-digital-platform/issues/170)
+* Create Promo Image [#169](https://github.com/NCIOCPL/cgov-digital-platform/issues/169)
+* Create Article Image [#170](https://github.com/NCIOCPL/cgov-digital-platform/issues/170)
+* Attach Images to Home/Landing [#244](https://github.com/NCIOCPL/cgov-digital-platform/issues/244) and Article [#245](https://github.com/NCIOCPL/cgov-digital-platform/issues/245)
 
 ### Home/Landing Page rev 2 [#168](https://github.com/NCIOCPL/cgov-digital-platform/issues/168) (Adrian/Brendan)
 
