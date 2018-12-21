@@ -31,7 +31,7 @@
 * [Updated Date](Common-Fields#Content-Dates)
 * [Reviewed Date](Common-Fields#Content-Dates)
 * [Date Display Mode](Common-Fields#Content-Dates)
-* [Body - TBD](Common-Fields#Body)
+* [Body](Common-Fields#Body)
 * [Lead Image](Common-Fields#Lead-Image)
 * [Promotional Image](Common-Fields#Promotional-Image)
 * [Citations](Common-Fields#Citations)
