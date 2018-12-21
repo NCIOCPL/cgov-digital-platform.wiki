@@ -1,3 +1,6 @@
+## Discussion
+What do we do about folder paths of images when we move them to the new system?
+
 ## Naming
 * **Display Name:** Image
 * **Machine-readable Name:** cgov_image
