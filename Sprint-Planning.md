@@ -1,8 +1,6 @@
 ## Sprint 4: 1/2 - 1/18
 
 ### Navigation Structure (Adrian)
-* Ability to Create Hierarchical Site Structure
-* Ability to Create Pretty URL for "Node" Type
 * Create site section vocabulary [#173](https://github.com/NCIOCPL/cgov-digital-platform/issues/173)
 * Create a common field for Pretty URL name [#174](https://github.com/NCIOCPL/cgov-digital-platform/issues/174)
 * Write code for validation (for pretty URL on content types themselves, as well as for site sections) [#175](https://github.com/NCIOCPL/cgov-digital-platform/issues/175)
@@ -73,11 +71,11 @@
 
 ## Sprint 5: 1/21 - 2/1
 ### Navigation Structure
-* Mega Menu
-* Section Navigation
-* Desktop/Tablet Menu/Navigation
-* Mobile Menu/Navigation
-* Breadcrumbs on Desktop and Tablet
+* Mega Menu [#342](https://github.com/NCIOCPL/cgov-digital-platform/issues/342) 
+* Section Navigation [#343](https://github.com/NCIOCPL/cgov-digital-platform/issues/343) 
+* Desktop/Tablet Menu/Navigation [#344](https://github.com/NCIOCPL/cgov-digital-platform/issues/344) 
+* Mobile Menu/Navigation [#345](https://github.com/NCIOCPL/cgov-digital-platform/issues/345) 
+* Breadcrumbs on Desktop and Tablet [#346](https://github.com/NCIOCPL/cgov-digital-platform/issues/346) 
 
 ### Application Modules - Sitewide Search
 * Results Page
