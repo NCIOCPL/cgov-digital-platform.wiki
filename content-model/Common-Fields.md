@@ -210,7 +210,7 @@ Used to indicate how this page should be handled by both internal (sitewide sear
 Used to syndicate content out to HHS - is this allowed for all microsites?
 * **Field Name:** field_syndicate
 * **Label:** Syndicate
-* **Type:** List with multiple selections (default depends on content type, see each content type)
+* **Type:** List with multiple selections **(default depends on content type, see each content type)**
   * Syndicate
   * Don't Syndicate
 * Required: Yes
@@ -231,7 +231,7 @@ Keywords that are used for HHS Syndication
 Used to display whether the information on the page is considered to be for public use/reuse.  For articles and blog posts, this should be default to checked. 
 * **Field Name:** field_public_use
 * **Label:** Public Use?
-* **Type:** Checkbox (default depends on content type, see each content type)
+* **Type:** Checkbox **(default depends on content type, see each content type)**
 * Required: No
 * Validations:
   * If this is checked, the Public Reuse text should then appear on the page
