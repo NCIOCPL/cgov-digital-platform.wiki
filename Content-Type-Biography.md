@@ -28,12 +28,12 @@
 ### Unique Fields to This Content Type
 #### System Title* 
 
-* **Field Name:** 
+* **Field Name:** *This should be the Entity(node, media) Title*
 * **Label:** 
-* **Type:** Text (plain)
+* **Type:** *This should be the Entity(node, media) Title*
 * **Required:** Yes
-* **Max characters:** 
-* **Tooltip Text:** 
+* **Max characters:** 255
+* **Tooltip Text:** Should be full name as you wish to appear in the H1
 * **Cardinality:** 1
 * **Translatable:** Yes
 
@@ -43,7 +43,7 @@
 * **Label:** First Name
 * **Type:** Text (plain)
 * **Required:** Yes
-* **Max characters:** 
+* **Max characters:** 50
 * **Tooltip Text:** 
 * **Cardinality:** 1
 * **Translatable:** Yes
@@ -54,7 +54,7 @@
 * **Label:** Middle Name/Middle Initial 
 * **Type:** Text (plain)
 * **Required:** No
-* **Max characters:** 
+* **Max characters:** 50
 * **Tooltip Text:** 
 * **Cardinality:** 1
 * **Translatable:** Yes
@@ -65,7 +65,7 @@
 * **Label:** Last Name
 * **Type:** Text (plain)
 * **Required:** Yes
-* **Max characters:** 
+* **Max characters:** 50
 * **Tooltip Text:** 
 * **Cardinality:** 1
 * **Translatable:** Yes
@@ -76,8 +76,8 @@
 * **Label:** Prefix
 * **Type:** Text (plain)
 * **Required:** No
-* **Max characters:** 
-* **Tooltip Text:** 
+* **Max characters:** 50
+* **Tooltip Text:** Titles or designations that appear before a name (Dr., etc.)
 * **Cardinality:** 1
 * **Translatable:** Yes
 
@@ -87,8 +87,8 @@
 * **Label:** Suffix
 * **Type:** Text (plain)
 * **Required:** No
-* **Max characters:** 
-* **Tooltip Text:** 
+* **Max characters:** 50 
+* **Tooltip Text:** Titles or designations that appear after a name (Ph.D., M.S., etc.). Multiple titles should be separated with commas
 * **Cardinality:** 1
 * **Translatable:** Yes
 
@@ -99,8 +99,8 @@ Create as a repeating field so users can enter multiple titles
 * **Label:** Title 
 * **Type:** Text (plain)
 * **Required:** No
-* **Max characters:** 
-* **Tooltip Text:** 
+* **Max characters:** 50 
+* **Tooltip Text:** Official titles for roles within NCI
 * **Cardinality:** Multi
 * **Translatable:** Yes
 
@@ -110,8 +110,8 @@ Create as a repeating field so users can enter multiple titles
 * **Label:** Organization 1 Name
 * **Type:** Text (plain)
 * **Required:** No
-* **Max characters:** 
-* **Tooltip Text:** 
+* **Max characters:** 50
+* **Tooltip Text:** Generally a Division name  
 * **Cardinality:** 1
 * **Translatable:** Yes
 
@@ -121,8 +121,8 @@ Create as a repeating field so users can enter multiple titles
 * **Label:** Organization 1 URL
 * **Type:** Text (plain)
 * **Required:** No
-* **Max characters:** 
-* **Tooltip Text:** 
+* **Max characters:** 50
+* **Tooltip Text:** URL of organization, if applicable. Include the http://
 * **Cardinality:** 1
 * **Translatable:** Yes
 
@@ -132,8 +132,8 @@ Create as a repeating field so users can enter multiple titles
 * **Label:** Organization 2 Name
 * **Type:** Text (plain)
 * **Required:** No
-* **Max characters:** 
-* **Tooltip Text:** 
+* **Max characters:** 50 
+* **Tooltip Text:** Generally a Subdivision or Lab 
 * **Cardinality:** 1
 * **Translatable:** Yes
 
@@ -143,8 +143,8 @@ Create as a repeating field so users can enter multiple titles
 * **Label:** Organization 2 URL
 * **Type:** Text (plain)
 * **Required:** No
-* **Max characters:** 
-* **Tooltip Text:** 
+* **Max characters:** 50
+* **Tooltip Text:** URL of organization, if applicable. Include the http://
 * **Cardinality:** 1
 * **Translatable:** Yes
 
@@ -154,7 +154,7 @@ Create as a repeating field so users can enter multiple titles
 * **Label:** Campus 
 * **Type:** Dropdown
 * **Required:** No
-* **Max characters:** 
+* **Max characters:** 50
 * **Tooltip Text:** 
 * **Cardinality:** 1
 * **Translatable:** Yes
@@ -165,8 +165,8 @@ Create as a repeating field so users can enter multiple titles
 * **Label:** Building/Room Number 
 * **Type:** Text (plain)
 * **Required:** No
-* **Max characters:** 
-* **Tooltip Text:** 
+* **Max characters:** 50
+* **Tooltip Text:** Building number and room number should be prefixed with identification, and separated with a comma (Building 31, Room 7492)
 * **Cardinality:** 1
 * **Translatable:** Yes
 
@@ -176,8 +176,8 @@ Create as a repeating field so users can enter multiple titles
 * **Label:** Phone Number
 * **Type:** Text (plain)
 * **Required:** No
-* **Max characters:** 
-* **Tooltip Text:** 
+* **Max characters:** 50 
+* **Tooltip Text:** Phone numbers should only use dashes, no parentheses. Extensions should be indicated with a comma and then ext. 555-555-5555, ext. 555      1-800-555-5555
 * **Cardinality:** 1
 * **Translatable:** Yes
 
@@ -187,7 +187,7 @@ Create as a repeating field so users can enter multiple titles
 * **Label:** Email Address 
 * **Type:** Text (plain)
 * **Required:** No
-* **Max characters:** 
+* **Max characters:** 50
 * **Tooltip Text:** 
 * **Cardinality:** 1
 * **Translatable:** Yes
@@ -198,8 +198,8 @@ Create as a repeating field so users can enter multiple titles
 * **Label:** LinkedIn Profile handle 
 * **Type:** Text (plain)
 * **Required:** No
-* **Max characters:** 
-* **Tooltip Text:** 
+* **Max characters:** 100
+* **Tooltip Text:** Enter just the profile name for the LinkedIn page, as it appears at the end of the profile URL:  https://www.linkedin.com/in/profilename  is profilename 
 * **Cardinality:** 1
 * **Translatable:** Yes
 
@@ -209,8 +209,8 @@ Create as a repeating field so users can enter multiple titles
 * **Label:** Twitter Profile handle 
 * **Type:** Text (plain)
 * **Required:** No
-* **Max characters:** 
-* **Tooltip Text:** 
+* **Max characters:** 50
+* **Tooltip Text:** Enter just the twitter profile name, as it would appear at the end of the profile URL: https://www.twitter.com/profilename is profilename
 * **Cardinality:** 1
 * **Translatable:** Yes
 
@@ -220,10 +220,10 @@ Create as a repeating field so users can enter multiple titles
 * **Label:** Scientific Publications 
 * **Type:** Text (plain)
 * **Required:** No
-* **Max characters:** 
+* **Max characters:** 50
 * **Validation Rules**
    * Valid URL
-* **Tooltip Text:** 
+* **Tooltip Text:** Link to individual publication or listing of scientific publications. Include the http://.  Text on front end will read “Scientific Publications” 
 * **Cardinality:** 1
 * **Translatable:** Yes
 
