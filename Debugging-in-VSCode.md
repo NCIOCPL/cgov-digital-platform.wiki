@@ -13,7 +13,9 @@ make install
 echo "[xdebug]" > /etc/php/7.2/apache2/conf.d/20-xdebug.ini
 echo zend_extension=xdebug.so >> /etc/php/7.2/apache2/conf.d/20-xdebug.ini
 echo xdebug.remote_enable=1 >> /etc/php/7.2/apache2/conf.d/20-xdebug.ini
-echo 'xdebug.remote_host="localhost"' >> /etc/php/7.2/apache2/conf.d/20-xdebug.ini
+echo xdebug.remote_connect_back=0 >> /etc/php/7.2/apache2/conf.d/20-xdebug.ini
+echo xdebug.max_nesting_level=250 >> /etc/php/7.2/apache2/conf.d/20-xdebug.ini
+echo xdebug.remote_host=host.docker.internal >> /etc/php/7.2/apache2/conf.d/20-xdebug.ini
 /etc/init.d/apache2 reload
 ```
 
