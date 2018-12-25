@@ -38,7 +38,7 @@ An information-rich content page that supports some structured information, like
 * Required: No
 * Max characters: N/A
 * Tooltip Text: *TBD*
-* **Cardinality:** *
+* **Cardinality:** Multiple
 * **Translatable:** Yes
 * Uses paragraphs_asymmetric_translation_widgets for edit widget. (Important in order to allow translatable)
 #### Body Section (Paragraph Type)
