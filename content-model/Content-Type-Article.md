@@ -20,7 +20,6 @@ An information-rich content page that supports some structured information, like
 * [Reviewed Date](Common-Fields#Content-Dates)
 * [Date Display Mode](Common-Fields#Content-Dates)
 * [Intro Text](Common-Fields#Intro-Text)
-* [Body - TBD](Common-Fields#Body)
 * [Lead Image](Common-Fields#Lead-Image)
 * [Promotional Image](Common-Fields#Promotional-Image)
 * [Related Resources](Common-Fields#Related-Resources)
@@ -31,6 +30,38 @@ An information-rich content page that supports some structured information, like
 * [Search Engine Restrictions](Common-Fields#Search-Engine-Restrictions)
 
 ### Unique Fields to This Content Type
+### Article Body* 
+* **Field Name:** field_article_body
+* **Label:** Body
+* **Type:** Paragraphs
+  * **Allowed Types:** Body Section
+* Required: No
+* Max characters: N/A
+* Tooltip Text: *TBD*
+* **Cardinality:** *
+* **Translatable:** Yes
+* Uses paragraphs_asymmetric_translation_widgets for edit widget. (Important in order to allow translatable)
+#### Body Section (Paragraph Type)
+##### Heading
+* **Field Name:** field_body_section_heading
+* **Label:** Heading
+* **Type:** Text (plain)
+* Required: No
+* Max characters: 255
+* Tooltip Text: *TBD*
+* **Cardinality:** 1
+* **Translatable:** Yes
+##### Content
+* **Field Name:** field_body_section_content
+* **Label:** Content
+* **Type:** Text (Formatted, Long)
+* Required: No
+* Max characters: N/A
+* Tooltip Text: *TBD*
+* **Cardinality:** 1
+* **Translatable:** Yes
+* **Should use basic HTML format, when it becomes selectable**
+
 
 ## Form Display Order
 How the fields should display on the form
