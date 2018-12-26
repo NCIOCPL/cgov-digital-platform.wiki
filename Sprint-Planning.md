@@ -159,6 +159,18 @@
 **Genetics Professional Search [#216](https://github.com/NCIOCPL/cgov-digital-platform/issues/216)**
 
 ## Sprint 6: 2/4 - 2/15
+
+### Sprint 6 Staffing
+* Bryan Pizzillo (100%)
+* Adrian Cofie (100%)
+* Blair Learn (100%)
+* Brendan Beltz (100%)
+* Sarina Padilla (100%)
+* Dion D'Aquino (90%)
+* George Popkhadze (50%)
+* Bob Kline (100%)
+* Brian Gallagher (100%)
+
 ### Content Types
 * Landing Page - News & Events Layout
 * Institution
@@ -193,6 +205,18 @@
 * Reference Tool Tips
 
 ## Sprint 7: 2/18 - 3/1
+
+### Sprint 7 Staffing
+* Bryan Pizzillo (100%)
+* Adrian Cofie (100%)
+* Blair Learn (100%)
+* Brendan Beltz (100%)
+* Sarina Padilla (100%)
+* Dion D'Aquino (90%)
+* George Popkhadze (50%)
+* Bob Kline (100%)
+* Brian Gallagher (100%)
+
 ### Content Type
 * Biography
 * Event
@@ -217,6 +241,18 @@
 * Test Caching (clearing cache, performance, etc.)
 
 ## Sprint 8: 3/4 - 3/15
+
+### Sprint 8 Staffing
+* Bryan Pizzillo (100%)
+* Adrian Cofie (100%)
+* Blair Learn (100%)
+* Brendan Beltz (100%)
+* Sarina Padilla (100%)
+* Dion D'Aquino (50%???)
+* George Popkhadze (50%)
+* Bob Kline (100%)
+* Brian Gallagher (100%)
+
 ### Supporting Content
 * Video Carousel [#221](https://github.com/NCIOCPL/cgov-digital-platform/issues/221)
 * File [#233](https://github.com/NCIOCPL/cgov-digital-platform/issues/233)
@@ -234,6 +270,18 @@
 * DCEG
 
 ## Sprint 9: 3/18 - 3/29
+
+### Sprint 9 Staffing
+* Bryan Pizzillo (100%)
+* Adrian Cofie (100%)
+* Blair Learn (100%)
+* Brendan Beltz (100%)
+* Sarina Padilla (100%)
+* Dion D'Aquino (50%???)
+* George Popkhadze (100%???)
+* Bob Kline (100%)
+* Brian Gallagher (100%)
+
 ### Forms
 * Form Content Type [#218](https://github.com/NCIOCPL/cgov-digital-platform/issues/218)
 * Contact Us [#236](https://github.com/NCIOCPL/cgov-digital-platform/issues/236)
@@ -252,4 +300,10 @@
 
 ## Sprint 10: 4/1 - 4/12
 
-Go-Live is 5/1.
+Phase 1 Go-Live is 5/1.
+
+## Hypercare Sprint 1: 5/2 - 5/16
+
+## Hypercare Sprint 2: 5/17 - 5/31
+
+# Phase 2 Sprints
