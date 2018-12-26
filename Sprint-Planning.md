@@ -1,5 +1,14 @@
 ## Sprint 4: 1/2 - 1/18
 
+### Sprint 4 Staffing
+* Bryan Pizzillo (100%)
+* Adrian Cofie (100%)
+* Blair Learn (90%)
+* Brendan Beltz (100%)
+* Sarina Padilla (90%)
+* Bob Kline (100%)
+* Brian Gallagher (100%)
+
 ### Navigation Structure (Adrian)
 * Create site section vocabulary [#173](https://github.com/NCIOCPL/cgov-digital-platform/issues/173)
 * Create a common field for Pretty URL name [#174](https://github.com/NCIOCPL/cgov-digital-platform/issues/174)
@@ -70,6 +79,18 @@
 ### Home/Landing Page rev 2 [#168](https://github.com/NCIOCPL/cgov-digital-platform/issues/168) (Adrian/Brendan)
 
 ## Sprint 5: 1/21 - 2/1
+
+### Sprint 5 Staffing
+* Bryan Pizzillo (100%)
+* Adrian Cofie (100%)
+* Blair Learn (100%)
+* Brendan Beltz (100%)
+* Sarina Padilla (100%)
+* Dion D'Aquino (90%)
+* George Popkhadze (50%)
+* Bob Kline (100%)
+* Brian Gallagher (100%)
+
 ### Navigation Structure
 * Mega Menu [#342](https://github.com/NCIOCPL/cgov-digital-platform/issues/342) 
 * Section Navigation [#343](https://github.com/NCIOCPL/cgov-digital-platform/issues/343) 
