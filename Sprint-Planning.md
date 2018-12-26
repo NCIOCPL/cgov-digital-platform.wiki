@@ -78,7 +78,7 @@
 
 ### Home/Landing Page rev 2 [#168](https://github.com/NCIOCPL/cgov-digital-platform/issues/168) (Adrian/Brendan)
 
-## Sprint 5: 1/21 - 2/1
+## Sprint 5: 1/22 - 2/1
 
 ### Sprint 5 Staffing
 * Bryan Pizzillo (100%)
