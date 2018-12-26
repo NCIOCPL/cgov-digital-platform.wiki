@@ -204,7 +204,7 @@
 * Exit Disclaimer (External Links)
 * Reference Tool Tips
 
-## Sprint 7: 2/18 - 3/1
+## Sprint 7: 2/19 - 3/1
 
 ### Sprint 7 Staffing
 * Bryan Pizzillo (100%)
