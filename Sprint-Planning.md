@@ -278,7 +278,7 @@
 * Brendan Beltz (100%)
 * Sarina Padilla (100%)
 * Dion D'Aquino (50%???)
-* George Popkhadze (100%???)
+* George Popkhadze (75%???)
 * Bob Kline (100%)
 * Brian Gallagher (100%)
 
@@ -300,9 +300,31 @@
 
 ## Sprint 10: 4/1 - 4/12
 
+### Sprint 10 Staffing
+* Bryan Pizzillo (100%)
+* Adrian Cofie (100%)
+* Blair Learn (100%)
+* Brendan Beltz (100%)
+* Sarina Padilla (100%)
+* Dion D'Aquino (90%???)
+* George Popkhadze (100%???)
+* Bob Kline (100%)
+* Brian Gallagher (100%)
+
 Phase 1 Go-Live is 5/1.
 
 ## Hypercare Sprint 1: 5/2 - 5/16
+
+### Hypercare Sprint 1 Staffing
+* Bryan Pizzillo (100%)
+* Adrian Cofie (100%)
+* Blair Learn (100%)
+* Brendan Beltz (100%)
+* Sarina Padilla (100%)
+* Dion D'Aquino (90%???)
+* George Popkhadze (100%???)
+* Bob Kline (100%)
+* Brian Gallagher (100%)
 
 ## Hypercare Sprint 2: 5/17 - 5/31
 
