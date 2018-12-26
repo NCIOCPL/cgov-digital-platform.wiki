@@ -47,7 +47,7 @@
 * Back to Top [#304](https://github.com/NCIOCPL/cgov-digital-platform/issues/304)
 * Footer [#305](https://github.com/NCIOCPL/cgov-digital-platform/issues/305)
 
-### www.cancer Demo Assets
+### www.cancer Demo Assets (Adrian / Brendan)
 * Banner [#312](https://github.com/NCIOCPL/cgov-digital-platform/issues/312)
 * Utility Bar [#313](https://github.com/NCIOCPL/cgov-digital-platform/issues/313)
 * Back to Top [#314](https://github.com/NCIOCPL/cgov-digital-platform/issues/314)
@@ -322,10 +322,23 @@ Phase 1 Go-Live is 5/1.
 * Brendan Beltz (100%)
 * Sarina Padilla (100%)
 * Dion D'Aquino (90%???)
-* George Popkhadze (100%???)
+* George Popkhadze (100%)
 * Bob Kline (100%)
 * Brian Gallagher (100%)
 
 ## Hypercare Sprint 2: 5/17 - 5/31
+
+### Hypercare Sprint 2 Staffing
+* Bryan Pizzillo (100%)
+* Adrian Cofie (100%)
+* Blair Learn (100%)
+* Brendan Beltz (100%)
+* Sarina Padilla (100%)
+* Dion D'Aquino (90%???)
+* George Popkhadze (100%)
+* Bob Kline (100%)
+* Brian Gallagher (100%)
+
+Hypercare Go Live is 6/10.
 
 # Phase 2 Sprints
