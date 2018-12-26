@@ -26,4 +26,4 @@
   * [Tools](Development-Tools)
   * [Debugging in VSCode](Debugging-in-VSCode)
 * Project Management
-* * [Sprint Planning] (Sprint-Planning)
+  * [Sprint Planning](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Sprint-Planning)
