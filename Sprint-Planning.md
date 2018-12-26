@@ -87,6 +87,7 @@
 * Brendan Beltz (100%)
 * Sarina Padilla (100%)
 * Dion D'Aquino (90%)
+* Min Gao (60%)
 * George Popkhadze (50%)
 * Bob Kline (100%)
 * Brian Gallagher (100%)
