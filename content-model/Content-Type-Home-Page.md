@@ -77,6 +77,7 @@ The starting point of the Cancer.gov website. As an introductory page to the web
 How the fields should display on the form
 
 ## Page Display
+News & Events Home/Landing Page: https://hzgfzw.axshare.com/#g=1&p=news___events_landing_homepage
 
 
 
