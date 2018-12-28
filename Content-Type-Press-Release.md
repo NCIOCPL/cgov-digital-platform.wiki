@@ -11,6 +11,7 @@
   * Will this still be needed in Drupal? See first two PRs on the [2013 list page](https://www.cancer.gov/news-events/press-releases/2013) display a 2014 date
 * Search Filter Tag (Enter terms to define content for dynamic lists)
   * Needed as it is now or will dynamic lists be handled differently in Drupal?
+* Syndication - did not include in the common fields list below. Just want to verify
 
 
 ## Naming
@@ -36,14 +37,49 @@
 * [Promotional Image](Common-Fields#Promotional-Image)
 * [Citations](Common-Fields#Citations)
 * [Public Use Text](Common-Fields#Public-Use) - Default to unchecked
-* [Syndicate](Common-Fields#Syndicate) - Default to unchecked
-* [Syndication Keywords](Common-Fields#Syndication-Keywords)
 * [Search Engine Restrictions](Common-Fields#Search-Engine-Restrictions)
 
 ### Unique Fields to This Content Type
+#### Press Release Type (see Things to Discuss at top)
+* **Field Name:** field_press_release_type
+* **Label:** Press Release Type
+* **Type:** dropdown or text (plain)
+* **Required:** No
+* **Cardinality:**
+* **Translatable:**
+
+#### Sort Date (see Things to Discuss at top)
+* **Field Name:** field_sort_date
+* **Label:** Sort Date
+* **Type:** Date
+* **Required:** No
+* **Tooltip Text:** Select the date to be used to sort content. This date will override the posted date (for sorting)
+* **Cardinality:** 1
+* **Translatable:** Yes
+
+#### Search Filter Tag (see Things to Discuss at top)
 
 ## Form Display Order
 How the fields should display on the form
+* Page Title
+* Browser Title
+* Short Title
+* Card Title
+* Meta Description
+* List Description
+* Feature Card Description
+* Pretty URL (group with selecting site section?)
+* Body
+* Lead Image
+* Promotional Image
+* Dates (Posted, Updated, Reviewed)
+* Sort Date
+* Press Release Type
+* Related Resources
+* Citations
+* Public Use Text
+* Search Engine Restrictions
 
 
 ## Page Display
+Press Release listing page: https://hzgfzw.axshare.com/#g=1&p=press_release_listing_page 
