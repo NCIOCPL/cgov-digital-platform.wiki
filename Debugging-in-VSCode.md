@@ -1,8 +1,8 @@
 In order to debug in your IDE you will need to first build and install `xdebug` in the container:
 
 ```
-apt update
-apt install wget gcc make libedit-dev php-dev
+apt update -y
+apt install -y wget gcc make libedit-dev php-dev
 cd
 wget https://xdebug.org/files/xdebug-2.6.1.tgz
 tar xf xdebug-2.6.1.tgz
