@@ -5,13 +5,15 @@
 
 # Issues to Track
 
-## Content Translation:
+## Translation:
 * https://www.drupal.org/project/drupal/issues/2599228 - Programmatically created translatable content type returns SQL error on content creation.
   * This prevents the packaging of translated content types (Article and Landing) 
 * https://www.drupal.org/project/drupal/issues/2770113 - Allow to skip translations import
   * When language is enabled and English is not the one and only language, the Drupal installer breaks trying to download the language because Interface Translation (locale) is not enabled. Workaround was to enable locale and deal with a host of other issues.
 * https://www.drupal.org/project/drupal/issues/2666998 - Profile override config language.types.yml might not be imported correctly during installation
   * When Interface Translation (locale) is enabled, it handles Interface and Content negotiations the same. Workaround was to do it in code in install hook.
+* https://www.drupal.org/project/drupal/issues/2845437 - Process translation config files for custom modules
+  * Not an immediate issue, but if we want to translate our workflow states or anything else, this will bite us.
 
 ## Workflow
 * https://www.drupal.org/project/drupal/issues/2953331 - Sort of the moderated content queue page by state is broken (we have turned off the sort until this bug is fixed)
