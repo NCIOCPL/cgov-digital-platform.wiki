@@ -14,6 +14,8 @@
   * When Interface Translation (locale) is enabled, it handles Interface and Content negotiations the same. Workaround was to do it in code in install hook.
 * https://www.drupal.org/project/drupal/issues/2845437 - Process translation config files for custom modules
   * Not an immediate issue, but if we want to translate our workflow states or anything else, this will bite us.
+* https://www.drupal.org/project/drupal/issues/3023076 - Installing language programmatically will not install local translations
+  * This is affecting our install profiles. Adding a language through code does not install our translations.
 
 ## Workflow
 * https://www.drupal.org/project/drupal/issues/2953331 - Sort of the moderated content queue page by state is broken (we have turned off the sort until this bug is fixed)
