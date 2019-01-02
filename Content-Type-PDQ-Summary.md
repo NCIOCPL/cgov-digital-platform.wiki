@@ -34,10 +34,9 @@ Contains the content of a single PDQ Cancer Information Summary.
 
 * meta_keywords(?)
 * [Feature Card Description](Common-Fields#feature-card-description) (short_description)
-* date_first_published - load from /Summary/DateFirstPublished if present, null otherwise.
-* date_last_modified - load from /Summary/DateLastModified if present, null otherwise.
+* [Posted Date](Common-Fields#posted-date) date_first_published - load from /Summary/DateFirstPublished if present, null otherwise.
+* [Updated Date](Common-Fields#updated-date) - load from /Summary/DateLastModified if present, null otherwise.
 
-* date_next_review
 * table_of_contents
 * [Public Use](Common-Fields#public-use) Always set true
 
