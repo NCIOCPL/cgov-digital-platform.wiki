@@ -96,7 +96,7 @@ Content dates are the dates which are displayed on the front-end. These differ f
 ### Posted Date
 * **Field Name:** field_date_posted
 * **Label:** Posted Date
-* **Type:** Date
+* **Type:** Date (date only)
 * **Widget:** 
 * Required: Yes
   * Defaults to current date
@@ -107,7 +107,7 @@ Content dates are the dates which are displayed on the front-end. These differ f
 ### Reviewed Date
 * **Field Name:** field_date_reviewed
 * **Label:** Reviewed Date
-* **Type:** Date
+* **Type:** Date (date only)
 * **Widget:** 
 * Required: Yes
   * Defaults to current date
@@ -118,7 +118,7 @@ Content dates are the dates which are displayed on the front-end. These differ f
 ### Updated Date
 * **Field Name:** field_date_updated
 * **Label:** Updated Date
-* **Type:** Date
+* **Type:** Date (date only)
 * **Widget:** 
 * Required: Yes
   * Defaults to current date
