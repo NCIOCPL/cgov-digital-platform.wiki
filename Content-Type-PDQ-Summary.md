@@ -41,15 +41,15 @@ Contains the content of a single PDQ Cancer Information Summary.
 * date_last_reviewed
 * date_next_review
 * table_of_contents
-* public_use
+* [Public Use](Common-Fields#public-use) Always set true
 
 
 ### Unique Fields to This Content Type
 
 * **CDR ID** Database identifier from the CDR
-* **summary_type** One of "Genetics", "Integrative, alternative, and complementary therapies", "Prevention", "Screening", "Supportive care", or "Treatment"
-* **audience** One of "Patients" or "Health professionals"
-* **
+* **Summary Type** One of "Genetics", "Integrative, alternative, and complementary therapies", "Prevention", "Screening", "Supportive care", or "Treatment" (Is this still needed?)
+* **Audience** One of "Patients" or "Health professionals" (Is this still needed?)
+
 
 #### Sections
 
