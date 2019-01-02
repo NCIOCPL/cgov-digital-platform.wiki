@@ -168,7 +168,9 @@ This is used for promotional images
 ## Other Common Fields
 ### Pretty URL 
 Used as the "tail" of the URL. When building URL aliases for the page, the parent section's pretty URL path is pre-pended to this. If empty, then the page inherits the parent section's pretty URL path as its alias.
-* Not required
+* **Field Name:** pretty_url
+* **Label:** Pretty URL
+* Required: No
 * Max Characters: 100
 * Validation Rules:
   * No capital letters
@@ -222,15 +224,20 @@ Used to syndicate content out to HHS - is this allowed for all microsites?
 
 ### Syndication Keywords
 Keywords that are used for HHS Syndication
-* Not required
-* Is this an open-ended taxonomy?
-* This would only be available on content types that are syndicated
+* **Field Name:** syndication_keywords
+* **Label:** Syndication Keywords
+* Required: No
+* **Type:** Is this an open-ended taxonomy?
+* Validations:
+   * This would only be available on content types that are syndicated
+* Tooltip Text: 
+* **Cardinality:** 
 * *Translatable:* Yes
 
 ### Public Use 
 Used to display whether the information on the page is considered to be for public use/reuse.  For articles and blog posts, this should be default to checked. 
 * **Field Name:** field_public_use
-* **Label:** Public Use?
+* **Label:** Public Use
 * **Type:** Checkbox **(default depends on content type, see each content type)**
 * Required: No
 * Validations:
