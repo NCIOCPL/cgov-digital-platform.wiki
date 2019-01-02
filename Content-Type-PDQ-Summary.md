@@ -28,11 +28,28 @@ Contains the content of a single PDQ Cancer Information Summary.
 
 ## Fields
 ### Common Fields
-* [Page Title](Common-Fields#Page-Title)
+* [Page Title](Common-Fields#Page-Title) (long_title)
+* long_description
+* browser_title(?)
+* meta_description(?)
+* meta_keywords(?)
+* [Feature Card Description](Common-Fields#feature-card-description) (short_description)
+* short_title
+* card_title
+* date_first_published
+* date_last_modified
+* date_last_reviewed
+* date_next_review
+* table_of_contents
+* public_use
+
 
 ### Unique Fields to This Content Type
 
 * **CDR ID** Database identifier from the CDR
+* **summary_type** One of "Genetics", "Integrative, alternative, and complementary therapies", "Prevention", "Screening", "Supportive care", or "Treatment"
+* **audience** One of "Patients" or "Health professionals"
+* **
 
 #### Sections
 
