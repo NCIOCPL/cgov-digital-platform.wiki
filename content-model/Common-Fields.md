@@ -194,12 +194,12 @@ Users should be able to select any(?) nodes, select media types (videos, infogra
 Used to indicate how this page should be handled by both internal (sitewide search) and external (google) search engines.
 * **Field Name:** field_search_engine_restrictions
 * **Label:** Search Engine Restrictions
-* **Type:** List with multiple selections
+* **Type:** Checkbox or radio dial
   * Include in search (default value)
   * Exclude from Search
 * Required: Yes
 * Validations:
-  * Multiple options
+  * Include in search would be selected by default, with the option to switch to exclude
 * Tooltip Text: 
 * App Modules should not show up in the sitemap. Its the job of the app module to "deal" with its own sitemap. See [NCISEO-151](https://tracker.nci.nih.gov/browse/NCISEO-151))
 * **Cardinality:** 1
