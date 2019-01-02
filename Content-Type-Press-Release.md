@@ -33,7 +33,7 @@
 * [Reviewed Date](Common-Fields#Content-Dates)
 * [Date Display Mode](Common-Fields#Content-Dates)
 * [Body](Common-Fields#Body)
-* [Lead Image](Common-Fields#Lead-Image)
+* [Article Image](Common-Fields#article-image)
 * [Promotional Image](Common-Fields#Promotional-Image)
 * [Citations](Common-Fields#Citations)
 * [Public Use Text](Common-Fields#Public-Use) - Default to unchecked
@@ -70,7 +70,7 @@ How the fields should display on the form
 * Feature Card Description
 * Pretty URL (group with selecting site section?)
 * Body
-* Lead Image
+* Article Image
 * Promotional Image
 * Dates (Posted, Updated, Reviewed)
 * Sort Date
