@@ -1,5 +1,3 @@
-# THIS IS A DRAFT!
-
 
 ## Naming
 * **Display Name:** PDQ Summary
@@ -10,19 +8,20 @@ Contains the content of a single PDQ Cancer Information Summary.
 
 ## Fields
 ### Common Fields
-* [Page Title](Common-Fields#Page-Title) - load from /Summary/SummaryTitle
-* [Short Title](Common-Fields#short-title) - load from /Summary/AltTitle[@TitleType = 'Short']
-* [List Description](Common-Fields#list-description) - load from /Summary/SummaryMetaData/SummaryDescription
-* [Syndication Keywords](Common-Fields#syndication-keywords) - load from /Summary/SummaryMetaData/SummaryKeyWords/SummaryKeyWord
-* [Posted Date](Common-Fields#posted-date) date_first_published - load from /Summary/DateFirstPublished if present, null otherwise.
-* [Updated Date](Common-Fields#updated-date) - load from /Summary/DateLastModified if present, null otherwise.
+* [Page Title](Common-Fields#Page-Title) - load from `/Summary/SummaryTitle`
+* [Short Title](Common-Fields#short-title) - load from `/Summary/AltTitle[@TitleType = 'Short']`
+* [List Description](Common-Fields#list-description) - load from `/Summary/SummaryMetaData/SummaryDescription`
+* [Syndication Keywords](Common-Fields#syndication-keywords) - load from `/Summary/SummaryMetaData/SummaryKeyWords/SummaryKeyWord`
+* [Posted Date](Common-Fields#posted-date) date_first_published - load from `/Summary/DateFirstPublished` if present, null otherwise.
+* [Updated Date](Common-Fields#updated-date) - load from `/Summary/DateLastModified` if present, null otherwise.
 * [Public Use](Common-Fields#public-use) Always set true
 
 
 ### Unique Fields to This Content Type
 
 * **CDR ID** Database identifier from the CDR
-* **Summary Type** One of "Genetics", "Integrative, alternative, and complementary therapies", "Prevention", "Screening", "Supportive care", or "Treatment" (Is this still needed?)
+* **Summary Type** One of "Genetics", "Integrative, alternative, and complementary therapies", "Prevention", "Screening", "Supportive care", or "Treatment". Load from `/Summary/SummaryMetaData/SummaryType`
+  * (Is this still needed?)
 * **Audience** One of "Patients" or "Health professionals" (Is this still needed?)
 * **table_of_contents(?)**
 
