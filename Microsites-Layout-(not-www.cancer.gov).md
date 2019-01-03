@@ -2,6 +2,7 @@ This should provide documentation on the layout for microsites (e.g. linkback ba
 
 ## Available Content Types
 ### Homepage/Landing Page
+https://hzgfzw.axshare.com/#g=1&p=non_cgov_microsite_homepage
 ### Topic/Mini-Landing Page
 ### Article
 ### General 
