@@ -1,15 +1,15 @@
 **Example Article:**
 
-Below 
+Below is example YAML for the creation of an Article content item.
 
-- entity: "node"
+``` - entity: "node"
   type: "cgov_article"
   title: "Anemia and Cancer Treatment"
   langcode: en
   status: 1
   moderation_state:
     value: 'published'
-  body:
+  field_article_body:
     - format: "full_html"
       value: |
        <div class="rxbodyfield">
@@ -78,11 +78,10 @@ Below
     value: "Anemia and Cancer Treatment"
   field_date_updated:
     value: "2018-12-12T22:25:11"
-
-
+```
 
 Populating an image field:
-
+```
   field_image:
     - '#process':
         callback: 'file'
@@ -90,11 +89,11 @@ Populating an image field:
           # The bundle of the entity type.
           - 'image'
           # For this callback our additional arguments are telling what file we want.
-          # By default, images are searched for within an `images` directory beside the
-          # `content` directory containing our content files.
+          # By default, images are searched for within an images directory beside the
+          # content directory containing our content files.
           - filename: 'demo-image.jpg'
       # Additional properties needed for a reference field may be defined at the same
       # level as the process indicator.
       alt: "Don't forget the alt text."
 
-
+```
