@@ -85,7 +85,7 @@ Press Release listing page: https://hzgfzw.axshare.com/#g=1&p=press_release_list
   * currently not in use - can we remove?
 * Tag Cloud (Enter tags that are relevant to work with tag cloud)
   * is this still a working thing?  This can be removed.
-* Public Archive - do we need to keep this? 
+* Public Archive - do we need to keep this? Is this functionality still working?  If so, we may want to keep it
 * Search Filter Tag (Enter terms to define content for dynamic lists)
   * Needed as it is now or will dynamic lists be handled differently in Drupal?
 * Syndication - did not include in the common fields list below. Just want to verify
