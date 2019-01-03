@@ -24,7 +24,7 @@ Contains the content of a single PDQ Cancer Information Summary.
 * **CDR ID** Database identifier from the CDR
 * **Summary Type** One of "Genetics", "Integrative, alternative, and complementary therapies", "Prevention", "Screening", "Supportive care", or "Treatment" (Is this still needed?)
 * **Audience** One of "Patients" or "Health professionals" (Is this still needed?)
-* table_of_contents(?)
+* **table_of_contents(?)**
 
 
 #### Sections
