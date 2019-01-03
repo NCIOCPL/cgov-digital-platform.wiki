@@ -16,7 +16,6 @@ Contains the content of a single PDQ Cancer Information Summary.
 * [Syndication Keywords](Common-Fields#syndication-keywords) - load from /Summary/SummaryMetaData/SummaryKeyWords/SummaryKeyWord
 * [Posted Date](Common-Fields#posted-date) date_first_published - load from /Summary/DateFirstPublished if present, null otherwise.
 * [Updated Date](Common-Fields#updated-date) - load from /Summary/DateLastModified if present, null otherwise.
-* table_of_contents(?)
 * [Public Use](Common-Fields#public-use) Always set true
 
 
@@ -25,6 +24,7 @@ Contains the content of a single PDQ Cancer Information Summary.
 * **CDR ID** Database identifier from the CDR
 * **Summary Type** One of "Genetics", "Integrative, alternative, and complementary therapies", "Prevention", "Screening", "Supportive care", or "Treatment" (Is this still needed?)
 * **Audience** One of "Patients" or "Health professionals" (Is this still needed?)
+* table_of_contents(?)
 
 
 #### Sections
