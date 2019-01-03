@@ -67,7 +67,7 @@ Used for all manual and dynamic lists (except compact list) , and thumbnail card
 * **Field Name:** field_list_description
 * **Label:** List Description
 * **Type:** Text (plain)
-* **Required**: NO
+* **Required**: No
 * Max Characters: 320
 * Validation Rules:
   * No HTML allowed in this field
@@ -81,7 +81,7 @@ Used for feature cards, and compact lists
 * **Field Name:** field_feature_card_description
 * **Label:** Feature Card Description
 * **Type:** Text (plain)
-* Not required
+* **Required**: No
   * If this field is empty, nothing displays
 * Max Characters: 255
 * Validation Rules:
@@ -93,34 +93,34 @@ Used for feature cards, and compact lists
 ## Content Dates
 Content dates are the dates which are displayed on the front-end. These differ from system dates, as content owners do not usually set/modify the update date unless there were significant changes to the content. (e.g. information from new publications change treatment options)
 
-### Posted Date
+### Posted Date*
 * **Field Name:** field_date_posted
 * **Label:** Posted Date
 * **Type:** Date (date only)
 * **Widget:** 
-* Required: Yes
+* **Required**: Yes
   * Defaults to current date
 * Tooltip Text: Date the content was posted. Defaults to today's date but can be overridden. [Display, Date]
 * **Cardinality:** 1
 * **Translatable:** Yes
 
-### Reviewed Date
+### Reviewed Date *
 * **Field Name:** field_date_reviewed
 * **Label:** Reviewed Date
 * **Type:** Date (date only)
 * **Widget:** 
-* Required: Yes
+* **Required**: Yes
   * Defaults to current date
 * Tooltip Text: Date that the content was last reviewed by subject matter expert. Defaults to today's date but can be overridden. 
 * **Cardinality:** 1
 * **Translatable:** Yes
 
-### Updated Date
+### Updated Date *
 * **Field Name:** field_date_updated
 * **Label:** Updated Date
 * **Type:** Date (date only)
 * **Widget:** 
-* Required: Yes
+* **Required**: Yes
   * Defaults to current date
 * Tooltip Text: Date that changes were published to body text of page.
 * **Cardinality:** 1
@@ -134,7 +134,7 @@ Content dates are the dates which are displayed on the front-end. These differ f
   * Reviewed Date
   * Updated Date
 * **Widget:** 
-* Required: No
+* **Required**: No
 * Tooltip Text: Select which date to display. [Displays on page, beneath the body text. On lists, most recent date is displayed.]
 * **Cardinality:** 1
 * **Translatable:** Yes
@@ -147,7 +147,7 @@ This is used for the main image on an article content type (top right image), an
 * **Label:** Article Image
 * **Type:** Entity Reference
   * Allows media:image
-* Required: No
+* **Required**: No
 * Tooltip Text: 
 * **Cardinality:** 1
 * **Translatable:** Yes
@@ -159,7 +159,7 @@ This is used for promotional images
 * **Label:** Promotional Image
 * **Type:** Entity Reference
   * Allows media:image
-* Required: No
+* **Required**: No
   ** If not provided, the article image will be used if it is a content type that has an article image. Otherwise no image is displayed.
 * Tooltip Text: 
 * **Cardinality:** 1
@@ -170,7 +170,7 @@ This is used for promotional images
 Used as the "tail" of the URL. When building URL aliases for the page, the parent section's pretty URL path is pre-pended to this. If empty, then the page inherits the parent section's pretty URL path as its alias.
 * **Field Name:** pretty_url
 * **Label:** Pretty URL
-* Required: No
+* **Required**: No
 * Max Characters: 100
 * Validation Rules:
   * No capital letters
@@ -187,19 +187,19 @@ Users should be able to select any(?) nodes, select media types (videos, infogra
 * **Field Name:** field_related_resources
 * **Label:** Related Resources
 * **Type:** Link (TBD)
-* Required: No
+* **Required**: No
 * Tooltip Text: 
 * **Cardinality:** Infinite
 * **Translatable:** Yes
 
-### Search Engine Restrictions
+### Search Engine Restrictions*
 Used to indicate how this page should be handled by both internal (sitewide search) and external (google) search engines.
 * **Field Name:** field_search_engine_restrictions
 * **Label:** Search Engine Restrictions
 * **Type:** Checkbox or radio dial
   * Include in search (default value)
   * Exclude from Search
-* Required: Yes
+* **Required**: Yes
 * Validations:
   * Include in search would be selected by default, with the option to switch to exclude
 * Tooltip Text: 
@@ -208,14 +208,14 @@ Used to indicate how this page should be handled by both internal (sitewide sear
 * **Translatable:** Yes(?)
   * If the English version is do not index, should the Spanish content follow suit??
 
-### Syndicate
+### Syndicate*
 Used to syndicate content out to HHS - is this allowed for all microsites?
 * **Field Name:** field_syndicate
 * **Label:** Syndicate
 * **Type:** List with multiple selections **(default depends on content type, see each content type)**
   * Syndicate
   * Don't Syndicate
-* Required: Yes
+* **Required**: Yes
 * Validations:
   * Multiple options
 * **Cardinality:** 1
@@ -226,7 +226,7 @@ Used to syndicate content out to HHS - is this allowed for all microsites?
 Keywords that are used for HHS Syndication
 * **Field Name:** syndication_keywords
 * **Label:** Syndication Keywords
-* Required: No
+* **Required**: No
 * **Type:** Is this an open-ended taxonomy?
 * Validations:
    * This would only be available on content types that are syndicated
@@ -239,7 +239,7 @@ Used to display whether the information on the page is considered to be for publ
 * **Field Name:** field_public_use
 * **Label:** Public Use
 * **Type:** Checkbox **(default depends on content type, see each content type)**
-* Required: No
+* **Required**: No
 * Validations:
   * If this is checked, the Public Reuse text should then appear on the page
 * Tooltip Text: 
@@ -265,7 +265,7 @@ This is used on articles, factsheets, and blogs. Should we be able to pull autom
 * **Field Name:** field_citation
 * **Label:** Citations
 * **Type:** Link (TBD)
-* Required: No
+* **Required**: No
 * Tooltip Text: 
 * **Cardinality:** Infinite
 * **Translatable:** Yes
