@@ -109,18 +109,18 @@
 * Mini Landing Page (Topic Page content type will migrate into this)
 
 ### Blogs
-* Blogs
-* Blog Definition
+* Blogs [#347](https://github.com/NCIOCPL/cgov-digital-platform/issues/347)
+* Blog Definition [#348](https://github.com/NCIOCPL/cgov-digital-platform/issues/348)
 * Blog Post Content Type [#154](https://github.com/NCIOCPL/cgov-digital-platform/issues/154) 
 * Feature Cards (Clickbait)
-* Blog Navigation (Prev/Next)
-* Topic Taxonomy
+* Blog Navigation (Prev/Next) [#349](https://github.com/NCIOCPL/cgov-digital-platform/issues/349)
+* Topic Taxonomy [#350](https://github.com/NCIOCPL/cgov-digital-platform/issues/350)
 * Blog Landing Page (Blog Series)[#153](https://github.com/NCIOCPL/cgov-digital-platform/issues/153)
 * Featured Posts
-* Blog Archive 
-* Blog Category
-* Blog RSS Feeds
-* Blog Commenting (Disqus)
+* Blog Archive [#351](https://github.com/NCIOCPL/cgov-digital-platform/issues/351)
+* Blog Category [#352](https://github.com/NCIOCPL/cgov-digital-platform/issues/352)
+* Blog RSS Feeds [#356](https://github.com/NCIOCPL/cgov-digital-platform/issues/356)
+* Blog Commenting (Disqus) [#357](https://github.com/NCIOCPL/cgov-digital-platform/issues/357)
 
 ### Supporting Content
 * Image Content Type
