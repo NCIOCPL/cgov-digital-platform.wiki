@@ -24,7 +24,7 @@
 | [Institution](Content-Type-Institution) | Content Type | www (?)|
 | [Biography](Content-Type-Biography) | Content Type | All |
 | Event (new!) | Content Type | All |
-| PDQ Cancer Info Summary (also determine what to do with summaries that had the general/treatment split) | Content Type | www |
+| [PDQ Cancer Info Summary](Content-Type-PDQ-Summary) (also determine what to do with summaries that had the general/treatment split) | Content Type | www |
 | PDQ Drug Info Summary | Content Type | www |
 | General (mix of navigational and content pages) | Special Content Type | All |
 | [Topic](Content-Type-Topic-Page) (mix of navigational and content pages -- need to consider syndication and what gets shared out if syndicated -- anything that is layout based) | Special Content Type | All |
