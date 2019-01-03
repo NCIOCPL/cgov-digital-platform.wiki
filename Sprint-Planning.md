@@ -101,9 +101,9 @@
 * Breadcrumbs on Desktop and Tablet [#346](https://github.com/NCIOCPL/cgov-digital-platform/issues/346) 
 
 ### Application Modules - Sitewide Search
-* Results Page
-* Best Bets Display
-* Definition Match
+* Results Page [#292](https://github.com/NCIOCPL/cgov-digital-platform/issues/292) 
+* Best Bets Display [#294](https://github.com/NCIOCPL/cgov-digital-platform/issues/294) 
+* Definition Match [#293](https://github.com/NCIOCPL/cgov-digital-platform/issues/293) 
 
 ### Content Types
 * Mini Landing Page (Topic Page content type will migrate into this)
@@ -126,12 +126,12 @@
 * Image Content Type
 
 ### Common Display Elements
-* Main Nav/Megamenu
-* Notification Area
-* Global Search Bar
-* Mobile Site Navigation
-* Section Navigation
-* Mobile Section Navigation
+* Main Nav/Megamenu [#406](https://github.com/NCIOCPL/cgov-digital-platform/issues/406)
+* Notification Area [#407](https://github.com/NCIOCPL/cgov-digital-platform/issues/407)
+* Global Search Bar [#408](https://github.com/NCIOCPL/cgov-digital-platform/issues/408)
+* Mobile Site Navigation [#409](https://github.com/NCIOCPL/cgov-digital-platform/issues/409)
+* Section Navigation [#410](https://github.com/NCIOCPL/cgov-digital-platform/issues/410)
+* Mobile Section Navigation [#411](https://github.com/NCIOCPL/cgov-digital-platform/issues/411)
 
 ### SEO & Metadata
 * Favicon
