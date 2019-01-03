@@ -30,6 +30,6 @@ Contains the content of a single PDQ Cancer Information Summary.
 
 This is a collection of top-level sections (displayed as individual pages), each composed of a
 
-* **Section Title:** The title for this section
-* **Section ID:** Unique (within this document) identifier for this section
+* **Section Title:** The title for this section. Load from `//Summary/SummarySection/Title`
+* **Section ID:** Unique (within this document) identifier for this section. Load from `//Summary/SummarySection/@id`
 * **HTML:** The actual markup for the section
