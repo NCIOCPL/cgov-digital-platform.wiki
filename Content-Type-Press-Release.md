@@ -1,4 +1,7 @@
 ## Things to Discuss
+* Remove
+  * Intro text
+
 * Press Release Type
   * Want to verify that we need to continue to label PRs. If so, should this use a dropdown (NCI Press Release; NCI News Note; what are the other labels used?)
 * Sort Date
