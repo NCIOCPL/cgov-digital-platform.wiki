@@ -14,7 +14,6 @@ Contains the content of a single PDQ Cancer Information Summary.
 * [Short Title](Common-Fields#short-title) - load from /Summary/AltTitle[@TitleType = 'Short']
 * [List Description](Common-Fields#list-description) - load from /Summary/SummaryMetaData/SummaryDescription
 * [Syndication Keywords](Common-Fields#syndication-keywords) - load from /Summary/SummaryMetaData/SummaryKeyWords/SummaryKeyWord
-* [Feature Card Description](Common-Fields#feature-card-description) (short_description)
 * [Posted Date](Common-Fields#posted-date) date_first_published - load from /Summary/DateFirstPublished if present, null otherwise.
 * [Updated Date](Common-Fields#updated-date) - load from /Summary/DateLastModified if present, null otherwise.
 * table_of_contents(?)
