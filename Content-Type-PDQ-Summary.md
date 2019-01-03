@@ -1,25 +1,5 @@
 # THIS IS A DRAFT!
 
-## Discussion
-Which fields should be included? In addition to fields used in POC, the system currently uses the following:
-* Short title
-* Long Description
-* dates modified and published
-* summary_type
-* audience
-* meta keywords
-
-### Fields currently in POC:
-**Each summary has**
-* CDR ID
-* Title
-* URL
-* Collection of sections.
-
-**Each section is in turn composed of**
-* Section Title
-* Section ID
-* HTML
 
 ## Naming
 * **Display Name:** PDQ Summary
@@ -33,7 +13,7 @@ Contains the content of a single PDQ Cancer Information Summary.
 * [Page Title](Common-Fields#Page-Title) - load from /Summary/SummaryTitle
 * [Short Title](Common-Fields#short-title) - load from /Summary/AltTitle[@TitleType = 'Short']
 * long_description - load from /Summary/SummaryMetaData/SummaryDescription
-* meta_keywords
+* [Syndication Keywords](Common-Fields#syndication-keywords) - load from /Summary/SummaryMetaData/SummaryKeyWords/SummaryKeyWord
 * [Feature Card Description](Common-Fields#feature-card-description) (short_description)
 * [Posted Date](Common-Fields#posted-date) date_first_published - load from /Summary/DateFirstPublished if present, null otherwise.
 * [Updated Date](Common-Fields#updated-date) - load from /Summary/DateLastModified if present, null otherwise.
