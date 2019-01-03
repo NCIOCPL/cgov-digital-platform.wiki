@@ -20,7 +20,7 @@ An information-rich content page that supports some structured information, like
 * [Reviewed Date](Common-Fields#Content-Dates)
 * [Date Display Mode](Common-Fields#Content-Dates)
 * [Intro Text](Common-Fields#Intro-Text)
-* [Lead Image](Common-Fields#Lead-Image)
+* [Article Image](Common-Fields#Article-Image)
 * [Promotional Image](Common-Fields#Promotional-Image)
 * [Related Resources](Common-Fields#Related-Resources)
 * [Citations](Common-Fields#Citations)
