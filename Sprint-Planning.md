@@ -138,7 +138,7 @@
 
 ### Microsite Buildout
 * Demo Microsite [#217](https://github.com/NCIOCPL/cgov-digital-platform/issues/217) 
-* Demo Cancer.gov site
+* Demo Cancer.gov site [#394](https://github.com/NCIOCPL/cgov-digital-platform/issues/394) 
 
 ### Security and Access
 * NIH Login Authentication
