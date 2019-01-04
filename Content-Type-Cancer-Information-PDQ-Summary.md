@@ -1,7 +1,7 @@
 
 ## Naming
-* **Display Name:** PDQ Summary
-* **Machine-readable Name:** pdq_summary
+* **Display Name:** PDQ Cancer Information Summary
+* **Machine-readable Name:** pdq_cancer_info_summary
 
 ## Description
 Contains the content of a single PDQ Cancer Information Summary.
