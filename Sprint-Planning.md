@@ -176,7 +176,7 @@
 
 ### Content Types
 * Landing Page - News & Events Layout
-* Institution
+* Institution [#417](https://github.com/NCIOCPL/cgov-digital-platform/issues/417)
 * General (mix of navigational and content pages)
 
 ### Cancer Type Home Pages
