@@ -225,7 +225,7 @@
 * Biography [#418](https://github.com/NCIOCPL/cgov-digital-platform/issues/418)
 * Event
 * Infographic
-* Video
+* Video  [#419](https://github.com/NCIOCPL/cgov-digital-platform/issues/419)
 
 ### PDQ
 * Drug Info Summaries
