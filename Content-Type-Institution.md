@@ -38,7 +38,7 @@ A page to display cancer center information
 * [Search Engine Restrictions](Common-Fields#Search-Engine-Restrictions)
 
 ### Unique Fields to This Content Type
-#### Institution Name
+#### Institution Name*
 
 * **Field Name:** *This should be the Entity(node, media) Title*
 * **Label:** Institution Name
@@ -136,7 +136,7 @@ A page to display cancer center information
 * **Cardinality:** 1
 * **Translatable:** No
 
-#### State (dropdown)
+#### State
 
 * **Field Name:** field_state
 * **Label:** State 
