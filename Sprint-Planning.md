@@ -222,7 +222,7 @@
 * Brian Gallagher (100%)
 
 ### Content Type
-* Biography
+* Biography [#418](https://github.com/NCIOCPL/cgov-digital-platform/issues/418)
 * Event
 * Infographic
 * Video
