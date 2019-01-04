@@ -31,7 +31,7 @@ A page to display cancer center information
 * [Reviewed Date](Common-Fields#Content-Dates)
 * [Date Display Mode](Common-Fields#Content-Dates)
 * [Body](Common-Fields#Body)
-* [Lead Image](Common-Fields#Lead-Image)
+* [Article Image](Common-Fields#Article-Image)
 * [Promotional Image](Common-Fields#Promotional-Image)
 * [Related Resources](Common-Fields#Related-Resources)
 * [Citations](Common-Fields#Citations)
