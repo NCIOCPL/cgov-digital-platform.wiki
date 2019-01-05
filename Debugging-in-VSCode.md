@@ -6,7 +6,7 @@
 1. Copy `<project_root>`/docker/docker-compose.override.yml.sample` to `<project_root>`/docker/docker-compose.override.yml`.  This file contains local overrides to the normal docker-compose.yml. 
    * NOTE: `<project_root>`/docker/docker-compose.override.yml` is untracked.
 1. Modify `XDEBUG_SAPI=none` in `<project_root>/docker/docker.env` to be `XDEBUG_SAPI=apache2` to add debugging to apache only
-   * WARNING: You can set it to cli as well to test PHP on the command line, but things like drush and composer get VERY slow. In fact, it will cause our cgov_site profile test to segfault!
+   * WARNING: You can set it to cli as well to test PHP on the command line, but things like drush and composer get VERY slow. In fact, it will cause our cgov_site profile test to segfault! (Debugging individual tests work ok.)
 1. Start your docker stack, but when running `docker-compose` add an additional `-f <project_root>/docker/docker-compose.override.yml` 
 
 # Configure VSCode
