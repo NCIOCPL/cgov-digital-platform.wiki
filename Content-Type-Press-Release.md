@@ -25,7 +25,7 @@
 * [Posted Date](Common-Fields#Content-Dates)
 * [Updated Date](Common-Fields#Content-Dates)
 * [Reviewed Date](Common-Fields#Content-Dates)
-* [Date Display Mode](Common-Fields#Content-Dates)
+* [Date Display Mode](Common-Fields#Content-Dates) -- see requirements below
 * [Body](Common-Fields#Body)
 * [Article Image](Common-Fields#article-image)
 * [Promotional Image](Common-Fields#Promotional-Image)
@@ -35,6 +35,12 @@
 * [Search Engine Restrictions](Common-Fields#Search-Engine-Restrictions)
 
 ### Unique Fields to This Content Type
+
+#### Date Display
+* Sort by Posted Date
+* Display all dates that are selected
+* Display Posted Date
+
 #### Press Release Type 
 * **Field Name:** field_press_release_type
 * **Label:** Press Release Type
