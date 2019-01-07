@@ -196,7 +196,7 @@ Users should be able to select any(?) nodes, select media types (videos, infogra
 Used to indicate how this page should be handled by both internal (sitewide search) and external (google) search engines.
 * **Field Name:** field_search_engine_restrictions
 * **Label:** Search Engine Restrictions
-* **Type:** Radio Dial
+* **Type:** Dropdown
   * Include in search (default checked)
 * **Required**: Yes
 * Validations:
@@ -206,13 +206,13 @@ Used to indicate how this page should be handled by both internal (sitewide sear
 * **Cardinality:** 1
 * **Translatable:** Yes
 
-### Syndicate*
+### Syndicate
 Used to syndicate content out to HHS - is this allowed for all microsites?
 * **Field Name:** field_syndicate
 * **Label:** Syndicate
 * **Type:** Checkbox 
   * Syndicate (default depends on content type, see each content type)
-* **Required**: Yes
+* **Required**: No
 * Validations:
 * **Cardinality:** 1
 * **Translatable:** Yes
