@@ -196,9 +196,8 @@ Users should be able to select any(?) nodes, select media types (videos, infogra
 Used to indicate how this page should be handled by both internal (sitewide search) and external (google) search engines.
 * **Field Name:** field_search_engine_restrictions
 * **Label:** Search Engine Restrictions
-* **Type:** Checkbox or radio dial
-  * Include in search (default value)
-  * Exclude from Search
+* **Type:** Checkbox 
+  * Include in search (default checked)
 * **Required**: Yes
 * Validations:
   * Include in search would be selected by default, with the option to switch to exclude
@@ -212,9 +211,8 @@ Used to indicate how this page should be handled by both internal (sitewide sear
 Used to syndicate content out to HHS - is this allowed for all microsites?
 * **Field Name:** field_syndicate
 * **Label:** Syndicate
-* **Type:** List with multiple selections **(default depends on content type, see each content type)**
-  * Syndicate
-  * Don't Syndicate
+* **Type:** Checkbox 
+  * Syndicate (default depends on content type, see each content type)
 * **Required**: Yes
 * Validations:
   * Multiple options
