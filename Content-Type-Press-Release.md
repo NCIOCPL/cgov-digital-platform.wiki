@@ -49,6 +49,14 @@
 * **Cardinality:** 1 
 * **Translatable:** Yes
 
+#### Subheader
+* **Field Name:** field_press_subheader
+* **Label:** Subheader
+* **Type:** Text (plain)
+* **Required:** No
+* **Cardinality:** 1 
+* **Translatable:** Yes
+
 ## Form Display Order
 How the fields should display on the form
 * Page Title
@@ -74,8 +82,6 @@ Press Release listing page: https://hzgfzw.axshare.com/#g=1&p=press_release_list
 
 ## Deprecated Fields
 * Sort Date
-* Subheader
-  * currently not in use - can we remove?
 * Tag Cloud (Enter tags that are relevant to work with tag cloud)
   * is this still a working thing?  This can be removed.
 * Public Archive - do we need to keep this? Is this functionality still working?  If so, we may want to keep it
