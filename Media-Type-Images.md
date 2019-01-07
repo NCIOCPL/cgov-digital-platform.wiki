@@ -55,7 +55,9 @@ Image media type that includes appropriate crops for use on the page, in feature
   * Tooltip Text: Details to supplement alt text. [Used when an alt tag alone is not sufficient to describe a complex chart, diagram, and/or infographic]
   * **Translatable:** Yes
 
-#### The Actual Image + Crops (use cropping widget)
+#### The Actual Image + Crops (use cropping widget)*
+  * Required
+
 #### Title
 Image name in system 
   * **Field Name:** *This should be the Entity(node, media) Title*
