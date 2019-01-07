@@ -6,7 +6,7 @@
 * Add related resources 
 * Add featured card (click bait)
 * Subtitle - italicized, 255 characters 
-* Simplified WYSIWYG for headers across the board - at some point in future
+* Simple WYSIWYG for headers across the board - at some point in future
 
 ## Naming
 * **Display Name:** Press Release
