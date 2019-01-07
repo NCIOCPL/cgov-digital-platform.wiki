@@ -11,7 +11,7 @@
   * Headings
   * Bulleted list
   * Ordered list
-* Allows managed links
+* Allows links (managed and external)
 
 ### Full
 * Formatting
