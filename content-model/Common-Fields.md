@@ -235,6 +235,7 @@ Used to display whether the information on the page is considered to be for publ
 * **Field Name:** field_public_use
 * **Label:** Public Use
 * **Type:** Checkbox **(default depends on content type, see each content type)**
+   * Public Use
 * **Required**: No
 * Validations:
   * If this is checked, the Public Reuse text should then appear on the page
