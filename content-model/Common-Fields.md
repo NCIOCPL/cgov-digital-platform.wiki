@@ -196,7 +196,7 @@ Users should be able to select any(?) nodes, select media types (videos, infogra
 Used to indicate how this page should be handled by both internal (sitewide search) and external (google) search engines.
 * **Field Name:** field_search_engine_restrictions
 * **Label:** Search Engine Restrictions
-* **Type:** Checkbox 
+* **Type:** Radio Dial
   * Include in search (default checked)
 * **Required**: Yes
 * Validations:
