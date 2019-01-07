@@ -251,18 +251,30 @@ Used to display whether the information on the page is considered to be for publ
 ### Body
 * Uses the [WYSIWYG](Common-Fields-WYSIWYG#Full) as body field (Full WYSIWYG)
 
+## Citations 
+This is used on articles, factsheets, and blogs. Should be able to add multiple citations.
+
+### Citation Content
+* **Field Name:** field_citation
+* **Label:** Citation
+* **Type:** Streamlined WYSIWYG
+* **Required**: No
+* Tooltip Text: 
+* **Cardinality:** Infinite
+* **Translatable:** Yes
+
+### Citation Pub Med ID
+* **Field Name:** field_citation_pubmed_id
+* **Label:** Pub Med ID
+* **Type:** text field
+* **Required**: No
+* Tooltip Text: 
+* Validation: Only allows 0-9 (numbers)
+* **Cardinality:** Infinite
+* **Translatable:** Yes
+**This field should auto generate a URL to the Pub Med Abstract https://www.ncbi.nlm.nih.gov/pubmed/<PUBMEDID>**
 
 ## Outstanding Questions/Issues
 
 ### Content Series Tag - may exist on Cancer.gov, but not used there.  Pending DCEG analysis for usage for now
 Needed to create Dynamic Lists.  This should be the legacy search filter used in a different way (cleaned up from what is currently there).  Allows us to sub-group content. It looks like we may not have dynamic lists anymore (other than Blogs or Press releases) -- need to check with Erin on DCEG needs.
-
-### Citations -- need to decide what to do with citations.
-This is used on articles, factsheets, and blogs. Should we be able to pull automatically from PubMed?
-* **Field Name:** field_citation
-* **Label:** Citations
-* **Type:** Link (TBD)
-* **Required**: No
-* Tooltip Text: 
-* **Cardinality:** Infinite
-* **Translatable:** Yes
