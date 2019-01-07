@@ -201,7 +201,7 @@ Used to indicate how this page should be handled by both internal (sitewide sear
 * **Required**: Yes
 * Validations:
   * Include in search would be selected by default, with the option to switch to exclude
-* Tooltip Text: 
+* Tooltip Text: Used to indicate how a page should be handled by both internal (sitewide search) and external (Google) search engines.
 * App Modules should not show up in the sitemap. Its the job of the app module to "deal" with its own sitemap. See [NCISEO-151](https://tracker.nci.nih.gov/browse/NCISEO-151))
 * **Cardinality:** 1
 * **Translatable:** Yes
