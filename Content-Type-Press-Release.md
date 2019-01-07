@@ -1,14 +1,12 @@
 ## Things to Discuss
 * Remove
   * Intro text
-
 * Press Release Type
-  * Want to verify that we need to continue to label PRs. If so, should this use a dropdown (NCI Press Release; NCI News Note; what are the other labels used?)
-* Sort Date
-  * Optional field. Select the date that the aggregator widget will use to sort content. This date will override the posted date. 
-  * Will this still be needed in Drupal? See first two PRs on the [2013 list page](https://www.cancer.gov/news-events/press-releases/2013) display a 2014 date
-  * If left blank, use the posted date.
-  * Is there a need to assign a weight to the sorting for when 2 press releases have the same date (but one must appear higher than the other one)
+  * Keep as text field, not required 
+* Add related resources 
+* Add featured card (click bait)
+* Subtitle - italicized, 255 characters 
+* Simplified WYSIWYG for headers across the board - at some point in future
 
 ## Naming
 * **Display Name:** Press Release
@@ -31,26 +29,18 @@
 * [Body](Common-Fields#Body)
 * [Article Image](Common-Fields#article-image)
 * [Promotional Image](Common-Fields#Promotional-Image)
+* [Related Resources](Common-Fields#Related-resources)
 * [Citations](Common-Fields#Citations)
 * [Public Use Text](Common-Fields#Public-Use) - Default to unchecked
 * [Search Engine Restrictions](Common-Fields#Search-Engine-Restrictions)
 
 ### Unique Fields to This Content Type
-#### Press Release Type (see Things to Discuss at top)
+#### Press Release Type 
 * **Field Name:** field_press_release_type
 * **Label:** Press Release Type
-* **Type:** dropdown or text (plain)
+* **Type:** Text (plain)
 * **Required:** No
-* **Cardinality:**
-* **Translatable:**
-
-#### Sort Date (see Things to Discuss at top)
-* **Field Name:** field_sort_date
-* **Label:** Sort Date
-* **Type:** Date
-* **Required:** No
-* **Tooltip Text:** Select the date to be used to sort content. This date will override the posted date (for sorting)
-* **Cardinality:** 1
+* **Cardinality:** 1 
 * **Translatable:** Yes
 
 #### Search Filter Tag (see Things to Discuss at top)
@@ -69,18 +59,17 @@ How the fields should display on the form
 * Article Image
 * Promotional Image
 * Dates (Posted, Updated, Reviewed)
-* Sort Date
 * Press Release Type
 * Related Resources
 * Citations
 * Public Use Text
 * Search Engine Restrictions
 
-
 ## Page Display
 Press Release listing page: https://hzgfzw.axshare.com/#g=1&p=press_release_listing_page 
 
 ## Deprecated Fields
+* Sort Date
 * Subheader
   * currently not in use - can we remove?
 * Tag Cloud (Enter tags that are relevant to work with tag cloud)
