@@ -243,7 +243,7 @@ Used to display whether the information on the page is considered to be for publ
 * Validations:
   * If this is checked, the Public Reuse text should then appear on the page
 * Tooltip Text: 
-* **Cardinality:** Infinite
+* **Cardinality:** 1
 * **Translatable:** Yes
 
 ## Content Fields
