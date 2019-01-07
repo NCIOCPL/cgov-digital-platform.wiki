@@ -204,8 +204,7 @@ Used to indicate how this page should be handled by both internal (sitewide sear
 * Tooltip Text: 
 * App Modules should not show up in the sitemap. Its the job of the app module to "deal" with its own sitemap. See [NCISEO-151](https://tracker.nci.nih.gov/browse/NCISEO-151))
 * **Cardinality:** 1
-* **Translatable:** Yes(?)
-  * If the English version is do not index, should the Spanish content follow suit??
+* **Translatable:** Yes
 
 ### Syndicate*
 Used to syndicate content out to HHS - is this allowed for all microsites?
@@ -215,10 +214,9 @@ Used to syndicate content out to HHS - is this allowed for all microsites?
   * Syndicate (default depends on content type, see each content type)
 * **Required**: Yes
 * Validations:
-  * Multiple options
 * **Cardinality:** 1
-* **Translatable:** Yes(?)
-  * Should content editors have the option to only Syndicate English and not Spanish for a certain item?
+* **Translatable:** Yes
+
 
 ### Syndication Keywords
 Keywords that are used for HHS Syndication
