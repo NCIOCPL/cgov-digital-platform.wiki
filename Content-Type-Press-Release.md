@@ -43,8 +43,6 @@
 * **Cardinality:** 1 
 * **Translatable:** Yes
 
-#### Search Filter Tag (see Things to Discuss at top)
-
 ## Form Display Order
 How the fields should display on the form
 * Page Title
