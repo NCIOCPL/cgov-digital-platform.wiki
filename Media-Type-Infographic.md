@@ -18,7 +18,7 @@
 #### The Actual Infographic*
   * Required 
 
-#### Name
+#### Name*
 Infographic name in system 
   * **Field Name:** *This should be the Entity(node, media) Title*
   * **Label:** Name 
