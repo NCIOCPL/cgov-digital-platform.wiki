@@ -55,8 +55,8 @@
 * Managed Lists (really this should be deprecated)
 * Dynamic Lists
 * Linkable Multimedia (should be deprecated, but still in use for some CTHP Statistics cards)
-* Citations - consider looking at 2 types of citations -- non PubMed, and Pub Med
 
 ## Content Types to be Deprecated
 * Translation Image - no longer necessary since we can translate the text fields while using the same graphic
 * Utility Image - If an image is used in content, it should either be an image in our system or part of our theme (e.g. sprites)
+* Citations - this becomes a field on content types that use citations, and no longer a content type.
