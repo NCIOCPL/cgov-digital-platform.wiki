@@ -23,8 +23,8 @@ Act as a landing page for lower-level content, navigating users to sub-pages, ei
 * [List Description](Common-Fields#List-Description)
 * [Feature Card Description](Common-Fields#Feature-Card-Description)
 * [Pretty URL](Common-Fields#Pretty-URL)
-* [Body - TBD](Common-Fields#Body)
-* [Lead Image](Common-Fields#Lead-Image)
+* [Body](Common-Fields#Body)
+* [Article Image](Common-Fields#Article-Image)
 * [Promotional Image](Common-Fields#Promotional-Image)
 * [Related Resources](Common-Fields#Related-Resources)
 * [Search Engine Restrictions](Common-Fields#Search-Engine-Restrictions)
@@ -58,7 +58,23 @@ Act as a landing page for lower-level content, navigating users to sub-pages, ei
   * **Cardinality:** 
   * **Translatable:** 
 
-## Form Display Order
+## Form Display Order (Lindsay to determine order)
 How the fields should display on the form
+* Page Title
+* Short Title
+* Card Title
+* Browser Title
+* Meta Description
+* List Description
+* Feature Card Description
+* Pretty URL
+* Body
+* Article Image
+* Promotional Image
+* Related Resources
+* Search Engine Restrictions
+* Primary Feature Cards
+* Thumbnail Cards
+* Banner Image
 
 ## Page Display
