@@ -7,8 +7,8 @@
   * Keep intro text field, but do not have it be styled like intro text used on [blog posts](https://www.cancer.gov/news-events/cancer-currents-blog/2018/geriatric-assessment-cancer-care-mohile) or [articles](https://www.cancer.gov/research/progress/discovery/HER2)
 
 ## Naming
-* **Display Name:** Topic Page (OR Mini Landing Page?)
-* **Machine-readable Name:** 
+* **Display Name:** Mini Landing Page
+* **Machine-readable Name:** cgov_mini_landing_page
 
 ## Description
 Act as a landing page for lower-level content, navigating users to sub-pages, either through text or thumbnail cards, which feature images and page descriptions. These pages can also feature timely content and announcements, either in a single call-out box or, if two items can be featured, using cards. 
