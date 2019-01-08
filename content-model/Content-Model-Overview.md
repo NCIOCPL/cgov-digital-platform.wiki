@@ -37,8 +37,8 @@
 | [Video Carousel](Media-Type-Video-Carousel) | Supporting Media | All |
 | [Image Carousel](Media-Type-Image-Carousel) | Supporting Media | All |
 | [File](Media-Type-File) | Supporting Media | All |
-| Image Banner (new?) | Supporting Media | All |
-| Raw HTML Content Blocks | Supporting Content Types | All |
+| [Image Banner](Media-Image-Banner) (new?) | Supporting Media | All |
+| [Raw HTML Content Blocks](Content-Type-Raw-HTML-Content-Blocks) | Supporting Content Types | All |
 | Content Blocks | Supporting Content Types | All |
 
 ## Vocabularies - belongs to All sites
