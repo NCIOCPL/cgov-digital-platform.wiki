@@ -2,6 +2,10 @@
 * This should never happen (because governance) but if the lead image and the promotional image are different, which one will be pulled as the thumbnail on the blog series? 
 * Do we need to keep the Cgov Body slot? 
 
+## Naming
+* **Display Name:** Blog Posts
+* **Machine-readable Name:** cgov_blog_posts
+
 ## Description
 Allows a content editor to post an entry to a specific blog series.
 
