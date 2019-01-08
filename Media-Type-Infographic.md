@@ -32,12 +32,13 @@ Infographic name in system
 ### Additional Behaviors
 * If accessible text is provided, the text needs to become a page.
 * If there's no accessible text provided, display a 404 error.
+* On the infographic page, the infographic is always scaled to fit into the page, with an option to "enlarge" to see the full scale infographic.
 
 ## Form Display Order (Lindsay Still to Determine Order)
 * Caption
 * Body
 * Alt text
 * Accessible Text Version
-* The Actual Infographic + Crops (use cropping widget)
+* The Actual Infographic
 * Name
 * Promotional Image
