@@ -28,6 +28,7 @@
 * [Article Image](Common-Fields#article-image)
 * [Promotional Image](Common-Fields#Promotional-Image)
 * [Related Resources](Common-Fields#Related-resources)
+* [Recommended Content](Common-Fields#Recommended-Content)
 * [Citations](Common-Fields#Citations)
 * [Public Use Text](Common-Fields#Public-Use) - Default to unchecked
 * [Search Engine Restrictions](Common-Fields#Search-Engine-Restrictions)
