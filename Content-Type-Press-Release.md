@@ -59,10 +59,10 @@
 ## Form Display Order
 How the fields should display on the form
 * Page Title
+* Subtitle
 * Browser Title
 * Short Title
 * Card Title
-* Subtitle
 * Meta Description
 * List Description
 * Feature Card Description
