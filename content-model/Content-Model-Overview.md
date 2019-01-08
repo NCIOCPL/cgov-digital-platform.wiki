@@ -39,7 +39,7 @@
 | [File](Media-Type-File) | Supporting Media | All |
 | [Image Banner](Media-Image-Banner) (new?) | Supporting Media | All |
 | [Raw HTML Content Blocks](Content-Type-Raw-HTML-Content-Blocks) | Supporting Content Types | All |
-| Content Blocks | Supporting Content Types | All |
+| [Content Blocks](Content-Type-Content-Blocks) | Supporting Content Types | All |
 
 ## Vocabularies - belongs to All sites
 * [Site Sections](Vocabularies-Site-Sections)
