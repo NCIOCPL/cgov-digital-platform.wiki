@@ -23,6 +23,7 @@ An information-rich content page that supports some structured information, like
 * [Article Image](Common-Fields#Article-Image)
 * [Promotional Image](Common-Fields#Promotional-Image)
 * [Related Resources](Common-Fields#Related-Resources)
+* [Recommended Content](Common-Fields#Recommended-Content)
 * [Citations](Common-Fields#Citations)
 * [Public Use Text](Common-Fields#Public-Use) - Defaults to checked
 * [Syndicate](Common-Fields#Syndicate) - Defaults to checked
