@@ -23,7 +23,7 @@
 | [Press Release](Content-Type-Press-Release) | Content Type | www |
 | [Institution](Content-Type-Institution) | Content Type | www (?)|
 | [Biography](Content-Type-Biography) | Content Type | All |
-| Event (new!) | Content Type | All |
+| [Event](Content-Type-Event) (new!) | Content Type | All |
 | [PDQ Cancer Info Summary](Content-Type-PDQ-Cancer-Information-Summary) (also determine what to do with summaries that had the general/treatment split) | Content Type | www |
 | PDQ Drug Info Summary | Content Type | www |
 | General (mix of navigational and content pages) | Special Content Type | All |
