@@ -11,25 +11,10 @@
 * [Promotional Image](Common-Fields#promotional-image)
 * [Caption](Media-Type-Images#caption)
 * [Body](Common-Fields#body)
+* [Alt Text](Media-Type-Images#alt-text)
+* [Accessible Text Version](Media-Type-Images#accessible-text-version)
 
 ### Unique Fields to This Content Type
-#### Alt text
-  * **Field Name:** field_alt_text
-  * **Label:** Image Alt Text
-  * **Type:** Text (plain)
-  * Not Required (?? – if alt text field is left empty, the image should be rendered with alt="")
-  * Tooltip Text: Description of the image to be used by screen readers. Should not be the same as caption. Images that are only decorative should not provide alt text.
-  * **Translatable:** Yes
-
-#### Accessible Text Version
-  * **Field Name:** field_accessible_version
-  * **Label:** Accessible Text Version
-  * **Type:** Text (plain)
-  * Not Required
-  * Max Characters: currently no limit
-  * Tooltip Text: Details to supplement alt text. [Used when an alt tag alone is not sufficient to describe a complex chart, diagram, and/or infographic]
-  * **Translatable:** Yes
-
 #### The Actual Infographic*
   * Required 
 
