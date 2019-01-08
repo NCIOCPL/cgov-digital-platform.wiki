@@ -1,6 +1,5 @@
 # Items for discussion:
   * For infographics - there are currently glo images slotted to the infographics for the different crops.  How are we going to migrate this?
-  * 
 ## Naming
 * **Display Name:** Infographic
 * **Machine-readable Name:** cgov_infographic
@@ -44,7 +43,7 @@
   * Promotional Crop is required
 When an infographic is added to a page, if not article crop was not set, the full infographic would appear.  if an article crop is set, then use the article crop.  
 
-#### Title
+#### Name
 Infographic name in system 
   * **Field Name:** *This should be the Entity(node, media) Title*
   * **Label:** Name 
@@ -59,12 +58,10 @@ Infographic name in system
 * If accessible text is provided, the text needs to become a page.
 * If there's no accessible text provided, display a 404 error.
 
-
-
-
-
-### Common Fields
-
-### Local Fields
-
-## Form Display Order
+## Form Display Order (TBD)
+#### Caption
+#### Body
+#### Alt text
+#### Accessible Text Version
+#### The Actual Infographic + Crops (use cropping widget)*
+#### Name
