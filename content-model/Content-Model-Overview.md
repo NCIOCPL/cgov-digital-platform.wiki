@@ -27,7 +27,7 @@
 | [PDQ Cancer Info Summary](Content-Type-PDQ-Cancer-Information-Summary) (also determine what to do with summaries that had the general/treatment split) | Content Type | www |
 | PDQ Drug Info Summary | Content Type | www |
 | General (mix of navigational and content pages) | Special Content Type | All |
-| [Mini Landing Page](Content-Type-Topic-Page) (mix of navigational and content pages -- need to consider syndication and what gets shared out if syndicated -- anything that is layout based) | Special Content Type | All |
+| [Mini Landing Page](Content-Type-Mini-Landing-Page) (mix of navigational and content pages -- need to consider syndication and what gets shared out if syndicated -- anything that is layout based) | Special Content Type | All |
 | [Cancer Research](Content-Type-Cancer-Research-Page) (mix of navigational and content pages) | Special Content Type | www |
 | App Module | Special Content Type | All |
 | Forms | Special Content Type | All |
