@@ -25,7 +25,7 @@
 * [Posted Date](Common-Fields#Content-Dates)
 * [Updated Date](Common-Fields#Content-Dates)
 * [Reviewed Date](Common-Fields#Content-Dates)
-* [Date Display Mode](Common-Fields#Content-Dates) -- see requirements below
+* [Date Display Mode](Common-Fields#Content-Dates) -- see [requirements](#date-display) below
 * [Body](Common-Fields#Body)
 * [Article Image](Common-Fields#article-image)
 * [Promotional Image](Common-Fields#Promotional-Image)
