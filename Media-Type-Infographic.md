@@ -8,10 +8,9 @@
 
 ## Fields
 ### Common Media Fields
-#### [Promotional Image](Common-Fields#promotional-image)
-#### [Caption](Media-Type-Images#caption)
-
-#### Body
+* [Promotional Image](Common-Fields#promotional-image)
+* [Caption](Media-Type-Images#caption)
+* [Body](Common-Fields#body)
 
 ### Unique Fields to This Content Type
 #### Alt text
