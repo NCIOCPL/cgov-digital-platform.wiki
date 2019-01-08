@@ -1,10 +1,10 @@
 ## Things to Discuss
 * Press Release Type
   * Keep as text field, not required 
-* Add related resources 
-* Add featured card (click bait)
-* Subtitle - italicized, 255 characters 
-* Simple WYSIWYG for headers across the board - at some point in future
+* Add related resources (future sprint)
+* Add featured card (click bait)(future sprint)
+* Subtitle 
+* Simple WYSIWYG for headers across the board - at some point in future (post migration) 
 
 ## Naming
 * **Display Name:** Press Release
