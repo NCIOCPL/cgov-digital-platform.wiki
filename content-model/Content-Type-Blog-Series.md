@@ -1,5 +1,6 @@
-## Display Name: Blog Series
-## Machine Name: cgov_blog_series
+## Naming
+* Display Name: Blog Series
+* Machine Name: cgov_blog_series
 
 ## Description
 Landing page for a specific blog. Below the blogs' banner is a dynamic listing (in reverse chronological order) of posts. The number of blog posts to display on the landing page is set in the blog series. Once that number is reached, the blog series will use pagination.
