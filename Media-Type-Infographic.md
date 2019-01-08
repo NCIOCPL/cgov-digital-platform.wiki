@@ -58,10 +58,10 @@ Infographic name in system
 * If accessible text is provided, the text needs to become a page.
 * If there's no accessible text provided, display a 404 error.
 
-## Form Display Order (TBD)
-#### Caption
-#### Body
-#### Alt text
-#### Accessible Text Version
-#### The Actual Infographic + Crops (use cropping widget)*
-#### Name
+## Form Display Order (Lindsay Still to Determine Order)
+* Caption
+* Body
+* Alt text
+* Accessible Text Version
+* The Actual Infographic + Crops (use cropping widget)*
+* Name
