@@ -1,6 +1,4 @@
 ## Things to Discuss
-* Remove
-  * Intro text
 * Press Release Type
   * Keep as text field, not required 
 * Add related resources 
