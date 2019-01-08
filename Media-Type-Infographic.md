@@ -63,5 +63,5 @@ Infographic name in system
 * Body
 * Alt text
 * Accessible Text Version
-* The Actual Infographic + Crops (use cropping widget)*
+* The Actual Infographic + Crops (use cropping widget)
 * Name
