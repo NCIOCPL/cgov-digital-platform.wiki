@@ -1,6 +1,6 @@
 ## Naming
-**Display Name:**
-**Machine-readable Name:** 
+**Display Name:** Cancer Type Homepage
+**Machine-readable Name:** cgov_cthp
 
 ## Description
 Pathway to specific cancer type information.
