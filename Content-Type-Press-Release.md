@@ -52,7 +52,7 @@
 * **Label:** Subtitle 
 * **Type:** Text (plain)
 * **Required:** No
-* **Max characters:** 100
+* **Max characters:** 255
 * **Cardinality:** 1 
 * **Translatable:** Yes
 
