@@ -35,25 +35,22 @@ Act as a landing page for lower-level content, navigating users to sub-pages, ei
   * **Label:** Primary Feature Cards
   * **Type:** 
   * **Required**: 
-  * **Max Characters:** 
   * **Tooltip Text:**
   * **Cardinality:** 
-  * **Translatable:** 
+  * **Translatable:** No 
 #### Thumbnail Cards
   * **Field Name:** field_thumbnail_cards
   * **Label:** Thumbnail Cards
   * **Type:** 
   * **Required**: 
-  * **Max Characters:** 
   * **Tooltip Text:**
   * **Cardinality:** 
-  * **Translatable:** 
+  * **Translatable:** No
 #### Banner Image (aka Body Header slot)
   * **Field Name:** field_banner_image
   * **Label:** Banner Image
-  * **Type:** 
+  * **Type:** Image
   * **Required**: 
-  * **Max Characters:** 
   * **Tooltip Text:**
   * **Cardinality:** 
   * **Translatable:** 
