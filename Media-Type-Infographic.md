@@ -1,5 +1,3 @@
-# Items for discussion:
-  * For infographics - there are currently glo images slotted to the infographics for the different crops.  How are we going to migrate this?
 ## Naming
 * **Display Name:** Infographic
 * **Machine-readable Name:** cgov_infographic
