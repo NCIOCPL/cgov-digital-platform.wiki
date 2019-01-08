@@ -192,6 +192,15 @@ Users should be able to select any(?) nodes, select media types (videos, infogra
 * **Cardinality:** Infinite
 * **Translatable:** Yes
 
+### Recommended Content
+  * **Field Name:** field_recommended_content
+  * **Label:** Recommended Content
+  * **Type:** Link
+  * **Required:** No
+  * **Tooltip Text:** 
+  * **Cardinality:** 3 (Only want to display 3, even if more put in)
+  * **Translatable:** No
+
 ### Search Engine Restrictions*
 Used to indicate how this page should be handled by both internal (sitewide search) and external (google) search engines.
 * **Field Name:** field_search_engine_restrictions
