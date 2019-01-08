@@ -8,3 +8,5 @@
 * Exclude from Search goes to [Search-Engine-Restrictions](Common-Fields#Search-Engine-Restrictions)
 * Keywords goes to Syndication Keywords
 
+## Infographic
+  * For infographics - there are currently glo images slotted to the infographics for the different crops.  These will migrate to promotional image field on the infographic.
