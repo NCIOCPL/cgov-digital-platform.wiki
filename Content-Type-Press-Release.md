@@ -49,11 +49,12 @@
 * **Cardinality:** 1 
 * **Translatable:** Yes
 
-#### Subheader
-* **Field Name:** field_press_subheader
-* **Label:** Subheader
+#### Subtitle
+* **Field Name:** field_press_subtitle
+* **Label:** Subtitle 
 * **Type:** Text (plain)
 * **Required:** No
+* **Max characters:** 100
 * **Cardinality:** 1 
 * **Translatable:** Yes
 
@@ -63,6 +64,7 @@ How the fields should display on the form
 * Browser Title
 * Short Title
 * Card Title
+* Subtitle
 * Meta Description
 * List Description
 * Feature Card Description
