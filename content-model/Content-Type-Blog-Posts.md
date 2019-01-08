@@ -28,6 +28,7 @@ Allows a content editor to post an entry to a specific blog series.
 * [Search Engine Restrictions](Common-Fields#Search-Engine-Restrictions)
 * [Citations](Common-Fields#Citations)
 * [Related Resources](Common-Fields#Related-Resources)
+* [Recommended Content](Common-Fields#Recommended-Content)
 
 ### Unique Fields for This Content Type
 #### Blog Series
@@ -58,15 +59,6 @@ Used to assign (tag) a blog post to an already created category for that blog
   * **Tooltip Text:** Select terms used to categorize blog posts
   * **Cardinality:** 
   * **Translatable:** 
-#### Recommended Content
-  * **Field Name:** field_recommended_content
-  * **Label:** Recommended Content
-  * **Type:** Link
-  * **Required:** No
-  * **Tooltip Text:** 
-  * **Cardinality:** 3 (Only want to display 3, even if more put in)
-  * **Translatable:** No
-
 
 ## Form Display Order
 How the fields should display on the form
