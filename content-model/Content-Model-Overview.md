@@ -29,7 +29,7 @@
 | [General](Content-Type-General) (mix of navigational and content pages) | Special Content Type | All |
 | [Mini Landing Page](Content-Type-Mini-Landing-Page) (mix of navigational and content pages -- need to consider syndication and what gets shared out if syndicated -- anything that is layout based) | Special Content Type | All |
 | [Cancer Research](Content-Type-Cancer-Research-Page) (mix of navigational and content pages) | Special Content Type | www |
-| [App Module](Content-Type-App-Module | Special Content Type | All |
+| [App Module](Content-Type-App-Module) | Special Content Type | All |
 | Forms | Special Content Type | All |
 | [Infographic](Media-Type-Infographic) | Multimedia Pages | All |
 | [Video](Media-Type-Video) | Multimedia Pages | All |
