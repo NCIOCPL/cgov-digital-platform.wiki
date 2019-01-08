@@ -8,14 +8,8 @@
 
 ## Fields
 ### Common Media Fields
-#### Caption
-  * **Field Name:** field_caption
-  * **Label:** Caption
-  * **Type:** [simple wysiwyg](Common-Fields-WYSIWYG#simple)
-  * Not required
-  * Tooltip Text: Enter image caption [Displays below image]
-  * **Cardinality:** 1
-  * **Translatable:** Yes
+#### [Promotional Image](Common-Fields#promotional-image)
+#### [Caption](Media-Type-Images#caption)
 
 #### Body
 
@@ -37,11 +31,8 @@
   * Tooltip Text: Details to supplement alt text. [Used when an alt tag alone is not sufficient to describe a complex chart, diagram, and/or infographic]
   * **Translatable:** Yes
 
-#### The Actual Infographic + Crops (use cropping widget)*
-  * Required (upload for infographic image)
-  * Article Crop is not required
-  * Promotional Crop is required
-When an infographic is added to a page, if not article crop was not set, the full infographic would appear.  if an article crop is set, then use the article crop.  
+#### The Actual Infographic*
+  * Required 
 
 #### Name
 Infographic name in system 
