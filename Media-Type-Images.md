@@ -61,7 +61,7 @@ Image media type that includes appropriate crops for use on the page, in feature
 #### Title
 Image name in system 
   * **Field Name:** *This should be the Entity(node, media) Title*
-  * **Label:** Image Name 
+  * **Label:** Name 
   * **Type:** *This should be the Entity(node, media) Title*
   * **Required:** Yes
   * **Max characters:** 255
