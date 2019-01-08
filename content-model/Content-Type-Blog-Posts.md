@@ -58,15 +58,14 @@ Used to assign (tag) a blog post to an already created category for that blog
   * **Tooltip Text:** Select terms used to categorize blog posts
   * **Cardinality:** 
   * **Translatable:** 
-#### Feature Cards (aka clickbait) **<---NEED TO VERIFY WITH BRYAN IF THIS IS A UNIQUE "FIELD"
-  * **Field Name:** field_feature_cards
-  * **Label:** Feature Cards 
-  * **Type:** 
-  * **Required:**
-  * **Max characters:**
+#### Recommended Content
+  * **Field Name:** field_recommended_content
+  * **Label:** Recommended Content
+  * **Type:** Link
+  * **Required:** No
   * **Tooltip Text:** 
-  * **Cardinality:** 
-  * **Translatable:** 
+  * **Cardinality:** 3 (Only want to display 3, even if more put in)
+  * **Translatable:** No
 
 
 ## Form Display Order
