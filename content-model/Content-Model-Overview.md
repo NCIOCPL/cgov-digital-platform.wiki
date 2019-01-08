@@ -31,7 +31,7 @@
 | [Cancer Research](Content-Type-Cancer-Research-Page) (mix of navigational and content pages) | Special Content Type | www |
 | App Module | Special Content Type | All |
 | Forms | Special Content Type | All |
-| Infographic | Multimedia Pages | All |
+| [Infographic](Media-Type-Infographic) | Multimedia Pages | All |
 | [Video](Media-Type-Video) | Multimedia Pages | All |
 | [Images](Media-Type-Images) | Supporting Media | All |
 | [Video Carousel](Media-Type-Video-Carousel) | Supporting Media | All |
