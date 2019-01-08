@@ -28,22 +28,12 @@ Image media type that includes appropriate crops for use on the page, in feature
   * **Cardinality:** 1
   * **Translatable:** Yes?? (if Spanish is using same image, wouldn't the source be the same?)
 
-### Unique Fields to This Content Type
 #### Alt text
   * **Field Name:** field_alt_text
   * **Label:** Image Alt Text
   * **Type:** Text (plain)
   * Not Required (?? – if alt text field is left empty, the image should be rendered with alt="")
   * Tooltip Text: Description of the image to be used by screen readers. Should not be the same as caption. Images that are only decorative should not provide alt text.
-  * **Translatable:** Yes
-
-#### Credit
-  * **Field Name:** field_credit
-  * **Label:** Photo Credit
-  * **Type:** Text (plain)
-  * Not Required (not currently required but should this be?)
-  * Max Characters: 250
-  * Tooltip Text: Enter full name of photographer or copyright owner, such as Jane Doe, Getty Images, or iStock.
   * **Translatable:** Yes
 
 #### Accessible Text Version
@@ -53,6 +43,16 @@ Image media type that includes appropriate crops for use on the page, in feature
   * Not Required
   * Max Characters: currently no limit
   * Tooltip Text: Details to supplement alt text. [Used when an alt tag alone is not sufficient to describe a complex chart, diagram, and/or infographic]
+  * **Translatable:** Yes
+
+### Unique Fields to This Content Type
+#### Credit
+  * **Field Name:** field_credit
+  * **Label:** Photo Credit
+  * **Type:** Text (plain)
+  * Not Required (not currently required but should this be?)
+  * Max Characters: 250
+  * Tooltip Text: Enter full name of photographer or copyright owner, such as Jane Doe, Getty Images, or iStock.
   * **Translatable:** Yes
 
 #### The Actual Image + Crops (use cropping widget)*
