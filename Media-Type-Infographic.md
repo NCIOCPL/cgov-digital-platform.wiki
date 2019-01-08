@@ -40,3 +40,4 @@ Infographic name in system
 * Accessible Text Version
 * The Actual Infographic + Crops (use cropping widget)
 * Name
+* Promotional Image
