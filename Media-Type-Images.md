@@ -69,6 +69,16 @@ Image name in system
   * **Cardinality:** 1
   * **Translatable:** Yes 
 
+#### Enlarge
+  * **Field Name:** enlarge
+  * **Label:** Enlarge
+  * **Type:** Checkbox
+  * **Required:** No
+  * **Tooltip Text:** This is the name of the image, to be displayed in the system.
+  * **Cardinality:** 1
+  * **Translatable:** Yes 
+  * Validations/Rules: When this is checked, enlarge options appears on the article image, and links to the full original image
+
 ### Additional Behaviors
 * If accessible text is provided, the text needs to become a page.
 * If there's no accessible text provided, display a 404 error.
