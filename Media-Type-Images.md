@@ -18,16 +18,6 @@ Image media type that includes appropriate crops for use on the page, in feature
   * **Cardinality:** 1
   * **Translatable:** Yes
 
-#### Original Source
-  * **Field Name:** field_original_source
-  * **Label:** Original Source
-  * **Type:** Text (plain)
-  * Not required
-  * Max Characters: 250
-  * Tooltip Text: Used to provide a source for the content, such as VOL id or link from external site. [Does not display on front-end]
-  * **Cardinality:** 1
-  * **Translatable:** Yes?? (if Spanish is using same image, wouldn't the source be the same?)
-
 #### Alt text
   * **Field Name:** field_alt_text
   * **Label:** Image Alt Text
@@ -55,10 +45,20 @@ Image media type that includes appropriate crops for use on the page, in feature
   * Tooltip Text: Enter full name of photographer or copyright owner, such as Jane Doe, Getty Images, or iStock.
   * **Translatable:** Yes
 
+#### Original Source
+  * **Field Name:** field_original_source
+  * **Label:** Original Source
+  * **Type:** Text (plain)
+  * Not required
+  * Max Characters: 250
+  * Tooltip Text: Used to provide a source for the content, such as VOL id or link from external site. [Does not display on front-end]
+  * **Cardinality:** 1
+  * **Translatable:** Yes?? (if Spanish is using same image, wouldn't the source be the same?)
+
 #### The Actual Image + Crops (use cropping widget)*
   * Required
 
-#### Title
+#### Name
 Image name in system 
   * **Field Name:** *This should be the Entity(node, media) Title*
   * **Label:** Name 
