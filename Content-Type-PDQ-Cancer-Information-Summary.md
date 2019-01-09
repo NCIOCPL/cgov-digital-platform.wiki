@@ -24,7 +24,17 @@ Contains the content of a single PDQ Cancer Information Summary.
 
 ### Unique Fields to This Content Type
 
-* **Summary Type** One of "Genetics", "Integrative, alternative, and complementary therapies", "Prevention", "Screening", "Supportive care", or "Treatment". Load from `/Summary/SummaryMetaData/SummaryType`
+#### Summary Type
+Identifies which variety of Cancer Information Summary the item represents.
+* **Field Name:** field_pdq_summary_type
+* **Label:** Summary type
+* **Type:** List (text). Valid values are one of "Genetics", "Integrative, alternative, and complementary therapies", "Prevention", "Screening", "Supportive care", or "Treatment"
+* **Required:** Yes
+* **Tooltip Text:** Identifies the content item's target audience
+* **Cardinality:** 1
+* **Translatable:** No
+
+Load from `/Summary/SummaryMetaData/SummaryType`
 
 
 #### Sections
