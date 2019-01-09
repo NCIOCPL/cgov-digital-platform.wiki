@@ -11,7 +11,7 @@ Identifies the content item's corresponding CDR document.
 * **Cardinality:** 1
 * **Translatable:** No
 
-### * Audience
+### Audience
 Identifies the content item's target audience
 * **Field Name:** field_audience
 * **Label:** Audience
