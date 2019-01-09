@@ -9,7 +9,7 @@ Identifies the content item's corresponding CDR document.
 * **Max characters:** 255
 * **Tooltip Text:** Originating CDR document
 * **Cardinality:** 1
-* **Translatable:** No
+* **Translatable:** Yes
 
 ### Audience
 Identifies the content item's target audience
@@ -19,4 +19,4 @@ Identifies the content item's target audience
 * **Required:** Yes
 * **Tooltip Text:** Identifies the content item's target audience
 * **Cardinality:** 1
-* **Translatable:** No(?)
+* **Translatable:** No
