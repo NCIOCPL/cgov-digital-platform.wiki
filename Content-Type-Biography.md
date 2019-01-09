@@ -233,8 +233,41 @@ Create as a repeating field so users can enter multiple titles
 
 ## Form Display Order
 How the fields should display on the form
-
-
+### (Lindsay to  finalize order)
+* System Title
+* Short Title
+* Card Title
+* Browser Title
+* Meta Description
+* List Description
+* Feature Card Description
+* First Name
+* Middle Name/Middle Initial 
+* Last Name
+* Prefix
+* Suffix
+* Title 
+* Organization 1 Name
+* Organization 1 URL
+* Organization 2 Name
+* Organization 2 URL
+* Campus 
+* Building/Room Number 
+* Phone Number 
+* Email Address 
+* LinkedIn Profile handle 
+* Twitter Profile handle 
+* Scientific Publications 
+* Pretty URL
+* Posted Date
+* Updated Date
+* Reviewed Date
+* Date Display Mode
+* Body Text
+* Article Image
+* Promotional Image
+* Related Resources
+* Search Engine Restrictions
 
 ## Page Display
 https://publicis.invisionapp.com/d/main#/projects/prototypes/15695431
