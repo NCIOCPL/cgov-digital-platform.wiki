@@ -113,7 +113,7 @@
 * Blogs [#347](https://github.com/NCIOCPL/cgov-digital-platform/issues/347)
 * Blog Definition [#348](https://github.com/NCIOCPL/cgov-digital-platform/issues/348)
 * Blog Post Content Type [#154](https://github.com/NCIOCPL/cgov-digital-platform/issues/154) 
-* Feature Cards (Clickbait)
+* Recommended Content (Clickbait) [#447](https://github.com/NCIOCPL/cgov-digital-platform/issues/447) 
 * Blog Navigation (Prev/Next) [#349](https://github.com/NCIOCPL/cgov-digital-platform/issues/349)
 * Topic Taxonomy [#350](https://github.com/NCIOCPL/cgov-digital-platform/issues/350)
 * Blog Landing Page (Blog Series)[#153](https://github.com/NCIOCPL/cgov-digital-platform/issues/153)
