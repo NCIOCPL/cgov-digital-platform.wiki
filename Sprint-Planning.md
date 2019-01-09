@@ -106,7 +106,8 @@
 * Definition Match [#293](https://github.com/NCIOCPL/cgov-digital-platform/issues/293) 
 
 ### Content Types
-* Mini Landing Page (Topic Page content type will migrate into this)
+* Mini Landing Page (Topic Page content type will migrate into this) [#461](https://github.com/NCIOCPL/cgov-digital-platform/issues/461) 
+
 
 ### Blogs
 * Blogs [#347](https://github.com/NCIOCPL/cgov-digital-platform/issues/347)
