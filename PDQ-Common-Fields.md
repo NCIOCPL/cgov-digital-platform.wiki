@@ -2,7 +2,7 @@ These are fields which are only used by PDQ content types. Fields used across al
 
 ### CDR ID
 Identifies the content item's corresponding CDR document.
-* **Field Name:** field_cdr_id
+* **Field Name:** field_pdq_cdr_id
 * **Label:** CDR ID
 * **Type:** Number (integer)
 * **Required:** Yes
