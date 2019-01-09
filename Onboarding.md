@@ -21,3 +21,9 @@ Here's where to start when you get your Mac.
         ```
         sudo mv composer.phar /usr/local/bin/composer
         ```
+
+* Install Visual Studio Code (the suggested IDE): https://code.visualstudio.com/download
+    * Install the necessary plugins for development as well:
+        * PHP Intellisense - Allows VSCode to provide intelligent autocompletion and syntax highlighting.
+        * phpcs - PHP CodeSniffer to catch coding errors (including coding standards) early in the development process.
+        * EditorConfig - Automates some compliance with the Drupal coding standards.
