@@ -124,7 +124,7 @@
 * Blog Commenting (Disqus) [#357](https://github.com/NCIOCPL/cgov-digital-platform/issues/357)
 
 ### Supporting Content
-* Image Content Type
+* Image Content Type  [#420](https://github.com/NCIOCPL/cgov-digital-platform/issues/420)
 
 ### Common Display Elements
 * Main Nav/Megamenu [#406](https://github.com/NCIOCPL/cgov-digital-platform/issues/406)
