@@ -28,19 +28,18 @@ Used for SEO (this would be different from description, since it's for advertisi
   * **Label:** Allow Comments 
   * **Type:** Checkbox
   * **Required**: 
-  * **Max Characters:** 
   * **Tooltip Text:**
-  * **Cardinality:** 
+  * **Cardinality:** 1
   * **Translatable:** 
 #### Blog Series Shortname
   * **Field Name:** field_blog_series_shortname
   * **Label:** Blog Series Shortname
-  * **Type:** 
+  * **Type:** Text (plain)
   * **Required**: 
   * **Max Characters:** 
   * **Tooltip Text:**
-  * **Cardinality:** 
-  * **Translatable:** 
+  * **Cardinality:** 1
+  * **Translatable:** Yes
 #### Number of Posts to Display
   * **Field Name:** field_num_display_posts
   * **Label:** Number of Posts to Display
@@ -48,7 +47,7 @@ Used for SEO (this would be different from description, since it's for advertisi
   * **Required**: 
   * **Max Characters:** 
   * **Tooltip Text:**
-  * **Cardinality:** 
+  * **Cardinality:** 1
   * **Translatable:** 
 #### About Blog
   * **Field Name:** field_about_blog
@@ -57,16 +56,15 @@ Used for SEO (this would be different from description, since it's for advertisi
   * **Required**: 
   * **Max Characters:** 
   * **Tooltip Text:**
-  * **Cardinality:** 
-  * **Translatable:** 
+  * **Cardinality:** 1
+  * **Translatable:** Yes
 #### Feedburner URL
   * **Field Name:** field_feedburner_url
   * **Label:** Feedburner URL
-  * **Type:** 
+  * **Type:** Link
   * **Required**: 
-  * **Max Characters:** 
   * **Tooltip Text:**
-  * **Cardinality:** 
+  * **Cardinality:** 1
   * **Translatable:** 
 #### Feature Cards Header (aka clickbait header)
 This is the text that appears on blog posts in the blog series, above feature cards (see the bottom of [this Cancer Currents blog post](https://www.cancer.gov/news-events/cancer-currents-blog/2018/youth-vaping-high-nicotine-levels) as an example — the Feature Cards Header is "Recommended from NCI")
