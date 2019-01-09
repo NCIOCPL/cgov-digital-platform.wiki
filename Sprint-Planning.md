@@ -117,7 +117,7 @@
 * Blog Navigation (Prev/Next) [#349](https://github.com/NCIOCPL/cgov-digital-platform/issues/349)
 * Topic Taxonomy [#350](https://github.com/NCIOCPL/cgov-digital-platform/issues/350)
 * Blog Landing Page (Blog Series)[#153](https://github.com/NCIOCPL/cgov-digital-platform/issues/153)
-* Featured Posts
+* Featured Posts[#462](https://github.com/NCIOCPL/cgov-digital-platform/issues/462) 
 * Blog Archive [#351](https://github.com/NCIOCPL/cgov-digital-platform/issues/351)
 * Blog Category [#352](https://github.com/NCIOCPL/cgov-digital-platform/issues/352)
 * Blog RSS Feeds [#356](https://github.com/NCIOCPL/cgov-digital-platform/issues/356)
