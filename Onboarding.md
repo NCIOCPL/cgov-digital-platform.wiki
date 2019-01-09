@@ -23,7 +23,7 @@ Here's where to start when you get your Mac.
         ```
 
 * Install Visual Studio Code (the suggested IDE): https://code.visualstudio.com/download
-    * Install the necessary plugins for development as well:
+    * Install the necessary VS Code plugins for development as well:
         * PHP Intellisense - Allows VSCode to provide intelligent autocompletion and syntax highlighting.
         * phpcs - PHP CodeSniffer to catch coding errors (including coding standards) early in the development process.
         * EditorConfig - Automates some compliance with the Drupal coding standards.
