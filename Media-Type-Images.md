@@ -83,3 +83,13 @@ Image name in system
 * If accessible text is provided, the text needs to become a page.
 * If there's no accessible text provided, display a 404 error.
 
+## Form Display Order (As Is, Lindsay to finalize order)
+* Language
+* Name
+* The Actual Image + Crops (use cropping widget)*
+* Alt Text
+* Caption
+* Original Source
+* Photo Credit
+* Accessible Text Version
+* Enlarge
