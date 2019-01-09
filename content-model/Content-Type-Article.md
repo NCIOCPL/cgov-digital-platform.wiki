@@ -94,6 +94,22 @@ How the fields should display on the form
 * Syndication Keywords
 * Search Engine Restrictions
 
+### As Is
+* Language
+* Title
+* Short Title
+* Browser Title
+* Card Title
+* Meta Description
+* List Description
+* Feature Card Description
+* Intro Text
+* Body
+* Article Image
+* Promotional Image
+* Dates (Posted, Updated, Reviewed)
+* Date Display Mode
+* Search Engine Restrictions
 
 ## Page Display
 * Date display rules - when more than one date is selected in Date Display Mode - use the most recent of the dates selected.  Display the label of that date, and that date.  If only one is selected, show the label and the date.  If nothing is selected, no date displays.
