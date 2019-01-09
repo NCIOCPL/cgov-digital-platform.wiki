@@ -16,14 +16,15 @@ Contains the content of a single PDQ Cancer Information Summary.
 * [Updated Date](Common-Fields#updated-date-) - load from `/Summary/DateLastModified` if present, null otherwise.
 * [Public Use](Common-Fields#public-use) Always set true
 
+### PDQ Common Fields
+
+* [CDR ID](PDQ-Common-Fields#cdr-id) Database identifier from the CDR
+* [Audience](PDQ-Common-Fields#audience)  Load from `/Summary/SummaryMetaData/SummaryAudience`
+
 
 ### Unique Fields to This Content Type
 
-* **CDR ID** Database identifier from the CDR
 * **Summary Type** One of "Genetics", "Integrative, alternative, and complementary therapies", "Prevention", "Screening", "Supportive care", or "Treatment". Load from `/Summary/SummaryMetaData/SummaryType`
-  * (Is this still needed?)
-* **Audience** One of "Patients" or "Health professionals". Load from `/Summary/SummaryMetaData/SummaryAudience`
-  * (Is this still needed?)
 
 
 #### Sections
