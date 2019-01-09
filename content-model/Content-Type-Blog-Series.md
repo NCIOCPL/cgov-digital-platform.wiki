@@ -3,9 +3,7 @@
 * Machine Name: cgov_blog_series
 
 ## Description
-Landing page for a specific blog. Below the blogs' banner is a dynamic listing (in reverse chronological order) of posts. The number of blog posts to display on the landing page is set in the blog series. Once that number is reached, the blog series will use pagination.
-
-Like other navigational pages on Cancer.gov, the blog series does not display left navigation. It does, however, have a right rail. At the very least, the right rail will include an Archive (by year only for most; by month for Cancer Currents). The right rail can also display Featured Posts (up to 3; will display on the blog series and each individual blog post) as well as Categories, should the blog have them.
+Landing page for a specific blog that displays a dynamic listing (in reverse chronological order) of recent posts. The right rail includes an Archive; Featured Posts and Categories can be added to the right rail, should the blog have them.
 
 ## Fields
 ### Common Fields
