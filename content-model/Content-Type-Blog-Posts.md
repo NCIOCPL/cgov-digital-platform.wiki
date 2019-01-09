@@ -7,7 +7,7 @@
 * **Machine-readable Name:** cgov_blog_posts
 
 ## Description
-Allows a content editor to post an entry to a specific blog series.
+An entry posted to a specific blog series. Typically, blogs are updated regularly with new posts authored by an individual or small group.
 
 ## Fields
 ### Common Fields
