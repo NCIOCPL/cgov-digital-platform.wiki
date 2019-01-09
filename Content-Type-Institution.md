@@ -237,6 +237,42 @@ A page to display cancer center information
 
 ## Form Display Order
 
+### (Lindsay to Finalize Order)
+* Institution Name
+* Short Title
+* Card Title
+* Browser Title
+* Meta Description
+* List Description
+* Feature Card Description
+* Body
+* Article Image
+* Parent University/Institution Name
+* Organization Head 1 Name
+* Organization Head 1 Title
+* Organization Head 2 Name
+* Organization Head 2 Title 
+* Address Line 1
+* Address Line 2
+* City
+* State
+* Zip code
+* Phone 1 Label
+* Phone 1 Number
+* Phone 2 Label
+* Phone 2 Number
+* Website Title 
+* Website URL
+* Institution Type 
+* Pretty URL
+* Posted Date
+* Updated Date
+* Reviewed Date
+* Date Display Mode
+* Promotional Image
+* Related Resources
+* Citations
+* Search Engine Restrictions
 
 ## Page Display
 https://publicis.invisionapp.com/d/main#/projects/prototypes/15693693
