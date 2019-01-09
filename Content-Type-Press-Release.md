@@ -78,6 +78,26 @@ How the fields should display on the form
 * Public Use Text
 * Search Engine Restrictions
 
+### As Is
+* Language 
+* Title
+* Browser Title
+* Short Title
+* Card Title
+* Meta Description
+* List Description
+* Feature Card Description
+* Body
+* Dates (Posted, Updated, Reviews)
+* Date Display Mode
+* Sort Date
+* Press Release Type
+* Article Image
+* Promotional Image
+* Dates (Posted, Updated, Reviewed)
+* Press Release Type
+* Search Engine Restrictions
+
 ## Page Display
 Press Release listing page: https://hzgfzw.axshare.com/#g=1&p=press_release_listing_page 
 
