@@ -1,9 +1,17 @@
+## Items to Discuss
+* Tagline
+* CDR Definition ID
+* Definition Title
+* CDR Definition Character Limit
+* Should we make the Overview into a CTHP card (instead of using the body field)?
+* CTHP Multimedia — I think we can remove this/not migrate...
+
 ## Naming
 * **Display Name:** Cancer Type Homepage
 * **Machine-readable Name:** cgov_cthp
 
 ## Description
-Pathway to specific cancer type information.
+Pathway to specific cancer type information for patients and health professionals. Includes links to information about treatment, causes & prevention, screening, statistics, and research, when applicable.
 
 ## Fields
 ### Common Fields
@@ -17,7 +25,6 @@ Pathway to specific cancer type information.
 * [Pretty URL](Common-Fields#Pretty-URL)
 * [Date Display Mode](Common-Fields#Date-display-mode)
 * [Body Text](Common-Fields#Body)
-* [Content Series Tag](Common-Fields#Content-Series-Tag)
 * [Lead Image](Common-Fields#Lead-Image)
 * [Promotional Image](Common-Fields#Promotional-Image)
 * [Public Use Text](Common-Fields#Public-Use) - Default to unchecked
@@ -26,20 +33,44 @@ Pathway to specific cancer type information.
 * [Search Engine Restrictions](Common-Fields#Search-Engine-Restrictions)
 
 ### Unique Fields to This Content Type
-#### Audience Toggle
+#### Audience Toggle 
+* **Field Name:** audience_toggle
+* **Label:** Audience Toggle
+* **Required:** Yes
+* **Type:** Dropdown
+  * defaults to Patient, with the option to change to Health Professional
+* Tooltip Text: n/a
+* **Cardinality:**
+* **Translatable:** Yes
+
 #### CTHP cards (currently slot)
+* CTHP Guide Card
+* CTHP Feature Card
+* Cancer Research Page
 #### CTHP Multimedia ?? (probably don't need anymore, right??)
 #### Body slot ??
 
-### LBB Notes
-Items to review (verify):
-* Tagline
-* CDR Definition ID
-* Definition Title
-* CDR Definition Character Limit
 
 ## Form Display Order
 How the fields should display on the form
+* Page Title
+* Browser Title
+* Short Title
+* Card Title
+* Meta Description
+* List Description
+* Feature Card Description
+* Pretty URL (group with selecting site section?)
+* Body
+* CTHP cards
+* Article Image
+* Promotional Image
+* Content Dates
+* Date Display Mode
+* Public Use Text (default to unchecked)
+* Syndicate 
+* Syndication Keywords
+* Search Engine Restrictions
 
 ## Page Display
 
