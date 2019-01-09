@@ -2,7 +2,7 @@ These are fields which are only used by PDQ content types. Fields used across al
 
 ### CDR ID
 Identifies the content item's corresponding CDR document.
-* **Field Name:** cdr_id
+* **Field Name:** field_cdr_id
 * **Label:** CDR ID
 * **Type:** Number (integer)
 * **Required:** Yes
@@ -11,3 +11,12 @@ Identifies the content item's corresponding CDR document.
 * **Cardinality:** 1
 * **Translatable:** No
 
+### * Audience
+Identifies the content item's target audience
+* **Field Name:** field_audience
+* **Label:** Audience
+* **Type:** List (text). Valid values are one of "Patients" or "Health Professionals".
+* **Required:** Yes
+* **Tooltip Text:** Identifies the content item's target audience
+* **Cardinality:** 1
+* **Translatable:** No(?)
