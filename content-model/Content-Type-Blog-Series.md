@@ -66,14 +66,14 @@ Used for SEO (this would be different from description, since it's for advertisi
   * **Tooltip Text:**
   * **Cardinality:** 1
   * **Translatable:** 
-#### Feature Cards Header (aka clickbait header)
-This is the text that appears on blog posts in the blog series, above feature cards (see the bottom of [this Cancer Currents blog post](https://www.cancer.gov/news-events/cancer-currents-blog/2018/youth-vaping-high-nicotine-levels) as an example — the Feature Cards Header is "Recommended from NCI")
-  * **Field Name:** field_feature_cards_header
-  * **Label:** Feature Cards Header
+#### Recommended Content Header (aka clickbait header)
+This is the text that appears on blog posts in the blog series, above Recommended Content (see the bottom of [this Cancer Currents blog post](https://www.cancer.gov/news-events/cancer-currents-blog/2018/youth-vaping-high-nicotine-levels) as an example — the Feature Cards Header is "Recommended from NCI")
+  * **Field Name:** field_recommended_content_header
+  * **Label:** Recommended Content Header
   * **Type:** 
   * **Required**: 
   * **Max Characters:** 
-  * **Tooltip Text:** Header that displays above feature cards added to the bottom of blog posts in this blog series
+  * **Tooltip Text:** Header that displays above Recommended Content added to the bottom of blog posts in this blog series
   * **Cardinality:** 
   * **Translatable:** 
 #### Banner Image (aka Body Header slot)
@@ -101,7 +101,7 @@ How the fields should display on the form
 * About Blog (streamlined wysiwyg)
 * Pretty URL (group with selecting site section?)
 * Feedburner URL
-* Feature Cards Header
+* Recommended Content Header
 * Banner Image 
 * Promotional Image
 * Public Use Text
