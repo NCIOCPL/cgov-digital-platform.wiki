@@ -30,7 +30,7 @@ Identifies which variety of Cancer Information Summary the item represents.
 * **Label:** Summary type
 * **Type:** List (text). Valid values are one of "Genetics", "Integrative, alternative, and complementary therapies", "Prevention", "Screening", "Supportive care", or "Treatment"
 * **Required:** Yes
-* **Tooltip Text:** Identifies the content item's target audience
+* **Tooltip Text:** Identifies which variety of Summary the item represents.
 * **Cardinality:** 1
 * **Translatable:** No
 
