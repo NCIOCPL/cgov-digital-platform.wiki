@@ -75,10 +75,23 @@ The starting point of the Cancer.gov website. As an introductory page to the web
   
 ## Form Display Order
 How the fields should display on the form
+### As Is (Lindsay to finalize)
+* Title
+* Language
+* Short Title
+* Card Title
+* Browser Title
+* Meta Description
+* Feature Card Description
+* List Description
+* Posted Date
+* Reviewed Date
+* Updated Date
+* Date Display Mode
+* Search Engine Restrictions
 
 ## Page Display
 News & Events Home/Landing Page: https://hzgfzw.axshare.com/#g=1&p=news___events_landing_homepage
-
 
 
 
