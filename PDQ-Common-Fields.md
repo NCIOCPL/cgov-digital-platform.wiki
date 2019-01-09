@@ -7,7 +7,7 @@ Identifies the content item's corresponding CDR document.
 * **Type:** Number (integer)
 * **Required:** Yes
 * **Max characters:** 255
-* **Tooltip Text:** Originating CDR document
+* **Tooltip Text:** Originating CDR document ID
 * **Cardinality:** 1
 * **Translatable:** Yes
 
