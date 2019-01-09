@@ -3,6 +3,11 @@
 * Layout Manager
   * edit home and landing pages
   * edit cancer type home pages
+* Image Manager
+  * Create image
+  * Edit image
+  * Publish image
+  * Archive (or delete) image?
 * Content Author:
   * create content 
   * edit content
