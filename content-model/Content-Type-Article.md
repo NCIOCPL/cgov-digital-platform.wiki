@@ -3,7 +3,7 @@
 * **Machine-readable Name:** cgov_article
 
 ## Description
-An information-rich content page that supports some structured information, like citations and inline feature cards. This content is likely to be useful to other websites/parties.
+An information-rich content page that supports some structured information, like On This Page, citations, and inline feature cards. This content is likely to be useful to other websites/parties. As such, when you create an Article, the Syndication field is automatically checked (it can be manually unchecked).
 
 ## Fields
 ### Common Fields
