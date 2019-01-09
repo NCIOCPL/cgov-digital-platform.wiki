@@ -13,7 +13,7 @@
 * **Machine-readable Name:** cgov_home_landing
 
 ## Description
-The starting point of the Cancer.gov website. As an introductory page to the website, the homepage (like landing landing pages) utilizes card containers to create a visually engaging page that helps users navigate to content of interest and content that meets their needs.
+The starting point of the website. Home and landing pages utilize card containers to create a visually engaging page that helps users navigate to content of interest and content that meets their needs.
 
 ## Fields
 ### Common Fields
