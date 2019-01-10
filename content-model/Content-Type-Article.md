@@ -1,9 +1,9 @@
 ## Items to discuss
    * Recommendations:
-     * Remove fancy styling from the Stories of Discovery, and never have a key call out at the top of an article page
+     # Remove fancy styling from the Stories of Discovery, and never have a key call out at the top of an article page
        * Intro text essentially is styled like body text (consistently across all articles), and appears above On This Page
        * Blogs keep intro text and its purple styling.
-     * If Stories of Discovery must keep their fancy styling, then:
+     # If Stories of Discovery must keep their fancy styling, then:
        * Option 1: Create a key message field on Articles that have the blog purple styling, and would appear above intro text and OTP (blogs keep intro text as is_.
        * Option 2: Turn the key message  field into a new WYSIWYG Call out style to be inserted via a fancy button (in this case, for articles, the key message is added to the intro text field to get the purple styling at the top of the page ). 
          * If we go with this option, we could deprecate the intro text field on blog posts, and blog content editors would use the fancy button to insert their key message in the body field so that it appears at the top of the content.
