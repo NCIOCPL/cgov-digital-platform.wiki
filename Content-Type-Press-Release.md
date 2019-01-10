@@ -10,6 +10,9 @@
 * **Display Name:** Press Release
 * **Machine-readable Name:** cgov_press_release
 
+## Description
+Official newsworthy statement issued from the National Cancer Institute.
+
 ## Fields
 ### Common Fields
 * [Page Title](Common-Fields#Page-Title)
