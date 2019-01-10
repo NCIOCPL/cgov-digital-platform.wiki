@@ -88,11 +88,12 @@
 * Blair Learn (100%)
 * Brendan Beltz (100%)
 * Sarina Padilla (100%)
-* Dion D'Aquino (90%)
+* Dion D'Aquino (80%)
 * Min Gao (60%)
 * George Popkhadze (50%)
 * Bob Kline (100%)
 * Brian Gallagher (100%)
+* Paul Acre (Available 1/28 at 75%)
 
 ### Navigation Structure
 * Mega Menu [#342](https://github.com/NCIOCPL/cgov-digital-platform/issues/342) 
