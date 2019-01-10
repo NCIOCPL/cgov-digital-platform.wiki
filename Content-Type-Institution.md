@@ -15,7 +15,7 @@
 * **Machine-readable Name:** cgov_institution 
 
 ## Description
-A page to display cancer center information
+A page to display cancer center information.
 
 ## Fields
 ### Common Fields
