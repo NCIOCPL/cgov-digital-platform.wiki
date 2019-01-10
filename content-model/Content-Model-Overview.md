@@ -3,6 +3,10 @@
    * Having a body field with repeating section may alleviate some of the issues, however other things to discuss are:
      * Sometimes the first heading on the page is an H3 (H2 font size was "too big". Example: [all Cancer Causing Substances](https://www.cancer.gov/about-cancer/causes-prevention/risk/substances)
      * Sometimes OTP shows both H2 and H3 (with H2s collapsing on mobile) Example: https://www.cancer.gov/about-cancer/coping/caregiver-support
+
+   * If there is no heading provided for the section (i.e. no H2), no bullet is drawn in OTP. Need requirements on how this would then look on mobile if you have a section within the other sections that has no H2 and how it will look within the accordions.  
+   * Future requirement: Heading is not required, however if a heading is missing on any section other than the first section, the user cannot save.
+
 2. How do we want to handle the emergency banner/shut-down area? Are we using qualtrics for this?
 
 ## Content Types 
