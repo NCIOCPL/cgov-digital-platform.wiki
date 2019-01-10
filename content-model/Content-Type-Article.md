@@ -1,6 +1,8 @@
 ## Items to discuss
-   * Standardize Intro text styling for Article content type.  
-   * Consider a "key call out" field styled the same as the current blog intro text (and then rename the blog intro text to key call out)
+   * Recommendations:
+     * Remove fancy styling from the Stories of Discovery, and never have a key call out at the top of an article page
+       * Intro text essentially is styled like body text (consistently across all articles), and appears above On This Page
+       * Blogs keep intro text and its purple styling.
 
 ## Naming
 * **Display Name:** Article
