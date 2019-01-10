@@ -140,11 +140,11 @@ Content dates are the dates which are displayed on the front-end. These differ f
 * **Translatable:** Yes
 
 ## Images
-### Article Image
+### Lead Image
 This is used for the main image on an article content type (top right image), and will be used for promotional information unless the alternate promotional image is provided.  
 
-* **Field Name:** field_image_article
-* **Label:** Article Image
+* **Field Name:** field_image_lead
+* **Label:** Lead Image
 * **Type:** Entity Reference
   * Allows media:image
 * **Required**: No
@@ -160,7 +160,7 @@ This is used for promotional images
 * **Type:** Entity Reference
   * Allows media:image
 * **Required**: No
-  ** If not provided, the article image will be used if it is a content type that has an article image. Otherwise no image is displayed.
+  ** If not provided, the lead image will be used if it is a content type that has a lead image. Otherwise no image is displayed.
 * Tooltip Text: 
 * **Cardinality:** 1
 * **Translatable:** Yes
