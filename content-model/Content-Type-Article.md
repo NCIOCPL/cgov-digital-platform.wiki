@@ -1,3 +1,7 @@
+## Items to discuss
+   * Standardize Intro text styling for Article content type.  
+   * Consider a "key call out" field styled the same as the current blog intro text (and then rename the blog intro text to key call out)
+
 ## Naming
 * **Display Name:** Article
 * **Machine-readable Name:** cgov_article
@@ -78,7 +82,7 @@ How the fields should display on the form
 
 * Pretty URL (group with selecting site section?)
 
-* Intro Text
+* Intro Text 
 * Body
 
 * Lead Image
