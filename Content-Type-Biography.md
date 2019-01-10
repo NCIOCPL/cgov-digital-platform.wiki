@@ -21,7 +21,7 @@ A page to provide a staff member's basic information (such as title, organizatio
 * [Reviewed Date](Common-Fields#Content-Dates)
 * [Date Display Mode](Common-Fields#Content-Dates)
 * [Body Text](Common-Fields#Body)
-* [Article Image](Common-Fields#Article-Image)
+* [Lead Image](Common-Fields#Lead-Image)
 * [Promotional Image](Common-Fields#Promotional-Image)
 * [Related Resources](Common-Fields#Related-Resources)
 * [Search Engine Restrictions](Common-Fields#Search-Engine-Restrictions)
@@ -265,7 +265,7 @@ How the fields should display on the form
 * Reviewed Date
 * Date Display Mode
 * Body Text
-* Article Image
+* Lead Image
 * Promotional Image
 * Related Resources
 * Search Engine Restrictions
