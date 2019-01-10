@@ -77,7 +77,8 @@
 * Create Article Image [#170](https://github.com/NCIOCPL/cgov-digital-platform/issues/170)
 * Attach Images to Home/Landing [#244](https://github.com/NCIOCPL/cgov-digital-platform/issues/244) and Article [#245](https://github.com/NCIOCPL/cgov-digital-platform/issues/245)
 
-### Home/Landing Page rev 2 [#168](https://github.com/NCIOCPL/cgov-digital-platform/issues/168) (Adrian/Brendan)
+### Home/Landing Page rev 2 [#168](https://github.com/NCIOCPL/cgov-digital-platform/issues/168) (Bryan)
+* Build out Home/Landing Page using Paragraphs Module, using Asymmetrical Translation Widget
 
 ## Sprint 5: 1/22 - 2/1
 
@@ -134,7 +135,13 @@
 * Section Navigation [#410](https://github.com/NCIOCPL/cgov-digital-platform/issues/410)
 * Mobile Section Navigation [#411](https://github.com/NCIOCPL/cgov-digital-platform/issues/411)
 
-### SEO & Metadata
+### SEO & Metadata (Bryan)
+* Open Graph Tags [#197](https://github.com/NCIOCPL/cgov-digital-platform/issues/197)
+* SEO Metadata [#185](https://github.com/NCIOCPL/cgov-digital-platform/issues/185)
+* href lang (metadata toggle between English & Spanish) [#195](https://github.com/NCIOCPL/cgov-digital-platform/issues/195)
+* NCI Search Metadata [#196](https://github.com/NCIOCPL/cgov-digital-platform/issues/196)
+* Canonical URL [#322](https://github.com/NCIOCPL/cgov-digital-platform/issues/321)
+* DTM Analytics Metadata [#321](https://github.com/NCIOCPL/cgov-digital-platform/issues/321)
 * Favicon
 
 ### Microsite Buildout
