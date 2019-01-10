@@ -21,6 +21,7 @@ Here's where to start when you get your Mac.
         ```
         sudo mv composer.phar /usr/local/bin/composer
         ```
+    * After this is done, you can run the last step of the download process at the link above.
 
 * Install Visual Studio Code (the suggested IDE): https://code.visualstudio.com/download
     * Install the necessary VS Code plugins for development as well:
