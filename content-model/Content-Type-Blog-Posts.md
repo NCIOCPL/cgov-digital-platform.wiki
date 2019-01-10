@@ -1,6 +1,7 @@
 ## Open Questions
 * This should never happen (because governance) but if the lead image and the promotional image are different, which one will be pulled as the thumbnail on the blog series? 
 * Do we need to keep the Cgov Body slot? 
+* See questions on https://github.com/NCIOCPL/cgov-digital-platform/wiki/Content-Type-Article regarding Intro Text
 
 ## Naming
 * **Display Name:** Blog Posts
