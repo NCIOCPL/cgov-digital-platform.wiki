@@ -3,6 +3,7 @@
    * Having a body field with repeating section may alleviate some of the issues, however other things to discuss are:
      * Sometimes the first heading on the page is an H3 (H2 font size was "too big"). Example: [all Cancer Causing Substances](https://www.cancer.gov/about-cancer/causes-prevention/risk/substances) **We should not have to accommodate this, if you want an accordion on mobile, it must be an H2**
      * Sometimes OTP shows both H2 and H3 (with H2s collapsing on mobile) Example: https://www.cancer.gov/about-cancer/coping/caregiver-support.  **This needs to be a conversation with Lynn and content owners to remove those H3s (following the pattern of PDQ where we only show H2s in the OTP).  Analysis shows there are only 10 pages with this pattern**
+   * 45 pages have on this page code that doesn't collapse into accordion.  These would need to be cleaned up to use our current code to become accordions on mobile, and then eventually be moved into the new version (post go-live).
 
    * If there is no heading provided for the section (i.e. no H2), no bullet is drawn in OTP. For the mobile accordion, the content will not be swallowed into the accordion.
    * Future requirement: Heading is not required, however if a heading is missing on any section other than the first section, the user cannot save.
