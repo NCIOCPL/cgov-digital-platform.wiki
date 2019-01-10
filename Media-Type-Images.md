@@ -79,7 +79,7 @@ Image name in system
   * **Tooltip Text:** This is the name of the image, to be displayed in the system.
   * **Cardinality:** 1
   * **Translatable:** Yes 
-  * Validations/Rules: When this is checked, enlarge options appears on the article image, and links to the full original image
+  * Validations/Rules: When this is checked, enlarge options appears on the lead image, and links to the full original image
 
 ### Additional Behaviors
 * If accessible text is provided, the text needs to become a page.
