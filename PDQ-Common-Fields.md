@@ -13,7 +13,7 @@ Identifies the content item's corresponding CDR document.
 
 ### Audience
 Identifies the content item's target audience
-* **Field Name:** field_audience
+* **Field Name:** field_pdq_audience
 * **Label:** Audience
 * **Type:** List (text). Valid values are one of "Patients" or "Health Professionals".
 * **Required:** Yes
