@@ -5,6 +5,7 @@
 * **Machine-readable Name:** cgov_biography
 
 ## Description
+A page to provide a staff member's basic information (such as title, organization, phone number, email), as well as highlight areas of research expertise and interest. 
 
 ## Fields
 ### Common Fields
