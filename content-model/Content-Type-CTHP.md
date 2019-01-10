@@ -63,7 +63,7 @@ How the fields should display on the form
 * Pretty URL (group with selecting site section?)
 * Body
 * CTHP cards
-* Article Image
+* Lead Image
 * Promotional Image
 * Content Dates
 * Date Display Mode
