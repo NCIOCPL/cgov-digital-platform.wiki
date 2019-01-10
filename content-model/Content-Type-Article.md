@@ -24,7 +24,7 @@ An information-rich content page that supports some structured information, like
 * [Reviewed Date](Common-Fields#Content-Dates)
 * [Date Display Mode](Common-Fields#Content-Dates)
 * [Intro Text](Common-Fields#Intro-Text)
-* [Article Image](Common-Fields#Article-Image)
+* [Lead Image](Common-Fields#Lead-Image)
 * [Promotional Image](Common-Fields#Promotional-Image)
 * [Related Resources](Common-Fields#Related-Resources)
 * [Recommended Content](Common-Fields#Recommended-Content)
@@ -109,7 +109,7 @@ How the fields should display on the form
 * Feature Card Description
 * Intro Text
 * Body
-* Article Image
+* Lead Image
 * Promotional Image
 * Dates (Posted, Updated, Reviewed)
 * Date Display Mode
