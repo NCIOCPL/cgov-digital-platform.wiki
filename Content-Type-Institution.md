@@ -31,7 +31,7 @@ A page to display cancer center information.
 * [Reviewed Date](Common-Fields#Content-Dates)
 * [Date Display Mode](Common-Fields#Content-Dates)
 * [Body](Common-Fields#Body)
-* [Article Image](Common-Fields#Article-Image)
+* [Lead Image](Common-Fields#Lead-Image)
 * [Promotional Image](Common-Fields#Promotional-Image)
 * [Related Resources](Common-Fields#Related-Resources)
 * [Citations](Common-Fields#Citations)
@@ -246,7 +246,7 @@ A page to display cancer center information.
 * List Description
 * Feature Card Description
 * Body
-* Article Image
+* Lead Image
 * Parent University/Institution Name
 * Organization Head 1 Name
 * Organization Head 1 Title
