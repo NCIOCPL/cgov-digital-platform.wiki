@@ -28,7 +28,7 @@ Official newsworthy statement issued from the National Cancer Institute.
 * [Reviewed Date](Common-Fields#Content-Dates)
 * [Date Display Mode](Common-Fields#Content-Dates) -- see [requirements](#date-display) below
 * [Body](Common-Fields#Body)
-* [Article Image](Common-Fields#article-image)
+* [Lead Image](Common-Fields#lead-image)
 * [Promotional Image](Common-Fields#Promotional-Image)
 * [Related Resources](Common-Fields#Related-resources)
 * [Recommended Content](Common-Fields#Recommended-Content)
@@ -72,7 +72,7 @@ How the fields should display on the form
 * Feature Card Description
 * Pretty URL (group with selecting site section?)
 * Body
-* Article Image
+* Lead Image
 * Promotional Image
 * Dates (Posted, Updated, Reviewed)
 * Press Release Type
@@ -95,7 +95,7 @@ How the fields should display on the form
 * Date Display Mode
 * Sort Date
 * Press Release Type
-* Article Image
+* Lead Image
 * Promotional Image
 * Dates (Posted, Updated, Reviewed)
 * Press Release Type
