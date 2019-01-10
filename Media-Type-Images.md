@@ -1,6 +1,18 @@
 ## Discussion
 What do we do about folder paths of images when we move them to the new system?
 
+The image field does not have information in the wiki. (Not even the label).
+I am going to call the field "Image" but there are some other questions:
+* Is there ever a max height and width of the image? No
+* What image types are allowed? JPG, JPEG, PNG, GIF
+* Is there a minimum resolution/dimensions? 
+* Is there a maximum file size?  
+* Is there any help text? 
+
+What should the pathing be?  year/month seems to be fine since this will not be exposed on the front-end.
+
+Also to note: In Drupal the image field contains the alt text too. It is set to required on the file.
+
 ## Naming
 * **Display Name:** Image
 * **Machine-readable Name:** cgov_image
