@@ -3,12 +3,27 @@
 * **Machine-readable Name:** cgov_infographic
 
 ## Description
+Media type for visual representations of information and data.
 
 ## Fields
-### Common Media Fields
-* [Promotional Image](Common-Fields#promotional-image)
-* [Caption](Media-Type-Images#caption)
+### Common Fields
+* [Page Title](Common-Fields#page-title)
+* [Short Title](Common-Fields#short-title)
+* [Card Title](Common-Fields#card-title)
+* [Browser Title](Common-Fields#browser-title)
+* [Meta Description](Common-Fields#Meta-Description)
+* [List Description](Common-Fields#List-Description)
+* [Feature Card Description](Common-Fields#Feature-Card-Description)
+* [Pretty URL](Common-Fields#Pretty-URL)
+* [Posted Date](Common-Fields#Content-Dates)
+* [Updated Date](Common-Fields#Content-Dates)
+* [Reviewed Date](Common-Fields#Content-Dates)
+* [Date Display Mode](Common-Fields#Content-Dates)
 * [Body](Common-Fields#body)
+* [Promotional Image](Common-Fields#promotional-image)
+
+### Common Media Fields
+* [Caption](Media-Type-Images#caption)
 * [Alt Text](Media-Type-Images#alt-text)
 * [Accessible Text Version](Media-Type-Images#accessible-text-version)
 
@@ -26,6 +41,11 @@ Infographic name in system
   * **Tooltip Text:** This is the name of the image, to be displayed in the system.
   * **Cardinality:** 1
   * **Translatable:** Yes 
+
+### How This Content Type Works
+* You must first create an image in the system. You will upload the full infographic file as the original source/image and create your crops within the system.
+* You will then create an infographic, associating the image you just created with the promotional image field on the infographic.
+* To display the full infographic on another content page, insert the infographic content type through the WYSIWYG. On the front-end, the infographic will display with the "View Infographic" overlay (see [NCI at a Glance Infographic](https://www.cancer.gov/about-nci/overview)).
 
 ### Additional Behaviors
 * If accessible text is provided, the text needs to become a page.
