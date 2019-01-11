@@ -161,8 +161,8 @@ This is used for promotional images
 * **Type:** Entity Reference
   * Allows media:image
 * **Required**: No
-  ** If provided, and the content type has a lead image, this will override the lead image's crops for the different areas promotional images appear.
-  ** If not provided, and the content type that has a lead image, the lead image's crops will be used for the different areas promotional images appear (feature cards, panoramic, thumbnail as specified). 
+  ** If provided, and the content type has a lead image, this will override the lead image's crops for the different areas promotional images (feature cards, panoramic, thumbnail as specified) appear.
+  ** If not provided, and the content type that has a lead image, the lead image's crops will be used for the different areas promotional images appear. 
 * Tooltip Text: 
 * **Cardinality:** 1
 * **Translatable:** Yes
