@@ -58,14 +58,6 @@
 * On This Page (Automated) - have the block [#329](https://github.com/NCIOCPL/cgov-digital-platform/issues/329)
 * Page Options [#306](https://github.com/NCIOCPL/cgov-digital-platform/issues/306)
 
-### SEO & Metadata (Bryan)
-* Open Graph Tags [#197](https://github.com/NCIOCPL/cgov-digital-platform/issues/197)
-* SEO Metadata [#185](https://github.com/NCIOCPL/cgov-digital-platform/issues/185)
-* href lang (metadata toggle between English & Spanish) [#195](https://github.com/NCIOCPL/cgov-digital-platform/issues/195)
-* NCI Search Metadata [#196](https://github.com/NCIOCPL/cgov-digital-platform/issues/196)
-* Canonical URL [#322](https://github.com/NCIOCPL/cgov-digital-platform/issues/321)
-* DTM Analytics Metadata [#321](https://github.com/NCIOCPL/cgov-digital-platform/issues/321)
-
 ### PDQ Cancer Info Summary (Bob, Blair)
 * Define data structure of PDQ summary (Bob, Blair) – create ticket in this sprint [#164](https://github.com/NCIOCPL/cgov-digital-platform/issues/164), [#257](https://github.com/NCIOCPL/cgov-digital-platform/issues/257), [#258](https://github.com/NCIOCPL/cgov-digital-platform/issues/258) 
 * Build data structure [#165](https://github.com/NCIOCPL/cgov-digital-platform/issues/165)
