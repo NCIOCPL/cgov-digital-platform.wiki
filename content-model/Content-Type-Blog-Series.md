@@ -65,7 +65,7 @@ Used for SEO (this would be different from description, since it's for advertisi
   * **Label:** Feedburner URL
   * **Type:** Link
   * **Required**: 
-  * **Tooltip Text:**
+  * **Tooltip Text:** Link to allow users to sign up for blog updates. Appears as 'Subscribe' link below blog series title.
   * **Cardinality:** 1
   * **Translatable:** 
 #### Recommended Content Header (aka clickbait header)
