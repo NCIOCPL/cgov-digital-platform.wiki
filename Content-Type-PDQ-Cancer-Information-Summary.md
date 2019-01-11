@@ -41,12 +41,7 @@ Load from `/Summary/SummaryMetaData/SummaryType`
 
 This is a collection of top-level sections (displayed as individual pages), each composed of these fields:
 
-
-* **Section Title:** The title for this section. Load from `/Summary/SummarySection/Title`
-* **Section ID:** Unique (within this document) identifier for this section. Load from `//Summary/SummarySection/@id`
-* **HTML:** The actual markup for the section
-
-#### Section Title:
+##### Section Title:
 The title for this section
 * **Field Name:** TBD
 * **Label:** Section Title
@@ -58,7 +53,7 @@ The title for this section
 
 Load from `/Summary/SummarySection/Title`
 
-#### Section ID:
+##### Section ID:
 Unique (within this document) identifier for this section.
 * **Field Name:** TBD
 * **Label:** Section ID
@@ -70,7 +65,7 @@ Unique (within this document) identifier for this section.
 
 Load from `//Summary/SummarySection/@id`
 
-#### HTML:
+##### HTML:
 The markup for the section
 * **Field Name:** TBD
 * **Label:** HTML
