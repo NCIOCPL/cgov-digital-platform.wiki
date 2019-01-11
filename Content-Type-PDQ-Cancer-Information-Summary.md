@@ -39,8 +39,43 @@ Load from `/Summary/SummaryMetaData/SummaryType`
 
 #### Sections
 
-This is a collection of top-level sections (displayed as individual pages), each composed of a
+This is a collection of top-level sections (displayed as individual pages), each composed of these fields:
+
 
 * **Section Title:** The title for this section. Load from `/Summary/SummarySection/Title`
 * **Section ID:** Unique (within this document) identifier for this section. Load from `//Summary/SummarySection/@id`
 * **HTML:** The actual markup for the section
+
+#### Section Title:
+The title for this section
+* **Field Name:** TBD
+* **Label:** Section Title
+* **Type:** Text (255 characters)
+* **Required:** Yes
+* **Tooltip Text:** The title for this section
+* **Cardinality:** 1
+* **Translatable:** Yes
+
+Load from `/Summary/SummarySection/Title`
+
+#### Section ID:
+Unique (within this document) identifier for this section.
+* **Field Name:** TBD
+* **Label:** Section ID
+* **Type:** Number
+* **Required:** Yes
+* **Tooltip Text:** Unique (within this document) identifier for this section.
+* **Cardinality:** 1
+* **Translatable:** Yes
+
+Load from `//Summary/SummarySection/@id`
+
+#### HTML:
+The markup for the section
+* **Field Name:** TBD
+* **Label:** HTML
+* **Type:** Text (formatted)
+* **Required:** Yes
+* **Tooltip Text:** HTML markup
+* **Cardinality:** 1
+* **Translatable:** Yes
