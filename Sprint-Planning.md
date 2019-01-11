@@ -95,23 +95,23 @@
 * Brian Gallagher (100%)
 * Paul Acre (Available 1/28 at 75%)
 
-### Navigation Structure
+### Navigation Structure (Adrian / Brendan)
 * Mega Menu [#342](https://github.com/NCIOCPL/cgov-digital-platform/issues/342) 
 * Section Navigation [#343](https://github.com/NCIOCPL/cgov-digital-platform/issues/343) 
 * Desktop/Tablet Menu/Navigation [#344](https://github.com/NCIOCPL/cgov-digital-platform/issues/344) 
 * Mobile Menu/Navigation [#345](https://github.com/NCIOCPL/cgov-digital-platform/issues/345) 
 * Breadcrumbs on Desktop and Tablet [#346](https://github.com/NCIOCPL/cgov-digital-platform/issues/346) 
 
-### Application Modules - Sitewide Search
+### Application Modules - Sitewide Search (Sarina)
 * Results Page [#292](https://github.com/NCIOCPL/cgov-digital-platform/issues/292) 
 * Best Bets Display [#294](https://github.com/NCIOCPL/cgov-digital-platform/issues/294) 
 * Definition Match [#293](https://github.com/NCIOCPL/cgov-digital-platform/issues/293) 
 
-### Content Types
+### Content Types (Adrian)
 * Mini Landing Page (Topic Page content type will migrate into this) [#461](https://github.com/NCIOCPL/cgov-digital-platform/issues/461) 
 
 
-### Blogs
+### Blogs (Brian / Dion)
 * Blogs [#347](https://github.com/NCIOCPL/cgov-digital-platform/issues/347)
 * Blog Definition [#348](https://github.com/NCIOCPL/cgov-digital-platform/issues/348)
 * Blog Post Content Type [#154](https://github.com/NCIOCPL/cgov-digital-platform/issues/154) 
@@ -125,10 +125,10 @@
 * Blog RSS Feeds [#356](https://github.com/NCIOCPL/cgov-digital-platform/issues/356)
 * Blog Commenting (Disqus) [#357](https://github.com/NCIOCPL/cgov-digital-platform/issues/357)
 
-### Supporting Content
+### Supporting Content (Bryan)
 * Image Content Type  [#420](https://github.com/NCIOCPL/cgov-digital-platform/issues/420)
 
-### Common Display Elements
+### Common Display Elements (Brendan)
 * Main Nav/Megamenu [#406](https://github.com/NCIOCPL/cgov-digital-platform/issues/406)
 * Notification Area [#407](https://github.com/NCIOCPL/cgov-digital-platform/issues/407)
 * Global Search Bar [#408](https://github.com/NCIOCPL/cgov-digital-platform/issues/408)
@@ -145,20 +145,22 @@
 * DTM Analytics Metadata [#321](https://github.com/NCIOCPL/cgov-digital-platform/issues/321)
 * Favicon
 
-### Microsite Buildout
+### Microsite Buildout (Adrian / Brendan)
 * Demo Microsite [#217](https://github.com/NCIOCPL/cgov-digital-platform/issues/217) 
 * Demo Cancer.gov site [#394](https://github.com/NCIOCPL/cgov-digital-platform/issues/394) 
 
-### Security and Access
+### Security and Access (Blair?)
 * NIH Login Authentication
 * NIH Federated Login
 * Single Sign On (SSO)
 * Drupal-managed Roles and Permissions
 
-### Migration Framework
+### Migration Framework (Lindsay / Min)
 * Migration Framework
 * Migration Scripts
 * Content Mapping
+
+### Related Resources (Dion?)
 
 ### Originally on Wiki - not in scope Doc
 **Front end display of all types of navigation**
