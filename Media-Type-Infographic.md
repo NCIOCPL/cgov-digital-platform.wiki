@@ -1,9 +1,12 @@
+## Things to Discuss
+* Is alt text needed for the infographic content type? Isn't this on the image associated with the infographic?
+
 ## Naming
 * **Display Name:** Infographic
 * **Machine-readable Name:** cgov_infographic
 
 ## Description
-Media type for visual representations of information and data.
+Media type for visual representations of information and data. This content type creates a page for the infographic.
 
 ## Fields
 ### Common Fields
@@ -23,8 +26,7 @@ Media type for visual representations of information and data.
 * [Promotional Image](Common-Fields#promotional-image)
 
 ### Common Media Fields
-* [Caption](Media-Type-Images#caption)
-* [Alt Text](Media-Type-Images#alt-text)
+* [Alt Text](Media-Type-Images#alt-text) -- wouldn't this be on the image associated with the infographic, and not the infographic content type itself???
 * [Accessible Text Version](Media-Type-Images#accessible-text-version)
 
 ### Unique Fields to This Content Type
@@ -52,11 +54,16 @@ Infographic name in system
 * If there's no accessible text provided, display a 404 error.
 * On the infographic page, the infographic is always scaled to fit into the page, with an option to "enlarge" to see the full scale infographic.
 
-## Form Display Order (Lindsay Still to Determine Order)
-* Caption
+## Form Display Order
+* Name/Title
+* Short Title
+* Browser Title
+* Card Title
+* Meta Description
+* List Description
+* Feature Card Description
 * Body
-* Alt text
+* Pretty URL (group with selecting site section?)
 * Accessible Text Version
 * The Actual Infographic
-* Name
 * Promotional Image
