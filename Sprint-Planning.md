@@ -145,7 +145,7 @@
 * DTM Analytics Metadata [#321](https://github.com/NCIOCPL/cgov-digital-platform/issues/321)
 * Favicon
 
-### Microsite Buildout (Adrian / Brendan)
+### Microsite Buildout (Bryan)
 * Demo Microsite [#217](https://github.com/NCIOCPL/cgov-digital-platform/issues/217) 
 * Demo Cancer.gov site [#394](https://github.com/NCIOCPL/cgov-digital-platform/issues/394) 
 
