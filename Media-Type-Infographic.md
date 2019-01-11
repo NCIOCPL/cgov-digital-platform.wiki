@@ -24,6 +24,7 @@ Media type for visual representations of information and data. This content type
 * [Date Display Mode](Common-Fields#Content-Dates)
 * [Body](Common-Fields#body)
 * [Promotional Image](Common-Fields#promotional-image)
+* [Search Engine Restrictions](Common-Fields#search-engine-restrictions)
 
 ### Common Media Fields
 * [Alt Text](Media-Type-Images#alt-text) -- wouldn't this be on the image associated with the infographic, and not the infographic content type itself???
@@ -67,3 +68,4 @@ Infographic name in system
 * Accessible Text Version
 * The Actual Infographic
 * Promotional Image
+* Search Engine Restrictions
