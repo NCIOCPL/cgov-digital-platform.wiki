@@ -148,6 +148,7 @@ This is used for the main image on an article content type (top right image), an
 * **Type:** Entity Reference
   * Allows media:image
 * **Required**: No
+* Rules: This pulls the "article" crop from the referenced image for display
 * Tooltip Text: 
 * **Cardinality:** 1
 * **Translatable:** Yes
@@ -160,7 +161,8 @@ This is used for promotional images
 * **Type:** Entity Reference
   * Allows media:image
 * **Required**: No
-  ** If not provided, the lead image will be used if it is a content type that has a lead image. Otherwise no image is displayed.
+  ** If provided, and the content type has a lead image, this will override the lead image's crops for the different areas promotional images appear.
+  ** If not provided, and the content type that has a lead image, the lead image's crops will be used for the different areas promotional images appear (feature cards, panoramic, thumbnail as specified). 
 * Tooltip Text: 
 * **Cardinality:** 1
 * **Translatable:** Yes
