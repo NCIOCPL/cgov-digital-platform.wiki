@@ -11,7 +11,7 @@
 * **Machine-readable Name:** cgov_mini_landing_page
 
 ## Description
-Act as a landing page for lower-level content, navigating users to sub-pages, either through text or thumbnail cards, which feature images and page descriptions. These pages can also feature timely content and announcements, either in a single call-out box or, if two items can be featured, using cards. 
+Landing page for lower-level content, which helps users navigate to child sections/pages through text and thumbnail cards. These pages can also feature timely content and announcements, either in a single call-out box or, if two items can be featured, using cards.
 
 ## Fields
 ### Common Fields
