@@ -240,6 +240,7 @@ Keywords that are used for HHS Syndication
 * Tooltip Text: Keywords used for HHS Syndication
 * **Cardinality:** 1
 * *Translatable:* Yes
+* Future requirement/possibility of becoming a taxonomy
 
 ### Public Use 
 Used to display whether the information on the page is considered to be for public use/reuse.  For articles and blog posts, this should be default to checked. 
