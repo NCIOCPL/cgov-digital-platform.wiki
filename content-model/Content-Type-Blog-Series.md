@@ -1,3 +1,7 @@
+## Things to Discuss
+* What is the Blog Series Shortname for? It is currently not a required field. 
+* Can we set a default for Number of Posts to Display? If so, let's set that to either 10 or 15.
+
 ## Naming
 * Display Name: Blog Series
 * Machine Name: cgov_blog_series
@@ -53,7 +57,7 @@ Used for SEO (this would be different from description, since it's for advertisi
   * **Type:** Streamlined WYSIWYG
   * **Required**: 
   * **Max Characters:** 
-  * **Tooltip Text:**
+  * **Tooltip Text:** Text that appears below the blog title and above the first blog post. Should be no more than 1-2 sentences. 
   * **Cardinality:** 1
   * **Translatable:** Yes
 #### Feedburner URL
