@@ -37,9 +37,9 @@ Identifies which variety of Cancer Information Summary the item represents.
 Load from `/Summary/SummaryMetaData/SummaryType`
 
 
-#### Sections
+#### Pages
 
-This is a collection of top-level sections (displayed as individual pages), each composed of these fields:
+Represents the individual pages of a summary. Each page corresponds to an individual top-level summary section and is composed of these fields:
 
 ##### Section Title:
 The title for this section
