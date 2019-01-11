@@ -234,11 +234,11 @@ Keywords that are used for HHS Syndication
 * **Field Name:** syndication_keywords
 * **Label:** Syndication Keywords
 * **Required**: No
-* **Type:** Is this an open-ended taxonomy?
+* **Type:** Text Field
 * Validations:
    * This would only be available on content types that are syndicated
-* Tooltip Text: 
-* **Cardinality:** 
+* Tooltip Text: Keywords used for HHS Syndication
+* **Cardinality:** 1
 * *Translatable:* Yes
 
 ### Public Use 
