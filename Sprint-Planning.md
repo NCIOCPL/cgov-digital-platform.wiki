@@ -111,7 +111,7 @@
 * Mini Landing Page (Topic Page content type will migrate into this) [#461](https://github.com/NCIOCPL/cgov-digital-platform/issues/461) 
 
 
-### Blogs (Brian / Dion)
+### Blogs (Brian)
 * Blogs [#347](https://github.com/NCIOCPL/cgov-digital-platform/issues/347)
 * Blog Definition [#348](https://github.com/NCIOCPL/cgov-digital-platform/issues/348)
 * Blog Post Content Type [#154](https://github.com/NCIOCPL/cgov-digital-platform/issues/154) 
@@ -136,7 +136,7 @@
 * Section Navigation [#410](https://github.com/NCIOCPL/cgov-digital-platform/issues/410)
 * Mobile Section Navigation [#411](https://github.com/NCIOCPL/cgov-digital-platform/issues/411)
 
-### SEO & Metadata (Bryan)
+### SEO & Metadata (Dion)
 * Open Graph Tags [#197](https://github.com/NCIOCPL/cgov-digital-platform/issues/197)
 * SEO Metadata [#185](https://github.com/NCIOCPL/cgov-digital-platform/issues/185)
 * href lang (metadata toggle between English & Spanish) [#195](https://github.com/NCIOCPL/cgov-digital-platform/issues/195)
