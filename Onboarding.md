@@ -12,7 +12,7 @@ Here's where to start when you get your Mac.
     ```
     sudo xcodebuild -license
     ```
-    This will prompt you to install the command line developer tools, which you should do. This gets things set up for other command line things later.
+    This will prompt you to install the command line developer tools, which you should do. This gets things set up for other command line things later. You can also download the Command Line Tools for Xcode 10.x directly from https://developer.apple.com/download.
 
 * Install Docker: https://docs.docker.com/docker-for-mac/install/
 
