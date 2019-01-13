@@ -4,8 +4,8 @@
 * See questions on https://github.com/NCIOCPL/cgov-digital-platform/wiki/Content-Type-Article regarding Intro Text
 
 ## Naming
-* **Display Name:** Blog Posts
-* **Machine-readable Name:** cgov_blog_posts
+* **Display Name:** Blog Post
+* **Machine-readable Name:** cgov_blog_post
 
 ## Description
 An entry posted to a specific blog series. Typically, blogs are updated regularly with new posts authored by an individual or small group.
