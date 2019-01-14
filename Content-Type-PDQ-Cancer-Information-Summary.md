@@ -13,7 +13,9 @@ Contains the content of a single PDQ Cancer Information Summary.
 * [List Description](Common-Fields#list-description) - load from `/Summary/SummaryMetaData/SummaryDescription`
 * [Syndication Keywords](Common-Fields#syndication-keywords) - load from `/Summary/SummaryMetaData/SummaryKeyWords/SummaryKeyWord`
 * [Posted Date](Common-Fields#posted-date) date_first_published - load from `/Summary/DateFirstPublished` if present, null otherwise.
+  * **This field is optional for summaries.**
 * [Updated Date](Common-Fields#updated-date-) - load from `/Summary/DateLastModified` if present, null otherwise.
+  * **This field is optional for summaries.**
 * [Public Use](Common-Fields#public-use) Always set true
 
 ### PDQ Common Fields
