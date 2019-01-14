@@ -27,5 +27,6 @@
   * [Creating Shared Fields](Creating-Shared-Fields)
   * [Tools](Development-Tools)
   * [Debugging in VSCode](Debugging-in-VSCode)
+  * [Command Line Cheat Sheet](Command-Line-Cheat-Sheet)
 * Project Management
   * [Sprint Planning](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Sprint-Planning)
