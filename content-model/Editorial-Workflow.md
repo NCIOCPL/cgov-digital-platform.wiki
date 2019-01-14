@@ -24,10 +24,9 @@
   * permanently delete content
   * publish straight from draft
   * publish straight from editing existing content
-* Site Admin (inherits perms from Site Admin)
+* Site Admin (inherits perms from Advanced Editor)
   * Add users
   * Remove users
-  * Update user password
   * View error logs
 * Super Admin (6 people max) - inherits perms from site admin
   * Delete content at any state
