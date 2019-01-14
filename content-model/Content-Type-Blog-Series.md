@@ -129,3 +129,4 @@ How the fields should display on the form
 
 ## Page Display
 https://hzgfzw.axshare.com/#g=1&p=blog_series
+https://hzgfzw.axshare.com/#g=1&p=blog_series_tablet___mobile
