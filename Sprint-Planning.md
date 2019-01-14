@@ -187,8 +187,9 @@
 
 ### Content Types
 * Landing Page - News & Events Layout
-* Institution [#417](https://github.com/NCIOCPL/cgov-digital-platform/issues/417)
-* General (mix of navigational and content pages)
+* Institution [#156](https://github.com/NCIOCPL/cgov-digital-platform/issues/156)
+* General (mix of navigational and content pages) [#160](https://github.com/NCIOCPL/cgov-digital-platform/issues/160)
+* Cancer Research Page [#162](https://github.com/NCIOCPL/cgov-digital-platform/issues/162)
 
 ### Cancer Type Home Pages
 * Cancer type homepages [#152](https://github.com/NCIOCPL/cgov-digital-platform/issues/152)
@@ -206,6 +207,7 @@
 ### Supporting Content
 * PubMed Citations
 * Non-PubMed Citations
+* Citations [#390](https://github.com/NCIOCPL/cgov-digital-platform/issues/390) [#426](https://github.com/NCIOCPL/cgov-digital-platform/issues/426) [#425](https://github.com/NCIOCPL/cgov-digital-platform/issues/425) [#206](https://github.com/NCIOCPL/cgov-digital-platform/issues/206) [#249](https://github.com/NCIOCPL/cgov-digital-platform/issues/249)
 
 ### Common Display Elements
 * Microsite Name "Area"(not www)
