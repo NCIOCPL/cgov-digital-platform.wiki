@@ -153,6 +153,8 @@
 * Content Mapping
 
 ### Related Resources (Dion?)
+* Create [#202](https://github.com/NCIOCPL/cgov-digital-platform/issues/202)
+* Attach [#248](https://github.com/NCIOCPL/cgov-digital-platform/issues/248) [#446](https://github.com/NCIOCPL/cgov-digital-platform/issues/446)
 
 ### Originally on Wiki - not in scope Doc
 **Front end display of all types of navigation**
