@@ -85,3 +85,5 @@ How the fields should display on the form
 * Search Engine Restrictions
 
 ## Page Display
+https://hzgfzw.axshare.com/#g=1&p=blog_post
+https://hzgfzw.axshare.com/#g=1&p=blog_series_tablet___mobile
