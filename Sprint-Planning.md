@@ -103,6 +103,8 @@
 ### Content Types (Adrian)
 * Mini Landing Page (Topic Page content type will migrate into this) [#461](https://github.com/NCIOCPL/cgov-digital-platform/issues/461) 
 
+### RESTFUL APIs for PDQ Summaries (Bob)
+* Build RESTFUL APIs for PDQ Summaries [#167] (https://github.com/NCIOCPL/cgov-digital-platform/issues/167)
 
 ### Blogs (Brian)
 * Blogs [#347](https://github.com/NCIOCPL/cgov-digital-platform/issues/347)
