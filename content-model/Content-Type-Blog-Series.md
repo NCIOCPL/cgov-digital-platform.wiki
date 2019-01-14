@@ -68,6 +68,23 @@ Used for SEO (this would be different from description, since it's for advertisi
   * **Tooltip Text:** Link to allow users to sign up for blog updates. Appears as 'Subscribe' link below blog series title.
   * **Cardinality:** 1
   * **Translatable:** 
+
+#### Featured Posts
+Featured Posts appear as a list in the top right rail of the blog series and all posts associated with the series. [See wireframe](#Page-Display). 
+  * **Field Name:** field_featured_posts
+  * **Label:** Featured Posts
+  * **Required:** No
+
+#### Categories
+Currently, only the Cancer Currents blog has categories. When DCEG migrates onto C.gov as a microsite, their blog will likely also need categories.
+  * **Field Name:** field_blog_categories
+  * **Label:** Blog Categories
+  * **Required:** No
+
+#### Archive
+Most blogs on Cancer.gov have an Archive by year only, as they do not post multiple times per month ([see RAS blog as an example](https://www.cancer.gov/research/key-initiatives/ras/ras-central/blog)). [Cancer Currents blog](https://www.cancer.gov/news-events/cancer-currents-blog), which posts often, has an Archive that shows year and then links the number of posts by month.
+  
+
 #### Recommended Content Header (aka clickbait header)
 This is the text that appears on blog posts in the blog series, above Recommended Content (see the bottom of [this Cancer Currents blog post](https://www.cancer.gov/news-events/cancer-currents-blog/2018/youth-vaping-high-nicotine-levels) as an example — the Feature Cards Header is "Recommended from NCI")
   * **Field Name:** field_recommended_content_header
