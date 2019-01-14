@@ -87,16 +87,17 @@
 * Brian Gallagher (100%)
 * Paul Acre (Available 1/28 at 75%)
 
-### Navigation Structure (Adrian / Brendan)
+### Navigation Structure (Adrian / Brendan)[#341](https://github.com/NCIOCPL/cgov-digital-platform/issues/341) 
 * Mega Menu [#342](https://github.com/NCIOCPL/cgov-digital-platform/issues/342) 
 * Section Navigation [#343](https://github.com/NCIOCPL/cgov-digital-platform/issues/343) 
 * Desktop/Tablet Menu/Navigation [#344](https://github.com/NCIOCPL/cgov-digital-platform/issues/344) 
 * Mobile Menu/Navigation [#345](https://github.com/NCIOCPL/cgov-digital-platform/issues/345) 
 * Breadcrumbs on Desktop and Tablet [#346](https://github.com/NCIOCPL/cgov-digital-platform/issues/346) 
 
-### Application Modules - Sitewide Search (Sarina)
+### Application Modules (Sarina)
+* Sitewide Search [#484](https://github.com/NCIOCPL/cgov-digital-platform/issues/484) 
 * Results Page [#292](https://github.com/NCIOCPL/cgov-digital-platform/issues/292) 
-* Best Bets Display [#294](https://github.com/NCIOCPL/cgov-digital-platform/issues/294) 
+* Best Bets Display [#294](https://github.com/NCIOCPL/cgov-digital-platform/issues/294) [#291](https://github.com/NCIOCPL/cgov-digital-platform/issues/291) [#485](https://github.com/NCIOCPL/cgov-digital-platform/issues/485) 
 * Definition Match [#293](https://github.com/NCIOCPL/cgov-digital-platform/issues/293) 
 
 ### Content Types (Adrian)
@@ -107,7 +108,7 @@
 * Blogs [#347](https://github.com/NCIOCPL/cgov-digital-platform/issues/347)
 * Blog Definition [#348](https://github.com/NCIOCPL/cgov-digital-platform/issues/348)
 * Blog Post Content Type [#154](https://github.com/NCIOCPL/cgov-digital-platform/issues/154) 
-* Recommended Content (Clickbait) [#447](https://github.com/NCIOCPL/cgov-digital-platform/issues/447) 
+* Recommended Content (Clickbait) [#447](https://github.com/NCIOCPL/cgov-digital-platform/issues/447) [#450](https://github.com/NCIOCPL/cgov-digital-platform/issues/450) 
 * Blog Navigation (Prev/Next) [#349](https://github.com/NCIOCPL/cgov-digital-platform/issues/349)
 * Topic Taxonomy [#350](https://github.com/NCIOCPL/cgov-digital-platform/issues/350)
 * Blog Landing Page (Blog Series)[#153](https://github.com/NCIOCPL/cgov-digital-platform/issues/153)
@@ -155,6 +156,11 @@
 ### Related Resources (Dion?)
 * Create [#202](https://github.com/NCIOCPL/cgov-digital-platform/issues/202)
 * Attach [#248](https://github.com/NCIOCPL/cgov-digital-platform/issues/248) [#446](https://github.com/NCIOCPL/cgov-digital-platform/issues/446)
+
+### Misc
+* Enlarge Field [#471](https://github.com/NCIOCPL/cgov-digital-platform/issues/471)
+* Press Release Date Display Rules [#439](https://github.com/NCIOCPL/cgov-digital-platform/issues/439)
+* Create Test Plan [#487](https://github.com/NCIOCPL/cgov-digital-platform/issues/487)
 
 ### Originally on Wiki - not in scope Doc
 **Front end display of all types of navigation**
