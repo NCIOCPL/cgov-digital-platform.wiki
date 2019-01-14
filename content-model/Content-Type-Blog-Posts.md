@@ -86,4 +86,4 @@ How the fields should display on the form
 
 ## Page Display
 https://hzgfzw.axshare.com/#g=1&p=blog_post
-https://hzgfzw.axshare.com/#g=1&p=blog_series_tablet___mobile
+https://hzgfzw.axshare.com/#g=1&p=blog_post_tablet___mobile
