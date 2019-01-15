@@ -259,7 +259,7 @@ Used to display whether the information on the page is considered to be for publ
 ### Intro Text
 * Uses the [WYSIWYG](Common-Fields-WYSIWYG#Streamlined) as body field (Streamlined WYSIWYG)
 * Tooltip Text: Introductory text for the content on the page. [Displays above the body content; no character limit]
-
+* Front-end styling depends on the content type (blogs has a special styling that others do not)
 ### Body
 * Uses the [WYSIWYG](Common-Fields-WYSIWYG#Full) as body field (Full WYSIWYG)
 
