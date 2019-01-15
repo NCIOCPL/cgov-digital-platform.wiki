@@ -1,12 +1,6 @@
 ## Needs Discussion
 * Public Archive - do we need to keep this? Is this functionality still working?  If so, we may want to keep it
 
-## Deprecated Fields
-* Sort Date
-* Tag Cloud
-* Search Filter Tag
-* Syndication 
-
 ## Naming
 * **Display Name:** Press Release
 * **Machine-readable Name:** cgov_press_release
@@ -104,3 +98,9 @@ How the fields should display on the form
 
 ## Page Display
 Press Release listing page: https://hzgfzw.axshare.com/#g=1&p=press_release_listing_page 
+
+## Deprecated Fields
+* Sort Date
+* Tag Cloud
+* Search Filter Tag
+* Syndication 
