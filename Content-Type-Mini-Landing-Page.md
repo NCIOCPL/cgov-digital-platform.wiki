@@ -1,3 +1,6 @@
+## Things to Discuss
+* Remove Related Resources (as a navigation page, we shouldn't include this. If RR is needed, this should likely be an Article)
+
 ## Naming
 * **Display Name:** Mini Landing Page
 * **Machine-readable Name:** cgov_mini_landing_page
@@ -20,7 +23,6 @@ Landing page for lower-level content, which helps users navigate to child sectio
 * [Body](Common-Fields#Body)
 * [Lead Image](Common-Fields#Lead-Image)
 * [Promotional Image](Common-Fields#Promotional-Image)
-* [Related Resources](Common-Fields#Related-Resources)
 * [Search Engine Restrictions](Common-Fields#Search-Engine-Restrictions)
 
 ### Unique Fields to This Content Type
@@ -59,13 +61,13 @@ How the fields should display on the form
 * List Description
 * Feature Card Description
 * Pretty URL
+* Intro Text
 * Body
 * Lead Image
 * Promotional Image
-* Related Resources
-* Search Engine Restrictions
+* Banner Image
 * Primary Feature Cards
 * Thumbnail Cards
-* Banner Image
+* Search Engine Restrictions
 
 ## Page Display
