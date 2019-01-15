@@ -24,7 +24,7 @@ Landing page for lower-level content, which helps users navigate to child sectio
 * [Search Engine Restrictions](Common-Fields#Search-Engine-Restrictions)
 
 ### Unique Fields to This Content Type
-#### Primary Feature Cards
+#### Primary Feature Cards (works like home/landing pages)
   * **Field Name:** field_primary_feature_cards
   * **Label:** Primary Feature Cards
   * **Type:** 
@@ -32,7 +32,7 @@ Landing page for lower-level content, which helps users navigate to child sectio
   * **Tooltip Text:**
   * **Cardinality:** 
   * **Translatable:** No 
-#### Thumbnail Cards
+#### Thumbnail Cards (works like home/landing pages)
   * **Field Name:** field_thumbnail_cards
   * **Label:** Thumbnail Cards
   * **Type:** 
