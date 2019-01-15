@@ -52,9 +52,10 @@ Pathway to specific cancer type information for patients and health professional
 * Fields:
   * CTHP Guide Card Title (text field)
   * CTHP Guide Card Color (dropdown field)
+  * CTHP Guide Card Description Field (Streamlined WYSIWYG)
   * Allows 2 types of containers:
     * RAW HTML Container
-    * CTHP Guide Card References:
+    * CTHP Guide Card References Container:
       * Need to be able to select multiple references.  Need two sections:
         * PDQ Links:
           * PDQ Link Heading (text field)
