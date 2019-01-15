@@ -56,9 +56,12 @@ Pathway to specific cancer type information for patients and health professional
     * RAW HTML Container
     * CTHP Guide Card References:
       * Need to be able to select multiple references.  Need two sections:
-        * PDQ [insert card title] Information for [Audience Type]
-        * View More Information (works like related resources)
-  * Validation: When no guide card references exist, a editable text field is needed to display that there is no information (e.g. causes and prevention)
+        * PDQ Links:
+          * PDQ Link Heading (text field)
+          * Ability to add multiple links to PDQ Cancer Info Summary content type
+        * View More Information
+          * Works like related resources, allows any content type to be linked to
+  * Validation: When no guide card references exist, a editable text field is needed to display that there is no information (e.g. causes and prevention).  If this text field is populated, we also don't display the PDQ Link Heading.
 * CTHP Feature Card
 * Cancer Research Page
 #### CTHP Multimedia ?? (probably don't need anymore, right??)
