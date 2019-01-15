@@ -48,10 +48,22 @@ Pathway to specific cancer type information for patients and health professional
 * **Cardinality:**
 * **Translatable:** Yes
 
-#### CTHP Guide Card (container type)
+#### CTHP Guide Card (container type with fields - a new tab on the CTHP content type?)
 * Fields:
   * CTHP Guide Card Title (text field)
-  * CTHP Guide Card Color (dropdown field)
+  * CTHP Guide Card Theme (dropdown field)
+    * Dropdown Values:
+      * Treatment (CSS Class: cthp-treatment)
+      * Research  (CSS Class: cthp-research)
+      * Causes & Prevention (CSS Class: cthp-causes)
+      * Screening (CSS Class: cthp-screening)
+      * Genetics (CSS Class: cthp-genetics)
+      * Survival Rates & Prognosis (CSS Class: cthp-survival)
+      * General Resources on Coping (CSS Class: cthp-general)
+      * Overview 
+      * Pink Feature 
+      * Yellow Feature 
+
   * CTHP Guide Card Description Field (Streamlined WYSIWYG)
   * Allows 2 types of containers:
     * RAW HTML Container
@@ -63,7 +75,10 @@ Pathway to specific cancer type information for patients and health professional
         * View More Information
           * Works like related resources, allows any content type to be linked to
   * Validation: When no guide card references exist, a editable text field is needed to display that there is no information (e.g. causes and prevention).  If this text field is populated, we also don't display the PDQ Link Heading.
-* CTHP Feature Card
+#### CTHP Feature Card
+* Fields
+  * CTHP Guide Card Title (text field)
+  * CTHP Guide Card Color (dropdown field)
 * Cancer Research Page
 #### CTHP Multimedia ?? (probably don't need anymore, right??)
 #### Body slot ??
