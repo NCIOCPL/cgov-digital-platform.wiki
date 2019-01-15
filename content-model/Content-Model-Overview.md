@@ -14,7 +14,7 @@
 | [Cancer Type Home Pages](Content-Type-CTHP) | Navigational | www |
 | [Blog Landing Page(Series page)](Content-Type-Blog-Series) (**special) | Navigational | All |
 | [Article](Content-Type-Article) | Content Type | All |
-| [Factsheets](Content-Type-Factsheet) -- this might be OBE | Content Type | All |
+| [Factsheets](Content-Type-Factsheet) -- REPLACED BY ARTICLE| Content Type | All |
 | [Blog Posts](Content-Type-Blog-Posts) | Content Type | All |
 | [Press Release](Content-Type-Press-Release) | Content Type | www |
 | [Cancer Center](Content-Type-Institution) | Content Type | www (?)|
