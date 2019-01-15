@@ -26,13 +26,9 @@ Pathway to specific cancer type information for patients and health professional
 * [List Description](Common-Fields#List-Description)
 * [Feature Card Description](Common-Fields#Feature-Card-Description)
 * [Pretty URL](Common-Fields#Pretty-URL)
-* [Date Display Mode](Common-Fields#Date-display-mode)
 * [Body Text](Common-Fields#Body) -- if we decide to change overview to become a card, we would remove this field
 * [Lead Image](Common-Fields#Lead-Image)
 * [Promotional Image](Common-Fields#Promotional-Image)
-* [Public Use Text](Common-Fields#Public-Use) - Default to unchecked
-* [Syndicate](Common-Fields#Syndication) - Default to unchecked
-* [Syndication Keywords](Common-Fields#Syndication-Keywords)
 * [Search Engine Restrictions](Common-Fields#Search-Engine-Restrictions)
 
 ### Unique Fields to This Content Type
