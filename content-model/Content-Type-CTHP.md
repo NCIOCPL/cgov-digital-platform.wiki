@@ -1,10 +1,15 @@
 ## Items to Discuss
 * Tagline
+* Should we make the Overview into a CTHP card (instead of using the body field)?
+* CTHP Multimedia — I think we can remove this/not migrate...(this was in the overview section)
+* How are the CTHP Guide and Feature Cards going to work? 
+* Research card
+
+### Things to deprecate 
 * CDR Definition ID
 * Definition Title
 * CDR Definition Character Limit
-* Should we make the Overview into a CTHP card (instead of using the body field)?
-* CTHP Multimedia — I think we can remove this/not migrate...
+
 
 ## Naming
 * **Display Name:** Cancer Type Homepage
