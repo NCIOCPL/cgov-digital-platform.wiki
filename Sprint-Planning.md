@@ -164,15 +164,6 @@
 * Press Release Date Display Rules [#439](https://github.com/NCIOCPL/cgov-digital-platform/issues/439)
 * Create Test Plan [#487](https://github.com/NCIOCPL/cgov-digital-platform/issues/487)
 
-### Originally on Wiki - not in scope Doc
-**Front end display of all types of navigation**
-
-**Build out APIs + loader:**
-
-**Drug Dictionary + autosuggest [#215](https://github.com/NCIOCPL/cgov-digital-platform/issues/215)**
-
-**Genetics Professional Search [#216](https://github.com/NCIOCPL/cgov-digital-platform/issues/216)**
-
 ## Sprint 6: 2/4 - 2/15
 
 ### Sprint 6 Staffing
@@ -222,6 +213,9 @@
 * Exit Disclaimer (External Links)
 * Reference Tool Tips
 
+### APIs and Loaders
+**Drug Dictionary + autosuggest [#215](https://github.com/NCIOCPL/cgov-digital-platform/issues/215)**
+
 ## Sprint 7: 2/19 - 3/1
 
 ### Sprint 7 Staffing
@@ -258,6 +252,9 @@
 * Browser Caching
 * Application-Level Caching
 * Test Caching (clearing cache, performance, etc.)
+
+### API and Loader
+**Genetics Professional Search [#216](https://github.com/NCIOCPL/cgov-digital-platform/issues/216)**
 
 ## Sprint 8: 3/4 - 3/15
 
