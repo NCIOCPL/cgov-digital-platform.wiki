@@ -88,9 +88,18 @@ Pathway to specific cancer type information for patients and health professional
       * Only allows one piece of content to be featured. 
         * This pulls the panoramic image from the selected content type
         * This also allows multimedia to be selected (and videos should play inline if added)
-
-* Cancer Research Page
-
+#### CTHP Research Card
+* Fields
+  * Allows a user to add a cancer research page, and have it appear as a card.
+* Display Rules:
+  * Displays the "Research" title for the Research Card and the cthp-research theme as the background color for the heading
+    * Display the title as "Investigación" for a spanish CTHP
+  * Display the top 4 items that have been added to the selected Cancer Research Page
+    * Display as many as are available (either 1, 2, or 3) if 4 items have not been added
+    * Display the Short Title for each item from the Cancer Research content type on the Research Card
+    * Display a hardcoded "View more research" link below the items on the Research card that links to the Cancer Research Page
+      * Display the link as "Ver más investigaciones" when viewing a spanish CTHP
+    * Display the card as blank if no items have been added to the Cancer Research content type
 
 ## Form Display Order
 How the fields should display on the form
