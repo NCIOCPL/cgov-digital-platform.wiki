@@ -20,7 +20,6 @@ Landing page for a specific blog that displays a dynamic listing (in reverse chr
 * [Feature Card Description](Common-Fields#Feature-Card-Description)
 * [Pretty URL](Common-Fields#Pretty-URL)
 * [Promotional Image](Common-Fields#Promotional-Image)
-* [Public Use Text](Common-Fields#Public-Use)
 * [Search Engine Restrictions](Common-Fields#Search-Engine-Restrictions)
 
 ### Unique Fields for This Content Type
