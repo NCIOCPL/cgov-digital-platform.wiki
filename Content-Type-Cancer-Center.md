@@ -11,8 +11,8 @@
 * Whether we can have eliminate some of the common fields (can short title and card title be prepopulated by Institution name?)
 
 ## Naming
-* **Display Name:** Institution
-* **Machine-readable Name:** cgov_institution 
+* **Display Name:** Cancer Center
+* **Machine-readable Name:** cgov_cancer_center 
 
 ## Description
 A page to display cancer center information.
@@ -35,6 +35,9 @@ A page to display cancer center information.
 * [Promotional Image](Common-Fields#Promotional-Image)
 * [Related Resources](Common-Fields#Related-Resources)
 * [Citations](Common-Fields#Citations)
+* [Public Use](Common-Fields#public-use) - default unchecked
+* [Syndicate](Common-Fields#syndicate) - default unchecked
+* [Syndication Keywords](Common-Fields#syndication-keywords)
 * [Search Engine Restrictions](Common-Fields#Search-Engine-Restrictions)
 
 ### Unique Fields to This Content Type
