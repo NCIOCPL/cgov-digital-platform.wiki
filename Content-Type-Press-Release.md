@@ -1,10 +1,11 @@
-## Things to Discuss
-* Press Release Type
-  * Keep as text field, not required 
-* Add related resources (future sprint)
-* Add featured card (click bait)(future sprint)
-* Subtitle 
-* Simple WYSIWYG for headers across the board - at some point in future (post migration) 
+## Needs Discussion
+* Public Archive - do we need to keep this? Is this functionality still working?  If so, we may want to keep it
+
+## Deprecated Fields
+* Sort Date
+* Tag Cloud
+* Search Filter Tag
+* Syndication 
 
 ## Naming
 * **Display Name:** Press Release
@@ -103,12 +104,3 @@ How the fields should display on the form
 
 ## Page Display
 Press Release listing page: https://hzgfzw.axshare.com/#g=1&p=press_release_listing_page 
-
-## Deprecated Fields
-* Sort Date
-* Tag Cloud (Enter tags that are relevant to work with tag cloud)
-  * is this still a working thing?  This can be removed.
-* Public Archive - do we need to keep this? Is this functionality still working?  If so, we may want to keep it
-* Search Filter Tag (Enter terms to define content for dynamic lists)
-  * Needed as it is now or will dynamic lists be handled differently in Drupal?
-* Syndication - did not include in the common fields list below. Just want to verify
