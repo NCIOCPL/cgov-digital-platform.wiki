@@ -1,6 +1,3 @@
-## Needs Discussion
-* Public Archive - do we need to keep this? Is this functionality still working?  If so, we may want to keep it
-
 ## Naming
 * **Display Name:** Press Release
 * **Machine-readable Name:** cgov_press_release
@@ -104,3 +101,4 @@ Press Release listing page: https://hzgfzw.axshare.com/#g=1&p=press_release_list
 * Tag Cloud
 * Search Filter Tag
 * Syndication 
+* Public Archive - Confirmed with content owners, no longer needed.
