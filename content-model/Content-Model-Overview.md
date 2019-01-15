@@ -28,7 +28,7 @@
 | [Factsheets](Content-Type-Factsheet) -- REPLACED BY ARTICLE| Content Type | All |
 | [Blog Posts](Content-Type-Blog-Posts) | Content Type | All |
 | [Press Release](Content-Type-Press-Release) | Content Type | www |
-| [Cancer Center](Content-Type-Institution) | Content Type | www (?)|
+| [Cancer Center](Content-Type-Cancer-Center) | Content Type | www (?)|
 | [Biography](Content-Type-Biography) | Content Type | All |
 | [Event](Content-Type-Event) (new!) | Content Type | All |
 | [PDQ Cancer Info Summary](Content-Type-PDQ-Cancer-Information-Summary) (also determine what to do with summaries that had the general/treatment split) | Content Type | www |
