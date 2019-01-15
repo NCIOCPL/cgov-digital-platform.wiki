@@ -1,3 +1,5 @@
+**We should add requirements to this later - using the paragraphs module buildout as it was decided in PMO on 1/10 to not use layout builder for now. Leave the layout builder section as future requirements**
+
 ## Naming
 * **Display Name:** Home and Landing
 * **Machine-readable Name:** cgov_home_landing
@@ -19,7 +21,7 @@ The starting point of the website. Home and landing pages utilize card container
 * [Search Engine Restrictions](Common-Fields#Search-Engine-Restrictions)
 
 
-## Layout Builder Regions
+## Layout Builder Regions (FUTURE REQUIREMENTS)
 
 [[/images/diagrams/layout/home_and_landing/home_and_landing.png|Layout Builder Structure]]
 
