@@ -1,3 +1,6 @@
+## Outstanding questions
+   * Do we need a "layout type" dropdown to signify the difference between home and landing pages?  Otherwise, how will we know whether or not to display the H1 on the page.  Right now, on landing pages, we display the H1 on desktop, tablet and mobile, but not on the homepage.  
+
 **We should add requirements to this later - using the paragraphs module buildout as it was decided in PMO on 1/10 to not use layout builder for now. Leave the layout builder section as future requirements**
 
 ## Naming
@@ -83,7 +86,9 @@ How the fields should display on the form
 * Search Engine Restrictions
 
 ## Page Display
-News & Events Home/Landing Page: https://hzgfzw.axshare.com/#g=1&p=news___events_landing_homepage
+* News & Events Home/Landing Page: https://hzgfzw.axshare.com/#g=1&p=news___events_landing_homepage
+* On Tablet and Mobile, "Featured Content" appears as an H3 above the primary feature card zone (within the teal box), but this label does not appear on desktop.
+
 
 ## Deprecated fields
 * Remove: 
