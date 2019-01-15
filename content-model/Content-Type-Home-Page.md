@@ -1,13 +1,3 @@
-### Items to Discuss/Verify
-* Remove: 
-  * Date Display
-  * Search Filter
-* What is Homepage Type (Timely Content)? Is this pre-NVCG legacy?
-* Co-location Message - Bryan thinks it's stupid to keep this field. Let's get rid of it.  With being on cloud, we should not need co-lo anymore.
-  * Uses same WYSIWYG as body field 
-  * Tooltip Text: Message that appears at the top of colo.cancer.gov. Only used for the homepage of Cancer.gov.
-  * Co-location text (prepopulated into WYSIWYG): Some websites of the National Cancer Institute are temporarily unavailable. They will become available as soon as possible.
-
 ## Naming
 * **Display Name:** Home and Landing
 * **Machine-readable Name:** cgov_home_landing
@@ -93,5 +83,9 @@ How the fields should display on the form
 ## Page Display
 News & Events Home/Landing Page: https://hzgfzw.axshare.com/#g=1&p=news___events_landing_homepage
 
-
-
+## Deprecated fields
+* Remove: 
+  * Date Display - we will never display dates on a home or landing page
+  * Search Filter - not used
+  * Homepage Type - used for pre-nvcg to select a timely content zone layout, which we no longer have.
+  * Co-location Message - With being on cloud, we should not need co-lo anymore.
