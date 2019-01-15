@@ -138,22 +138,22 @@
 * NCI Search Metadata [#196](https://github.com/NCIOCPL/cgov-digital-platform/issues/196)
 * Canonical URL [#322](https://github.com/NCIOCPL/cgov-digital-platform/issues/321)
 * DTM Analytics Metadata [#321](https://github.com/NCIOCPL/cgov-digital-platform/issues/321)
-* Favicon
+* Favicon [#504](https://github.com/NCIOCPL/cgov-digital-platform/issues/504)
 
 ### Microsite Buildout (Bryan)
 * Demo Microsite [#217](https://github.com/NCIOCPL/cgov-digital-platform/issues/217) 
 * Demo Cancer.gov site [#394](https://github.com/NCIOCPL/cgov-digital-platform/issues/394) 
 
 ### Security and Access (Blair?)
-* NIH Login Authentication
-* NIH Federated Login
-* Single Sign On (SSO)
-* Drupal-managed Roles and Permissions
+* NIH Login Authentication [#505](https://github.com/NCIOCPL/cgov-digital-platform/issues/505) 
+* NIH Federated Login [#506](https://github.com/NCIOCPL/cgov-digital-platform/issues/506) 
+* Single Sign On (SSO) [#507](https://github.com/NCIOCPL/cgov-digital-platform/issues/507) 
+* Drupal-managed Roles and Permissions [#508](https://github.com/NCIOCPL/cgov-digital-platform/issues/508) 
 
 ### Migration Framework (Lindsay / Min)
-* Migration Framework
-* Migration Scripts
-* Content Mapping
+* Migration Framework [#509](https://github.com/NCIOCPL/cgov-digital-platform/issues/509) 
+* Migration Scripts [#510](https://github.com/NCIOCPL/cgov-digital-platform/issues/510) 
+* Content Mapping [#511](https://github.com/NCIOCPL/cgov-digital-platform/issues/511) 
 
 ### Related Resources (Dion?)
 * Create [#202](https://github.com/NCIOCPL/cgov-digital-platform/issues/202)
