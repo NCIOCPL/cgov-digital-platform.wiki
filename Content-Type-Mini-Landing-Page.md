@@ -1,11 +1,3 @@
-## Things to Discuss
-* Remove dates? If topic pages truly become "mini landing pages", we do not display dates. 
-* Remove syndication? (we don't syndicate landing pages)
-* Remove public use text? This doesn't display on landing pages... 
-* Intro Text Field:
-  * Remove the field and instead have the body appear above feature cards, OR
-  * Keep intro text field, but do not have it be styled like intro text used on [blog posts](https://www.cancer.gov/news-events/cancer-currents-blog/2018/geriatric-assessment-cancer-care-mohile) or [articles](https://www.cancer.gov/research/progress/discovery/HER2)
-
 ## Naming
 * **Display Name:** Mini Landing Page
 * **Machine-readable Name:** cgov_mini_landing_page
@@ -23,6 +15,7 @@ Landing page for lower-level content, which helps users navigate to child sectio
 * [List Description](Common-Fields#List-Description)
 * [Feature Card Description](Common-Fields#Feature-Card-Description)
 * [Pretty URL](Common-Fields#Pretty-URL)
+* [Intro Text](Common-Fields#intro-text)
 * [Body](Common-Fields#Body)
 * [Lead Image](Common-Fields#Lead-Image)
 * [Promotional Image](Common-Fields#Promotional-Image)
