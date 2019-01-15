@@ -52,8 +52,13 @@ Pathway to specific cancer type information for patients and health professional
 * Fields:
   * CTHP Guide Card Title (text field)
   * CTHP Guide Card Color (dropdown field)
-  * Add Container Cards - RAW HTML 
-
+  * Allows 2 types of containers:
+    * RAW HTML Container
+    * CTHP Guide Card References:
+      * Need to be able to select multiple references.  Need two sections:
+        * PDQ <insert card title> Information for <Audience Type>
+        * View More Information (works like related resources)
+  * Validation: When no guide card references exist, a editable text field is needed to display that there is no information (e.g. causes and prevention)
 * CTHP Feature Card
 * Cancer Research Page
 #### CTHP Multimedia ?? (probably don't need anymore, right??)
