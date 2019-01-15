@@ -1,6 +1,17 @@
 ## Open Questions
 1. How do we want to handle the emergency banner/shut-down area? Are we using qualtrics for this?
 
+## Content Types to be revisited
+* Custom link 
+  * We are considering replacing these with a local field - how would migration work?
+* External Link
+  * We are considering replacing these with a local field - how would migration work?
+* Secondary URLs --  also discuss redirects and redirect map
+* Best Bets -- to be deprecated and replaced with a way to update a spreadsheet 
+* Managed Lists (really this should be deprecated)
+* Dynamic Lists
+* Linkable Multimedia (should be deprecated, but still in use for some CTHP Statistics cards)
+
 ## Content Types 
 
 * All = all sites ([microsites](Microsites-Layout-(not-www.cancer.gov)) and www.cancer.gov) aka cgov_site profile
@@ -40,17 +51,6 @@
 ## Vocabularies - belongs to All sites
 * [Site Sections](Vocabularies-Site-Sections)
   * Breadcrumbs, Section Nav, Main Nav
-
-## Content Types to be revisited
-* Custom link - Does drupal have a concept for overrides?
-* External Link
-* Secondary URLs --  also discuss redirects and redirect map
-* Best Bets -- this should be defined outside of the content model exercise
-* CTHP Feature Card
-* CTHP Guide Card
-* Managed Lists (really this should be deprecated)
-* Dynamic Lists
-* Linkable Multimedia (should be deprecated, but still in use for some CTHP Statistics cards)
 
 ## Content Types to be Deprecated
 * Translation Image - no longer necessary since we can translate the text fields while using the same graphic
