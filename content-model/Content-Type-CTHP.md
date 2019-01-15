@@ -48,8 +48,12 @@ Pathway to specific cancer type information for patients and health professional
 * **Cardinality:**
 * **Translatable:** Yes
 
-#### CTHP cards (currently slot)
-* CTHP Guide Card
+#### CTHP Guide Card (container type)
+* Fields:
+  * CTHP Guide Card Title (text field)
+  * CTHP Guide Card Color (dropdown field)
+  * Add Container Cards - RAW HTML 
+
 * CTHP Feature Card
 * Cancer Research Page
 #### CTHP Multimedia ?? (probably don't need anymore, right??)
