@@ -188,9 +188,19 @@ Used as the "tail" of the URL. When building URL aliases for the page, the paren
 Users should be able to select any(?) nodes, select media types (videos, infographics, documents)
 * **Field Name:** field_related_resources
 * **Label:** Related Resources
-* **Type:** Link (TBD)
+* **Type:** Paragraph
 * **Required**: No
 * Tooltip Text: 
+* Fields within the paragraph:
+  * Managed Link
+    * Override Title (text field)
+    * Override Description (text field - this never displays on the front-end, do we need to have this?)
+    * Link Entity
+  * External Link
+    * Link
+    * Link Title
+    * Link Description
+    * Image
 * **Cardinality:** Infinite
 * **Translatable:** Yes
 
