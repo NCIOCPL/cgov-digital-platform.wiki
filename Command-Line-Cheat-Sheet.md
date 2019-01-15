@@ -10,9 +10,11 @@ Some useful commands
 `drush uli`
 
 ## Create an admin user
-'drush ucrt [my_user_name]'
-'drush upwd [my_user_name] [my_password]'
-'drush urol administrator [my_user_name]'
+```
+drush ucrt [my_user_name]
+drush upwd [my_user_name] [my_password]
+drush urol administrator [my_user_name]
+```
 
 ## Reinstall packages
 ```
