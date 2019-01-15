@@ -191,8 +191,8 @@ Users should be able to select any(?) nodes, select media types (videos, infogra
 * **Type:** Paragraph
 * **Required**: No
 * Tooltip Text: 
-* Fields within the paragraph:
-  * Managed Link
+* Types that can be added to the paragraph and their fields:
+  * **Type:** Managed Link
     * Override Title (text field)
     * Override Description (text field - this never displays on the front-end, do we need to have this?)
     * Link Entity
@@ -207,9 +207,19 @@ Users should be able to select any(?) nodes, select media types (videos, infogra
 ### Recommended Content
   * **Field Name:** field_recommended_content
   * **Label:** Recommended Content
-  * **Type:** Link
+  * **Type:** Paragraph
   * **Required:** No
   * **Tooltip Text:** 
+  * Types that can be added to the paragraph, and their fields:
+    * Managed Link
+      * Override Title (text field)
+      * Override Description (text field - this never displays on the front-end, do we need to have this?)
+      * Link Entity
+    * External Link
+      * Link
+      * Link Title
+      * Link Description
+      * Image
   * **Cardinality:** 3 (Only want to display 3, even if more put in)
   * **Translatable:** No
 
@@ -295,8 +305,3 @@ This is used on articles, factsheets, and blogs. Should be able to add multiple 
 * **Cardinality:** Infinite
 * **Translatable:** Yes
 **This field should auto generate a URL to the Pub Med Abstract https://www.ncbi.nlm.nih.gov/pubmed/<PUBMEDID>**
-
-## Outstanding Questions/Issues
-
-### Content Series Tag - may exist on Cancer.gov, but not used there.  Pending DCEG analysis for usage for now
-Needed to create Dynamic Lists.  This should be the legacy search filter used in a different way (cleaned up from what is currently there).  Allows us to sub-group content. It looks like we may not have dynamic lists anymore (other than Blogs or Press releases) -- need to check with Erin on DCEG needs.
