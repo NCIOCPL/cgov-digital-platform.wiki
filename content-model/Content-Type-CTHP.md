@@ -27,7 +27,6 @@ Pathway to specific cancer type information for patients and health professional
 * [Feature Card Description](Common-Fields#Feature-Card-Description)
 * [Pretty URL](Common-Fields#Pretty-URL)
 * [Body Text](Common-Fields#Body) -- if we decide to change overview to become a card, we would remove this field
-* [Lead Image](Common-Fields#Lead-Image)
 * [Promotional Image](Common-Fields#Promotional-Image)
 * [Search Engine Restrictions](Common-Fields#Search-Engine-Restrictions)
 
