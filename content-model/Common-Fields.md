@@ -190,9 +190,9 @@ Users should be able to select any(?) nodes, select media types (videos, infogra
 * **Label:** Related Resources
 * **Type:** Paragraph
 * **Required**: No
-* Tooltip Text: 
-* Types that can be added to the paragraph and their fields:
-  * **Type:** Managed Link
+* **Tooltip Text**: 
+* **Types that can be added to the paragraph and their fields**:
+  * Managed Link
     * Override Title (text field)
     * Override Description (text field - this never displays on the front-end, do we need to have this?)
     * Link Entity
@@ -210,7 +210,7 @@ Users should be able to select any(?) nodes, select media types (videos, infogra
   * **Type:** Paragraph
   * **Required:** No
   * **Tooltip Text:** 
-  * Types that can be added to the paragraph, and their fields:
+  * **Types that can be added to the paragraph, and their fields:**
     * Managed Link
       * Override Title (text field)
       * Override Description (text field - this never displays on the front-end, do we need to have this?)
