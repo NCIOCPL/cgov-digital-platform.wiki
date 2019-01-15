@@ -9,7 +9,8 @@
 * CDR Definition ID
 * Definition Title
 * CDR Definition Character Limit
-
+* CTHP Multimedia Slot (this was used when we had a full width overview, which we no longer have)
+* Body slot?
 
 ## Naming
 * **Display Name:** Cancer Type Homepage
@@ -29,7 +30,7 @@ Pathway to specific cancer type information for patients and health professional
 * [Feature Card Description](Common-Fields#Feature-Card-Description)
 * [Pretty URL](Common-Fields#Pretty-URL)
 * [Date Display Mode](Common-Fields#Date-display-mode)
-* [Body Text](Common-Fields#Body)
+* [Body Text](Common-Fields#Body) -- if we decide to change overview to become a card, we would remove this field
 * [Lead Image](Common-Fields#Lead-Image)
 * [Promotional Image](Common-Fields#Promotional-Image)
 * [Public Use Text](Common-Fields#Public-Use) - Default to unchecked
@@ -67,7 +68,7 @@ Pathway to specific cancer type information for patients and health professional
   * CTHP Guide Card Description Field (Streamlined WYSIWYG)
   * Allows 2 types of containers:
     * RAW HTML Container
-    * CTHP Guide Card References Container:
+    * CTHP Guide Card Container:
       * Need to be able to select multiple references.  Need two sections:
         * PDQ Links:
           * PDQ Link Heading (text field)
@@ -76,13 +77,19 @@ Pathway to specific cancer type information for patients and health professional
           * Works like related resources, allows any content type to be linked to
           * On the front-end, if there is only one link, we do not display a dropdown.  If there are multiple links, this displays the View More Information label, and hides the links in a dropdown, viewable with a carrot.
   * Validation: When no guide card references exist, a editable text field is needed to display that there is no information (e.g. causes and prevention).  If this text field is populated, we also don't display the PDQ Link Heading.
+
 #### CTHP Feature Card
 * Fields
-  * CTHP Guide Card Title (text field)
-  * CTHP Guide Card Color (dropdown field)
+  * CTHP Feature Card Title (text field)
+  * CTHP Feature Card Theme (dropdown field - same as guide card)
+  * Allows:
+    * RAW HTML Container
+    * Featured Content Container:
+      * Only allows one piece of content to be featured. 
+        * This pulls the panoramic image from the selected content type
+        * This also allows multimedia to be selected (and videos should play inline if added)
+
 * Cancer Research Page
-#### CTHP Multimedia ?? (probably don't need anymore, right??)
-#### Body slot ??
 
 
 ## Form Display Order
