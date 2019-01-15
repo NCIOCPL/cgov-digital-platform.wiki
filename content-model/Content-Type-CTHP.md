@@ -1,14 +1,11 @@
 ## Items to Discuss
-* Tagline
 * Should we make the Overview into a CTHP card (instead of using the body field)?
-* CTHP Multimedia — I think we can remove this/not migrate...(this was in the overview section)
-* How are the CTHP Guide and Feature Cards going to work? 
-* Research card
 
 ### Things to deprecate 
 * CDR Definition ID
 * Definition Title
 * CDR Definition Character Limit
+* Tagline
 * CTHP Multimedia Slot (this was used when we had a full width overview, which we no longer have)
 * Body slot?
 
