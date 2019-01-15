@@ -22,7 +22,6 @@ An entry posted to a specific blog series. Typically, blogs are updated regularl
 * [Pretty URL](Common-Fields#Pretty-URL)
 * [Intro Text](Common-Fields#Intro-Text)
 * [Body Text](Common-Fields#Body)
-* [Content Series Tag](Common-Fields#Content-Series-Tag)
 * [Lead Image](Common-Fields#Lead-Image)
 * [Promotional Image](Common-Fields#Promotional-Image)
 * [Public Use Text](Common-Fields#Public-Use) - Defaults to Checked
