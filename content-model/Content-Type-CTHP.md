@@ -109,7 +109,6 @@ Pathway to specific cancer type information for patients and health professional
 * **Required:** No
 * **Tooltip Text:**
 * **Types that can be added to the paragraph and their fields**:
-
   * Allows a user to add a cancer research page, and have it appear as a card.
 * Display Rules:
   * Displays the "Research" title for the Research Card and the cthp-research theme as the background color for the heading
@@ -120,7 +119,6 @@ Pathway to specific cancer type information for patients and health professional
     * Display a hardcoded "View more research" link below the items on the Research card that links to the Cancer Research Page
       * Display the link as "Ver más investigaciones" when viewing a spanish CTHP
     * Display the card as blank if no items have been added to the Cancer Research content type
-
 * **Cardinality:**
 * **Translatable:** Yes
 
