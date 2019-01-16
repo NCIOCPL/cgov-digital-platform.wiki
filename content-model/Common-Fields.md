@@ -286,22 +286,15 @@ Used to display whether the information on the page is considered to be for publ
 ## Citations 
 This is used on articles, factsheets, and blogs. Should be able to add multiple citations.
 
-### Citation Content
+### Citation 
 * **Field Name:** field_citation
 * **Label:** Citation
-* **Type:** Streamlined WYSIWYG
+* **Type:** Paragraph
 * **Required**: No
 * Tooltip Text: 
+* Type that can be added to the paragraph and their fields:
+  * Citation Content (Streamlined WYSIWYG)
+  * Pub Med ID (Text Field)
+     *  Validation: Only allows 0-9 (numbers) **This field should auto generate a URL to the Pub Med Abstract https://www.ncbi.nlm.nih.gov/pubmed/<PUBMEDID>**
 * **Cardinality:** Infinite
 * **Translatable:** Yes
-
-### Citation Pub Med ID
-* **Field Name:** field_citation_pubmed_id
-* **Label:** Pub Med ID
-* **Type:** text field
-* **Required**: No
-* Tooltip Text: 
-* Validation: Only allows 0-9 (numbers)
-* **Cardinality:** Infinite
-* **Translatable:** Yes
-**This field should auto generate a URL to the Pub Med Abstract https://www.ncbi.nlm.nih.gov/pubmed/<PUBMEDID>**
