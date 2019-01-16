@@ -3,7 +3,7 @@ What do we do about folder paths of images when we move them to the new system?
 
 The image field does not have information in the wiki. (Not even the label).
 I am going to call the field "Image" but there are some other questions:
-* Is there ever a max height and width of the image? No
+* Is there ever a max height and width of the uploaded image? No
 * What image types are allowed? JPG, JPEG, PNG, GIF
 * Is there a minimum resolution/dimensions? No
 * Is there a maximum file size? 10MB
