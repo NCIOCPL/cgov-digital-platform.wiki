@@ -73,16 +73,6 @@ Pathway to specific cancer type information for patients and health professional
 * **Validation:** When no guide card references exist, a editable text field is needed to display that there is no information (e.g. causes and prevention).  If this text field is populated, we also don't display the PDQ Link Heading.
 * **Cardinality:**
 * **Translatable:** Yes
-* Allows 2 types of containers:
-    * RAW HTML Container
-    * CTHP Guide Card Container:
-      * Need to be able to select multiple references.  Need two sections:
-        * PDQ Links:
-          * PDQ Link Heading (text field)
-          * Ability to add multiple links to PDQ Cancer Info Summary content type
-        * View More Information
-          * Works like related resources, allows any content type to be linked to
-          * On the front-end, if there is only one link, we do not display a dropdown.  If there are multiple links, this displays the View More Information label, and hides the links in a dropdown, viewable with a carrot.
 
 #### CTHP Feature Card
 * **Field Name:** field_cthp_feature_card
@@ -104,14 +94,13 @@ Pathway to specific cancer type information for patients and health professional
       * Overview 
       * Pink Feature 
       * Yellow Feature 
+  * RAW HTML Container
+  * Featured Content Container:
+     * Only allows one piece of content to be featured. 
+       * This pulls the panoramic image from the selected content type
+       * This also allows multimedia to be selected (and videos should play inline if added)
 * **Cardinality:**
 * **Translatable:** Yes
-  * Allows:
-    * RAW HTML Container
-    * Featured Content Container:
-      * Only allows one piece of content to be featured. 
-        * This pulls the panoramic image from the selected content type
-        * This also allows multimedia to be selected (and videos should play inline if added)
 
 #### CTHP Research Card
 * **Field Name:** field_cthp_research_card
