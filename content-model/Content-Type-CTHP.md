@@ -62,8 +62,8 @@ Pathway to specific cancer type information for patients and health professional
       * Pink Feature 
       * Yellow Feature 
   * CTHP Guide Card Description Field (Streamlined WYSIWYG)
-  * RAW HTML Container
-  * CTHP Guide Card Container:
+  * RAW HTML 
+  * CTHP Guide Card:
       * PDQ Links
         * PDQ Link Heading (text field)         
         * Ability to add multiple links to PDQ Cancer Info Summary content type
@@ -94,8 +94,8 @@ Pathway to specific cancer type information for patients and health professional
       * Overview 
       * Pink Feature 
       * Yellow Feature 
-  * RAW HTML Container
-  * Featured Content Container:
+  * RAW HTML 
+  * Featured Content:
      * Only allows one piece of content to be featured. 
        * This pulls the panoramic image from the selected content type
        * This also allows multimedia to be selected (and videos should play inline if added)
@@ -105,11 +105,9 @@ Pathway to specific cancer type information for patients and health professional
 #### CTHP Research Card
 * **Field Name:** field_cthp_research_card
 * **Label:** CTHP Research Card
-* **Type:** Paragraph 
+* **Type:** Entity Link
 * **Required:** No
-* **Tooltip Text:**
-* **Types that can be added to the paragraph and their fields**:
-  * Allows a user to add a cancer research page, and have it appear as a card.
+* **Tooltip Text:** Allows a user to add a cancer research page, and have it appear as a card.
 * Display Rules:
   * Displays the "Research" title for the Research Card and the cthp-research theme as the background color for the heading
     * Display the title as "Investigación" for a spanish CTHP
