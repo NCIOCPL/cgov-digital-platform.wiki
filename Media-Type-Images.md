@@ -5,9 +5,9 @@ The image field does not have information in the wiki. (Not even the label).
 I am going to call the field "Image" but there are some other questions:
 * Is there ever a max height and width of the image? No
 * What image types are allowed? JPG, JPEG, PNG, GIF
-* Is there a minimum resolution/dimensions? 
-* Is there a maximum file size?  
-* Is there any help text? 
+* Is there a minimum resolution/dimensions? No
+* Is there a maximum file size? 10MB
+* Is there any help text?
 
 What should the pathing be?  year/month seems to be fine since this will not be exposed on the front-end.
 
