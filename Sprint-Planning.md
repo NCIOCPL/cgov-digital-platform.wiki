@@ -180,7 +180,7 @@
 
 ### Content Types
 * Landing Page - News & Events Layout
-* Institution [#156](https://github.com/NCIOCPL/cgov-digital-platform/issues/156)
+* Cancer-Center [#156](https://github.com/NCIOCPL/cgov-digital-platform/issues/156)
 * General (mix of navigational and content pages) [#160](https://github.com/NCIOCPL/cgov-digital-platform/issues/160)
 * Cancer Research Page [#162](https://github.com/NCIOCPL/cgov-digital-platform/issues/162)
 
