@@ -71,7 +71,7 @@ Pathway to specific cancer type information for patients and health professional
         * Works like related resources, allows any content type to be linked to
         * On the front-end, if there is only one link, we do not display a dropdown.  If there are multiple links, this displays the View More Information label, and hides the links in a dropdown, viewable with a carrot.
 * **Validation:** When no guide card references exist, a editable text field is needed to display that there is no information (e.g. causes and prevention).  If this text field is populated, we also don't display the PDQ Link Heading.
-* **Cardinality:**
+* **Cardinality:** Infinite
 * **Translatable:** Yes
 
 #### CTHP Feature Card
@@ -99,7 +99,7 @@ Pathway to specific cancer type information for patients and health professional
      * Only allows one piece of content to be featured. 
        * This pulls the panoramic image from the selected content type
        * This also allows multimedia to be selected (and videos should play inline if added)
-* **Cardinality:**
+* **Cardinality:** Infinite
 * **Translatable:** Yes
 
 #### CTHP Research Card
@@ -117,7 +117,7 @@ Pathway to specific cancer type information for patients and health professional
     * Display a hardcoded "View more research" link below the items on the Research card that links to the Cancer Research Page
       * Display the link as "Ver más investigaciones" when viewing a spanish CTHP
     * Display the card as blank if no items have been added to the Cancer Research content type
-* **Cardinality:**
+* **Cardinality:** 1
 * **Translatable:** Yes
 
 ## Form Display Order
