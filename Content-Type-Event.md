@@ -8,20 +8,20 @@
 
 ### Common Fields
 Common Fields:
-* Event Title (required - use page title common field)
-* Short Title
-* Card Title
-* Browser Title
-* Meta-Description
-* List description
-* Feature card description
-* Body Field (Full WYSIWYG)
-* Lead Image
-* Promotional Image
-* Pretty URL
+* [Event Title](Common-Fields#Page-Title)(required - use page title common field)
+* [Short Title](Common-Fields#Short-Title)
+* [Card Title](Common-Fields#Card-Title)
+* [Browser Title](Common-Fields#Browser-Title)
+* [Meta Description](Common-Fields#Meta-Description)
+* [List Description](Common-Fields#List-Description)
+* [Feature Card Description](Common-Fields#Feature-Card-Description)
+* [Pretty URL](Common-Fields#Pretty-URL)
 * Site Section should default to Events -- can we make this field appear but not be editable?  (or just hide the field)
-* Related Resources
-* Search Engine Restrictions (default to Include in Search)
+* Body Field (Full WYSIWYG)
+* [Lead Image](Common-Fields#Lead-Image)
+* [Promotional Image](Common-Fields#Promotional-Image)
+* [Related Resources](Common-Fields#Related-Resources)
+* [Search Engine Restrictions](Common-Fields#Search-Engine-Restrictions)
 
 ### Local Fields
 * Event Series (free form taxonomy by microsite? could an autosuggest drop down)
