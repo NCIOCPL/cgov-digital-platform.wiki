@@ -9,6 +9,8 @@ Information summary for individual FDA-approved cancer drugs and drug combinatio
 
 ## Fields
 
+Fields are loaded from PDQ Summary XML documents.
+
 ### Common Fields
 
 ### Local Fields
