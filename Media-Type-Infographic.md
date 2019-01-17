@@ -1,5 +1,6 @@
 ## Things to Discuss
 * Is alt text needed for the infographic content type? Isn't this on the image associated with the infographic?
+* If we want to add a infographic on a page
 
 ## Naming
 * **Display Name:** Infographic
