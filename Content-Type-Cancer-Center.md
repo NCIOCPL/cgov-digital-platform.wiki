@@ -34,7 +34,6 @@ A page to display cancer center information.
 * [Lead Image](Common-Fields#Lead-Image)
 * [Promotional Image](Common-Fields#Promotional-Image)
 * [Related Resources](Common-Fields#Related-Resources)
-* [Public Use](Common-Fields#public-use) - default unchecked
 * [Syndicate](Common-Fields#syndicate) - default unchecked
 * [Syndication Keywords](Common-Fields#syndication-keywords)
 * [Search Engine Restrictions](Common-Fields#Search-Engine-Restrictions)
