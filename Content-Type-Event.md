@@ -103,7 +103,8 @@ Common Fields:
 
 ## Form Display Order
 
-## Views Variation
+## [Events Landing Page](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Event-Landing-Page)
+### Views Variation
 * Previous Events
 * Upcoming Events
 * Filter by tag (FUTURE)
