@@ -5,6 +5,8 @@
 ## Description
 Information summary for individual FDA-approved cancer drugs and drug combinations. 
 
+**NOTE:** Although PDQ Content is displayed by CancerGov Digital Platform, it is _not_ edited there. These documents are maintained by the Central Data Repository and loaded through an API.
+
 ## Fields
 
 ### Common Fields
