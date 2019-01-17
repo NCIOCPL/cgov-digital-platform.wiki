@@ -7,7 +7,9 @@ I am going to call the field "Image" but there are some other questions:
 * What image types are allowed? JPG, JPEG, PNG, GIF
 * Is there a minimum resolution/dimensions? No
 * Is there a maximum file size? 10MB
-* Is there any help text?
+* Is there any help text? Put a question mark at the end of "Where did the image come from" in original source. Delete reuse permission field.
+Add to alt text help "This text will be used by screen readers, search engines, or when the image cannot be loaded. Example: "Photo of scientist in the laboratory."
+At the cropping tool section we need to explain how to make crops. Add text "Click on image or resize to set crop."
 
 What should the pathing be?  year/month seems to be fine since this will not be exposed on the front-end.
 
