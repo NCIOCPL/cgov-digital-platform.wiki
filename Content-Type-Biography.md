@@ -272,3 +272,5 @@ How the fields should display on the form
 
 ## Page Display
 https://publicis.invisionapp.com/d/main#/projects/prototypes/15695431
+* This will reuse the same template for display as Cancer Centers Content Type
+  * Image will need to be flexible - max width, flexible height
