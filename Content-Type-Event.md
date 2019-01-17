@@ -90,7 +90,7 @@ Common Fields:
 #### City/State/Country 
 * **Field Name:** field_city_state
 * **Label:** City/State/Country
-* **Type:**Text (plain)
+* **Type:** Text (plain)
 * **Required:** No
 * **Max Characters:** 
 * **Tooltip Text:** 
