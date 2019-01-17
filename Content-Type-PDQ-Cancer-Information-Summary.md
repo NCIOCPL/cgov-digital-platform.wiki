@@ -6,6 +6,8 @@
 ## Description
 Contains the content of a single PDQ Cancer Information Summary.
 
+**NOTE:** Although PDQ Content is displayed by CancerGov Digital Platform, it is _not_ edited there. These documents are maintained by the Central Data Repository and loaded through an API.
+
 ## Fields
 ### Common Fields
 * [Page Title](Common-Fields#Page-Title) - load from `/Summary/SummaryTitle`
