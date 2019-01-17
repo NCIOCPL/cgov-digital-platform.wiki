@@ -1,7 +1,7 @@
-## Views Variation
+## Views 
 ### Previous Events
 ### Upcoming Events
 ### Filter by tag (FUTURE)
 
-## View Functionality
+## Functionality
 ### RSS Feed
