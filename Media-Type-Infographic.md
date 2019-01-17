@@ -1,5 +1,6 @@
 ## Things to Discuss
-* Is alt text needed for the infographic content type? Isn't this on the image associated with the infographic?
+* Alt text is not needed on an infographic - we are using the alt text from the associated promotional image.
+* If there is accessible text on the infographic, we would use this text.  if not, then use the text from the associated promotional image.
 
 ## Naming
 * **Display Name:** Infographic
@@ -27,7 +28,6 @@ Media type for visual representations of information and data. This content type
 * [Search Engine Restrictions](Common-Fields#search-engine-restrictions)
 
 ### Common Media Fields
-* [Alt Text](Media-Type-Images#alt-text) -- wouldn't this be on the image associated with the infographic, and not the infographic content type itself???
 * [Accessible Text Version](Media-Type-Images#accessible-text-version)
 
 ### Unique Fields to This Content Type
