@@ -11,3 +11,8 @@
 ### Local Fields
 
 ## Form Display Order
+
+## Views Variation
+* Previous Events
+* Upcoming Events
+* Filter by tag (FUTURE)
