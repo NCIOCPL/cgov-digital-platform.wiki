@@ -8,7 +8,7 @@
 
 ### Common Fields
 Common Fields:
-* [Event Title](Common-Fields#Page-Title)(required - use page title common field)
+* [Event Title](Common-Fields#Page-Title)
 * [Short Title](Common-Fields#Short-Title)
 * [Card Title](Common-Fields#Card-Title)
 * [Browser Title](Common-Fields#Browser-Title)
@@ -16,23 +16,90 @@ Common Fields:
 * [List Description](Common-Fields#List-Description)
 * [Feature Card Description](Common-Fields#Feature-Card-Description)
 * [Pretty URL](Common-Fields#Pretty-URL)
-* Site Section should default to Events -- can we make this field appear but not be editable?  (or just hide the field)
-* Body Field (Full WYSIWYG)
+* [Site Section](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Vocabularies-Site-Sections) 
+   * Should default to Events -- can we make this field appear but not be editable?  (or just hide the field)
+* [Body Field](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Common-Fields#body) 
+   * Full WYSIWYG
 * [Lead Image](Common-Fields#Lead-Image)
 * [Promotional Image](Common-Fields#Promotional-Image)
 * [Related Resources](Common-Fields#Related-Resources)
 * [Search Engine Restrictions](Common-Fields#Search-Engine-Restrictions)
 
 ### Local Fields
-* Event Series (free form taxonomy by microsite? could an autosuggest drop down)
-* Event Start Date & Time (defaults to current date and time)
-* Event End Date & Time (defaults to current date and time)
-* Is All Day Event? (if checked, then don't show time)
-* Venue (free form taxonomy by microsite?  could an autosuggest drop down)
-* Room Number (free form text field)
-* City/State/Country (free form text field)
-* RSS 
-* Add to Outlook
+#### Event Series 
+* **Field Name:** field_event_series
+* **Label:** Event Series
+* **Type:** Free Form Taxonomy by Microsite, autosuggest drop down
+* **Required:** No
+* **Max Characters:** 
+* **Tooltip Text:** 
+* **Cardinality:** 1
+* **Translatable:** Yes
+
+
+#### Event Start Date & Time*
+* **Field Name:** field_event_start_date
+* **Label:** Event Start Date & Time
+* **Type:** Date (date & time)
+* **Required:** Yes
+  * Defaults to current date and time
+* **Tooltip Text:** 
+* **Cardinality:** 1
+* **Translatable:** No
+
+#### Event End Date & Time*
+* **Field Name:** field_event_end_date
+* **Label:** Event EndDate & Time
+* **Type:** Date (date & time)
+* **Required:** Yes
+  * Defaults to current date and time
+* **Tooltip Text:** 
+* **Cardinality:** 1
+* **Translatable:** No
+
+#### All Day Event 
+* **Field Name:** field_all_day_event
+* **Label:** All Day Event?
+* **Type:** Checkbox
+* **Required:** No
+  * Defaults to unchecked
+* **Tooltip Text:** If checked, times will be hidden
+* **Cardinality:** 1
+* **Translatable:** No
+
+#### Venue 
+* **Field Name:** field_venue
+* **Label:** Venue
+* **Type:** Free Form Taxonomy by Microsite, autosuggest drop down
+* **Required:** No
+* **Max Characters:** 
+* **Tooltip Text:** 
+* **Cardinality:** 1
+* **Translatable:** Yes
+
+#### Room Number
+* **Field Name:** field_room_number
+* **Label:** Room Number
+* **Type:** Text (plain)
+* **Required:** No
+* **Max Characters:** 
+* **Tooltip Text:** 
+* **Cardinality:** 1
+* **Translatable:** Yes
+
+#### City/State/Country 
+* **Field Name:** field_city_state
+* **Label:** City/State/Country
+* **Type:**Text (plain)
+* **Required:** No
+* **Max Characters:** 
+* **Tooltip Text:** 
+* **Cardinality:** 1 
+* **Translatable:** Yes
+
+### Event Functionality 
+#### Generate Outlook Event
+#### Add to Outlook Button
 
 ## Form Display Order
 
@@ -40,3 +107,5 @@ Common Fields:
 * Previous Events
 * Upcoming Events
 * Filter by tag (FUTURE)
+### View Functionality
+#### RSS Feed 
