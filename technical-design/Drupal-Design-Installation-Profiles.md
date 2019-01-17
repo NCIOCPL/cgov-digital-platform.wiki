@@ -62,6 +62,8 @@ A modules should follow the Drupal standards for a folder structure. When Parent
 | cgov_supporting_media | TBD | The platform's supporting items like Video Playlists & Image Carousels |
 | cgov_application_module | TBD | Base constructs for building App modules. |
 | cgov_form | TBD | Content forms for building contact us pages |
+| pdq_core | cgov_core | Provides shared configuration (fields, workflow, etc) for PDQ Content types |
+| pdq_cancer_information_summary | | [PDQ Cancer Information Summary content type](Content-Type-PDQ-Cancer-Information-Summary) |
 
 ### Required Themes
 * seven (admin)
