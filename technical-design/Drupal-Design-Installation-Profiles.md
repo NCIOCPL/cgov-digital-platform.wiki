@@ -64,6 +64,7 @@ A modules should follow the Drupal standards for a folder structure. When Parent
 | cgov_form | TBD | Content forms for building contact us pages |
 | pdq_core | cgov_core | Provides shared configuration (fields, workflow, etc) for PDQ Content types |
 | pdq_cancer_information_summary | | [PDQ Cancer Information Summary](Content-Type-PDQ-Cancer-Information-Summary) content type |
+| pdq_drug_information_summary | | [PDQ Drug Information Summary](Content-Type-PDQ-Drug-Info-Summary) content type |
 
 ### Required Themes
 * seven (admin)
