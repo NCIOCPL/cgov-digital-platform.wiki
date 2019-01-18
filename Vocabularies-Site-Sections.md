@@ -54,7 +54,7 @@ Used as the "tail" of the URL. When building URL aliases for the section, the pa
     * Further refinements will need to be made to previous rule 
 * **Cardinality:** 1
 * **Translatable:** No
-
+* Migration Rules: This is basically the most immediate folder names in percussion (except for the root, e.g. cancer.gov, spanish, dceg, etc.)
 
 ### Section Nav Root
 * **Field Name:** 
