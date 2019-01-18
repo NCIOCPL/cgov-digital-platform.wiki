@@ -88,10 +88,11 @@ Used as the "tail" of the URL. When building URL aliases for the section, the pa
 * **Label:** Show in Navigation
 * **Type:** List of check boxes (allows for more than one to be checked)
 * **Max Characters:** 
-* **Required:** No
+* **Required:** Yes
 * **Validation Rules:**
-   * Default to nothing selected
+   * Default to "Show in all navs"
    * Options:
+      * Show in all navs
       * Hide in Main Nav
       * Hide in Section Nav
       * Hide in Mobile Nav
@@ -118,7 +119,8 @@ Used as the "tail" of the URL. When building URL aliases for the section, the pa
   * Defaults to not checked
 * **Cardinality:**
 * **Translatable:**
- 
+* Migration Rule: If it is root for the site (cancer.gov, spanish, dceg, nano, nciconnect, mypart), then this checkbox is yes 
+
 ### Megamenu Contents
 * **Field Name:** 
 * **Label:** Megamenu Content
@@ -139,6 +141,7 @@ Used as the "tail" of the URL. When building URL aliases for the section, the pa
   * Defaults to not checked
 * **Cardinality:** 1
 * **Translatable:** 
+* Migration Rule: If it is root for the site (cancer.gov, spanish, dceg, nano, nciconnect, mypart), then this checkbox is yes 
 
 **The "landing page" for a section will be the page in the system that has that site section and no pretty URL.**
   * Pages that do not have their own site section (will be assigned to their parent site section) will (by default of not having a site section) not show in navigation. If the pretty URL is left blank, the system should provide a validation error for Pretty URL Name -- pretty URL must be unique within the folder and not include any HTML encoded characters) 
