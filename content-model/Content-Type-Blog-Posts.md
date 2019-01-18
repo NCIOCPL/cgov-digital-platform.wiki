@@ -20,6 +20,7 @@ An entry posted to a specific blog series. Typically, blogs are updated regularl
 * [List Description](Common-Fields#List-Description)
 * [Feature Card Description](Common-Fields#Feature-Card-Description)
 * [Pretty URL](Common-Fields#Pretty-URL)
+* [Posted Date](Common-Fields#Content-Dates)
 * [Intro Text](Common-Fields#Intro-Text)
 * [Body Text](Common-Fields#Body)
 * [Lead Image](Common-Fields#Lead-Image)
