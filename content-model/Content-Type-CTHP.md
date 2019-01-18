@@ -41,12 +41,18 @@ Pathway to specific cancer type information for patients and health professional
 * **Cardinality:**
 * **Translatable:** Yes
 
-#### CTHP Guide Card 
-* **Field Name:** field_cthp_guide_card
-* **Label:** CTHP Guide Card
+#### Cards
+* **Field Name:** field_cthp_cards
+* **Label:** Cards
 * **Type:** Paragraph 
-* **Required:** No
-* **Tooltip Text:**
+* **Cardinality:** Unlimited
+* **Allowed Types:**
+
+
+### Paragraph Types:
+#### CTHP Guide Card
+* **Machine Name:** field_cthp_guide_card
+* **Label:** CTHP Guide Card
 * **Types that can be added to the paragraph and their fields**:
   * CTHP Guide Card Title (text field)
   * CTHP Guide Card Theme (dropdown field)
