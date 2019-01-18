@@ -1,6 +1,7 @@
 ## Naming
 * **Display Name:** Site Sections
 * **Machine-readable Name:** cgov_site_sections
+* Migration Rule: The source of this will be navtree and navon
 
 ## Description
 Defines the sections of the website, which inform the URL. 
@@ -22,7 +23,7 @@ This is the name field
 * **Tooltip Text:** The name for this section of the site. This should be a unique title. [Displays in left navigation (if selected to display)]
 * **Cardinality:** 1
 * **Translatable:** Yes
-
+* Migration Rule: This is the unique name within the system TBD
 
 ### Navigation Label Override 
 Used as an override to the Navigation Name, to be displayed in the left navigation
@@ -34,6 +35,7 @@ Used as an override to the Navigation Name, to be displayed in the left navigati
 * **Tooltip Text:** Left navigation label to override the Navigation Name. 
 * **Cardinality:** 1
 * **Translatable:** No
+* Migration Rule:
 
 ### Pretty URL 
 Used as the "tail" of the URL. When building URL aliases for the section, the parent section's pretty URL path is pre-pended to this. If empty, then the page inherits the parent section's pretty URL path as its alias.
@@ -64,6 +66,7 @@ Used as the "tail" of the URL. When building URL aliases for the section, the pa
   * Defaults to not checked
 * **Cardinality:**
 * **Translatable:** 
+*  Migration Rule: This is true (checked) if the source navon has a section nav content item slotted into the section nav slot.  Assumption: The root of the section nav is the same as the navon that it is slotted into.
 
 ### Number of Levels to Display
 * **Field Name:** 
@@ -78,6 +81,7 @@ Used as the "tail" of the URL. When building URL aliases for the section, the pa
    * If section is not set as nav root, do not show this option to set # of levels to display
 * **Cardinality:** 1
 * **Translatable:** 
+* Migration Rule: This is the number of levels to display for the section nav that is slotted into the source navon's section nav slot
 
 ### Show in Navigation
 * **Field Name:** 
