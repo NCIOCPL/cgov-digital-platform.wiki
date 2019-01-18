@@ -24,7 +24,7 @@ Landing page for a specific blog that displays a dynamic listing (in reverse chr
 
 ### Unique Fields for This Content Type
 #### Allow Comments 
-Used for SEO (this would be different from description, since it's for advertising our content within search engines)
+If checked, display comment policy text (appears directly below public use text on each blog post)
   * **Field Name:** field_allow_comments
   * **Label:** Allow Comments 
   * **Type:** Checkbox
