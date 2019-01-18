@@ -39,17 +39,17 @@ An entry posted to a specific blog series. Typically, blogs are updated regularl
   * **Required:**
   * **Max characters:**
   * **Tooltip Text:** Select the Blog to which this Post will belong.
-  * **Cardinality:** 
-  * **Translatable:** 
+  * **Cardinality:** 1
+  * **Translatable:** Yes
 #### Author
   * **Field Name:** field_author
   * **Label:** Author
-  * **Type:** 
+  * **Type:** Text Field
   * **Required:**
   * **Max characters:**
   * **Tooltip Text:** Enter the full name of the post's author or enter the applicable NCI staff group, e.g. CRCHD Staff
-  * **Cardinality:** 
-  * **Translatable:** 
+  * **Cardinality:** 1
+  * **Translatable:** Yes
 #### Blog Topics
 Used to assign (tag) a blog post to an already created category for that blog
   * **Field Name:** field_blog_topics
