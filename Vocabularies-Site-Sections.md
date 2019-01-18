@@ -1,7 +1,7 @@
 ## Naming
 * **Display Name:** Site Sections
 * **Machine-readable Name:** cgov_site_sections
-* Migration Rule: The source of this will be navtree and navon
+* **Migration Rule:** The source of this will be navtree and navon
 
 ## Description
 Defines the sections of the website, which inform the URL. 
