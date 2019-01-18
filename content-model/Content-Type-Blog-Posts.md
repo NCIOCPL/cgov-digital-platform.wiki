@@ -79,7 +79,7 @@ How the fields should display on the form
 * Promotional Image
 * Blog Topics
 * Related Resources
-* Feature Cards (aka click bait)
+* Recommended Resources 
 * Citations
 * Public Use Text
 * Search Engine Restrictions
