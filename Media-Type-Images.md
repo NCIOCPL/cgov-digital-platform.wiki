@@ -89,7 +89,7 @@ Image name in system
   * **Translatable:** Yes 
 
 #### Enlarge
-  * **Field Name:** enlarge
+  * **Field Name:** field_enlarge
   * **Label:** Enlarge
   * **Type:** Checkbox
   * **Required:** No
