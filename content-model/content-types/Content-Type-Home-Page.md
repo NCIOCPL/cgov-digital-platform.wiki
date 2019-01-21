@@ -1,17 +1,16 @@
-## Outstanding questions
+# Outstanding questions
    * Do we need a "layout type" dropdown to signify the difference between home and landing pages?  Otherwise, how will we know whether or not to display the H1 on the page.  Right now, on landing pages, we display the H1 on desktop, tablet and mobile, but not on the homepage.  
 
 **We should add requirements to this later - using the paragraphs module buildout as it was decided in PMO on 1/10 to not use layout builder for now. Leave the layout builder section as future requirements**
 
-## Naming
+# Naming
 * **Display Name:** Home and Landing
 * **Machine-readable Name:** cgov_home_landing
+* **Description:**
+  > The starting point of the website. Home and landing pages utilize card containers to create a visually engaging page that helps users navigate to content of interest and content that meets their needs.
 
-## Description
-The starting point of the website. Home and landing pages utilize card containers to create a visually engaging page that helps users navigate to content of interest and content that meets their needs.
-
-## Fields
-### Common Fields
+# Fields
+## Common Fields
 * [Page Title](Common-Fields#Page-Title)
   * Does not appear on the homepage, only on landing pages
 * [Short Title](Common-Fields#Short-Title)
@@ -23,10 +22,379 @@ The starting point of the website. Home and landing pages utilize card container
 * [Promotional Image](Common-Fields#Promotional-Image)
 * [Search Engine Restrictions](Common-Fields#Search-Engine-Restrictions)
 
+## Local Fields
 
-## Layout Builder Regions (FUTURE REQUIREMENTS)
+### Landing Page Contents
+  * **Field Name:** field_landing_contents
+  * **Label:** Contents
+  * **Type:** Paragraphs
+    * Using Asymmetrical Translation Widget
+    * **Allowed Types:**
+      * cgov_primary_feature_row
+      * cgov_secondary_feature_row
+      * cgov_multimedia_row
+      * cgov_thumbnail_row
+      * cgov_column_one
+      * cgov_column_two
+  * **Required:** No
+  * **Max characters:** N/A
+  * **Tooltip Text:** Contents of the Landing Page.
+  * **Cardinality:** Unlimited
+  * **Translatable:** Yes
 
+#### Diagram for Landing Page Contents
 [[/images/diagrams/layout/home_and_landing/home_and_landing.png|Layout Builder Structure]]
+
+
+# Paragraph Types
+
+## Contents
+
+### Raw HTML Content Block
+* **Display Name:** Raw Html Content
+* **Machine-readable Name:** cgov_card_raw_html
+* **Description:** Raw HTML to be used as a Card or content in a Column.
+* **Fields**
+  * **HTML Content**
+    * **Field Name:** field_html_content
+    * **Label:** HTML Content
+    * **Type:** Full HTML Field
+    * **Required:** No
+    * **Max characters:** N/A
+    * **Tooltip Text:**
+    * **Cardinality:** 1
+    * **Translatable:** No
+
+### Internal Promotional Card
+This is used for both Primary feature, Secondary feature and thumbnail cards to promote content from within the web site.
+* **Display Name:** Promo Card
+* **Machine-readable Name:** cgov_card_internal
+* **Description:** Feature content in a card display.
+* **Fields**
+  * **Override Card Title**
+    * **Field Name:** field_override_card_title
+    * **Label:** Override Card Title
+    * **Type:** Text (plain)
+    * **Required:** No
+    * **Max characters:** 100
+    * **Tooltip Text:** Used to override the page's card title. Leave blank if no need to override.
+    * **Cardinality:** 1
+    * **Translatable:** No
+  * **Override Card Description**
+    * **Field Name:** field_override_card_description
+    * **Label:** Override Card Description
+    * **Type:**  Text (plain)
+    * **Required:** No
+    * **Max characters:** 255
+    * **Tooltip Text:** Used to override the page's card description. Leave blank if no need to override.
+    * **Cardinality:** 1
+    * **Translatable:** No
+  * **Featured Item**
+    * **Field Name:** field_featured_item
+    * **Label:** Featured Item
+    * **Type:**  Entity Reference
+      * Use Content Browser
+      * **Allowed Types:**
+        * Nodes - If we limit the types, then we will have issues with sub-profiles needing to control what is allowed. So we should NOT limit the Node type - then it will allow whatever types exist in the profile.
+    * **Required:** Yes
+    * **Max characters:** N/A
+    * **Tooltip Text:**
+    * **Cardinality:** 1
+    * **Translatable:** No
+
+### External Promotional Card
+This is used for both Primary and Secondary feature cards to promote content outside of the web site.
+NOTE: This uses the same override fields as above to hopefully simplify templates used for the cards.
+* **Display Name:** External Promo Card
+* **Machine-readable Name:** cgov_card_external
+* **Description:** Featured external content in a card display.
+* **Fields**
+  * **Card Title**
+    * **Field Name:** field_override_card_title
+    * **Label:** Card Title
+    * **Type:** Text (plain)
+    * **Required:** No
+    * **Max characters:** 100
+    * **Tooltip Text:** 
+    * **Cardinality:** 1
+    * **Translatable:** No
+  * **Card Description**
+    * **Field Name:** field_override_card_description
+    * **Label:** Card Description
+    * **Type:**  Text (plain)
+    * **Required:** No
+    * **Max characters:** 255
+    * **Tooltip Text:** 
+    * **Cardinality:** 1
+    * **Translatable:** No
+  * **Promotional Image**
+    * **Field Name:** field_image_promotional
+    * **Label:** Promotional Image
+    * **Type:** Entity Reference
+      * **Allowed Content**
+        * cgov_image
+    * **Required:** Yes
+    * **Max characters:** 
+    * **Tooltip Text:** 
+    * **Cardinality:** 1
+    * **Translatable:** No
+  * **Featured Item Url**
+    * **Field Name:** field_featured_url
+    * **Label:** Featured Item Url
+    * **Type:**  Text (plain)?? or Link?
+    * **Required:** Yes
+    * **Max characters:** N/A
+    * **Tooltip Text:** 
+    * **Cardinality:** 1
+    * **Translatable:** No
+
+### Multimedia Card
+This is used for the multimedia card.
+* **Display Name:** Multimedia Card
+* **Machine-readable Name:** cgov_card_multimedia
+* **Description:** Multimedia card with player.
+* **Fields**
+  * **Override Card Title**
+    * **Field Name:** field_override_card_title
+    * **Label:** Override Card Title
+    * **Type:** Text (plain)
+    * **Required:** No
+    * **Max characters:** 100
+    * **Tooltip Text:** Used to override the page's card title. Leave blank if no need to override.
+    * **Cardinality:** 1
+    * **Translatable:** No
+  * **Override Card Description**
+    * **Field Name:** field_override_card_description
+    * **Label:** Override Card Description
+    * **Type:**  Text (plain)
+    * **Required:** No
+    * **Max characters:** 255
+    * **Tooltip Text:** Used to override the page's card description. Leave blank if no need to override.
+    * **Cardinality:** 1
+    * **Translatable:** No
+  * **Featured Media**
+    * **Field Name:** field_featured_media
+    * **Label:** Featured Media
+    * **Type:**  Entity Reference
+      * Use Content Browser
+      * **Allowed Types:**
+        * Media - This should only be the core media types that have pages.
+    * **Required:** Yes
+    * **Max characters:** N/A
+    * **Tooltip Text:** 
+    * **Cardinality:** 1
+    * **Translatable:** No
+
+### View Block
+* **Display Name:** View Display
+* **Machine-readable Name:** cgov_card_view
+* **Description:** Dynamic listing of content to be used as a Card or content in a Column.
+* **Fields**
+  * **View Content**
+    * **Field Name:** field_view
+    * **Label:** View Content
+    * **Type:** Views Reference
+    * **Required:** No
+    * **Max characters:** N/A
+    * **Tooltip Text:**
+    * **Cardinality:** 1
+    * **Translatable:** No
+
+
+## Containers
+
+### Primary Feature Card Row
+* **Display Name:** Primary Feature Card Row
+* **Machine-readable Name:** cgov_primary_feature_row
+* **Description:** Container for Feature Cards displayed in the primary display style.
+* **Fields**
+  * **Title**
+    * **Field Name:** field_title
+    * **Label:** Title
+    * **Type:** Text Field
+    * **Required:** No
+    * **Max characters:** 255
+    * **Tooltip Text:** The text appearing at the top of the display on mobile.
+    * **Cardinality:** 1
+    * **Translatable:** No
+  **Cards**
+    * **Field Name:** field_row_cards
+    * **Label:** Cards
+    * **Type:** Paragraphs
+      * Using Asymmetrical Translation Widget
+      * **Allowed Types:**
+        * cgov_card_internal
+        * cgov_card_external
+        * cgov_card_raw_html
+    * **Required:** No
+    * **Max characters:** N/A
+    * **Tooltip Text:** The cards for this card container.
+    * **Cardinality:** 3
+    * **Translatable:** No
+
+### Secondary Feature Card Row
+* **Display Name:** Secondary Feature Card Row
+* **Machine-readable Name:** cgov_secondary_feature_row
+* **Description:** Container for Feature Cards displayed in the secondary display style.
+* **Fields**
+  * **Cards**
+    * **Field Name:** field_row_cards
+    * **Label:** Cards
+    * **Type:** Paragraphs
+      * Using Asymmetrical Translation Widget
+      * **Allowed Types:**
+        * cgov_card_internal
+        * cgov_card_external
+        * cgov_card_raw_html
+    * **Required:** No
+    * **Max characters:** N/A
+    * **Tooltip Text:** The cards for this card container.
+    * **Cardinality:** 3
+    * **Translatable:** No
+
+### Multimedia Row
+* **Display Name:** Multimedia Row
+* **Machine-readable Name:** cgov_multimedia_row
+* **Description:** Multimedia row with media player and featured item.
+* **Fields**
+  * **Multimedia Item**
+    * **Field Name:** field_mm_cards
+    * **Label:** Multimedia Item
+    * **Type:** Paragraphs
+      * Using Asymmetrical Translation Widget
+      * **Allowed Types:**
+        * cgov_card_multimedia
+    * **Required:** No
+    * **Max characters:** N/A
+    * **Tooltip Text:** The multimedia item of the Multimedia row.
+    * **Cardinality:** 1
+    * **Translatable:** No
+  * **Featured Item**
+    * **Field Name:** field_row_cards
+    * **Label:** Featured Item
+    * **Type:** Paragraphs
+      * Using Asymmetrical Translation Widget
+      * **Allowed Types:**
+        * cgov_card_internal
+        * cgov_card_external
+        * cgov_card_raw_html
+    * **Required:** No
+    * **Max characters:** N/A
+    * **Tooltip Text:** The featured item of the Multimedia row.
+    * **Cardinality:** 1
+    * **Translatable:** No
+
+### Thumbnail Card Row
+* **Display Name:** Thumbnail Card Row
+* **Machine-readable Name:** cgov_thumbnail_row
+* **Description:** Container for thumbnail cards.
+* **Fields**
+  * **Cards**
+    * **Field Name:** field_row_cards
+    * **Label:** Cards
+    * **Type:** Paragraphs
+      * Using Asymmetrical Translation Widget
+      * **Allowed Types:**
+        * cgov_card_internal
+        * cgov_card_external
+        * cgov_card_raw_html
+    * **Required:** No
+    * **Max characters:** N/A
+    * **Tooltip Text:** The cards for this card container.
+    * **Cardinality:** Unlimited
+    * **Translatable:** No
+
+### One Column Container
+This is for use by the Cancer Types Landing Page and the Spanish Grants and Training.
+* **Display Name:** One Column Container
+* **Machine-readable Name:** cgov_column_one
+* **Description:** Container for content blocks and views.
+* **Fields**
+  * **Main Contents**
+    * **Field Name:** field_main_contents
+    * **Label:** Main Contents
+    * **Type:** Paragraphs
+      * Using Asymmetrical Translation Widget
+      * **Allowed Types:**
+        * cgov_card_view
+        * cgov_card_raw_html
+    * **Required:** No
+    * **Max characters:** N/A
+    * **Tooltip Text:** The main contents of this container.
+    * **Cardinality:** Unlimited
+    * **Translatable:** No
+
+### Two Column Container
+This is for use by the bottom part of the News & Events Landing Page.
+* **Display Name:** Two Column Container
+* **Machine-readable Name:** cgov_column_two
+* **Description:** Container for two columns of content blocks and views.
+* **Fields**
+  * **Main Contents**
+    * **Field Name:** field_main_contents
+    * **Label:** Main Contents
+    * **Type:** Paragraphs
+      * Using Asymmetrical Translation Widget
+      * **Allowed Types:**
+        * cgov_card_view
+        * cgov_card_raw_html
+    * **Required:** No
+    * **Max characters:** N/A
+    * **Tooltip Text:** The main contents of this container.
+    * **Cardinality:** Unlimited
+    * **Translatable:** No
+  * **Secondary Contents**
+    * **Field Name:** field_secondary_contents
+    * **Label:** Secondary Contents
+    * **Type:** Paragraphs
+      * Using Asymmetrical Translation Widget
+      * **Allowed Types:**
+        * cgov_card_view
+        * cgov_card_raw_html
+    * **Required:** No
+    * **Max characters:** N/A
+    * **Tooltip Text:** The secondary contents of this container.
+    * **Cardinality:** Unlimited
+    * **Translatable:** No
+
+
+
+
+
+
+
+  
+# Form Display Order
+How the fields should display on the form
+## As Is (Lindsay to finalize)
+* Title
+* Language
+* Short Title
+* Card Title
+* Browser Title
+* Meta Description
+* Feature Card Description
+* List Description
+* Posted Date
+* Reviewed Date
+* Updated Date
+* Date Display Mode
+* Search Engine Restrictions
+
+# Page Display
+* News & Events Home/Landing Page: https://hzgfzw.axshare.com/#g=1&p=news___events_landing_homepage
+* On Tablet and Mobile, "Featured Content" appears as an H3 above the primary feature card zone (within the teal box), but this label does not appear on desktop.
+
+
+# Deprecated fields
+* Remove: 
+  * Date Display - we will never display dates on a home or landing page
+  * Search Filter - not used
+  * Homepage Type - used for pre-nvcg to select a timely content zone layout, which we no longer have.
+  * Co-location Message - With being on cloud, we should not need co-lo anymore.
+
+  # Layout Builder Regions (FUTURE REQUIREMENTS)
+Layout builder will not be used as the large number of pending issues.
 
 * Hero Header/Banner
   * HTML block that displays provided text on top of the homepage hero banner image at desktop and tablet breakpoints
@@ -67,32 +435,3 @@ The starting point of the website. Home and landing pages utilize card container
     * List Row
       * Dynamic List (View)
     * Raw HTML Block
-  
-## Form Display Order
-How the fields should display on the form
-### As Is (Lindsay to finalize)
-* Title
-* Language
-* Short Title
-* Card Title
-* Browser Title
-* Meta Description
-* Feature Card Description
-* List Description
-* Posted Date
-* Reviewed Date
-* Updated Date
-* Date Display Mode
-* Search Engine Restrictions
-
-## Page Display
-* News & Events Home/Landing Page: https://hzgfzw.axshare.com/#g=1&p=news___events_landing_homepage
-* On Tablet and Mobile, "Featured Content" appears as an H3 above the primary feature card zone (within the teal box), but this label does not appear on desktop.
-
-
-## Deprecated fields
-* Remove: 
-  * Date Display - we will never display dates on a home or landing page
-  * Search Filter - not used
-  * Homepage Type - used for pre-nvcg to select a timely content zone layout, which we no longer have.
-  * Co-location Message - With being on cloud, we should not need co-lo anymore.

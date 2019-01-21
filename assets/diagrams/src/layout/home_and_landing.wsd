@@ -1,27 +1,211 @@
 @startuml
-class HomeAndLanding << content type >>
-class Content << region >>
-class Section
-class Layout
-class Component
-class FeatureCardRow {
+class HomeAndLanding << node >> {
+    title
+    field_short_title
+    field_card_title
+    field_page_description
+}
+
+' ********* NOTES *******************************************
+' A paragraph entity type can be reused in multiple places, 
+' however to make the diagram readable we are redefining the
+' same paragraph types with row-specific names. However, we
+' are using the same label. So visually it looks like what 
+' should be built. 
+' ** If you edit this, don't get confused by this!!!! **
+' ***********************************************************
+
+' This is just a placeholder so all these rows are not looking
+' crazy pointing to the home.
+interface Container <<Paragraph>>
+
+' ****************** Primary Card Row **********************
+class "Primary Feature Card Row" as PrimaryFeatureRow {
     title
 }
-class SecondaryCardRow {
+interface "Card" as PrimaryRowItem <<Paragraph>> {
 }
-class GuideCardRow {
-    title
+
+class "Promo Card" as PrimaryInternalFeatureCard <<Paragraph>>{
+    field_override_card_title : string
+    field_override_card_description : string
+    field_featured_item : EntityReference
 }
-class FeatureCard <<Component>> {
+
+class "External Promo Card" as PrimaryExternalFeatureCard <<Paragraph>>{
+    field_override_card_title : string
+    field_override_card_description : string
+    field_url : string
+    field_image_promotional : EntityReference
+}
+
+class "Raw HTML Block" as PrimaryHTMLBlock <<Paragraph>> {
+    field_html_content : full_html
+}
+
+PrimaryFeatureRow "1" -right-> "3" PrimaryRowItem : field_row_cards
+PrimaryRowItem <|-- PrimaryInternalFeatureCard
+PrimaryRowItem <|-- PrimaryExternalFeatureCard
+PrimaryRowItem <|-- PrimaryHTMLBlock
+
+' **************** Secondary Card Row *********************
+
+class "Secondary Feature Card Row" as SecondaryFeatureRow {
 
 }
-HomeAndLanding "1" -right-> "1" Content 
-Content "1" -right-> "0..*" Section
-Section "1" -right-> "1" Layout
-Layout "1" -right-> "0..*" Component
-Layout <|-- FeatureCardRow
-Layout <|-- SecondaryCardRow
-Layout <|-- GuideCardRow
-FeatureCardRow "1" --> "3" FeatureCard 
-SecondaryCardRow "1" --> "3" FeatureCard 
+
+interface "Card" as SecondaryRowItem <<Paragraph>> {
+}
+
+class "Promo Card" as SecondaryInternalFeatureCard <<Paragraph>>{
+    field_override_card_title : string
+    field_override_card_description : string
+    field_featured_item : EntityReference
+}
+
+class "External Promo Card" as SecondaryExternalFeatureCard <<Paragraph>>{
+    field_override_card_title : string
+    field_override_card_description : string
+    field_url : string
+    field_image_promotional : EntityReference
+}
+
+class "Raw HTML Block" as SecondaryHTMLBlock <<Paragraph>> {
+    field_html_content : full_html
+}
+
+SecondaryFeatureRow "1" -right-> "3" SecondaryRowItem : field_row_cards
+SecondaryRowItem <|-- SecondaryInternalFeatureCard
+SecondaryRowItem <|-- SecondaryExternalFeatureCard
+SecondaryRowItem <|-- SecondaryHTMLBlock
+
+' **************** Guide Card Row *********************
+
+class "Guide Card Row" as GuideCardRow {
+    title
+}
+interface "Card" as GuideRowItem <<Paragraph>> {
+}
+class "Raw HTML Block" as GuideHTMLBlock <<Paragraph>> {
+    field_html_content : full_html
+}
+
+GuideCardRow "1" -right-> "3" GuideRowItem : field_guide_cards
+GuideRowItem <|-- GuideHTMLBlock
+
+
+' **************** Multimedia Row *********************
+
+class "Multimedia Row" as MMRow {
+    title
+}
+
+class "Promo Card" as MMInternalFeatureCard <<Paragraph>>{
+    field_override_card_title : string
+    field_override_card_description : string
+    field_featured_item : EntityReference
+}
+
+class "External Promo Card" as MMExternalFeatureCard <<Paragraph>>{
+    field_override_card_title : string
+    field_override_card_description : string
+    field_url : string
+    field_image_promotional : EntityReference
+}
+
+class "Raw HTML Block" as MMHTMLBlock <<Paragraph>> {
+    field_html_content : full_html
+}
+
+class "Multimedia Card" as MMCard <<Paragraph>> {
+    field_override_card_title : string
+    field_override_card_description : string
+    field_featured_media : EntityReference
+}
+
+
+interface "Card" as MMRowMMItem <<Paragraph>> {
+}
+interface "Card" as MMRowFeatureItem <<Paragraph>> {
+}
+
+MMRow "1" -right-> "1" MMRowMMItem : field_mm_card
+MMRow "1" -right-> "1" MMRowFeatureItem : field_row_cards
+
+MMRowMMItem <|-- MMCard
+MMRowFeatureItem <|-- MMInternalFeatureCard
+MMRowFeatureItem <|-- MMExternalFeatureCard
+MMRowFeatureItem <|-- MMHTMLBlock
+
+' **************** Thumbnail "Row" *********************
+
+' *** This could use the one col, but we are going to use the 
+' container to control the template used to render the contents.
+class "Thumbnail Row" as ThumbRow {
+}
+
+interface "Card" as ThumbRowItem <<Paragraph>> {
+}
+
+class "Promo Card" as ThumbInternalFeatureCard <<Paragraph>>{
+    field_override_card_title : string
+    field_override_card_description : string
+    field_featured_item : EntityReference
+}
+
+class "External Promo Card" as ThumbExternalFeatureCard <<Paragraph>>{
+    field_card_title : string
+    field_card_description : string
+    field_url : string
+    field_image_promotional : EntityReference
+}
+
+class "Raw HTML Block" as ThumbHTMLBlock <<Paragraph>> {
+    field_html_content : full_html
+}
+
+ThumbRow "1" -right-> "3" ThumbRowItem : field_row_cards
+ThumbRowItem <|-- ThumbInternalFeatureCard
+ThumbRowItem <|-- ThumbExternalFeatureCard
+ThumbRowItem <|-- ThumbHTMLBlock
+
+
+' The One Col and Two Col containers are to support the
+' Cancer Types Landing Page and News and Events respectively.
+
+' **************** One and Two Col Row *********************
+class "One Column" as OneColContainer {    
+}
+
+class "Two Column" as TwoColContainer {
+}
+
+interface "Item" as ContainerItem <<Paragraph>> {
+}
+
+class "Raw HTML Block" as ContainerHTMLBlock <<Paragraph>> {
+    field_html_content : full_html
+}
+
+class "View Block" as ContainerViewBlock <<Paragraph>> {
+    field_view : viewsreference
+}
+
+
+OneColContainer "1" -right-> "*" ContainerItem : field_main_contents
+TwoColContainer "1" -right-> "*" ContainerItem : field_main_contents
+TwoColContainer "1" -right-> "*" ContainerItem : field_secondary_contents
+ContainerItem <|-- ContainerHTMLBlock
+ContainerItem <|-- ContainerViewBlock
+
+
+HomeAndLanding "1" -right-> "*" Container : field_containers
+Container <|-- PrimaryFeatureRow
+Container <|-- SecondaryFeatureRow
+Container <|-- GuideCardRow
+Container <|-- MMRow
+Container <|-- ThumbRow
+Container <|-- OneColContainer
+Container <|-- TwoColContainer
+
 @enduml
