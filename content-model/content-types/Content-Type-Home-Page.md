@@ -252,6 +252,33 @@ This is used for the multimedia card.
     * **Cardinality:** 3
     * **Translatable:** No
 
+### Guide Card Row
+* **Display Name:** Guide Card Row
+* **Machine-readable Name:** cgov_guide_row
+* **Description:** Container for Guide Cards.
+* **Fields**
+  * **Title**
+    * **Field Name:** field_title
+    * **Label:** Title
+    * **Type:** Text Field
+    * **Required:** No
+    * **Max characters:** 255
+    * **Tooltip Text:** The text appearing at the top of the display on mobile.
+    * **Cardinality:** 1
+    * **Translatable:** No
+  * **Cards**
+    * **Field Name:** field_guide_cards
+    * **Label:** Cards
+    * **Type:** Paragraphs
+      * Using Asymmetrical Translation Widget
+      * **Allowed Types:**
+        * cgov_card_raw_html
+    * **Required:** No
+    * **Max characters:** N/A
+    * **Tooltip Text:** The cards for this card container.
+    * **Cardinality:** 3
+    * **Translatable:** No
+
 ### Multimedia Row
 * **Display Name:** Multimedia Row
 * **Machine-readable Name:** cgov_multimedia_row
