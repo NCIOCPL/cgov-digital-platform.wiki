@@ -217,7 +217,7 @@ This is used for the multimedia card.
     * **Tooltip Text:** The text appearing at the top of the display on mobile.
     * **Cardinality:** 1
     * **Translatable:** No
-  **Cards**
+  * **Cards**
     * **Field Name:** field_row_cards
     * **Label:** Cards
     * **Type:** Paragraphs
