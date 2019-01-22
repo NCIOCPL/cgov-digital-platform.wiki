@@ -1,5 +1,7 @@
 Welcome to the cgov-digital-platform wiki!
 
+# Things you must know
+* [What to do when creating a content type](SOP-Creating-Content-Types)
 
 # Tips and Tricks
 
