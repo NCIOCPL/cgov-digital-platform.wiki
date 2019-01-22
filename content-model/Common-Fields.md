@@ -289,7 +289,7 @@ This is used on articles, factsheets, and blogs. Should be able to add multiple 
 * **Fields**
    * External Link
      * **Field Name:** field_external_link
-     * **Label:**External Link
+     * **Label:** External Link
      * **Type:** URL
      * **Required:**
      * **Tooltip Text:**
