@@ -37,7 +37,7 @@ Pathway to specific cancer type information for patients and health professional
 * **Required:** Yes
 * **Type:** Dropdown
   * defaults to Patient, with the option to change to Health Professional
-* **Tooltip** Text: n/a
+* **Tooltip Text:** n/a
 * **Cardinality:**
 * **Translatable:** Yes
 
@@ -134,22 +134,50 @@ Pathway to specific cancer type information for patients and health professional
 * **Required:** No
 * **Tooltip Text:**
 * **Types that can be added to the paragraph and their fields**:
-  * CTHP Feature Card Title (text field)
-  * CTHP Feature Card Theme (dropdown)
-    * Dropdown Values:
-      * Treatment (CSS Class: cthp-treatment)
-      * Research  (CSS Class: cthp-research)
-      * Causes & Prevention (CSS Class: cthp-causes)
-      * Screening (CSS Class: cthp-screening)
-      * Genetics (CSS Class: cthp-genetics)
-      * Survival Rates & Prognosis (CSS Class: cthp-survival)
-      * General Resources on Coping (CSS Class: cthp-general)
-      * Overview 
-      * Pink Feature 
-      * Yellow Feature 
+  * CTHP Feature Card Title 
+    * **Field Name:** field_cthp_feature_card_title 
+    * **Label:** CTHP Feature Card Title 
+    * **Required:** 
+    * **Type:** Text Field
+    * **Tooltip Text:**
+    * **Cardinality:** 1
+    * **Translatable:** Yes
+  * CTHP Feature Card Theme
+    * **Field Name:** field_cthp_feature_card_theme
+    * **Label:** CTHP Feature Card Theme
+    * **Required:** 
+    * **Type:** Dropdown
+      * Values:
+        * Treatment (CSS Class: cthp-treatment)
+        * Research  (CSS Class: cthp-research)
+        * Causes & Prevention (CSS Class: cthp-causes)
+        * Screening (CSS Class: cthp-screening)
+        * Genetics (CSS Class: cthp-genetics)
+        * Survival Rates & Prognosis (CSS Class: cthp-survival)
+        * General Resources on Coping (CSS Class: cthp-general)
+        * Overview 
+        * Pink Feature 
+        * Yellow Feature 
+    * **Tooltip Text:**
+    * **Cardinality:** 1
+    * **Translatable:** Yes
   * RAW HTML 
+    * **Field Name:** field_raw_html
+    * **Label:** Raw HTML
+    * **Required:** 
+    * **Type:** HTML
+    * **Tooltip Text:**
+    * **Cardinality:**
+    * **Translatable:** 
   * Featured Content:
-     * Only allows one piece of content to be featured. 
+    * **Field Name:** featured_content
+    * **Label:** Featured Content
+    * **Required:** 
+    * **Type:** 
+    * **Tooltip Text:**
+    * **Cardinality:**
+    * **Translatable:** 
+      * Only allows one piece of content to be featured. 
        * This pulls the panoramic image from the selected content type
        * This also allows multimedia to be selected (and videos should play inline if added)
 * **Cardinality:** Infinite
@@ -195,4 +223,3 @@ How the fields should display on the form
 * Search Engine Restrictions
 
 ## Page Display
-
