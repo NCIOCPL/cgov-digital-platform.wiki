@@ -184,45 +184,6 @@ Used as the "tail" of the URL. When building URL aliases for the page, the paren
 
 ### [Site Sections](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Vocabularies-Site-Sections)
 
-### Related Resources
-Users should be able to select any(?) nodes, select media types (videos, infographics, documents)
-* **Field Name:** field_related_resources
-* **Label:** Related Resources
-* **Type:** Paragraph
-* **Required**: No
-* **Tooltip Text**: 
-* **Types that can be added to the paragraph and their fields**:
-  * Managed Link
-    * Override Title (text field)
-    * Override Description (text field - this never displays on the front-end, do we need to have this?)
-    * Link Entity
-  * External Link
-    * Link
-    * Link Title
-    * Link Description
-    * Image
-* **Cardinality:** Infinite
-* **Translatable:** Yes
-
-### Recommended Content
-  * **Field Name:** field_recommended_content
-  * **Label:** Recommended Content
-  * **Type:** Paragraph
-  * **Required:** No
-  * **Tooltip Text:** 
-  * **Types that can be added to the paragraph, and their fields:**
-    * Managed Link
-      * Override Title (text field)
-      * Override Description (text field - this never displays on the front-end, do we need to have this?)
-      * Link Entity
-    * External Link
-      * Link
-      * Link Title
-      * Link Description
-      * Image
-  * **Cardinality:** 3 (Only want to display 3, even if more put in)
-  * **Translatable:** No
-
 ### Search Engine Restrictions*
 Used to indicate how this page should be handled by both internal (sitewide search) and external (google) search engines.
 * **Field Name:** field_search_engine_restrictions
@@ -247,7 +208,6 @@ Used to syndicate content out to HHS - is this allowed for all microsites?
 * Validations:
 * **Cardinality:** 1
 * **Translatable:** Yes
-
 
 ### Syndication Keywords
 Keywords that are used for HHS Syndication
@@ -298,3 +258,86 @@ This is used on articles, factsheets, and blogs. Should be able to add multiple 
      *  Validation: Only allows 0-9 (numbers) **This field should auto generate a URL to the Pub Med Abstract https://www.ncbi.nlm.nih.gov/pubmed/<PUBMEDID>**
 * **Cardinality:** Infinite
 * **Translatable:** Yes
+
+## Paragraph Types
+### Managed Link
+* **Display Name:** Managed Link
+* **Machine Readable Name:** cgov_managed_link
+* **Description:**
+* **Fields**
+   * Override Title 
+     * **Field Name:** field_override_title
+     * **Label:** Override Title 
+     * **Type:** Text Field
+     * **Required:**
+     * **Tooltip Text:**
+     * **Cardinality:** 1
+     * **Translatable:** Yes
+   * Link Entity
+     * **Field Name:** field_link_entity
+     * **Label:** Link Entity
+     * **Type:** 
+     * **Required:**
+     * **Tooltip Text:**
+     * **Cardinality:**
+     * **Translatable:**
+
+### External Link
+* **Display Name:** External Link
+* **Machine Readable Name:** cgov_external_link
+* **Description:**
+* **Fields**
+   * External Link
+     * **Field Name:** field_external_link
+     * **Label:**External Link
+     * **Type:** URL
+     * **Required:**
+     * **Tooltip Text:**
+     * **Cardinality:** 1 
+     * **Translatable:** Yes
+   * External Link Title
+     * **Field Name:** field_external_link_title
+     * **Label:** External Link Title
+     * **Type:** Text Field
+     * **Required:**
+     * **Tooltip Text:**
+     * **Cardinality:** 1
+     * **Translatable:** Yes
+   * External Link Image
+     * **Field Name:** field_external_link_image
+     * **Label:** External Link Image
+     * **Type:** Image
+     * **Required:**
+     * **Tooltip Text:**
+     * **Cardinality:** 1
+     * **Translatable:** Yes
+
+## Containers
+
+### Related Resources
+Users should be able to select any(?) nodes, select media types (videos, infographics, documents)
+* **Machine Readable Name** cgov_related_resources
+* **Display Name:** Related Resources
+* **Description:**
+* **Fields**
+   * [Managed Link](### Managed Link)
+   * [External Link](### Managed Link)
+
+### Recommended Content
+  * **Field Name:** field_recommended_content
+  * **Label:** Recommended Content
+  * **Type:** Paragraph
+  * **Required:** No
+  * **Tooltip Text:** 
+  * **Types that can be added to the paragraph, and their fields:**
+    * Managed Link
+      * Override Title (text field)
+      * Override Description (text field - this never displays on the front-end, do we need to have this?)
+      * Link Entity
+    * External Link
+      * Link
+      * Link Title
+      * Link Description
+      * Image
+  * **Cardinality:** 3 (Only want to display 3, even if more put in)
+  * **Translatable:** No
