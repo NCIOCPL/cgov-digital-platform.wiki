@@ -46,7 +46,7 @@ Pathway to specific cancer type information for patients and health professional
 #### CTHP Guide Card
 * **Machine Name:** cgov_cthp_guide_card
 * **Label:** CTHP Guide Card
-* ** Description:**
+* **Description:**
 * **Validation:** When no guide card references exist, a editable text field is needed to display that there is no information (e.g. causes and prevention).  If this text field is populated, we also don't display the PDQ Link Heading.
 * **Fields**
   * CTHP Card Title 
