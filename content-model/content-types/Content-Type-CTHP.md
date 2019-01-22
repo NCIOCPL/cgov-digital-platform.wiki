@@ -41,23 +41,6 @@ Pathway to specific cancer type information for patients and health professional
 * **Cardinality:**
 * **Translatable:** Yes
 
-#### CTHP Research Card
-* **Field Name:** field_cthp_research_card
-* **Label:** CTHP Research Card
-* **Type:** Entity Link
-* **Required:** No
-* **Tooltip Text:** Allows a user to add a cancer research page, and have it appear as a card.
-* Display Rules:
-  * Displays the "Research" title for the Research Card and the cthp-research theme as the background color for the heading
-    * Display the title as "Investigación" for a spanish CTHP
-  * Display the top 4 items that have been added to the selected Cancer Research Page
-    * Display as many as are available (either 1, 2, or 3) if 4 items have not been added
-    * Display the Short Title for each item from the Cancer Research content type on the Research Card
-    * Display a hardcoded "View more research" link below the items on the Research card that links to the Cancer Research Page
-      * Display the link as "Ver más investigaciones" when viewing a spanish CTHP
-    * Display the card as blank if no items have been added to the Cancer Research content type
-* **Cardinality:** 1
-* **Translatable:** Yes
 
 ### Paragraph Types:
 #### CTHP Guide Card
@@ -66,17 +49,17 @@ Pathway to specific cancer type information for patients and health professional
 * ** Description:**
 * **Validation:** When no guide card references exist, a editable text field is needed to display that there is no information (e.g. causes and prevention).  If this text field is populated, we also don't display the PDQ Link Heading.
 * **Fields**
-  * CTHP Guide Card Title 
-    * **Field Name:** field_cthp_guide_card_title
-    * **Label:** CTHP Guide Card Title 
+  * CTHP Card Title 
+    * **Field Name:** field_cthp_card_title
+    * **Label:** CTHP Card Title 
     * **Required:** 
     * **Type:** Text Field
     * **Tooltip Text:**
     * **Cardinality:** 1
     * **Translatable:** Yes
-  * CTHP Guide Card Theme 
-    * **Field Name:** field_cthp_guide_card_theme
-    * **Label:** CTHP Guide Card Theme 
+  * CTHP Card Theme 
+    * **Field Name:** field_cthp_card_theme
+    * **Label:** CTHP Card Theme 
     * **Required:** 
     * **Type:** Dropdown
       * Values:
@@ -141,16 +124,16 @@ Pathway to specific cancer type information for patients and health professional
 * **Label:** CTHP Feature Card
 * **Description**
 * **Fields**
-  * CTHP Feature Card Title 
-    * **Field Name:** field_cthp_feature_card_title 
-    * **Label:** CTHP Feature Card Title 
+  * CTHP Card Title 
+    * **Field Name:** field_cthp_card_title 
+    * **Label:** CTHP Card Title 
     * **Required:** 
     * **Type:** Text Field
     * **Tooltip Text:**
     * **Cardinality:** 1
     * **Translatable:** Yes
-  * CTHP Feature Card Theme
-    * **Field Name:** field_cthp_feature_card_theme
+  * CTHP Card Theme
+    * **Field Name:** field_cthp_card_theme
     * **Label:** CTHP Feature Card Theme
     * **Required:** 
     * **Type:** Dropdown
@@ -187,6 +170,57 @@ Pathway to specific cancer type information for patients and health professional
       * Only allows one piece of content to be featured. 
        * This pulls the panoramic image from the selected content type
        * This also allows multimedia to be selected (and videos should play inline if added)
+
+#### CTHP Research Card
+* **Field Name:** cgov_cthp_research_card
+* **Label:** CTHP Research Card
+* **Description:**
+* **Tooltip Text:** Allows a user to add a cancer research page, and have it appear as a card.
+* Display Rules:
+  * Displays the "Research" title for the Research Card and the cthp-research theme as the background color for the heading
+    * Display the title as "Investigación" for a spanish CTHP
+  * Display the top 4 items that have been added to the selected Cancer Research Page
+    * Display as many as are available (either 1, 2, or 3) if 4 items have not been added
+    * Display the Short Title for each item from the Cancer Research content type on the Research Card
+    * Display a hardcoded "View more research" link below the items on the Research card that links to the Cancer Research Page
+      * Display the link as "Ver más investigaciones" when viewing a spanish CTHP
+    * Display the card as blank if no items have been added to the Cancer Research content type
+* **Fields** 
+  * CTHP Card Title 
+    * **Field Name:** field_cthp_card_title 
+    * **Label:** CTHP Card Title 
+    * **Required:** 
+    * **Type:** Text Field
+    * **Tooltip Text:**
+    * **Cardinality:** 1
+    * **Translatable:** Yes
+  * CTHP Card Theme
+    * **Field Name:** field_cthp_card_theme
+    * **Label:** CTHP Feature Card Theme
+    * **Required:** 
+    * **Type:** Dropdown
+      * Values:
+        * Treatment (CSS Class: cthp-treatment)
+        * Research  (CSS Class: cthp-research)
+        * Causes & Prevention (CSS Class: cthp-causes)
+        * Screening (CSS Class: cthp-screening)
+        * Genetics (CSS Class: cthp-genetics)
+        * Survival Rates & Prognosis (CSS Class: cthp-survival)
+        * General Resources on Coping (CSS Class: cthp-general)
+        * Overview 
+        * Pink Feature 
+        * Yellow Feature 
+    * **Tooltip Text:**
+    * **Cardinality:** 1
+    * **Translatable:** Yes
+  * Research Card Link
+    * **Field Name:** field_research_card_link
+    * **Label:** Research Card Link
+    * **Required:** 
+    * **Type:** URL
+    * **Tooltip Text:**
+    * **Cardinality:** 1
+    * **Translatable:** Yes
 
 ## Form Display Order
 How the fields should display on the form
