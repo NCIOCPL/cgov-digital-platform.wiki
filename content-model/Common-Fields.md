@@ -320,24 +320,13 @@ Users should be able to select any(?) nodes, select media types (videos, infogra
 * **Display Name:** Related Resources
 * **Description:**
 * **Fields**
-   * [Managed Link](### Managed Link)
-   * [External Link](### Managed Link)
+   * [Managed Link](Common-Fields#managed-link)
+   * [External Link](Common-Fields#external-link)
 
 ### Recommended Content
-  * **Field Name:** field_recommended_content
-  * **Label:** Recommended Content
-  * **Type:** Paragraph
-  * **Required:** No
-  * **Tooltip Text:** 
-  * **Types that can be added to the paragraph, and their fields:**
-    * Managed Link
-      * Override Title (text field)
-      * Override Description (text field - this never displays on the front-end, do we need to have this?)
-      * Link Entity
-    * External Link
-      * Link
-      * Link Title
-      * Link Description
-      * Image
-  * **Cardinality:** 3 (Only want to display 3, even if more put in)
-  * **Translatable:** No
+* **Machine Readable Name** cgov_recommended_content
+* **Display Name:** Recommended Content
+* **Description:** Only 3 should display
+* **Fields**
+   * [Managed Link](Common-Fields#managed-link)
+   * [External Link](Common-Fields#external-link)
