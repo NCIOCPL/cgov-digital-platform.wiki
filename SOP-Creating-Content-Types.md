@@ -12,3 +12,4 @@
      * Short Title
      * Feature Card Description
    * TO BE CONTINUED... (Thumbnail, Teaser?, RSS??)
+1. UNLESS EXPLICITLY noted, no labels should display. Never. Never ever ever. We usually control these on the front-end through templates, and usually because they do not match our front-end display label. Other times, well, they look pretty stupid.
