@@ -41,19 +41,13 @@ Pathway to specific cancer type information for patients and health professional
 * **Cardinality:**
 * **Translatable:** Yes
 
-#### Cards
-* **Field Name:** field_cthp_cards
-* **Label:** Cards
-* **Type:** Paragraph 
-* **Cardinality:** Unlimited
-* **Allowed Types:**
-
-
 ### Paragraph Types:
 #### CTHP Guide Card
-* **Machine Name:** field_cthp_guide_card
+* **Machine Name:** cgov_cthp_guide_card
 * **Label:** CTHP Guide Card
-* **Types that can be added to the paragraph and their fields**:
+* ** Description:**
+* **Validation:** When no guide card references exist, a editable text field is needed to display that there is no information (e.g. causes and prevention).  If this text field is populated, we also don't display the PDQ Link Heading.
+* **Fields**
   * CTHP Guide Card Title 
     * **Field Name:** field_cthp_guide_card_title
     * **Label:** CTHP Guide Card Title 
@@ -123,17 +117,12 @@ Pathway to specific cancer type information for patients and health professional
     * **Translatable:** Yes
         * Works like related resources, allows any content type to be linked to
         * On the front-end, if there is only one link, we do not display a dropdown.  If there are multiple links, this displays the View More Information label, and hides the links in a dropdown, viewable with a carrot.
-* **Validation:** When no guide card references exist, a editable text field is needed to display that there is no information (e.g. causes and prevention).  If this text field is populated, we also don't display the PDQ Link Heading.
-* **Cardinality:** Infinite
-* **Translatable:** Yes
 
 #### CTHP Feature Card
-* **Field Name:** field_cthp_feature_card
+* **Machine Readable Name:** cgov_cthp_feature_card
 * **Label:** CTHP Feature Card
-* **Type:** Paragraph 
-* **Required:** No
-* **Tooltip Text:**
-* **Types that can be added to the paragraph and their fields**:
+* **Description**
+* **Fields**
   * CTHP Feature Card Title 
     * **Field Name:** field_cthp_feature_card_title 
     * **Label:** CTHP Feature Card Title 
@@ -180,8 +169,6 @@ Pathway to specific cancer type information for patients and health professional
       * Only allows one piece of content to be featured. 
        * This pulls the panoramic image from the selected content type
        * This also allows multimedia to be selected (and videos should play inline if added)
-* **Cardinality:** Infinite
-* **Translatable:** Yes
 
 #### CTHP Research Card
 * **Field Name:** field_cthp_research_card
