@@ -37,7 +37,7 @@ Pathway to specific cancer type information for patients and health professional
 * **Required:** Yes
 * **Type:** Dropdown
   * defaults to Patient, with the option to change to Health Professional
-* Tooltip Text: n/a
+* **Tooltip** Text: n/a
 * **Cardinality:**
 * **Translatable:** Yes
 
@@ -54,26 +54,73 @@ Pathway to specific cancer type information for patients and health professional
 * **Machine Name:** field_cthp_guide_card
 * **Label:** CTHP Guide Card
 * **Types that can be added to the paragraph and their fields**:
-  * CTHP Guide Card Title (text field)
-  * CTHP Guide Card Theme (dropdown field)
-    * Dropdown Values:
-      * Treatment (CSS Class: cthp-treatment)
-      * Research  (CSS Class: cthp-research)
-      * Causes & Prevention (CSS Class: cthp-causes)
-      * Screening (CSS Class: cthp-screening)
-      * Genetics (CSS Class: cthp-genetics)
-      * Survival Rates & Prognosis (CSS Class: cthp-survival)
-      * General Resources on Coping (CSS Class: cthp-general)
-      * Overview 
-      * Pink Feature 
-      * Yellow Feature 
-  * CTHP Guide Card Description Field (Streamlined WYSIWYG)
+  * CTHP Guide Card Title 
+    * **Field Name:** field_cthp_guide_card_title
+    * **Label:** CTHP Guide Card Title 
+    * **Required:** 
+    * **Type:** Text Field
+    * **Tooltip Text:**
+    * **Cardinality:** 1
+    * **Translatable:** Yes
+  * CTHP Guide Card Theme 
+    * **Field Name:** field_cthp_guide_card_theme
+    * **Label:** CTHP Guide Card Theme 
+    * **Required:** 
+    * **Type:** Dropdown
+      * Values:
+        * Treatment (CSS Class: cthp-treatment)
+        * Research  (CSS Class: cthp-research)
+        * Causes & Prevention (CSS Class: cthp-causes)
+        * Screening (CSS Class: cthp-screening)
+        * Genetics (CSS Class: cthp-genetics)
+        * Survival Rates & Prognosis (CSS Class: cthp-survival)
+        * General Resources on Coping (CSS Class: cthp-general)
+        * Overview 
+        * Pink Feature 
+        * Yellow Feature 
+    * **Tooltip Text:**
+    * **Cardinality:** 1
+    * **Translatable:** Yes
+  * CTHP Guide Card Description Field 
+    * **Field Name:** field_cthp_guide_card_description
+    * **Label:** CTHP Guide Card Description Field 
+    * **Required:** 
+    * **Type:** Streamlined WYSIWYG
+    * **Tooltip Text:**
+    * **Cardinality:** 1
+    * **Translatable:** Yes
   * RAW HTML 
-  * CTHP Guide Card:
-      * PDQ Links
-        * PDQ Link Heading (text field)         
-        * Ability to add multiple links to PDQ Cancer Info Summary content type
-      * View More Information
+    * **Field Name:** field_cthp_raw_html
+    * **Label:** RAW HTML 
+    * **Required:** 
+    * **Type:** HTML 
+    * **Tooltip Text:**
+    * **Cardinality:**
+    * **Translatable:** Yes
+  * PDQ Links
+    * **Field Name:** field_pdq_links
+    * **Label:** PDQ Links
+    * **Required:** 
+    * **Type:** URL
+    * **Tooltip Text:**
+    * **Cardinality:** Infinite 
+    * **Translatable:** Yes
+  * PDQ Link Heading 
+    * **Field Name:** field_pdq_link_heading
+    * **Label:** PDQ Link Heading 
+    * **Required:** 
+    * **Type:** Text Field
+    * **Tooltip Text:**
+    * **Cardinality:** Infinite 
+    * **Translatable:** Yes
+  * View More Information
+    * **Field Name:** field_view_more_information
+    * **Label:** View More Information
+    * **Required:** 
+    * **Type:** Link
+    * **Tooltip Text:**
+    * **Cardinality:** Infinite
+    * **Translatable:** Yes
         * Works like related resources, allows any content type to be linked to
         * On the front-end, if there is only one link, we do not display a dropdown.  If there are multiple links, this displays the View More Information label, and hides the links in a dropdown, viewable with a carrot.
 * **Validation:** When no guide card references exist, a editable text field is needed to display that there is no information (e.g. causes and prevention).  If this text field is populated, we also don't display the PDQ Link Heading.
