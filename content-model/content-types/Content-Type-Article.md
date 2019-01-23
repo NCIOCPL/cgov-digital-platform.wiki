@@ -1,8 +1,9 @@
-## Items to discuss/ Recommendations
-   1. Remove fancy styling from the Stories of Discovery, and never have a key call out at the top of an article page
+## Items to Discuss/ Recommendations
+   1. Change Syndication default to be unchecked (syndicating content should be a conscious decision, not a default). **Migration Rule:** Content that is currently syndicated should migrate into Drupal with this option checked so it continues to be syndicated. 
+   2. Remove fancy styling from the Stories of Discovery, and never have a key call out at the top of an article page
        * Intro text essentially is styled like body text (consistently across all articles), and appears above On This Page
        * Blogs keep intro text and its purple styling.
-   2. If Stories of Discovery must keep their fancy styling, then:
+   3. If Stories of Discovery must keep their fancy styling, then:
        * Option 1: Create a key message field on Articles that have the blog purple styling, and would appear above intro text and OTP
          * We would replace the intro text field on blog posts, with the new key message field
        * Option 2: Turn the key message  field into a new WYSIWYG Call out style to be inserted via a fancy button (in this case, for articles, the key message is added to the intro text field to get the purple styling at the top of the page ). 
@@ -13,7 +14,7 @@
 * **Machine-readable Name:** cgov_article
 
 ## Description
-An information-rich content page that supports some structured information, like On This Page, citations, and inline feature cards. This content is likely to be useful to other websites/parties. As such, when you create an Article, the Syndication field is automatically checked (it can be manually unchecked).
+An information-rich content page that supports some structured information, like On This Page, citations, and inline feature cards. This content is likely to be useful to other websites/parties.
 
 ## Fields
 ### Common Fields
@@ -36,7 +37,7 @@ An information-rich content page that supports some structured information, like
 * [Recommended Content](Common-Fields#Recommended-Content)
 * [Citations](Common-Fields#Citations)
 * [Public Use Text](Common-Fields#Public-Use) - Defaults to checked
-* [Syndicate](Common-Fields#Syndicate) - Defaults to checked
+* [Syndicate](Common-Fields#Syndicate) - Defaults to unchecked 
 * [Syndication Keywords](Common-Fields#Syndication-Keywords)
 * [Search Engine Restrictions](Common-Fields#Search-Engine-Restrictions)
 
