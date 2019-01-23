@@ -23,8 +23,8 @@ Fields are loaded from PDQ Summary XML documents.
   * **This field is optional for summaries.**
 * [Public Use](Common-Fields#public-use) Always set true
 
-### PDQ Common Fields
 
+### PDQ Common Fields
 * [CDR ID](PDQ-Common-Fields#cdr-id) Database identifier from the CDR
 * [Audience](PDQ-Common-Fields#audience)  Load from `/Summary/SummaryMetaData/SummaryAudience`
 
