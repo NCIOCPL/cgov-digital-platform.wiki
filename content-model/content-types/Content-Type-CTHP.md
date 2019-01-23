@@ -304,6 +304,12 @@ Pathway to specific cancer type information for patients and health professional
     * **Cardinality:** 1
     * **Translatable:** Yes
 
+#### CTHP Block Card
+* **Field Name:** cgov_cthp_block_card
+* **Label:** CTHP Block Card
+* **Description:** Used for content which is the same across cancer types (Ex. Coping with Cancer)
+* **Fields**
+
 ## Form Display Order
 How the fields should display on the form
 * Page Title
