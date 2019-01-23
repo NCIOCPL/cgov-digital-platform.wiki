@@ -144,7 +144,7 @@ Pathway to specific cancer type information for patients and health professional
     * **Cardinality:** 1
     * **Translatable:** Yes
   * Featured Content:
-This pulls the panoramic image from the selected content type
+     * This pulls the panoramic image from the selected content type
     * **Field Name:** featured_content
     * **Label:** Featured Content
     * **Required:** 
