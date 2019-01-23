@@ -4,6 +4,12 @@ Some useful commands
 ## Install packages
 `composer install`
 
+## Add a new module
+`composer require <module_name>[:<version>]`
+
+## Hints on why composer wouldn't add a module
+`composer why-not <module_name>[:<version>]`
+
 # Within the web container
 
 ## Create a one-use login link
