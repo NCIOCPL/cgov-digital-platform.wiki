@@ -12,7 +12,7 @@ Information summary for individual FDA-approved cancer drugs and drug combinatio
 Fields are loaded from PDQ Summary XML documents.
 
 ### Common Fields
-* [Page Title](Common-Fields#Page-Title) - load from `<<XPATH>>` *Formally long_title*
+* [Page Title](Common-Fields#Page-Title) - load from `/DrugInformationSummary/DrugInfoTitle`
 * [Short Title](Common-Fields#short-title) - load from `<<XPATH>>`
 * [Posted Date](Common-Fields#posted-date) date_first_published - load from `<<XPATH>>` if present, null otherwise.
 * [Updated Date](Common-Fields#updated-date-) - load from `<<XPATH>>` if present, null otherwise.
@@ -24,11 +24,18 @@ Fields are loaded from PDQ Summary XML documents.
 
 ### Unique Fields to This Content Type
 
-* Long Description
-* Short Description
-* Body Field
-* Date Last Modified (Null if not found)
-* Date First Published
+* Long Description - Load from `/DrugInformationSummary/DrugInfoMetaData/DrugInfoDescription`
+* Short Description - Result of 
+
+##### HTML:
+The markup for the document summary.
+* **Field Name:** TBD
+* **Label:** HTML
+* **Type:** Text (formatted)
+* **Required:** Yes
+* **Tooltip Text:** HTML markup
+* **Cardinality:** 1
+* **Translatable:** Yes
 
 
 ## Form Display Order
