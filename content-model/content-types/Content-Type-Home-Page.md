@@ -1,7 +1,5 @@
 # Outstanding questions
-   * Do we need a "layout type" dropdown to signify the difference between home and landing pages?  Otherwise, how will we know whether or not to display the H1 on the page.  Right now, on landing pages, we display the H1 on desktop, tablet and mobile, but not on the homepage.  
-
-**We should add requirements to this later - using the paragraphs module buildout as it was decided in PMO on 1/10 to not use layout builder for now. Leave the layout builder section as future requirements**
+   * Do we need a "layout type" dropdown to signify the difference between home and landing pages?  Otherwise, how will we know whether or not to display the H1 on the page.  Right now, on landing pages, we display the H1 on desktop, tablet and mobile, but not on the homepage.  **No, we will put in rules in the code that if the page is the root, it is a homepage and will get homepage display rules.  Otherwise, if the page is not the root, it is assumed to be a landing page**
 
 # Naming
 * **Display Name:** Home and Landing
