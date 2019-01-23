@@ -217,7 +217,7 @@ Keywords that are used for HHS Syndication
 * **Type:** Text Field
 * Validations:
    * This would only be available on content types that are syndicated
-* Tooltip Text: Keywords used for HHS Syndication
+* Tooltip Text: Keywords used for HHS Syndication. Use a comma to separate keywords. 
 * **Cardinality:** 1
 * *Translatable:* Yes
 * Future requirement/possibility of becoming a taxonomy
