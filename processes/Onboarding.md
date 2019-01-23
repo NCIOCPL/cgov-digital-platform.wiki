@@ -1,5 +1,11 @@
 # Welcome to the NCI CancerGov Digital Platform team!
 
+To get started:
+1. Follow the Mac setup instructions below.
+1. Next, read the instructions in the main project [README.md](https://github.com/NCIOCPL/cgov-digital-platform/blob/develop/README.md)
+1. Finally, to setup your local dev environment, you'll end up in the [Docker README.md](https://github.com/NCIOCPL/cgov-digital-platform/blob/develop/docker/README.md)
+
+
 Here's where to start when you get your Mac.
 
 * Change your terminal to run bash instead of shell:
