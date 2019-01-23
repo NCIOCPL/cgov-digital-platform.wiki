@@ -10,3 +10,7 @@
 
 ## Infographic
   * For infographics - there are currently glo images slotted to the infographics for the different crops.  These will migrate to promotional image field on the infographic.
+
+## Images
+  * If a glo image that has been slotted into an article has an article image in that field, then the glo image is migrated to the Lead Image field.
+  * If a glo image that has been slotted into an article does not have an article image in that field, then the glo image is migrated to the Promotional field.
