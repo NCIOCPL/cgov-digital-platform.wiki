@@ -75,7 +75,9 @@ Image media type that includes appropriate crops for use on the page, in feature
 
 #### The Actual Image + Crops (use cropping widget)*
   * Required
-  * Crops for the widget: Article, Thumbnail, Feature Card, Social Media, Panoramic
+  * Crops for the widget: Feature Card, Social Media, Panoramic
+  * Article (we can get rid of as it will pull the original image and size it down) 
+  * Thumbnail (we can get rid of as it will pull the feature card image and size it down) 
 
 
 #### Name
