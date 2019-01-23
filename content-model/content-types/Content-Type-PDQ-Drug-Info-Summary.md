@@ -25,7 +25,6 @@ Fields are loaded from PDQ Summary XML documents.
 ### Unique Fields to This Content Type
 
 * Long Description - Load from `/DrugInformationSummary/DrugInfoMetaData/DrugInfoDescription`
-* Short Description - Result of 
 
 ##### HTML:
 The markup for the document summary.
