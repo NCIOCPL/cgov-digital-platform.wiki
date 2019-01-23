@@ -17,3 +17,11 @@
 
 ## Related Resources - Custom Links 
   * If a custom link has been slotted into related resources, that custom link's title field need to be mapped to override title
+
+## Card Fallback Rules 
+  * Feature Cards:
+    * override card title > card title > short title
+    * override card description > feature card description > nothing
+  * Thumbnail cards 
+    * Override card title > card title > short title
+    * Override card desc > listing description > nothing 
