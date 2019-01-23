@@ -259,39 +259,6 @@ This is used on articles, factsheets, and blogs. Should be able to add multiple 
 * **Cardinality:** Infinite
 * **Translatable:** Yes
 
-## Paragraph Types
-### Managed Link
-* **Display Name:** Managed Link
-* **Machine Readable Name:** cgov_managed_link
-* **Description:**
-* **Fields**
-   * Override Title 
-     * **Field Name:** field_override_title
-     * **Label:** Override Title 
-     * **Type:** Text Field
-     * **Required:**
-     * **Tooltip Text:**
-     * **Cardinality:** 1
-     * **Translatable:** Yes
-   * Override Description
-     * **Field Name:** field_override_description
-     * **Label:** Override Description
-     * **Type:** Text Field
-     * **Required:**
-     * **Tooltip Text:**
-     * **Cardinality:** 1
-     * **Translatable:** Yes
-   * Link Entity
-     * **Field Name:** field_link_entity
-     * **Label:** Link Entity
-     * **Type:** 
-     * **Required:**
-     * **Tooltip Text:**
-     * **Cardinality:**
-     * **Translatable:**
-
-
-
 ## Containers
 
 ### Related Resources
