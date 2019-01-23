@@ -144,16 +144,14 @@ Pathway to specific cancer type information for patients and health professional
     * **Cardinality:** 1
     * **Translatable:** Yes
   * Featured Content:
+This pulls the panoramic image from the selected content type
     * **Field Name:** featured_content
     * **Label:** Featured Content
     * **Required:** 
     * **Type:** 
     * **Tooltip Text:**
-    * **Cardinality:**
+    * **Cardinality:** 1
     * **Translatable:** 
-      * Only allows one piece of content to be featured. 
-       * This pulls the panoramic image from the selected content type
-       * This also allows multimedia to be selected (and videos should play inline if added)
 
 #### CTHP Raw HTML Card
 * **Field Name:** cgov_cthp_raw_html_card
