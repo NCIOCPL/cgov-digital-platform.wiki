@@ -49,18 +49,18 @@ Pathway to specific cancer type information for patients and health professional
 * **Description:**
 * **Validation:** When no guide card references exist, a editable text field is needed to display that there is no information (e.g. causes and prevention).  If this text field is populated, we also don't display the PDQ Link Heading.
 * **Fields**
-  * CTHP Card Title 
+  * CTHP Card Title*
     * **Field Name:** field_cthp_card_title
     * **Label:** CTHP Card Title 
-    * **Required:** 
+    * **Required:** Yes
     * **Type:** Text Field
     * **Tooltip Text:**
     * **Cardinality:** 1
     * **Translatable:** Yes
-  * CTHP Card Theme 
+  * CTHP Card Theme*
     * **Field Name:** field_cthp_card_theme
     * **Label:** CTHP Card Theme 
-    * **Required:** 
+    * **Required:** Yes
     * **Type:** Dropdown
       * Values:
         * Treatment (CSS Class: cthp-treatment)
@@ -83,14 +83,6 @@ Pathway to specific cancer type information for patients and health professional
     * **Type:** Streamlined WYSIWYG
     * **Tooltip Text:**
     * **Cardinality:** 1
-    * **Translatable:** Yes
-  * RAW HTML 
-    * **Field Name:** field_cthp_raw_html
-    * **Label:** RAW HTML 
-    * **Required:** 
-    * **Type:** HTML 
-    * **Tooltip Text:**
-    * **Cardinality:**
     * **Translatable:** Yes
   * PDQ Links
     * **Field Name:** field_pdq_links
@@ -124,18 +116,62 @@ Pathway to specific cancer type information for patients and health professional
 * **Label:** CTHP Feature Card
 * **Description**
 * **Fields**
-  * CTHP Card Title 
+  * CTHP Card Title*
     * **Field Name:** field_cthp_card_title 
     * **Label:** CTHP Card Title 
-    * **Required:** 
+    * **Required:** Yes
     * **Type:** Text Field
     * **Tooltip Text:**
     * **Cardinality:** 1
     * **Translatable:** Yes
-  * CTHP Card Theme
+  * CTHP Card Theme*
     * **Field Name:** field_cthp_card_theme
     * **Label:** CTHP Feature Card Theme
+    * **Required:** Yes
+    * **Type:** Dropdown
+      * Values:
+        * Treatment (CSS Class: cthp-treatment)
+        * Research  (CSS Class: cthp-research)
+        * Causes & Prevention (CSS Class: cthp-causes)
+        * Screening (CSS Class: cthp-screening)
+        * Genetics (CSS Class: cthp-genetics)
+        * Survival Rates & Prognosis (CSS Class: cthp-survival)
+        * General Resources on Coping (CSS Class: cthp-general)
+        * Overview 
+        * Pink Feature 
+        * Yellow Feature 
+    * **Tooltip Text:**
+    * **Cardinality:** 1
+    * **Translatable:** Yes
+  * Featured Content:
+    * **Field Name:** featured_content
+    * **Label:** Featured Content
     * **Required:** 
+    * **Type:** 
+    * **Tooltip Text:**
+    * **Cardinality:**
+    * **Translatable:** 
+      * Only allows one piece of content to be featured. 
+       * This pulls the panoramic image from the selected content type
+       * This also allows multimedia to be selected (and videos should play inline if added)
+
+#### CTHP Raw HTML Card
+* **Field Name:** cgov_cthp_raw_html_card
+* **Label:** CTHP Raw HTML Card
+* **Description:**
+* **Fields**
+  * CTHP Card Title*
+    * **Field Name:** field_cthp_card_title 
+    * **Label:** CTHP Card Title 
+    * **Required:** Yes
+    * **Type:** Text Field
+    * **Tooltip Text:**
+    * **Cardinality:** 1
+    * **Translatable:** Yes
+  * CTHP Card Theme*
+    * **Field Name:** field_cthp_card_theme
+    * **Label:** CTHP Feature Card Theme
+    * **Required:** Yes
     * **Type:** Dropdown
       * Values:
         * Treatment (CSS Class: cthp-treatment)
@@ -152,24 +188,13 @@ Pathway to specific cancer type information for patients and health professional
     * **Cardinality:** 1
     * **Translatable:** Yes
   * RAW HTML 
-    * **Field Name:** field_raw_html
-    * **Label:** Raw HTML
+    * **Field Name:** field_cthp_raw_html
+    * **Label:** RAW HTML 
     * **Required:** 
-    * **Type:** HTML
+    * **Type:** HTML 
     * **Tooltip Text:**
     * **Cardinality:**
-    * **Translatable:** 
-  * Featured Content:
-    * **Field Name:** featured_content
-    * **Label:** Featured Content
-    * **Required:** 
-    * **Type:** 
-    * **Tooltip Text:**
-    * **Cardinality:**
-    * **Translatable:** 
-      * Only allows one piece of content to be featured. 
-       * This pulls the panoramic image from the selected content type
-       * This also allows multimedia to be selected (and videos should play inline if added)
+    * **Translatable:** Yes
 
 #### CTHP Research Card
 * **Field Name:** cgov_cthp_research_card
@@ -186,18 +211,18 @@ Pathway to specific cancer type information for patients and health professional
       * Display the link as "Ver más investigaciones" when viewing a spanish CTHP
     * Display the card as blank if no items have been added to the Cancer Research content type
 * **Fields** 
-  * CTHP Card Title 
+  * CTHP Card Title*
     * **Field Name:** field_cthp_card_title 
     * **Label:** CTHP Card Title 
-    * **Required:** 
+    * **Required:** Yes
     * **Type:** Text Field
     * **Tooltip Text:**
     * **Cardinality:** 1
     * **Translatable:** Yes
-  * CTHP Card Theme
+  * CTHP Card Theme*
     * **Field Name:** field_cthp_card_theme
     * **Label:** CTHP Feature Card Theme
-    * **Required:** 
+    * **Required:** Yes
     * **Type:** Dropdown
       * Values:
         * Treatment (CSS Class: cthp-treatment)
@@ -213,9 +238,66 @@ Pathway to specific cancer type information for patients and health professional
     * **Tooltip Text:**
     * **Cardinality:** 1
     * **Translatable:** Yes
-  * Research Card Link
-    * **Field Name:** field_research_card_link
-    * **Label:** Research Card Link
+  * Research Page
+    * **Field Name:** field_research_page
+    * **Label:** Research Page
+    * **Required:** 
+    * **Type:** 
+    * **Tooltip Text:**
+    * **Cardinality:** 1
+    * **Translatable:** Yes
+
+#### CTHP Video Card
+* **Field Name:** cgov_cthp_video_card
+* **Label:** CTHP Video Card
+* **Description:**
+* **Fields**
+  * CTHP Card Title*
+    * **Field Name:** field_cthp_card_title 
+    * **Label:** CTHP Card Title 
+    * **Required:** Yes
+    * **Type:** Text Field
+    * **Tooltip Text:**
+    * **Cardinality:** 1
+    * **Translatable:** Yes
+  * CTHP Card Theme*
+    * **Field Name:** field_cthp_card_theme
+    * **Label:** CTHP Feature Card Theme
+    * **Required:** Yes
+    * **Type:** Dropdown
+      * Values:
+        * Treatment (CSS Class: cthp-treatment)
+        * Research  (CSS Class: cthp-research)
+        * Causes & Prevention (CSS Class: cthp-causes)
+        * Screening (CSS Class: cthp-screening)
+        * Genetics (CSS Class: cthp-genetics)
+        * Survival Rates & Prognosis (CSS Class: cthp-survival)
+        * General Resources on Coping (CSS Class: cthp-general)
+        * Overview 
+        * Pink Feature 
+        * Yellow Feature 
+    * **Tooltip Text:**
+    * **Cardinality:** 1
+    * **Translatable:** Yes
+  * Video
+    * **Field Name:** field_cthp_video 
+    * **Label:** Video
+    * **Required:** 
+    * **Type:** Video Player
+    * **Tooltip Text:**
+    * **Cardinality:** 1
+    * **Translatable:** Yes
+  * Override Card Description
+    * **Field Name:** field_cthp_override_description
+    * **Label:** Override Card Description
+    * **Required:** No
+    * **Type:** Text
+    * **Tooltip Text:**
+    * **Cardinality:** 1
+    * **Translatable:** Yes
+  * Target URL
+    * **Field Name:** field_cthp_target_url
+    * **Label:** Target URL
     * **Required:** 
     * **Type:** URL
     * **Tooltip Text:**
