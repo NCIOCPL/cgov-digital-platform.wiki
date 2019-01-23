@@ -16,6 +16,7 @@ Fields are loaded from PDQ Summary XML documents.
 * [Short Title](Common-Fields#short-title) - load from `<<XPATH>>`
 * [Posted Date](Common-Fields#posted-date) date_first_published - load from `<<XPATH>>` if present, null otherwise.
 * [Updated Date](Common-Fields#updated-date-) - load from `<<XPATH>>` if present, null otherwise.
+* [Body](Common-Fields#Body) - 
 
 ### PDQ Common Fields
 * [CDR ID](PDQ-Common-Fields#cdr-id) Database identifier from the CDR
