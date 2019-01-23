@@ -273,6 +273,14 @@ This is used on articles, factsheets, and blogs. Should be able to add multiple 
      * **Tooltip Text:**
      * **Cardinality:** 1
      * **Translatable:** Yes
+   * Override Description
+     * **Field Name:** field_override_description
+     * **Label:** Override Description
+     * **Type:** Text Field
+     * **Required:**
+     * **Tooltip Text:**
+     * **Cardinality:** 1
+     * **Translatable:** Yes
    * Link Entity
      * **Field Name:** field_link_entity
      * **Label:** Link Entity
@@ -282,35 +290,7 @@ This is used on articles, factsheets, and blogs. Should be able to add multiple 
      * **Cardinality:**
      * **Translatable:**
 
-### External Link
-* **Display Name:** External Link
-* **Machine Readable Name:** cgov_external_link
-* **Description:**
-* **Fields**
-   * External Link
-     * **Field Name:** field_external_link
-     * **Label:** External Link
-     * **Type:** URL
-     * **Required:**
-     * **Tooltip Text:**
-     * **Cardinality:** 1 
-     * **Translatable:** Yes
-   * External Link Title
-     * **Field Name:** field_external_link_title
-     * **Label:** External Link Title
-     * **Type:** Text Field
-     * **Required:**
-     * **Tooltip Text:**
-     * **Cardinality:** 1
-     * **Translatable:** Yes
-   * External Link Image
-     * **Field Name:** field_external_link_image
-     * **Label:** External Link Image
-     * **Type:** Image
-     * **Required:**
-     * **Tooltip Text:**
-     * **Cardinality:** 1
-     * **Translatable:** Yes
+
 
 ## Containers
 
@@ -320,13 +300,125 @@ Users should be able to select any(?) nodes, select media types (videos, infogra
 * **Display Name:** Related Resources
 * **Description:**
 * **Fields**
-   * [Managed Link](Common-Fields#managed-link)
-   * [External Link](Common-Fields#external-link)
+   * Managed Link
+     * **Display Name:** Managed Link
+     * **Machine Readable Name:** cgov_managed_link
+     * **Description:**
+     * **Fields**
+       * Override Title 
+         * **Field Name:** field_override_title
+         * **Label:** Override Title 
+         * **Type:** Text Field
+         * **Required:**
+         * **Tooltip Text:**
+         * **Cardinality:** 1
+         * **Translatable:** Yes
+       * Link Entity
+         * **Field Name:** field_link_entity
+         * **Label:** Link Entity
+         * **Type:** 
+         * **Required:**
+         * **Tooltip Text:**
+         * **Cardinality:**
+         * **Translatable:**
+   * External Link
+     * **Display Name:** External Link
+     * **Machine Readable Name:** cgov_external_link
+     * **Description:**
+     * **Fields**
+       * External Link
+          * **Field Name:** field_external_link
+          * **Label:** External Link
+          * **Type:** URL
+          * **Required:**
+          * **Tooltip Text:**
+          * **Cardinality:** 1 
+          * **Translatable:** Yes
+       * External Link Title
+          * **Field Name:** field_external_link_title
+          * **Label:** External Link Title
+          * **Type:** Text Field
+          * **Required:**
+          * **Tooltip Text:**
+          * **Cardinality:** 1
+          * **Translatable:** Yes
+       * External Link Image
+          * **Field Name:** field_external_link_image
+          * **Label:** External Link Image
+          * **Type:** Image
+          * **Required:**
+          * **Tooltip Text:**
+          * **Cardinality:** 1
+          * **Translatable:** Yes
 
 ### Recommended Content
 * **Machine Readable Name** cgov_recommended_content
 * **Display Name:** Recommended Content
 * **Description:** Only 3 should display
 * **Fields**
-   * [Managed Link](Common-Fields#managed-link)
-   * [External Link](Common-Fields#external-link)
+   * Managed Link
+     * **Display Name:** Managed Link
+     * **Machine Readable Name:** cgov_managed_link
+     * **Description:**
+     * **Fields**
+       * Override Title 
+         * **Field Name:** field_override_title
+         * **Label:** Override Title 
+         * **Type:** Text Field
+         * **Required:**
+         * **Tooltip Text:**
+         * **Cardinality:** 1
+         * **Translatable:** Yes
+       * Override Description
+         * **Field Name:** field_override_description
+         * **Label:** Override Description
+         * **Type:** Text Field
+         * **Required:**
+         * **Tooltip Text:**
+         * **Cardinality:** 1
+         * **Translatable:** Yes
+       * Link Entity
+         * **Field Name:** field_link_entity
+         * **Label:** Link Entity
+         * **Type:** 
+         * **Required:**
+         * **Tooltip Text:**
+         * **Cardinality:**
+         * **Translatable:**
+   * External Link
+     * **Display Name:** External Link
+     * **Machine Readable Name:** cgov_external_link
+     * **Description:**
+     * **Fields**
+       * External Link
+          * **Field Name:** field_external_link
+          * **Label:** External Link
+          * **Type:** URL
+          * **Required:**
+          * **Tooltip Text:**
+          * **Cardinality:** 1 
+          * **Translatable:** Yes
+       * External Link Title
+          * **Field Name:** field_external_link_title
+          * **Label:** External Link Title
+          * **Type:** Text Field
+          * **Required:**
+          * **Tooltip Text:**
+          * **Cardinality:** 1
+          * **Translatable:** Yes
+       * External Link Description
+         * **Field Name:** field_external_link_description
+         * **Label:** External Link Description
+         * **Type:** Text Field
+         * **Required:**
+         * **Tooltip Text:**
+         * **Cardinality:** 1
+         * **Translatable:** Yes
+       * External Link Image
+          * **Field Name:** field_external_link_image
+          * **Label:** External Link Image
+          * **Type:** Image
+          * **Required:**
+          * **Tooltip Text:**
+          * **Cardinality:** 1
+          * **Translatable:** Yes
