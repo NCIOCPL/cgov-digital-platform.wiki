@@ -115,3 +115,9 @@ Image name in system
 * Photo Credit
 * Accessible Text Version
 * Enlarge
+
+`<table>
+<tr>
+<td>test</td>
+</tr>
+</table>`
