@@ -1,5 +1,6 @@
 ## Things to Discuss
 * Remove Related Resources (as a navigation page, we shouldn't include this. If RR is needed, this should likely be an Article)
+* Potentially use paragraphs (and remove intro text field)
 
 ## Naming
 * **Display Name:** Mini Landing Page
@@ -20,7 +21,7 @@ Landing page for lower-level content, which helps users navigate to child sectio
 * [Pretty URL](Common-Fields#Pretty-URL)
 * [Intro Text](Common-Fields#intro-text) 
   * displays as regular text (no special styling on front-end).  
-* [Body](Common-Fields#Body)
+* [Body](Common-Fields#Body) --> remove???
 * [Lead Image](Common-Fields#Lead-Image)
 * [Promotional Image](Common-Fields#Promotional-Image)
 * [Search Engine Restrictions](Common-Fields#Search-Engine-Restrictions)
@@ -47,11 +48,11 @@ Landing page for lower-level content, which helps users navigate to child sectio
   * **Label:** Banner Image
   * **Type:** Image
   * **Required**: 
-  * **Tooltip Text:**
+  * **Tooltip Text:** n/a
   * **Cardinality:** 
   * **Translatable:** 
 
-## Form Display Order (Lindsay to determine order)
+## Form Display Order
 How the fields should display on the form
 * Page Title
 * Short Title
@@ -62,7 +63,6 @@ How the fields should display on the form
 * Feature Card Description
 * Pretty URL
 * Intro Text
-* Body
 * Lead Image
 * Promotional Image
 * Banner Image
