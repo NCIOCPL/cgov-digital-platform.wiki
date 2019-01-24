@@ -119,33 +119,133 @@ Image name in system
 `<table>
 <tr>
 <td>image crops</td>
-<td>article (25%)</td>
-<td>article (40%)</td>
-<td>article (center)</td>
-<td>article (center full)</td>
-</tr>
-
-<tr>
 <td>1441</td>
-</tr>
-
-<tr>
 <td>1440-->1025</td>
-</tr>
-
-<tr>
 <td>1024</td>
-</tr>
-
-<tr>
 <td>768</td>
-</tr>
-
-<tr>
 <td>640</td>
+<td>320</td>
 </tr>
 
 <tr>
-<td>320</td>
+<td>article (25%)</td>
+<td>209w</td>
+<td>171w</td>
+<td>243w</td>
+<td>185w</td>
+<td>610w</td>
+<td>290w</td>
+</tr>
+
+<tr>
+<td>article (40%)</td>
+<td>334w</td>
+<td>274w</td>
+<td>388w</td>
+<td>295w</td>
+<td>610w</td>
+<td>290w</td>
+</tr>
+
+<tr>
+<td>article (center)</td>
+<td>626w</td>
+<td>514w</td>
+<td>728w</td>
+<td>554w</td>
+<td>610w</td>
+<td>290w</td>
+</tr>
+
+<tr>
+<td>article (center full)</td>
+<td>835w</td>
+<td>685w</td>
+<td>970w</td>
+<td>738w</td>
+<td>610w</td>
+<td>290w</td>
+</tr>
+
+<tr>
+<td>feature card (primary)</td>
+<td>324x243</td>
+<td>260x195</td>
+<td>281x211</td>
+<td>196x147</td>
+<td>174x131</td>
+<td>78x59</td>
+</tr>
+
+<tr>
+<td>feature card (secondary)</td>
+<td>324x243</td>
+<td>260x195</td>
+<td>273x205</td>
+<td>196x147</td>
+<td>174x131</td>
+<td>78x59</td>
+</tr>
+
+
+<tr>
+<td>feature card (inline)</td>
+<td>345x259</td>
+<td>270x204</td>
+<td>425x319</td>
+<td>309x232</td>
+<td>165x124</td>
+<td>69x52</td>
+</tr>
+
+<tr>
+<td>thumbnail (topic page)</td>
+<td>194x146</td>
+<td>156x118</td>
+<td>228x171</td>
+<td>170x127</td>
+<td>no display</td>
+<td>no display</td>
+</tr>
+
+<tr>
+<td>thumbnail (landing page)</td>
+<td>170x128</td>
+<td>137x103</td>
+<td>137x103</td>
+<td>98x74</td>
+<td>no display</td>
+<td>no display</td>
+</tr>
+
+<tr>
+<td>thumbnail (blog series)</td>
+<td>98x74</td>
+<td>142x107</td>
+<td>204x153</td>
+<td>155x117</td>
+<td>no display</td>
+<td>no display</td>
+</tr>
+
+
+<tr>
+<td>panoramic (landing pages multimedia)</td>
+<td>785x441</td>
+<td>652x366</td>
+<td>646x363</td>
+<td>476x267</td>
+<td>390x219</td>
+<td>177x99</td>
+</tr>
+
+<tr>
+<td>panoramic (CTHP)</td>
+<td>577x324</td>
+<td>479x269</td>
+<td>475x267</td>
+<td>362x203</td>
+<td>no display</td>
+<td>no display</td>
 </tr>
 </table>`
