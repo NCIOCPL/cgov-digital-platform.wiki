@@ -20,7 +20,7 @@
 
 | Content Type    | Type       | Profile   |
 | --------------- | ---------- | --------- |
-| [Home & Landing Page](Content-Type-Home-Page) | Navigational | All |
+| [Home & Landing Page](Content-Type-Home-&-Landing-Page) | Navigational | All |
 | [Cancer Type Home Pages](Content-Type-CTHP) | Navigational | www |
 | [Blog Landing Page(Series page)](Content-Type-Blog-Series) (**special) | Navigational | All |
 | [Article](Content-Type-Article) | Content Type | All |
