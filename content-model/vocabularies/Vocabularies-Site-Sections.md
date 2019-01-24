@@ -88,11 +88,10 @@ Used as the "tail" of the URL. When building URL aliases for the section, the pa
 * **Label:** Show in Navigation
 * **Type:** List of check boxes (allows for more than one to be checked)
 * **Max Characters:** 
-* **Required:** Yes
+* **Required:** No
 * **Validation Rules:**
-   * Default to "Show in all navs"
+   * Default to nothing checked, which means "Show in all navs"
    * Options:
-      * Show in all navs
       * Hide in Main Nav
       * Hide in Section Nav
       * Hide in Mobile Nav
