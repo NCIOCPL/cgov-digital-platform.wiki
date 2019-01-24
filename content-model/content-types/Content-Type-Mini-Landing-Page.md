@@ -47,7 +47,7 @@ Landing page for lower-level content, which helps users navigate to child sectio
   * **Field Name:** field_banner_image
   * **Label:** Banner Image
   * **Type:** Image
-  * **Required**: 
+  * **Required**: no
   * **Tooltip Text:** n/a
   * **Cardinality:** 
   * **Translatable:** 
