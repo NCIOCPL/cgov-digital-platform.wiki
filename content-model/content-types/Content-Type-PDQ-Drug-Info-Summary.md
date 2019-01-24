@@ -17,7 +17,7 @@ Fields are loaded from PDQ Summary XML documents.
   * Drug Information Summaries don't have short titles. The AS-IS system uses the first 64 characters of the long title.
 * [Posted Date](Common-Fields#posted-date) date_first_published - load from `<<XPATH>>` if present, null otherwise.
 * [Updated Date](Common-Fields#updated-date-) - load from `<<XPATH>>` if present, null otherwise.
-* [Body](Common-Fields#Body) - 
+* [Body](Common-Fields#Body) - The markup for the document summary.
 
 ### PDQ Common Fields
 * [CDR ID](PDQ-Common-Fields#cdr-id) Database identifier from the CDR
@@ -35,16 +35,6 @@ Description of the document - Load from `/DrugInformationSummary/DrugInfoMetaDat
 * **Cardinality:** 1
 * **Translatable:** Yes
 
-
-##### HTML:
-The markup for the document summary.
-* **Field Name:** TBD
-* **Label:** HTML
-* **Type:** Text (formatted)
-* **Required:** Yes
-* **Tooltip Text:** HTML markup
-* **Cardinality:** 1
-* **Translatable:** Yes
 
 
 ## Form Display Order
