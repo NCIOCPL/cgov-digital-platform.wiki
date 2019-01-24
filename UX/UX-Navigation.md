@@ -18,6 +18,8 @@ As a general rule the navigation structures are contextually displayed based on 
 
 ## Main Nav
 1. If main nav is true, draw the child sections that follow the section nav rules
+2. IF "show in main nav" is true, show that in the black bar
+3. On hover, if mega menu contents exists for the section nav that is being displayed in the main nav, then display the mega menu contents
 
 ## Section Nav
 1. If a section does not have a landing page the section nav does **not** display
