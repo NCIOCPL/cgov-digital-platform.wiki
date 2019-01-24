@@ -16,7 +16,7 @@ There are some common rules for displaying these elements, and of course, more s
 # Common Rules/Information
 As a general rule the navigation structures are contextually displayed based on the page you are viewing. This ranges from highlighting an element in the nav, to choosing the correct section nav to display.
 
-## Section Nav
+## Main Nav & Section Nav
 1. If a section does not have a landing page the section nav does **not** display
 2. If a section is "show in nav" is false, it is treated as no landing (**except breadcrumbs**)
 
