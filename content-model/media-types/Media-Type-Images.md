@@ -117,15 +117,13 @@ Image name in system
 * Enlarge
 
 `<table>
-<tr>
-<td>image crops</td>
-<td>1441</td>
-<td>1440-->1025</td>
-<td>1024</td>
-<td>768</td>
-<td>640</td>
-<td>320</td>
-</tr>
+<th>image crops</th>
+<th>1441</th>
+<th>1440-->1025</th>
+<th>1024</th>
+<th>768</th>
+<th>640</th>
+<th>320</th>
 
 <tr>
 <td>article (25%)</td>
