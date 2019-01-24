@@ -17,7 +17,7 @@ Fields are loaded from PDQ Summary XML documents.
 * [Short Title](Common-Fields#short-title) - load from `/Summary/AltTitle[@TitleType = 'Short']`
 * [List Description](Common-Fields#list-description) - load from `/Summary/SummaryMetaData/SummaryDescription`
 * [Syndication Keywords](Common-Fields#syndication-keywords) - load from `/Summary/SummaryMetaData/SummaryKeyWords/SummaryKeyWord`
-* [Posted Date](Common-Fields#posted-date) date_first_published - load from `/Summary/DateFirstPublished` if present, null otherwise.
+* [Posted Date](Common-Fields#posted-date) - load from `/Summary/DateFirstPublished` if present, null otherwise.
   * **This field is optional for summaries.**
 * [Updated Date](Common-Fields#updated-date-) - load from `/Summary/DateLastModified` if present, null otherwise.
   * **This field is optional for summaries.**
