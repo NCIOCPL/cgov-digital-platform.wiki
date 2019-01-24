@@ -30,4 +30,4 @@ As a general rule the navigation structures are contextually displayed based on 
 ## Breadcrumbs
 1. Breadcrumbs can display an unlimited number of breadcrumbs (with the exception of rule #2)
 2. If a section does not have a landing page the breadcrumb does **not** display
-  * Additional Breadcrumb exception: you also stop drawing that branch of the tree
+* Additional Breadcrumb exception: you also stop drawing that branch of the tree
