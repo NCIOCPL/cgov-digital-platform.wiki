@@ -15,9 +15,9 @@ Defines the sections of the website, which inform the URL.
 ## Local Fields
 ### Site Section Name*
 This is the name field
-* **Field Name:** *This should be the Entity(node, media) Title*
+* **Field Name:** *This should be the Entity(node, media) Name*
 * **Label:** Site Section Name
-* **Type:** *This should be the Entity(node, media) Title*
+* **Type:** *This should be the Entity(node, media) Name*
 * **Required:** Yes
 * **Max characters:** 100
 * **Tooltip Text:** The name for this section of the site. This should be a unique title. [Displays in left navigation (if selected to display)]
@@ -42,7 +42,7 @@ Used as the "tail" of the URL. When building URL aliases for the section, the pa
 
 * **Field Name:** 
 * **Label:** Pretty URL
-* **Type:**
+* **Type:** field_pretty_url
 * **Max Characters:** 100
 * **Required:** No
 * **Validation Rules:**
@@ -57,7 +57,7 @@ Used as the "tail" of the URL. When building URL aliases for the section, the pa
 * Migration Rules: This is basically the most immediate folder names in percussion (except for the root, e.g. cancer.gov, spanish, dceg, etc.)
 
 ### Section Nav Root
-* **Field Name:** 
+* **Field Name:** field_section_nav_root
 * **Label:** Section Nav Root
 * **Type:** Checkbox
 * **Max Characters:** 
@@ -69,7 +69,7 @@ Used as the "tail" of the URL. When building URL aliases for the section, the pa
 *  Migration Rule: This is true (checked) if the source navon has a section nav content item slotted into the section nav slot.  Assumption: The root of the section nav is the same as the navon that it is slotted into.
 
 ### Number of Levels to Display
-* **Field Name:** 
+* **Field Name:** field_levels_to_display
 * **Label:** Number of Levels to Display
 * **Type:** Text box
 * **Max Characters:** 
@@ -84,7 +84,7 @@ Used as the "tail" of the URL. When building URL aliases for the section, the pa
 * Migration Rule: This is the number of levels to display for the section nav that is slotted into the source navon's section nav slot
 
 ### Show in Navigation
-* **Field Name:** 
+* **Field Name:** field_show_in_navigation
 * **Label:** Show in Navigation
 * **Type:** List of check boxes (allows for more than one to be checked)
 * **Max Characters:** 
@@ -100,17 +100,18 @@ Used as the "tail" of the URL. When building URL aliases for the section, the pa
 * **Translatable:** 
 
 ### Landing Page *
-* **Field Name:** 
+* **Field Name:** field_landing_page
 * **Label:** Landing Page
-* **Type:** Site structure Dropdown (out of the box) unless we have a fancier option
-* **Max Characters:** 
+* **Type:** Entity Reference
+  * **Allowed Types:** Any Node
+* **Max Characters:** N/A 
 * **Required:** Yes
 * **Validation Rules:**
 * **Cardinality:** 1
 * **Translatable:** 
 
 ### Main Nav Root
-* **Field Name:** 
+* **Field Name:** field_main_nav_root
 * **Label:** Main Nav Root
 * **Type:** Checkbox
 * **Max Characters:** 
@@ -122,7 +123,7 @@ Used as the "tail" of the URL. When building URL aliases for the section, the pa
 * Migration Rule: If it is root for the site (cancer.gov, spanish, dceg, nano, nciconnect, mypart), then this checkbox is yes 
 
 ### Megamenu Contents
-* **Field Name:** 
+* **Field Name:** field_mega_menu_content
 * **Label:** Megamenu Content
 * **Type:** Entity Reference
   * Allows content block
@@ -133,7 +134,7 @@ Used as the "tail" of the URL. When building URL aliases for the section, the pa
 * **Translatable:** 
 
 ### Set Breadcrumb Root
-* **Field Name:** 
+* **Field Name:** field_breadcrumb_root
 * **Label:** Set Breadcrumb Root
 * **Type:** Site structure Dropdown (out of the box) unless we have a fancier option
 * **Required:** No
