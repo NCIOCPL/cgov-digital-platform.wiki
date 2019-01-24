@@ -118,6 +118,34 @@ Image name in system
 
 `<table>
 <tr>
-<td>test</td>
+<td>image crops</td>
+<td>article (25%)</td>
+<td>article (40%)</td>
+<td>article (center)</td>
+<td>article (center full)</td>
+</tr>
+
+<tr>
+<td>1441</td>
+</tr>
+
+<tr>
+<td>1440-->1025</td>
+</tr>
+
+<tr>
+<td>1024</td>
+</tr>
+
+<tr>
+<td>768</td>
+</tr>
+
+<tr>
+<td>640</td>
+</tr>
+
+<tr>
+<td>320</td>
 </tr>
 </table>`
