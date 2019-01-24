@@ -6,6 +6,8 @@
   * [PDQ Common Fields](PDQ-Common-Fields)
   * [Migration Mapping Rules](Migration-Mapping-Rules)
   * [Editorial Workflow](Editorial-Workflow)
+* [UX Features](UX-Overview)
+  * [Navigation UX](UX-Navigation)
 * Drupal Implementation Design
   * [Overview](Drupal-Design-Overview)
   * [Installation Profiles](Drupal-Design-Installation-Profiles)
