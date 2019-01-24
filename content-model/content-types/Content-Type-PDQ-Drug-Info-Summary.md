@@ -13,7 +13,8 @@ Fields are loaded from PDQ Summary XML documents.
 
 ### Common Fields
 * [Page Title](Common-Fields#Page-Title) - load from `/DrugInformationSummary/DrugInfoTitle`
-* [Short Title](Common-Fields#short-title) - load from `<<XPATH>>`
+* [Short Title](Common-Fields#short-title) - load from `/DrugInformationSummary/DrugInfoTitle`
+  * Drug Information Summaries don't have short titles. The AS-IS system uses the first 64 characters of the long title.
 * [Posted Date](Common-Fields#posted-date) date_first_published - load from `<<XPATH>>` if present, null otherwise.
 * [Updated Date](Common-Fields#updated-date-) - load from `<<XPATH>>` if present, null otherwise.
 * [Body](Common-Fields#Body) - 
