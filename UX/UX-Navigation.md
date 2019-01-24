@@ -25,6 +25,7 @@ As a general rule the navigation structures are contextually displayed based on 
 1. If a section does not have a landing page the section nav does **not** display
 2. If a section is "show in nav" is false, it is treated as no landing (**except breadcrumbs**)
 3. This draws itself and its children
+4. If a section is not published, do not display
 
 ## Breadcrumbs
 1. Breadcrumbs can display an unlimited number of breadcrumbs (with the exception of rule #2)
