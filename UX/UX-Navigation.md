@@ -14,8 +14,13 @@ There are some common rules for displaying these elements, and of course, more s
 
 
 # Common Rules/Information
+As a general rule the navigation structures are contextually displayed based on the page you are viewing. This ranges from highlighting an element in the nav, to choosing the correct section nav to display.
 
-* As a general rule the navigation structures are contextually displayed based on the page you are viewing. This ranges from highlighting an element in the nav, to choosing the correct section nav to display.
-* If a section does not have a landing page the section nav and breadcrumb does **not** display
-  * Breadcrumb exception: you also stop drawing that branch of the tree
-* Breadcrumbs can display an unlimited number of breadcrumbs (with the exception of rule above)
+## Section Nav
+1. If a section does not have a landing page the section nav does **not** display
+2. If a section is "show in nav" is false, it is treated as no landing
+
+## Breadcrumbs
+1. Breadcrumbs can display an unlimited number of breadcrumbs (with the exception of rule #2)
+2. If a section does not have a landing page the breadcrumb does **not** display
+  * Additional Breadcrumb exception: you also stop drawing that branch of the tree
