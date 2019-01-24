@@ -30,6 +30,7 @@ An information-rich content page that supports some structured information, like
 * [Updated Date](Common-Fields#Content-Dates)
 * [Reviewed Date](Common-Fields#Content-Dates)
 * [Date Display Mode](Common-Fields#Content-Dates)
+  * Date display rules - when more than one date is selected in Date Display Mode - use the most recent of the dates selected.  Display the label of that date, and that date.  If only one is selected, show the label and the date.  If nothing is selected, no date displays.
 * [Intro Text](Common-Fields#Intro-Text)
 * [Lead Image](Common-Fields#Lead-Image)
 * [Promotional Image](Common-Fields#Promotional-Image)
@@ -77,10 +78,10 @@ An information-rich content page that supports some structured information, like
 
 ## Form Display Order
 How the fields should display on the form
-### Option 1: Long List; Organized by Alike Fields
+
 * Page Title
-* Browser Title
 * Short Title
+* Browser Title
 * Card Title
 
 * Meta Description
@@ -96,6 +97,7 @@ How the fields should display on the form
 * Promotional Image
 
 * Dates (Posted, Updated, Reviewed)
+* Date Display Mode
 
 * Related Resources
 * Citations
@@ -103,23 +105,6 @@ How the fields should display on the form
 * Public Use Text
 * Syndicate
 * Syndication Keywords
-* Search Engine Restrictions
-
-### As Is
-* Language
-* Title
-* Short Title
-* Browser Title
-* Card Title
-* Meta Description
-* List Description
-* Feature Card Description
-* Intro Text
-* Body
-* Lead Image
-* Promotional Image
-* Dates (Posted, Updated, Reviewed)
-* Date Display Mode
 * Search Engine Restrictions
 
 ## On this page
@@ -131,6 +116,5 @@ This will auto-generate using the Article Body Field with repeating sections
 * Future requirement: Heading is not required, however if a heading is missing on any section other than the first section, the user cannot save.
 
 ## Page Display
-* Date display rules - when more than one date is selected in Date Display Mode - use the most recent of the dates selected.  Display the label of that date, and that date.  If only one is selected, show the label and the date.  If nothing is selected, no date displays.
 
 https://hzgfzw.axshare.com/#g=1&p=article
