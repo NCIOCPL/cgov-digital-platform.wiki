@@ -16,9 +16,13 @@ There are some common rules for displaying these elements, and of course, more s
 # Common Rules/Information
 As a general rule the navigation structures are contextually displayed based on the page you are viewing. This ranges from highlighting an element in the nav, to choosing the correct section nav to display.
 
-## Main Nav & Section Nav
+## Main Nav
+1. If main nav is true, draw the child sections that follow the section nav rules
+
+## Section Nav
 1. If a section does not have a landing page the section nav does **not** display
 2. If a section is "show in nav" is false, it is treated as no landing (**except breadcrumbs**)
+3. This draws itself and its children
 
 ## Breadcrumbs
 1. Breadcrumbs can display an unlimited number of breadcrumbs (with the exception of rule #2)
