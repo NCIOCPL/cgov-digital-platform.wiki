@@ -1,6 +1,6 @@
 ## Naming
 * **Display Name:** PDQ Drug Info Summary
-* **Machine-readable Name:** cgov_pdq_drug_info_summary
+* **Machine-readable Name:** pdq_drug_information_summary
 
 ## Description
 Information summary for individual FDA-approved cancer drugs and drug combinations. 
