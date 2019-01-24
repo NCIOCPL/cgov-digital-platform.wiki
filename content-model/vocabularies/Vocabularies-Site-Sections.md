@@ -99,13 +99,13 @@ Used as the "tail" of the URL. When building URL aliases for the section, the pa
 * **Cardinality:** 1
 * **Translatable:** 
 
-### Landing Page *
+### Landing Page
 * **Field Name:** field_landing_page
 * **Label:** Landing Page
 * **Type:** Entity Reference
   * **Allowed Types:** Any Node
-* **Max Characters:** N/A 
-* **Required:** Yes
+* **Max Characters:** N/A
+* **Required:** No
 * **Validation Rules:**
 * **Cardinality:** 1
 * **Translatable:** 
