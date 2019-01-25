@@ -188,7 +188,7 @@ Used as the "tail" of the URL. When building URL aliases for the page, the paren
 Used to indicate how this page should be handled by both internal (sitewide search) and external (google) search engines.
 * **Field Name:** field_search_engine_restrictions
 * **Label:** Search Engine Restrictions
-* **Type:** Dropdown
+* **Type:** Checkbox
   * Include in search (default checked)
 * **Required**: Yes
 * Validations:
