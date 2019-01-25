@@ -85,7 +85,6 @@
 * George Popkhadze (50%)
 * Bob Kline (100%)
 * Brian Gallagher (100%)
-* Paul Acre (Available 1/28 at 75%)
 
 ### Navigation Structure (Adrian / Brendan)[#341](https://github.com/NCIOCPL/cgov-digital-platform/issues/341) 
 * Mega Menu [#342](https://github.com/NCIOCPL/cgov-digital-platform/issues/342) 
@@ -177,6 +176,8 @@
 * George Popkhadze (50%)
 * Bob Kline (100%)
 * Brian Gallagher (100%)
+* Frank Ali (50%)
+* Paul Acre (Available 1/28 at 75%???)
 
 ### Content Types
 * Landing Page - News & Events Layout
