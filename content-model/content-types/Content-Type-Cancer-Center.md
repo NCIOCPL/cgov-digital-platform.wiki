@@ -186,7 +186,7 @@ A page to display cancer center information.
 * **Label:** Website Title
 * **Type:** Text (plain)
 * **Required:** No
-* **Max characters:** 50
+* **Max characters:** 100
 * **Tooltip Text:** Title for institutions website. Should be descriptive (Institution Name website)
 * **Cardinality:** 1
 * **Translatable:** No
@@ -203,10 +203,14 @@ A page to display cancer center information.
 * **Translatable:** No
 
 #### Institution Type 
+Displays below title of page (institution name). See wireframe link at the bottom of the page.
 
 * **Field Name:** field_institution_type 
 * **Label:** Institution Type 
-* **Type:** Dropdown
+* **Type:** Dropdown (user can only select one of the following options)
+  * Cancer Center
+  * Comprehensive Cancer Center
+  * Basic Laboratory Cancer Center
 * **Required:** No
 * **Max characters:** 50
 * **Tooltip Text:** 
@@ -215,7 +219,6 @@ A page to display cancer center information.
 
 ## Form Display Order
 
-### (Lindsay to Finalize Order)
 * Institution Name
 * Short Title
 * Card Title
@@ -223,13 +226,11 @@ A page to display cancer center information.
 * Meta Description
 * List Description
 * Feature Card Description
-* Body
-* Lead Image
-* Parent University/Institution Name
-* Organization Head 1 Name
-* Organization Head 1 Title
-* Organization Head 2 Name
-* Organization Head 2 Title 
+
+* Parent University/Institution Name 
+* Institution Type 
+* Organization Head Name
+* Organization Head Title
 * Address Line 1
 * Address Line 2
 * City
@@ -241,15 +242,17 @@ A page to display cancer center information.
 * Phone 2 Number
 * Website Title 
 * Website URL
-* Institution Type 
-* Pretty URL
+
+* Body
+* Lead Image
+* Promotional Image
 * Posted Date
 * Updated Date
 * Reviewed Date
 * Date Display Mode
-* Promotional Image
-* Related Resources
 * Search Engine Restrictions
+* Related Resources
+* Pretty URL
 
 ## Page Display
 https://publicis.invisionapp.com/d/main#/projects/prototypes/15693693
