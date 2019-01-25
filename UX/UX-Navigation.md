@@ -10,7 +10,7 @@ The [Site Sections Vocabulary](Vocabularies-Site-Sections) defines the structure
 There are some common rules for displaying these elements, and of course, more specific rules for each type.
 
 # Data Model Cliff Notes
-.
+[[/images/diagrams/ux/page-section-model/string.png|Layout Builder Structure]]
 
 
 # Common Rules/Information
