@@ -1,3 +1,8 @@
+## Items to Discuss/ Recommendations
+   1. Remove Related Resources from the video page as it's not being used.
+   2. Dates – most video pages currently on C.gov do not select a date to display. Do we want to continue to have Posted, Updated, Reviewed dates & date display mode on this content type?
+   3. Thumbnail image upload - does this _currently_ allow an image to be uploaded directly within the content type (and not have to first create a gloimage to then associate to the video player)?
+
 ## Naming
 * **Display Name:** Video
 * **Machine-readable Name:** cgov_video
@@ -5,9 +10,30 @@
 ## Description
 While videos are hosted on YouTube, this content type is used to embed a YouTube video on a cancer.gov page. If a video is hosted on YouTube, it must be on cancer.gov.
 
-### Common Media Fields
+## Fields
+### Common Fields
+* Page Title
+* Short Title
+* Browser Title
+* Card Title
+* Meta Description
+* List Description
+* Feature Card Description
+* Pretty URL (group with selecting site section?)
+* 
+
 See [Media Type Images](Media-Type-Images#Common-Media-Fields)
 * [Caption](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Media-Type-Images#caption)
 * [Original Source](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Media-Type-Images#original-source)
 
 ### Unique Fields to This Content Type
+* YouTube Video ID
+* 
+
+### Video Templates still needed
+* Video Right, 50%, No title (gloSnVideo50NoTitleRight)
+* Video Right, 50%, Title (gloSnVideo50TitleRight)
+* Video centered, 75%, No Title (gloSnVideo75NoTitle)
+* Video centered, 75%, Title (gloSnVideo75Title)
+* Video centered, 100%, No Title (gloSnVideo100NoTitle)
+* Video centered, 100%, Title (gloSnVideo100Title)

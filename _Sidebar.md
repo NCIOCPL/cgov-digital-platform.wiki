@@ -6,6 +6,7 @@
   * [PDQ Common Fields](PDQ-Common-Fields)
   * [Migration Mapping Rules](Migration-Mapping-Rules)
   * [Editorial Workflow](Editorial-Workflow)
+* [Vocabularies: Site Sections](Vocabularies-Site-Sections)
 * [UX Features](UX-Overview)
   * [Navigation UX](UX-Navigation)
 * Drupal Implementation Design

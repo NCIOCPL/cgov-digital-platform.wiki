@@ -1,6 +1,6 @@
 ## Naming
 * **Display Name:** PDQ Drug Info Summary
-* **Machine-readable Name:** cgov_pdq_drug_info_summary
+* **Machine-readable Name:** pdq_drug_information_summary
 
 ## Description
 Information summary for individual FDA-approved cancer drugs and drug combinations. 
@@ -13,10 +13,10 @@ Fields are loaded from PDQ Summary XML documents.
 
 ### Common Fields
 * [Page Title](Common-Fields#Page-Title) - load from `/DrugInformationSummary/DrugInfoTitle`
-* [Short Title](Common-Fields#short-title) - load from `<<XPATH>>`
-* [Posted Date](Common-Fields#posted-date) date_first_published - load from `<<XPATH>>` if present, null otherwise.
-* [Updated Date](Common-Fields#updated-date-) - load from `<<XPATH>>` if present, null otherwise.
-* [Body](Common-Fields#Body) - 
+* [Posted Date](Common-Fields#posted-date) date_first_published - load from `/DrugInformationSummary/DateFirstPublished` if present, null otherwise.
+* [Updated Date](Common-Fields#updated-date-) - load from `/DrugInformationSummary/DateLastModified` if present, null otherwise.
+* [Public Use](Common-Fields#public-use) Always set false
+* [Body](Common-Fields#Body) - The markup for the document summary.
 
 ### PDQ Common Fields
 * [CDR ID](PDQ-Common-Fields#cdr-id) Database identifier from the CDR
@@ -24,17 +24,16 @@ Fields are loaded from PDQ Summary XML documents.
 
 ### Unique Fields to This Content Type
 
-* Long Description - Load from `/DrugInformationSummary/DrugInfoMetaData/DrugInfoDescription`
-
-##### HTML:
-The markup for the document summary.
+##### Long Description
+Description of the document - Load from `/DrugInformationSummary/DrugInfoMetaData/DrugInfoDescription`
 * **Field Name:** TBD
-* **Label:** HTML
-* **Type:** Text (formatted)
-* **Required:** Yes
-* **Tooltip Text:** HTML markup
+* **Label:** Description
+* **Type:** Text (plain)
+* **Required:**
+* **Tooltip Text:**
 * **Cardinality:** 1
 * **Translatable:** Yes
+
 
 
 ## Form Display Order
