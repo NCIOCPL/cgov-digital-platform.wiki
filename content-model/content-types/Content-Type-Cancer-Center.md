@@ -250,6 +250,8 @@ Displays below title of page (institution name). See wireframe link at the botto
 * Updated Date
 * Reviewed Date
 * Date Display Mode
+* Syndicate (defaults to unchecked)
+* Syndication Keywords 
 * Search Engine Restrictions
 * Related Resources
 * Pretty URL
