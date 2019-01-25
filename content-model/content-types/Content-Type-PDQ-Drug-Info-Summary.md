@@ -16,7 +16,7 @@ Fields are loaded from PDQ Summary XML documents.
 * [Posted Date](Common-Fields#posted-date) date_first_published - load from `/DrugInformationSummary/DateFirstPublished` if present, null otherwise.
 * [Updated Date](Common-Fields#updated-date-) - load from `/DrugInformationSummary/DateLastModified` if present, null otherwise.
 * [Public Use](Common-Fields#public-use) Always set false
-* [List Description](Common-Fields#list-description) - load from `/DrugInformationSummary/DrugInfoMetaData/DrugInfoDescription`
+* [Meta Description](Common-Fields#meta-description) - load from `/DrugInformationSummary/DrugInfoMetaData/DrugInfoDescription`
 * [Body](Common-Fields#Body) - The markup for the document summary.
 
 ### PDQ Common Fields
