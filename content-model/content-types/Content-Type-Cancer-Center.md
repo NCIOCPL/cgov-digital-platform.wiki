@@ -5,10 +5,9 @@
   * this is a sort option on the [Find a Cancer Center page](https://www.cancer.gov/research/nci-role/cancer-centers/find). We should look at analytics data to see how many users filter by Region
 * Latitude and Longitude
   * we are now using a static map. no longer needed?
-* Additional Phone Numbers (will not need in future iteration; depends on content timing)
-* Fax Number (same as additional phone number)
 * Whether to use cardinality or separate fields for multiple phone numbers and Org heads
-* Whether we can have eliminate some of the common fields (can short title and card title be prepopulated by Institution name?)
+* Whether we can eliminate some of the common fields (can short title and card title be prepopulated by Institution name?)
+* Content updates are very slowly rolling in from stakeholders. They are removing content from many of the unique fields. It seems unlikely that ODDC will receive all content updates before March. Should we build out all unique fields and know they will later be unused or is there another approach to take? We should choose the option with the lowest/easiest LOE.
 
 ## Naming
 * **Display Name:** Cancer Center
@@ -61,47 +60,25 @@ A page to display cancer center information.
 * **Cardinality:** 1
 * **Translatable:** No
 
-#### Organization Head 1 Name
+#### Organization Head Name
 
-* **Field Name:** field_org_head_name_1
-* **Label:** Organization Head 1 Name
+* **Field Name:** field_org_head_name
+* **Label:** Organization Head Name
 * **Type:** Text (plain)
 * **Required:** No
 * **Max characters:** 50
-* **Tooltip Text:** 
+* **Tooltip Text:** [n/a - tool tip text is not needed here]
 * **Cardinality:** 1
 * **Translatable:** No
 
-#### Organization Head 1 Title
+#### Organization Head Title
 
-* **Field Name:** field_org_head_title_1
-* **Label:** Organization Head 1 Title
+* **Field Name:** field_org_head_title
+* **Label:** Organization Head Title
 * **Type:** Text (plain)
 * **Required:** No
 * **Max characters:** 50
-* **Tooltip Text:** 
-* **Cardinality:** 1
-* **Translatable:** No
-
-#### Organization Head 2 Name
-
-* **Field Name:** field_org_head_name_2
-* **Label:** Organization Head 2 Name
-* **Type:** Text (plain)
-* **Required:** No
-* **Max characters:** 50
-* **Tooltip Text:** 
-* **Cardinality:** 1
-* **Translatable:** No
-
-#### Organization Head 2 Title 
-
-* **Field Name:** field_org_head_title_2
-* **Label:** Organization Head 2 Title
-* **Type:** Text (plain)
-* **Required:** No
-* **Max characters:** 50
-* **Tooltip Text:** 
+* **Tooltip Text:** [n/a - tool tip text is not needed here]
 * **Cardinality:** 1
 * **Translatable:** No
 
@@ -112,7 +89,7 @@ A page to display cancer center information.
 * **Type:** Text (plain)
 * **Required:** No
 * **Max characters:** 50
-* **Tooltip Text:** 
+* **Tooltip Text:** [n/a - tool tip text is not needed here]
 * **Cardinality:** 1
 * **Translatable:** No
 
@@ -122,7 +99,7 @@ A page to display cancer center information.
 * **Type:** Text (plain)
 * **Required:** No
 * **Max characters:** 50
-* **Tooltip Text:** 
+* **Tooltip Text:** [n/a - tool tip text is not needed here]
 * **Cardinality:** 1
 * **Translatable:** No
 
@@ -133,7 +110,7 @@ A page to display cancer center information.
 * **Type:** Text (plain)
 * **Required:** No
 * **Max characters:** 50
-* **Tooltip Text:** 
+* **Tooltip Text:** [n/a - tool tip text is not needed here]
 * **Cardinality:** 1
 * **Translatable:** No
 
@@ -144,7 +121,7 @@ A page to display cancer center information.
 * **Type:** Dropdown
 * **Required:** No
 * **Max characters:** 50
-* **Tooltip Text:** 
+* **Tooltip Text:** [n/a - tool tip text is not needed here]
 * **Cardinality:** 1
 * **Translatable:** No
 
@@ -155,7 +132,7 @@ A page to display cancer center information.
 * **Type:** Text (plain)
 * **Required:** No
 * **Max characters:** 50
-* **Tooltip Text:**
+* **Tooltip Text:** [n/a - tool tip text is not needed here]
 * **Cardinality:** 1
 * **Translatable:** No
 
@@ -276,3 +253,4 @@ A page to display cancer center information.
 
 ## Page Display
 https://publicis.invisionapp.com/d/main#/projects/prototypes/15693693
+**note: Disregard Organization Head Two Name & Title from the wireframe.** Currently these fields are empty (no content) so they are not needed.
