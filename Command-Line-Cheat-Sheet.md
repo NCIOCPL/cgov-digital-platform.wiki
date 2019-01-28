@@ -33,7 +33,7 @@ drush urol administrator [my_user_name]
 
 ## Reinstall Drupal
 ```
-blt drupal:install
+blt drupal:install # To skip the database prompt, include --no-interaction
 blt drupal:toggle:modules
 drush uli
 ```
