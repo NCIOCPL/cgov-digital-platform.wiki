@@ -25,7 +25,7 @@ drush upwd [my_user_name] [my_password]
 drush urol administrator [my_user_name]
 ```
 
-## Reinstall packages
+## Reinstall Drupal
 ```
 blt drupal:install
 blt drupal:toggle:modules
