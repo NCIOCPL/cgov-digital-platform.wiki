@@ -21,11 +21,11 @@ Fields are loaded from PDQ Summary XML documents.
 
 ### PDQ Common Fields
 * [CDR ID](PDQ-Common-Fields#cdr-id) Database identifier from the CDR
-
+* [Pronunciation Key](PDQ-Common-Fields#pronunciation-key) The drug's pronunciation key in the node's language. Load from `/DrugInformationSummary/DrugInfoMetaData/PronunciationInfo/TermPronunciation`.
+* [Pronunciation Audio ID](PDQ-Common-Fields#pronunciation-audio-id) CDR ID of the audio file for the drug pronunciation audio file. Load from `/DrugInformationSummary/DrugInfoMetaData/PronunciationInfo/MediaLink[@language='en']`.
 
 ### Unique Fields to This Content Type
 
 (none)
-
 
 ## Form Display Order
