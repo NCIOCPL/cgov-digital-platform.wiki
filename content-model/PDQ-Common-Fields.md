@@ -20,3 +20,26 @@ Identifies the content item's target audience
 * **Tooltip Text:** Identifies the content item's target audience
 * **Cardinality:** 1
 * **Translatable:** No
+
+### Pronunciation Key
+A term's pronunciation key, in the language of the node it appears on.
+* **Field Name:** field_pdq_pronunciation_key
+* **Label:** Pronunciation Key
+* **Type:** text (plain)
+* **Max characters:** 255
+* **Required:** No
+* **Tooltip Text:** Term's pronunciation key.
+* **Cardinality:** 1
+* **Translatable:** Yes
+
+### Pronunciation Audio ID
+CDRID of the pronunciation audio file for a term, in the language of the node it appears on.
+* **Field Name:** field_pdq_pronunciation_id
+* **Label:** Pronunciation Audio ID
+* **Type:** Number (integer)
+* **Max characters:** 255
+* **Required:** No
+* **Tooltip Text:** CDR ID of a pronunciation audio file.
+* **Cardinality:** 1
+* **Translatable:** Yes
+
