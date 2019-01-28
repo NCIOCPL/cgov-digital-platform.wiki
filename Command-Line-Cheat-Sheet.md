@@ -4,6 +4,12 @@ Some useful commands
 ## Install packages
 `composer install`
 
+## Reinstall packages
+```
+composer cgov-clean
+composer install
+```
+
 ## Add a new package
 `composer require <package_name>[:<version>]`
 
