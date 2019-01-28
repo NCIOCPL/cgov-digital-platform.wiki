@@ -1,5 +1,8 @@
 Welcome to the cgov-digital-platform wiki!
 
+# Getting Started
+* ##[How Do I Setup My Computer for Development?](Onboarding)
+
 # Things you must know
 * [What to do when creating a content type](SOP-Creating-Content-Types)
 
