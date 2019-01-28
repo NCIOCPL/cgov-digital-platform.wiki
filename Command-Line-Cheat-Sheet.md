@@ -4,11 +4,14 @@ Some useful commands
 ## Install packages
 `composer install`
 
-## Add a new module
-`composer require <module_name>[:<version>]`
+## Add a new package
+`composer require <package_name>[:<version>]`
 
-## Hints on why composer wouldn't add a module
-`composer why-not <module_name>[:<version>]`
+## Add a new drupal module
+`composer require drupal/<module_name>[:<version>]`
+
+## Hints on why composer wouldn't add a package
+`composer why-not <package_name>[:<version>]`
 
 # Within the web container
 
