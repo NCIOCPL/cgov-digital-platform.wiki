@@ -31,3 +31,9 @@
       * Create a README.md explaining the module's high-level purpose and listing any dependencies.
    1. Place the module's configuration files (most of the files from the comparison step) in the `config/install` directory under the module directory.
 1. Add the content type’s machine name to the site’s module install list. (e.g. `docroot/profiles/custom/cgov_site/cgov_site.info.yml`)
+1. Reinstall Drupal.
+   1. `docker-compose exec web bash`
+   1. `blt drupal:install --no-interaction`
+   1. `blt drupal:toggle:modules`
+1. Export the configuration again:  `drupal config:export --directory="../files-private/test-config" --remove-uuid --remove-config-hash`
+1. Compare the `test-config` directory to the `feature-config` directory to verify that all expected changes are present.
