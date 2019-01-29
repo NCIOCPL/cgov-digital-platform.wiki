@@ -21,6 +21,7 @@
 * https://www.drupal.org/project/drupal/issues/2953331 - Sort of the moderated content queue page by state is broken (we have turned off the sort until this bug is fixed)
 * https://www.drupal.org/project/drupal/issues/3021222 - Available states determined incorrectly for new content translations
   * When an English content item is published, its new translation will not be able to be saved as a draft. We will investigate to see if we can come up with a patch. Temporary workaround would be to adopt a modified (simpler) workflow which does not distinguish between editing/review of content before and after it has been published.
+* https://www.drupal.org/project/drupal/issues/3029219 - State transition validation ignores language when determining "first time moderation" (see https://github.com/NCIOCPL/cgov-digital-platform/issues/475, which has a patch we might use until the core team addresses the problem)
 
 ## Fields
 * https://www.drupal.org/project/drupal/issues/784672 - Allow text field to enforce a specific text format
