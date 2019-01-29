@@ -49,6 +49,16 @@ A page to display cancer center information.
 * **Cardinality:** 1
 * **Translatable:** No
 
+#### Sort Title
+* **Field Name:** field_sort_title
+* **Label:** Sort Title
+* **Type:** Text (plain)
+* **Required:** No
+* **Max Characters:** 255
+* **Tooltip Text:** Name that will override the Institution Name when results are sorted alphabetically.
+* **Cardinality:** 1
+* **Translatable:** No
+
 #### Parent University/Institution Name
 
 * **Field Name:** field_parent_institution 
