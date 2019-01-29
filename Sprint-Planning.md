@@ -130,14 +130,6 @@
 * Section Navigation [#410](https://github.com/NCIOCPL/cgov-digital-platform/issues/410)
 * Mobile Section Navigation [#411](https://github.com/NCIOCPL/cgov-digital-platform/issues/411)
 
-### SEO & Metadata (Dion)
-* Open Graph Tags [#197](https://github.com/NCIOCPL/cgov-digital-platform/issues/197)
-* SEO Metadata [#185](https://github.com/NCIOCPL/cgov-digital-platform/issues/185)
-* href lang (metadata toggle between English & Spanish) [#195](https://github.com/NCIOCPL/cgov-digital-platform/issues/195)
-* NCI Search Metadata [#196](https://github.com/NCIOCPL/cgov-digital-platform/issues/196)
-* Canonical URL [#322](https://github.com/NCIOCPL/cgov-digital-platform/issues/321)
-* DTM Analytics Metadata [#321](https://github.com/NCIOCPL/cgov-digital-platform/issues/321)
-* Favicon [#504](https://github.com/NCIOCPL/cgov-digital-platform/issues/504)
 
 ### Microsite Buildout (Bryan)
 * Demo Microsite [#217](https://github.com/NCIOCPL/cgov-digital-platform/issues/217) 
@@ -213,6 +205,15 @@
 * High Charts
 * Exit Disclaimer (External Links)
 * Reference Tool Tips
+
+### SEO & Metadata (Dion)
+* Open Graph Tags [#197](https://github.com/NCIOCPL/cgov-digital-platform/issues/197)
+* SEO Metadata [#185](https://github.com/NCIOCPL/cgov-digital-platform/issues/185)
+* href lang (metadata toggle between English & Spanish) [#195](https://github.com/NCIOCPL/cgov-digital-platform/issues/195)
+* NCI Search Metadata [#196](https://github.com/NCIOCPL/cgov-digital-platform/issues/196)
+* Canonical URL [#322](https://github.com/NCIOCPL/cgov-digital-platform/issues/321)
+* DTM Analytics Metadata [#321](https://github.com/NCIOCPL/cgov-digital-platform/issues/321)
+* Favicon [#504](https://github.com/NCIOCPL/cgov-digital-platform/issues/504)
 
 ### APIs and Loaders
 **Drug Dictionary + autosuggest [#215](https://github.com/NCIOCPL/cgov-digital-platform/issues/215)**
