@@ -18,12 +18,13 @@ Here's where to start when you get your Mac.
     ```
     sudo xcodebuild -license
     ```
-    This will prompt you to install the command line developer tools, which you should do. This gets things set up for other command line things later. You can also download the Command Line Tools for Xcode 10.x directly from https://developer.apple.com/download.
+
+
 
 * Install Docker: https://docs.docker.com/docker-for-mac/install/
 
 * Install Composer: https://getcomposer.org/download/
-    * Note: After run the first three steps in the download process from your home directory, you'll have to move the composer.phar file to a new composer folder within the bin folder. Run the following command to do so:
+    * Note: After running the first three steps in the download process from your home directory, you'll have to move the composer.phar file to `/usr/local/bin` and rename it to `composer`. Do this by running the command:
         ```
         sudo mv composer.phar /usr/local/bin/composer
         ```
