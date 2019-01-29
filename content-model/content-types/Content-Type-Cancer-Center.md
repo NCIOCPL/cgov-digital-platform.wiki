@@ -220,6 +220,7 @@ Displays below title of page (institution name). See wireframe link at the botto
 ## Form Display Order
 
 * Institution Name
+* Sort Title
 * Short Title
 * Card Title
 * Browser Title
