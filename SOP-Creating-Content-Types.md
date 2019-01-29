@@ -17,8 +17,17 @@
 ## How To Create A Content Type
 
 1. Bring up your Docker stack, install Drupal, etc.
-2. Export the baseline configuration `drupal config:export --directory="../files-private/baseline-config" --remove-uuid --remove-config-hash`
-3. Create the content type in the UI
-4. Delete the default `Body` field.
-5. Export the new configuration `drupal config:export --directory="../files-private/feature-config" --remove-uuid --remove-config-hash`
-6. Add the content type’s machine name to the site’s module install list. (e.g. `docroot/profiles/custom/cgov_site/cgov_site.info.yml`)
+1. Export the baseline configuration `drupal config:export --directory="../files-private/baseline-config" --remove-uuid --remove-config-hash`
+1. Create the content type in the UI
+1. Delete the default `Body` field.
+1. Export the new configuration `drupal config:export --directory="../files-private/feature-config" --remove-uuid --remove-config-hash`
+1. Compare `baseline-config` and `feature-config` directories. These are the configuration changes you need for the new content type.
+1. Create the module for the new content type (all content types are modules)
+   1. Create the new module directory (e.g. cgov_cancer_center) in `docroot/profiles/custom/cgov_site/modules/custom/`
+   1. In this directory
+      * Create the module's info file (e.g. `cgov_cancer_center.info.yml`). This may be created by copying from a smilar content type.
+      * If needed, create the module install hook (e.g. `cgov_cancer_center.install`).
+      * (Optional) Create the module file (e.g. `cgov_cancer_center.module`).
+      * Create a README.md explaining the module's high-level purpose and listing any dependencies.
+   1. Place the module's configuration files (most of the files from the comparison step) in the `config/install` directory under the module directory.
+1. Add the content type’s machine name to the site’s module install list. (e.g. `docroot/profiles/custom/cgov_site/cgov_site.info.yml`)
