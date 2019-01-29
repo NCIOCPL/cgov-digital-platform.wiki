@@ -25,7 +25,10 @@ Media type for visual representations of information and data. This content type
 * [Date Display Mode](Common-Fields#Content-Dates)
 * [Body](Common-Fields#body)
 * [Promotional Image](Common-Fields#promotional-image)
-* [Search Engine Restrictions](Common-Fields#search-engine-restrictions)
+* [Public Use Text](Common-Fields#Public-Use) - Defaults to checked
+* [Syndicate](Common-Fields#Syndicate) - Defaults to unchecked 
+* [Syndication Keywords](Common-Fields#Syndication-Keywords)
+* [Search Engine Restrictions](Common-Fields#Search-Engine-Restrictions)
 
 ### Common Media Fields
 * [Accessible Text Version](Media-Type-Images#accessible-text-version)
@@ -68,4 +71,7 @@ Infographic name in system
 * Accessible Text Version
 * The Actual Infographic
 * Promotional Image
+* Public Use
+* Syndicate
+* Syndication Keywords
 * Search Engine Restrictions
