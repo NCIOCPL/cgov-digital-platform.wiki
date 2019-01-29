@@ -29,3 +29,14 @@ Fields are loaded from PDQ Summary XML documents.
 (none)
 
 ## Form Display Order
+* Language dropdown
+* Pretty URL (this is set in the CDR, but should be visible to Drupal users)
+* Page Title
+* Meta Description
+* CDR ID
+* Body
+* Posted Date
+* Updated Date
+* Public Use 
+* Syndicate (set to do not syndicate)
+* Search Engine Restrictions
