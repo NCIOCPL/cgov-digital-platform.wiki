@@ -1,6 +1,7 @@
 ## Things to Discuss
 * Alt text is not needed on an infographic - we are using the alt text from the associated promotional image.
 * If there is accessible text on the infographic, we would use this text.  if not, then use the text from the associated promotional image.
+* Are "Infographic Name" and "Page Title" the same thing? If so, we should just reuse the page title common field.
 
 ## Naming
 * **Display Name:** Infographic
@@ -11,7 +12,7 @@ Media type for visual representations of information and data. This content type
 
 ## Fields
 ### Common Fields
-* [Page Title](Common-Fields#page-title)
+* [Page Title](Common-Fields#page-title) --> note: this will actually
 * [Short Title](Common-Fields#short-title)
 * [Card Title](Common-Fields#card-title)
 * [Browser Title](Common-Fields#browser-title)
