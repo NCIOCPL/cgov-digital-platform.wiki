@@ -72,3 +72,6 @@ Media type for visual representations of information and data. This content type
 * Syndicate
 * Syndication Keywords
 * Search Engine Restrictions
+
+## Page Display
+https://hzgfzw.axshare.com/#g=1&p=infographic
