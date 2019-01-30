@@ -4,7 +4,9 @@ When we define display fallback rules below, ensure that you review the specific
 
 ### Page Title* 
 Used as the H1 on the page, and used in some lists
-* **Field Name:** *This should be the Entity(node, media) Title*
+* **Field Name:** *This should be the Entity(node, media) "Title"*
+  * For Media it is `name`
+  * For Nodes it is `Title`
 * **Label:** Page Title
 * **Type:** *This should be the Entity(node, media) Title*
 * **Required:** Yes
