@@ -34,8 +34,15 @@ See [Media Type Images](Media-Type-Images#Common-Media-Fields)
 * [Original Source](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Media-Type-Images#original-source)
 
 ### Unique Fields to This Content Type
-* YouTube Video ID
-* 
+
+#### YouTube Video ID
+  * **Field Name:** field_youtube_video_id
+  * **Label:** YouTube Video ID
+  * **Type:** Text (plain)
+  * Not Required (not currently required but should this be?)
+  * Max Characters: 250
+  * Tooltip Text: Enter the youtube ID for the video.
+  * **Translatable:** Yes
 
 ### Video Templates still needed
 * Video Right, 50%, No title (gloSnVideo50NoTitleRight)
