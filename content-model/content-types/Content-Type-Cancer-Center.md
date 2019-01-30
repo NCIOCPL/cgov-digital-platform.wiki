@@ -1,11 +1,4 @@
 ## Things to Discuss
-* Sort Title 
-  * name that overrides the Institution Name when results are sorted by name on https://www.cancer.gov/research/nci-role/cancer-centers/find)
-* Region (dropdown)
-  * this is a sort option on the [Find a Cancer Center page](https://www.cancer.gov/research/nci-role/cancer-centers/find). We should look at analytics data to see how many users filter by Region
-* Latitude and Longitude
-  * we are now using a static map. no longer needed?
-* Whether to use cardinality or separate fields for multiple phone numbers and Org heads
 * Whether we can eliminate some of the common fields (can short title and card title be prepopulated by Institution name?)
 * Content updates are very slowly rolling in from stakeholders. They are removing content from many of the unique fields. It seems unlikely that ODDC will receive all content updates before March. Should we build out all unique fields and know they will later be unused or is there another approach to take? We should choose the option with the lowest/easiest LOE.
 
@@ -146,6 +139,16 @@ A page to display cancer center information.
 * **Cardinality:** 1
 * **Translatable:** No
 
+#### Region
+This is a sort option on the [Find a Cancer Center page](https://www.cancer.gov/research/nci-role/cancer-centers/find). 
+
+* **Field Name:** field_region
+* **Label:** Region
+* **Type:** Dropdown
+* **Required:** No
+* **Cardinality:** 1
+* **Translatable:** No
+
 #### Phone 1 Label
 
 * **Field Name:** field_phone_label_1
@@ -270,3 +273,7 @@ Displays below title of page (institution name). See wireframe link at the botto
 ## Page Display
 https://publicis.invisionapp.com/d/main#/projects/prototypes/15693693
 **note: Disregard Organization Head Two Name & Title from the wireframe.** Currently these fields are empty (no content) so they are not needed.
+
+### Deprecated Fields
+* Latitude and Longitude
+  * we are now using a static map. no longer needed?
