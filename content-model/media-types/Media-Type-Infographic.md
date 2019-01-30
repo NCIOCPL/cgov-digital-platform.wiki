@@ -12,7 +12,7 @@ Media type for visual representations of information and data. This content type
 
 ## Fields
 ### Common Fields
-* [Page Title](Common-Fields#page-title) --> note: this will actually
+* [Page Title](Common-Fields#page-title)
 * [Short Title](Common-Fields#short-title)
 * [Card Title](Common-Fields#card-title)
 * [Browser Title](Common-Fields#browser-title)
@@ -44,20 +44,10 @@ Media type for visual representations of information and data. This content type
   * **Cardinality:** 1
   * **Translatable:** Yes 
 
-#### Name*
-Infographic name in system 
-  * **Field Name:** *This should be the Entity(node, media) Title*
-  * **Label:** Name 
-  * **Type:** *This should be the Entity(node, media) Title*
-  * **Required:** Yes
-  * **Max characters:** 255
-  * **Tooltip Text:** This is the name of the image, to be displayed in the system.
-  * **Cardinality:** 1
-  * **Translatable:** Yes 
-
 ### How This Content Type Works
 * You must first create an image in the system. You will upload the full infographic file as the original source/image and create your crops within the system.
-* You will then create an infographic, associating the image you just created with the promotional image field on the infographic.
+* You will then create an infographic, and add the full infographic to the infographic content type. 
+* You will also need to associate the image you just created with the promotional image field on the infographic for sharing across the site.
 * To display the full infographic on another content page, insert the infographic content type through the WYSIWYG. On the front-end, the infographic will display with the "View Infographic" overlay (see [NCI at a Glance Infographic](https://www.cancer.gov/about-nci/overview)).
 
 ### Additional Behaviors
