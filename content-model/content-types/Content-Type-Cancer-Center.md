@@ -145,6 +145,16 @@ This is a sort option on the [Find a Cancer Center page](https://www.cancer.gov/
 * **Field Name:** field_region
 * **Label:** Region
 * **Type:** Dropdown
+  * Dropdown Values:
+    * East North Central
+    * East South Central
+    * Mid-Atlantic
+    * Mountain
+    * New England
+    * Pacific
+    * South Atlantic
+    * West North Central
+    * West South Central
 * **Required:** No
 * **Cardinality:** 1
 * **Translatable:** No
