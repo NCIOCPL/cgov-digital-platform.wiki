@@ -2,14 +2,7 @@
 1. How do we want to handle the emergency banner/shut-down area? Are we using qualtrics for this?
 
 ## Content Types to be revisited
-* Custom link 
-  * We are considering replacing these with a local field - how would migration work?
-* External Link
-  * We are considering replacing these with a local field - how would migration work?
 * Secondary URLs --  also discuss redirects and redirect map
-* Best Bets -- to be deprecated and replaced with a way to update a spreadsheet 
-* Managed Lists (really this should be deprecated)
-* Dynamic Lists
 * Linkable Multimedia (should be deprecated, but still in use for some CTHP Statistics cards)
 
 ## Content Types 
@@ -55,3 +48,10 @@
 * Translation Image - no longer necessary since we can translate the text fields while using the same graphic
 * Utility Image - If an image is used in content, it should either be an image in our system or part of our theme (e.g. sprites)
 * Citations - this becomes a field on content types that use citations, and no longer a content type.
+* Best Bets -- to be deprecated and replaced with a way to update a spreadsheet 
+* Managed Lists (really this should be deprecated)
+* Dynamic Lists - these will be views
+* Custom link 
+  * We are considering replacing these with a local field - how would migration work?
+* External Link
+  * We are considering replacing these with a local field - how would migration work?
