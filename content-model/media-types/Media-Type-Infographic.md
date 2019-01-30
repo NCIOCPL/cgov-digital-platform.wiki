@@ -35,8 +35,14 @@ Media type for visual representations of information and data. This content type
 * [Accessible Text Version](Media-Type-Images#accessible-text-version)
 
 ### Unique Fields to This Content Type
-#### The Actual Infographic*
-  * Required 
+#### The Actual Infographic* 
+* **Field Name:** field_infographic
+  * **Label:** Infographic
+  * **Type:** Upload
+  * **Required:** Yes
+  * **Tooltip Text:** 
+  * **Cardinality:** 1
+  * **Translatable:** Yes 
 
 #### Name*
 Infographic name in system 
