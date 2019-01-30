@@ -1,7 +1,6 @@
 ## Items to Discuss/ Recommendations
    1. Remove Related Resources from the video page as it's not being used.
-   2. Dates – most video pages currently on C.gov do not select a date to display (requested report to confirm for all videos). Do we want to continue to have Posted, Updated, Reviewed dates & date display mode on this content type? 
-   3. Thumbnail image upload - is this holdover from a previous video implementation? Since we use gloimage now, does this show anything on the front-end? 
+   2. Dates – most video pages currently on C.gov do not select a date to display (requested report to confirm for all videos). Do we want to continue to have Posted, Updated, Reviewed dates & date display mode on this content type? - Pending convo with Content Owners
    4. Need to look into whether the following are being used (Lindsay to do ahead of sprint 7 (2/19):
       * source
       * link to source
@@ -51,3 +50,5 @@ See [Media Type Images](Media-Type-Images#Common-Media-Fields)
 * Video centered, 75%, Title (gloSnVideo75Title)
 * Video centered, 100%, No Title (gloSnVideo100NoTitle)
 * Video centered, 100%, Title (gloSnVideo100Title)
+
+Deprecated Fields:
