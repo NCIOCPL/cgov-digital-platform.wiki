@@ -45,10 +45,11 @@ Media type for visual representations of information and data. This content type
   * **Translatable:** Yes 
 
 ### How This Content Type Works
-* You must first create an image in the system. You will upload the full infographic file as the original source/image and create your crops within the system.
-* You will then create an infographic, and add the full infographic to the infographic content type. 
-* You will also need to associate the image you just created with the promotional image field on the infographic for sharing across the site.
+* Upload full infographic directly on this content type. This content type creates a standalone page for the graphic. The "ENLARGE" overlay automatically displays in the top right on infographic (https://www.cancer.gov/research/areas/public-health/what-is-seer-infographic)
 * To display the full infographic on another content page, insert the infographic content type through the WYSIWYG. On the front-end, the infographic will display with the "View Infographic" overlay (see [NCI at a Glance Infographic](https://www.cancer.gov/about-nci/overview)).
+* For sharing across the site/social media, you must create an image in the system and associate that image with the promotional image field on the infographic content type.
+  * If you want to display part of the infographic on another content page, you would insert the image (not the infographic) onto the page to display the article crop. 
+ 
 
 ### Additional Behaviors
 * If accessible text is provided, the text needs to become a page.
