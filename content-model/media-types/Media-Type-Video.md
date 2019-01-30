@@ -51,4 +51,6 @@ See [Media Type Images](Media-Type-Images#Common-Media-Fields)
 * Video centered, 100%, No Title (gloSnVideo100NoTitle)
 * Video centered, 100%, Title (gloSnVideo100Title)
 
-Deprecated Fields:
+### Deprecated Fields:
+* Thumbnail image upload - this is a holdover from a previous video implementation? Since we use gloimage now, this does not do anything.
+
