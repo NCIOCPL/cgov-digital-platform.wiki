@@ -26,7 +26,7 @@ While videos are hosted on YouTube, this content type is used to embed a YouTube
 * List Description
 * Feature Card Description
 * Pretty URL (group with selecting site section?)
-* 
+* Body
 
 See [Media Type Images](Media-Type-Images#Common-Media-Fields)
 * [Caption](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Media-Type-Images#caption)
