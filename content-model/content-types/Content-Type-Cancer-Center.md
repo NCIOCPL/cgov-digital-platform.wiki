@@ -1,6 +1,5 @@
-## Things to Discuss
-* Whether we can eliminate some of the common fields (can short title and card title be prepopulated by Institution name?)
-* Content updates are very slowly rolling in from stakeholders. They are removing content from many of the unique fields. It seems unlikely that ODDC will receive all content updates before March. Should we build out all unique fields and know they will later be unused or is there another approach to take? We should choose the option with the lowest/easiest LOE.
+## Things to Note:
+* Content updates are very slowly rolling in from stakeholders. They are removing content from many of the unique fields. It seems unlikely that ODDC will receive all content updates before March, so there may be fields built out that will eventually be deprecated.
 
 ## Naming
 * **Display Name:** Cancer Center
