@@ -259,6 +259,7 @@ Displays below title of page (institution name). See wireframe link at the botto
 * City
 * State
 * Zip code
+* Region
 * Phone 1 Label
 * Phone 1 Number
 * Phone 2 Label
