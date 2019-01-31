@@ -91,6 +91,9 @@
 ### Content Types (Adrian)
 * Mini Landing Page (Topic Page content type will migrate into this) [#461](https://github.com/NCIOCPL/cgov-digital-platform/issues/461) 
 
+### Cancer-Center (Sarina)
+* [#156](https://github.com/NCIOCPL/cgov-digital-platform/issues/156) 
+
 ### RESTFUL APIs for PDQ Summaries (Bob)
 * Build RESTFUL APIs for PDQ Summaries [#167](https://github.com/NCIOCPL/cgov-digital-platform/issues/167)
 
@@ -162,7 +165,6 @@
 
 ### Content Types
 * Landing Page - News & Events Layout
-* Cancer-Center [#156](https://github.com/NCIOCPL/cgov-digital-platform/issues/156)
 * General (mix of navigational and content pages) [#160](https://github.com/NCIOCPL/cgov-digital-platform/issues/160)
 * Cancer Research Page [#162](https://github.com/NCIOCPL/cgov-digital-platform/issues/162)
 
