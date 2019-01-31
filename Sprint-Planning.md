@@ -20,10 +20,6 @@
 * Attach site section common field [#183](https://github.com/NCIOCPL/cgov-digital-platform/issues/183) & [#181](https://github.com/NCIOCPL/cgov-digital-platform/issues/181)
 * Path auto (url generation, pretty url) [#184](https://github.com/NCIOCPL/cgov-digital-platform/issues/184)
 
-### Sitewide Search (Sarina)
-* Autosuggest [#290](https://github.com/NCIOCPL/cgov-digital-platform/issues/290)
-* Sitewide Search API Integration [#212](https://github.com/NCIOCPL/cgov-digital-platform/issues/212)
-* Best Bets API [#213](https://github.com/NCIOCPL/cgov-digital-platform/issues/213)
 
 ### Content Types (Adrian/Brendan)
 * Cancer Types Landing page with A-Z List [#330](https://github.com/NCIOCPL/cgov-digital-platform/issues/330)
@@ -214,6 +210,11 @@
 * Canonical URL [#322](https://github.com/NCIOCPL/cgov-digital-platform/issues/321)
 * DTM Analytics Metadata [#321](https://github.com/NCIOCPL/cgov-digital-platform/issues/321)
 * Favicon [#504](https://github.com/NCIOCPL/cgov-digital-platform/issues/504)
+
+### Sitewide Search (Sarina)
+* Autosuggest [#290](https://github.com/NCIOCPL/cgov-digital-platform/issues/290)
+* Sitewide Search API Integration [#212](https://github.com/NCIOCPL/cgov-digital-platform/issues/212)
+* Best Bets API [#213](https://github.com/NCIOCPL/cgov-digital-platform/issues/213)
 
 ### APIs and Loaders
 **Drug Dictionary + autosuggest [#215](https://github.com/NCIOCPL/cgov-digital-platform/issues/215)**
