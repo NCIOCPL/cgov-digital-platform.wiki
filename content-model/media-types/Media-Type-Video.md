@@ -1,7 +1,7 @@
 ## Items to Discuss/ Recommendations
    1. Remove Related Resources from the video page as it's not being used.
    2. Dates – most video pages currently on C.gov do not select a date to display (requested report to confirm for all videos). Do we want to continue to have Posted, Updated, Reviewed dates & date display mode on this content type? - Pending convo with Content Owners
-   4. Need to look into whether the following are being used (Lindsay to do ahead of sprint 7 (2/19):
+   3. The following are barely in use (or not in use at all) and may not be migrated - Pending convo with content owners ahead of sprint 7 (2/19):
       * source
       * link to source
       * transcript
