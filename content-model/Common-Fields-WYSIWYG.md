@@ -52,6 +52,7 @@
     * List Item Title | Description | No Image
     * List Item Title | No Description | No Image
   * Tweet This
+  * Raw HTML Block
 * Links:
   * Managed links
   * External links
