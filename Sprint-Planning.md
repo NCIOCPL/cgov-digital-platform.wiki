@@ -32,13 +32,6 @@
 * Article [#116](https://github.com/NCIOCPL/cgov-digital-platform/issues/116)
 * Article Date [#129](https://github.com/NCIOCPL/cgov-digital-platform/issues/129)
 
-### Press Release (Brian)
-* Press Release Content Type [#155](https://github.com/NCIOCPL/cgov-digital-platform/issues/155)
-* Press Release Listings Page (and listing by year) [#297](https://github.com/NCIOCPL/cgov-digital-platform/issues/297)
-* Press Release RSS Feed [#298](https://github.com/NCIOCPL/cgov-digital-platform/issues/298)
-* Listing Block for landing pages [#299](https://github.com/NCIOCPL/cgov-digital-platform/issues/299)
-* Contact Us Block [#300](https://github.com/NCIOCPL/cgov-digital-platform/issues/300)
-
 ### WYSIWYG Functionality - Embedded Node (Bryan)
 * Inline Feature Card [#301](https://github.com/NCIOCPL/cgov-digital-platform/issues/301)
 
@@ -176,6 +169,13 @@
 * Cancer-Center [#156](https://github.com/NCIOCPL/cgov-digital-platform/issues/156)
 * General (mix of navigational and content pages) [#160](https://github.com/NCIOCPL/cgov-digital-platform/issues/160)
 * Cancer Research Page [#162](https://github.com/NCIOCPL/cgov-digital-platform/issues/162)
+
+### Press Release (Brian)
+* Press Release Content Type [#155](https://github.com/NCIOCPL/cgov-digital-platform/issues/155)
+* Press Release Listings Page (and listing by year) [#297](https://github.com/NCIOCPL/cgov-digital-platform/issues/297)
+* Press Release RSS Feed [#298](https://github.com/NCIOCPL/cgov-digital-platform/issues/298)
+* Listing Block for landing pages [#299](https://github.com/NCIOCPL/cgov-digital-platform/issues/299)
+* Contact Us Block [#300](https://github.com/NCIOCPL/cgov-digital-platform/issues/300)
 
 ### Cancer Type Home Pages
 * Cancer type homepages [#152](https://github.com/NCIOCPL/cgov-digital-platform/issues/152)
