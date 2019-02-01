@@ -24,7 +24,7 @@
 ### Common Image fields for content types (Bryan)
 * Create Promo Image [#169](https://github.com/NCIOCPL/cgov-digital-platform/issues/169)
 * Create Article Image [#170](https://github.com/NCIOCPL/cgov-digital-platform/issues/170)
-* Attach Images to Home/Landing [#244](https://github.com/NCIOCPL/cgov-digital-platform/issues/244) and Article [#245](https://github.com/NCIOCPL/cgov-digital-platform/issues/245)
+* Attach Images to Article [#245](https://github.com/NCIOCPL/cgov-digital-platform/issues/245)
 
 ### Home/Landing Page rev 2 [#168](https://github.com/NCIOCPL/cgov-digital-platform/issues/168) (Bryan)
 * Build out Home/Landing Page using Paragraphs Module, using Asymmetrical Translation Widget
@@ -66,6 +66,9 @@
 ### Content Types (Adrian/Bryan/Brendan)
 * Landing Page Components (feature cards [#308](https://github.com/NCIOCPL/cgov-digital-platform/issues/308), guide cards [#309](https://github.com/NCIOCPL/cgov-digital-platform/issues/309), image banner [#310](https://github.com/NCIOCPL/cgov-digital-platform/issues/310))
 * Mini Landing Page (Topic Page content type will migrate into this) [#461](https://github.com/NCIOCPL/cgov-digital-platform/issues/461) 
+
+### Common Image fields for content types (Bryan)
+* Attach Images to Home/Landing [#244](https://github.com/NCIOCPL/cgov-digital-platform/issues/244)
 
 ### Cancer-Center (Sarina)
 * Create Cancer Center Content Type [#156](https://github.com/NCIOCPL/cgov-digital-platform/issues/156) 
