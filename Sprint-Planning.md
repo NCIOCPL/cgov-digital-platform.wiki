@@ -20,16 +20,9 @@
 * Attach site section common field [#183](https://github.com/NCIOCPL/cgov-digital-platform/issues/183) & [#181](https://github.com/NCIOCPL/cgov-digital-platform/issues/181)
 * Path auto (url generation, pretty url) [#184](https://github.com/NCIOCPL/cgov-digital-platform/issues/184)
 
-
 ### Content Types (Adrian/Brendan)
-* Cancer Types Landing page with A-Z List [#330](https://github.com/NCIOCPL/cgov-digital-platform/issues/330)
-* Spanish Grants Landing page [#332](https://github.com/NCIOCPL/cgov-digital-platform/issues/332)
-* Landing Page Components (feature cards [#308](https://github.com/NCIOCPL/cgov-digital-platform/issues/308), guide cards [#309](https://github.com/NCIOCPL/cgov-digital-platform/issues/309), image banner [#310](https://github.com/NCIOCPL/cgov-digital-platform/issues/310))
-* Article [#116](https://github.com/NCIOCPL/cgov-digital-platform/issues/116)
+* Article Epic [#116](https://github.com/NCIOCPL/cgov-digital-platform/issues/116)
 * Article Date [#129](https://github.com/NCIOCPL/cgov-digital-platform/issues/129)
-
-### WYSIWYG Functionality - Embedded Node (Bryan)
-* Inline Feature Card [#301](https://github.com/NCIOCPL/cgov-digital-platform/issues/301)
 
 ### Microsite Demo Assets (Adrian/ Brendan) ([Built out in #111](https://github.com/NCIOCPL/cgov-digital-platform/issues/111))
 * Banner [#302](https://github.com/NCIOCPL/cgov-digital-platform/issues/302)
@@ -95,7 +88,8 @@
 * Best Bets Display [#294](https://github.com/NCIOCPL/cgov-digital-platform/issues/294) [#291](https://github.com/NCIOCPL/cgov-digital-platform/issues/291) [#485](https://github.com/NCIOCPL/cgov-digital-platform/issues/485) 
 * Definition Match [#293](https://github.com/NCIOCPL/cgov-digital-platform/issues/293) 
 
-### Content Types (Adrian)
+### Content Types (Adrian/Bryan/Brendan)
+* Landing Page Components (feature cards [#308](https://github.com/NCIOCPL/cgov-digital-platform/issues/308), guide cards [#309](https://github.com/NCIOCPL/cgov-digital-platform/issues/309), image banner [#310](https://github.com/NCIOCPL/cgov-digital-platform/issues/310))
 * Mini Landing Page (Topic Page content type will migrate into this) [#461](https://github.com/NCIOCPL/cgov-digital-platform/issues/461) 
 
 ### Cancer-Center (Sarina)
@@ -170,9 +164,10 @@
 * Frank Ali (50%)
 * Paul Acre (Available 1/28 at 75%???)
 
-### Content Types
+### Content Types (Adrian/Brendan)
+* Cancer Types Landing page with A-Z List [#330](https://github.com/NCIOCPL/cgov-digital-platform/issues/330)
+* Spanish Grants Landing page [#332](https://github.com/NCIOCPL/cgov-digital-platform/issues/332)
 * Landing Page - News & Events Layout
-* General (mix of navigational and content pages) [#160](https://github.com/NCIOCPL/cgov-digital-platform/issues/160)
 * Cancer Research Page [#162](https://github.com/NCIOCPL/cgov-digital-platform/issues/162)
 
 ### Press Release (Brian)
@@ -210,6 +205,9 @@
 * High Charts
 * Exit Disclaimer (External Links)
 * Reference Tool Tips
+
+### WYSIWYG Functionality - Embedded Node (Bryan)
+* Inline Feature Card [#301](https://github.com/NCIOCPL/cgov-digital-platform/issues/301)
 
 ### SEO & Metadata (Dion)
 * Open Graph Tags [#197](https://github.com/NCIOCPL/cgov-digital-platform/issues/197)
