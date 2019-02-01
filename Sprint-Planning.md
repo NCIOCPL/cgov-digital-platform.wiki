@@ -19,10 +19,7 @@
 * Article Date [#129](https://github.com/NCIOCPL/cgov-digital-platform/issues/129)
 
 ### PDQ Cancer Info Summary (Bob, Blair)
-* Define data structure of PDQ summary (Bob, Blair) – create ticket in this sprint [#164](https://github.com/NCIOCPL/cgov-digital-platform/issues/164), [#257](https://github.com/NCIOCPL/cgov-digital-platform/issues/257), [#258](https://github.com/NCIOCPL/cgov-digital-platform/issues/258) 
-* Build data structure [#165](https://github.com/NCIOCPL/cgov-digital-platform/issues/165)
-* Define & Implement PDQ workflow [#166](https://github.com/NCIOCPL/cgov-digital-platform/issues/166)
-* Build RESTFUL APIs (sprint 5) [#167](https://github.com/NCIOCPL/cgov-digital-platform/issues/167)
+* Define data structure of PDQ summary (Bob, Blair) – [#257](https://github.com/NCIOCPL/cgov-digital-platform/issues/257), [#258](https://github.com/NCIOCPL/cgov-digital-platform/issues/258) 
 
 ### Common Image fields for content types (Bryan)
 * Create Promo Image [#169](https://github.com/NCIOCPL/cgov-digital-platform/issues/169)
@@ -73,9 +70,6 @@
 ### Cancer-Center (Sarina)
 * Create Cancer Center Content Type [#156](https://github.com/NCIOCPL/cgov-digital-platform/issues/156) 
 
-### RESTFUL APIs for PDQ Summaries (Bob)
-* Build RESTFUL APIs for PDQ Summaries [#167](https://github.com/NCIOCPL/cgov-digital-platform/issues/167)
-
 ### Blogs (Brian)
 * Blogs [#347](https://github.com/NCIOCPL/cgov-digital-platform/issues/347)
 * Blog Definition [#348](https://github.com/NCIOCPL/cgov-digital-platform/issues/348)
@@ -116,6 +110,11 @@
 ### Microsite Buildout (Bryan)
 * Demo Microsite [#217](https://github.com/NCIOCPL/cgov-digital-platform/issues/217) 
 * Demo Cancer.gov site [#394](https://github.com/NCIOCPL/cgov-digital-platform/issues/394) 
+
+### PDQ Cancer Info Summary (Bob, Blair)
+* Define data structure of PDQ summary (Bob, Blair) – create ticket in this sprint [#164](https://github.com/NCIOCPL/cgov-digital-platform/issues/164)
+* Build data structure [#165](https://github.com/NCIOCPL/cgov-digital-platform/issues/165)
+* Define & Implement PDQ workflow [#166](https://github.com/NCIOCPL/cgov-digital-platform/issues/166)
 
 ### Security and Access (Blair?)
 * NIH Login Authentication [#505](https://github.com/NCIOCPL/cgov-digital-platform/issues/505) 
