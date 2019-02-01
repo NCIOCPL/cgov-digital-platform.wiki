@@ -30,3 +30,7 @@
 1. bring up a PHP source code file and set a breakpoint by left-clicking to the left of the line number (a red dot will appear to indicate that the breakpoint is enabled)
 1. click the green arrow to start listening for debugging information
 1. load the page being debugged in your browser, adding `XDEBUG_SESSION_START=VSCODE` as a URL parameter
+
+# Configure PHPStorm
+
+See here: https://thecodingmachine.io/configuring-xdebug-phpstorm-docker
