@@ -11,14 +11,8 @@
 * Brian Gallagher (100%)
 
 ### Begin Navigation Structure (Adrian)
-* Create site section vocabulary [#173](https://github.com/NCIOCPL/cgov-digital-platform/issues/173)
-* Create a common field for Pretty URL name [#174](https://github.com/NCIOCPL/cgov-digital-platform/issues/174)
-* Write code for validation (for pretty URL on content types themselves, as well as for site sections) [#175](https://github.com/NCIOCPL/cgov-digital-platform/issues/175)
-* Create a common field for Site Section [#176](https://github.com/NCIOCPL/cgov-digital-platform/issues/176)
+* Navigation Structure Epic [#341](https://github.com/NCIOCPL/cgov-digital-platform/issues/341)
 * Attach common fields to content types (article, home & landing page) [#211](https://github.com/NCIOCPL/cgov-digital-platform/issues/211) (#211 completed in Sprint 3)
-* Attach pretty url common field with the validator [#182](https://github.com/NCIOCPL/cgov-digital-platform/issues/182) & [#180](https://github.com/NCIOCPL/cgov-digital-platform/issues/180)
-* Attach site section common field [#183](https://github.com/NCIOCPL/cgov-digital-platform/issues/183) & [#181](https://github.com/NCIOCPL/cgov-digital-platform/issues/181)
-* Path auto (url generation, pretty url) [#184](https://github.com/NCIOCPL/cgov-digital-platform/issues/184)
 
 ### Content Types (Adrian/Brendan)
 * Article Epic [#116](https://github.com/NCIOCPL/cgov-digital-platform/issues/116)
