@@ -1,0 +1,98 @@
+@startuml
+class MiniLanding << node >> {
+    title
+    field_short_title
+    field_card_title
+    field_page_description
+}
+
+' This is just a placeholder so all these rows are not looking
+' crazy pointing to the home.
+interface Container <<Paragraph>>
+
+
+' **************** WYSIWYG Content ********************
+class "WYSIWYG Content" as WYSIWYG << Paragraph >> {
+    field_content
+}
+
+' **************** End WYSIWYG ************************
+
+' **************** ??? *******
+' **************** Secondary Card Row *********************
+
+class "Two Item Feature Card Row" as TwoFeatureRow {
+
+}
+
+interface "Card" as TwoRowItem <<Paragraph>> {
+}
+
+class "Promo Card" as TwoInternalFeatureCard <<Paragraph>>{
+    field_override_card_title : string
+    field_override_card_description : string
+    field_featured_item : EntityReference
+}
+
+class "External Promo Card" as TwoExternalFeatureCard <<Paragraph>>{
+    field_override_card_title : string
+    field_override_card_description : string
+    field_url : string
+    field_image_promotional : EntityReference
+}
+
+class "Raw HTML Block" as TwoHTMLBlock <<Paragraph>> {
+    field_html_content : full_html
+}
+
+TwoFeatureRow "1" -right-> "3" TwoRowItem : field_row_cards
+TwoRowItem <|-- TwoInternalFeatureCard
+TwoRowItem <|-- TwoExternalFeatureCard
+TwoRowItem <|-- TwoHTMLBlock
+' 
+
+' NOTE: Uses same thumbnail row as Home_Landing
+' **************** Thumbnail "Row" *********************
+
+' *** This could use the one col, but we are going to use the 
+' container to control the template used to render the contents.
+class "Thumbnail Row" as ThumbRow {
+}
+
+interface "Card" as ThumbRowItem <<Paragraph>> {
+}
+
+class "Promo Card" as ThumbInternalFeatureCard <<Paragraph>>{
+    field_override_card_title : string
+    field_override_card_description : string
+    field_featured_item : EntityReference
+}
+
+class "External Promo Card" as ThumbExternalFeatureCard <<Paragraph>>{
+    field_card_title : string
+    field_card_description : string
+    field_url : string
+    field_image_promotional : EntityReference
+}
+
+class "Raw HTML Block" as ThumbHTMLBlock <<Paragraph>> {
+    field_html_content : full_html
+}
+
+ThumbRow "1" -right-> "3" ThumbRowItem : field_row_cards
+ThumbRowItem <|-- ThumbInternalFeatureCard
+ThumbRowItem <|-- ThumbExternalFeatureCard
+ThumbRowItem <|-- ThumbHTMLBlock
+
+' ************** End Thumbnail "Row" *****************
+
+MiniLanding "1" -right-> "*" Container : field_containers
+Container <|-- WYSIWYG
+Container <|-- TwoFeatureRow
+'Container <|-- GuideCardRow
+'Container <|-- MMRow
+Container <|-- ThumbRow
+'Container <|-- OneColContainer
+'Container <|-- TwoColContainer
+
+@enduml
