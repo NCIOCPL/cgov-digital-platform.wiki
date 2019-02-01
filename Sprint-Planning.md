@@ -18,22 +18,6 @@
 * Article Epic [#116](https://github.com/NCIOCPL/cgov-digital-platform/issues/116)
 * Article Date [#129](https://github.com/NCIOCPL/cgov-digital-platform/issues/129)
 
-### Microsite Demo Assets (Adrian/ Brendan) ([Built out in #111](https://github.com/NCIOCPL/cgov-digital-platform/issues/111))
-* Banner [#302](https://github.com/NCIOCPL/cgov-digital-platform/issues/302)
-* Utility Bar [#303](https://github.com/NCIOCPL/cgov-digital-platform/issues/303)
-* Back to Top [#304](https://github.com/NCIOCPL/cgov-digital-platform/issues/304)
-* Footer [#305](https://github.com/NCIOCPL/cgov-digital-platform/issues/305)
-
-### www.cancer Demo Assets (Adrian / Brendan)
-* Banner [#312](https://github.com/NCIOCPL/cgov-digital-platform/issues/312)
-* Utility Bar [#313](https://github.com/NCIOCPL/cgov-digital-platform/issues/313)
-* Back to Top [#314](https://github.com/NCIOCPL/cgov-digital-platform/issues/314)
-* Footer [#315](https://github.com/NCIOCPL/cgov-digital-platform/issues/315)
-
-### Display Elements (Bryan)
-* On This Page (Automated) - have the block [#329](https://github.com/NCIOCPL/cgov-digital-platform/issues/329)
-* Page Options [#306](https://github.com/NCIOCPL/cgov-digital-platform/issues/306)
-
 ### PDQ Cancer Info Summary (Bob, Blair)
 * Define data structure of PDQ summary (Bob, Blair) – create ticket in this sprint [#164](https://github.com/NCIOCPL/cgov-digital-platform/issues/164), [#257](https://github.com/NCIOCPL/cgov-digital-platform/issues/257), [#258](https://github.com/NCIOCPL/cgov-digital-platform/issues/258) 
 * Build data structure [#165](https://github.com/NCIOCPL/cgov-digital-platform/issues/165)
@@ -117,6 +101,17 @@
 * Section Navigation [#410](https://github.com/NCIOCPL/cgov-digital-platform/issues/410)
 * Mobile Section Navigation [#411](https://github.com/NCIOCPL/cgov-digital-platform/issues/411)
 
+### Microsite Demo Assets (Adrian/ Brendan) ([Built out in #111](https://github.com/NCIOCPL/cgov-digital-platform/issues/111))
+* Banner [#302](https://github.com/NCIOCPL/cgov-digital-platform/issues/302)
+* Utility Bar [#303](https://github.com/NCIOCPL/cgov-digital-platform/issues/303)
+* Back to Top [#304](https://github.com/NCIOCPL/cgov-digital-platform/issues/304)
+* Footer [#305](https://github.com/NCIOCPL/cgov-digital-platform/issues/305)
+
+### www.cancer Demo Assets (Adrian / Brendan)
+* Banner [#312](https://github.com/NCIOCPL/cgov-digital-platform/issues/312)
+* Utility Bar [#313](https://github.com/NCIOCPL/cgov-digital-platform/issues/313)
+* Back to Top [#314](https://github.com/NCIOCPL/cgov-digital-platform/issues/314)
+* Footer [#315](https://github.com/NCIOCPL/cgov-digital-platform/issues/315)
 
 ### Microsite Buildout (Bryan)
 * Demo Microsite [#217](https://github.com/NCIOCPL/cgov-digital-platform/issues/217) 
