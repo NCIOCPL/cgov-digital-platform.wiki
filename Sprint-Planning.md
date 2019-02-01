@@ -10,12 +10,12 @@
 * Bob Kline (100%)
 * Brian Gallagher (100%)
 
-### Navigation Structure (Adrian)
+### Begin Navigation Structure (Adrian)
 * Create site section vocabulary [#173](https://github.com/NCIOCPL/cgov-digital-platform/issues/173)
 * Create a common field for Pretty URL name [#174](https://github.com/NCIOCPL/cgov-digital-platform/issues/174)
 * Write code for validation (for pretty URL on content types themselves, as well as for site sections) [#175](https://github.com/NCIOCPL/cgov-digital-platform/issues/175)
 * Create a common field for Site Section [#176](https://github.com/NCIOCPL/cgov-digital-platform/issues/176)
-* Attach common fields to content types (article, home & landing page) [#210](https://github.com/NCIOCPL/cgov-digital-platform/issues/210) & [#211](https://github.com/NCIOCPL/cgov-digital-platform/issues/211)
+* Attach common fields to content types (article, home & landing page) [#211](https://github.com/NCIOCPL/cgov-digital-platform/issues/211) (#211 completed in Sprint 3)
 * Attach pretty url common field with the validator [#182](https://github.com/NCIOCPL/cgov-digital-platform/issues/182) & [#180](https://github.com/NCIOCPL/cgov-digital-platform/issues/180)
 * Attach site section common field [#183](https://github.com/NCIOCPL/cgov-digital-platform/issues/183) & [#181](https://github.com/NCIOCPL/cgov-digital-platform/issues/181)
 * Path auto (url generation, pretty url) [#184](https://github.com/NCIOCPL/cgov-digital-platform/issues/184)
@@ -75,7 +75,14 @@
 * Bob Kline (100%)
 * Brian Gallagher (100%)
 
-### Navigation Structure (Adrian / Brendan)[#341](https://github.com/NCIOCPL/cgov-digital-platform/issues/341) 
+### Complete Navigation Structure (Adrian / Brendan)[#341](https://github.com/NCIOCPL/cgov-digital-platform/issues/341) 
+* Create site section vocabulary [#173](https://github.com/NCIOCPL/cgov-digital-platform/issues/173)
+* Create a common field for Pretty URL name [#174](https://github.com/NCIOCPL/cgov-digital-platform/issues/174)
+* Write code for validation (for pretty URL on content types themselves, as well as for site sections) [#175](https://github.com/NCIOCPL/cgov-digital-platform/issues/175)
+* Create a common field for Site Section [#176](https://github.com/NCIOCPL/cgov-digital-platform/issues/176)
+* Attach pretty url common field with the validator [#182](https://github.com/NCIOCPL/cgov-digital-platform/issues/182) & [#180](https://github.com/NCIOCPL/cgov-digital-platform/issues/180)
+* Attach site section common field [#183](https://github.com/NCIOCPL/cgov-digital-platform/issues/183) & [#181](https://github.com/NCIOCPL/cgov-digital-platform/issues/181)
+* Path auto (url generation, pretty url) [#184](https://github.com/NCIOCPL/cgov-digital-platform/issues/184)
 * Mega Menu [#342](https://github.com/NCIOCPL/cgov-digital-platform/issues/342) 
 * Section Navigation [#343](https://github.com/NCIOCPL/cgov-digital-platform/issues/343) 
 * Desktop/Tablet Menu/Navigation [#344](https://github.com/NCIOCPL/cgov-digital-platform/issues/344) 
@@ -314,6 +321,9 @@
 ### SEO & Metadata
 * XML Sitemap Generation
 * Robots.txt
+
+### Syndication
+* Attach common fields to content types (article, home & landing page) [#210](https://github.com/NCIOCPL/cgov-digital-platform/issues/210)
 
 ### Microsite Buildout
 * Cancer.gov
