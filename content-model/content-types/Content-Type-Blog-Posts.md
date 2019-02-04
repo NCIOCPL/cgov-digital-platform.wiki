@@ -68,23 +68,23 @@ Used to assign (tag) a blog post to an already created category for that blog
 How the fields should display on the form
 * Language
 * Site Section
+* Pretty URL
 * Page Title
-* Browser Title
 * Short Title
+* Browser Title
 * Card Title
 * Meta Description
 * List Description
 * Feature Card Description
 * Blog Series
 * Author
-* Pretty URL (group with selecting site section?)
 * Intro Text
 * Body
 * Lead Image
 * Promotional Image
 * Blog Topics
 * Related Resources
-* Recommended Resources 
+* Recommended Content 
 * Citations
 * Public Use Text
 * Syndicate
