@@ -52,45 +52,28 @@ Official newsworthy statement issued from the National Cancer Institute.
 * **Cardinality:** 1 
 * **Translatable:** Yes
 
-## Form Display Order
+## Form Display Order (updated by Lindsay on 2/4)
 How the fields should display on the form
+* Language
+* Site Section
+* Pretty URL 
 * Page Title
 * Subtitle
-* Browser Title
+* Press Release Type
 * Short Title
+* Browser Title
 * Card Title
 * Meta Description
 * List Description
 * Feature Card Description
-* Pretty URL (group with selecting site section?)
 * Body
 * Lead Image
 * Promotional Image
 * Dates (Posted, Updated, Reviewed)
-* Press Release Type
+* Date Display Mode
 * Related Resources
 * Citations
 * Public Use Text
-* Search Engine Restrictions
-
-### As Is
-* Language 
-* Title
-* Browser Title
-* Short Title
-* Card Title
-* Meta Description
-* List Description
-* Feature Card Description
-* Body
-* Dates (Posted, Updated, Reviews)
-* Date Display Mode
-* Sort Date
-* Press Release Type
-* Lead Image
-* Promotional Image
-* Dates (Posted, Updated, Reviewed)
-* Press Release Type
 * Search Engine Restrictions
 
 ## Page Display
