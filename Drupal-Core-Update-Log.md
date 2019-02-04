@@ -12,3 +12,6 @@ Tons of errors:
 `Warning: Unexpected character in input:  ' in /var/www/vendor/doctrine/annotations/lib/Doctrine/Common/Annotations/TokenParser.php on line 56` 
 
 Image browser does not work -- this was one of the reasons for updating. To remove all the errors for our language  filter on the media view.
+
+### Outcome
+Abandoned update for now.
