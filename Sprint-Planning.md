@@ -284,6 +284,9 @@
 * Managed links
 * External Links
 
+### Syndication
+* Attach common fields to content types (article, home & landing page) [#210](https://github.com/NCIOCPL/cgov-digital-platform/issues/210)
+
 ### Microsite Buildout 
 * DCEG
 
@@ -310,9 +313,6 @@
 ### SEO & Metadata
 * XML Sitemap Generation
 * Robots.txt
-
-### Syndication
-* Attach common fields to content types (article, home & landing page) [#210](https://github.com/NCIOCPL/cgov-digital-platform/issues/210)
 
 ### Microsite Buildout
 * Cancer.gov
