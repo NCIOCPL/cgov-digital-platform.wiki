@@ -278,7 +278,7 @@ Users should be able to select any(?) nodes, select media types (videos, infogra
          * **Field Name:** field_override_title
          * **Label:** Override Title 
          * **Type:** Text Field
-           * **Length:** ??????????????????????
+           * **Length:** 255 characters
          * **Required:**
          * **Tooltip Text:**
          * **Cardinality:** 1
@@ -311,7 +311,7 @@ Users should be able to select any(?) nodes, select media types (videos, infogra
           * **Field Name:** field_external_link_title
           * **Label:** External Link Title
           * **Type:** Text Field
-            * **Length:** ??????????????????????????
+            * **Length:** 255 characters
           * **Required:** Yes
           * **Tooltip Text:**
           * **Cardinality:** 1
