@@ -32,7 +32,7 @@
        * Rendered entity, rendered as `Image Crop: Thumbnail`
 
 
-   * TO BE CONTINUED... (Thumbnail, Teaser?, RSS??)
+   TO BE CONTINUED... (Listings, Teaser?, RSS??)
 1. UNLESS EXPLICITLY noted, no labels should display. Never. Never ever ever. We usually control these on the front-end through templates, and usually because they do not match our front-end display label. Other times, well, they look pretty stupid.
 
 ## How To Create A Content Type
