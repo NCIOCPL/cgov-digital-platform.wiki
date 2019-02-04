@@ -38,7 +38,7 @@ Used as an override to the Navigation Name, to be displayed in the left navigati
 * Migration Rule:
 
 ### Pretty URL 
-Used as the "tail" of the URL. When building URL aliases for the section, the parent section's pretty URL path is pre-pended to this. If empty, then the page inherits the parent section's pretty URL path as its alias.
+Used as the "tail" of the URL. When building URL aliases for the section, the parent section's pretty URL path is pre-pended to this. 
 
 * **Field Name:** 
 * **Label:** Pretty URL
