@@ -181,10 +181,6 @@
 * Spanish Summaries
 * CDR Integration
 
-### Supporting Content
-* PubMed Citations
-* Non-PubMed Citations
-* Citations [#390](https://github.com/NCIOCPL/cgov-digital-platform/issues/390) [#426](https://github.com/NCIOCPL/cgov-digital-platform/issues/426) [#425](https://github.com/NCIOCPL/cgov-digital-platform/issues/425) [#206](https://github.com/NCIOCPL/cgov-digital-platform/issues/206) [#249](https://github.com/NCIOCPL/cgov-digital-platform/issues/249)
 
 ### Common Display Elements
 * Microsite Name "Area"(not www)
@@ -236,6 +232,11 @@
 * Event [#158](https://github.com/NCIOCPL/cgov-digital-platform/issues/158)
 * Infographic [#219](https://github.com/NCIOCPL/cgov-digital-platform/issues/219)
 * Video  [#419](https://github.com/NCIOCPL/cgov-digital-platform/issues/419)
+
+### Supporting Content
+* PubMed Citations
+* Non-PubMed Citations
+* Citations [#390](https://github.com/NCIOCPL/cgov-digital-platform/issues/390) [#426](https://github.com/NCIOCPL/cgov-digital-platform/issues/426) [#425](https://github.com/NCIOCPL/cgov-digital-platform/issues/425) [#206](https://github.com/NCIOCPL/cgov-digital-platform/issues/206) [#249](https://github.com/NCIOCPL/cgov-digital-platform/issues/249)
 
 ### PDQ
 * Drug Info Summaries
