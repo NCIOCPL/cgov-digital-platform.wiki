@@ -278,18 +278,21 @@ Users should be able to select any(?) nodes, select media types (videos, infogra
          * **Field Name:** field_override_title
          * **Label:** Override Title 
          * **Type:** Text Field
+           * **Length:** ??????????????????????
          * **Required:**
          * **Tooltip Text:**
          * **Cardinality:** 1
-         * **Translatable:** Yes
+         * **Translatable:** No
        * Link Entity
          * **Field Name:** field_link_entity
          * **Label:** Link Entity
-         * **Type:** 
-         * **Required:**
+         * **Type:** Entity Reference
+           * **Allowed Types:**
+             * All nodes
+         * **Required:** Yes
          * **Tooltip Text:**
-         * **Cardinality:**
-         * **Translatable:**
+         * **Cardinality:** Unlimited
+         * **Translatable:** No
    * External Link
      * **Display Name:** External Link
      * **Machine Readable Name:** cgov_external_link
@@ -298,7 +301,8 @@ Users should be able to select any(?) nodes, select media types (videos, infogra
        * External Link
           * **Field Name:** field_external_link
           * **Label:** External Link
-          * **Type:** URL
+          * **Type:** Link
+            * Only allows external links
           * **Required:**
           * **Tooltip Text:**
           * **Cardinality:** 1 
@@ -307,15 +311,8 @@ Users should be able to select any(?) nodes, select media types (videos, infogra
           * **Field Name:** field_external_link_title
           * **Label:** External Link Title
           * **Type:** Text Field
-          * **Required:**
-          * **Tooltip Text:**
-          * **Cardinality:** 1
-          * **Translatable:** Yes
-       * External Link Image
-          * **Field Name:** field_external_link_image
-          * **Label:** External Link Image
-          * **Type:** Image
-          * **Required:**
+            * **Length:** ??????????????????????????
+          * **Required:** Yes
           * **Tooltip Text:**
           * **Cardinality:** 1
           * **Translatable:** Yes
