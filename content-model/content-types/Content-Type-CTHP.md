@@ -18,6 +18,7 @@ Pathway to specific cancer type information for patients and health professional
 
 ## Fields
 ### Common Fields
+* [Site Section](Vocabularies-Site-Sections)
 * [Page Title](Common-Fields#Page-Title)
 * [Short Title](Common-Fields#Short-Title)
 * [Card Title](Common-Fields#Card-Title)
@@ -310,6 +311,8 @@ Pathway to specific cancer type information for patients and health professional
 
 ## Form Display Order
 How the fields should display on the form
+(note: placement of Site Section and Pretty URL within the form fields is intentional. With these site sections, the Page Title will provide users with better context of where this page lives)
+* Language Dropdown
 * Page Title
 * Browser Title
 * Short Title
@@ -317,16 +320,15 @@ How the fields should display on the form
 * Meta Description
 * List Description
 * Feature Card Description
-* Pretty URL (group with selecting site section?)
+* Site Section
+* Pretty URL 
 * Body
 * CTHP cards
-* Lead Image
 * Promotional Image
-* Content Dates
-* Date Display Mode
-* Public Use Text (default to unchecked)
-* Syndicate 
-* Syndication Keywords
 * Search Engine Restrictions
 
 ## Page Display
+https://www.cancer.gov/types/breast
+https://www.cancer.gov/types/breast/hp
+https://www.cancer.gov/types/colorectal
+https://www.cancer.gov/types/colorectal/hp
