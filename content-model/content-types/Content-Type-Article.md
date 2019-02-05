@@ -18,6 +18,7 @@ An information-rich content page that supports some structured information, like
 
 ## Fields
 ### Common Fields
+* [Site Section](Vocabularies-Site-Sections)
 * [Page Title](Common-Fields#Page-Title)
 * [Short Title](Common-Fields#Short-Title)
 * [Card Title](Common-Fields#Card-Title)
@@ -79,6 +80,8 @@ An information-rich content page that supports some structured information, like
 ## Form Display Order
 How the fields should display on the form
 
+* Site Section
+* Pretty URL
 * Page Title
 * Short Title
 * Browser Title
@@ -87,8 +90,6 @@ How the fields should display on the form
 * Meta Description
 * List Description
 * Feature Card Description
-
-* Pretty URL (group with selecting site section?)
 
 * Intro Text 
 * Body
