@@ -1,12 +1,3 @@
-## Items to Discuss/ Recommendations
-   3. The following are barely in use (or not in use at all) and may not be migrated - Pending convo with content owners ahead of sprint 7 (2/19):
-      * source
-      * link to source
-      * transcript
-      * runtime
-      * date display mode
-
-
 ## Naming
 * **Display Name:** Video
 * **Machine-readable Name:** cgov_video
