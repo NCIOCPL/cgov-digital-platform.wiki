@@ -181,6 +181,7 @@ Used as the "tail" of the URL. When building URL aliases for the page, the paren
   * Only allows 0-9, a-z, and - (dash)
   * When preceded by the parent section's pretty URL path, the full alias must be unique within the site
     * This includes validating against any microsite (future requirement)
+* **Tooltip Text:** Used as the last segment of the URL. Do not include slash. Leave blank if page is the designated landing page in the site section. Must be lowercase, with no space. Use hyphens to separate words. [See SEO Guidelines PDF for more details.]
 * **Cardinality:** 1
 * **Translatable:** Yes
 
