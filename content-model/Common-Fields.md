@@ -265,7 +265,23 @@ This is used on articles, factsheets, and blogs. Should be able to add multiple 
 ## Containers
 
 ### Related Resources
-Users should be able to select any(?) nodes, select media types (videos, infographics, documents)
+Users should be able to select the following content types as Related Resources:
+* Article
+* Blog Post
+* CTHP
+* Cancer Research List Page
+* Biography
+* Event
+* Infographic
+* Press Release
+* Video 
+* Video Carousel
+* File
+* Home/Landing Page
+* Mini Landing Page
+* PDQ Cancer Info Summary
+* PDQ Drug Info Summary
+* App Module
 * **Machine Readable Name** cgov_related_resources
 * **Display Name:** Related Resources
 * **Description:**
