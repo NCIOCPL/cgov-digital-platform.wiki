@@ -35,10 +35,10 @@ See [Media Type Images](Media-Type-Images#Common-Media-Fields)
   * **Field Name:** field_youtube_video_id
   * **Label:** YouTube Video ID
   * **Type:** Text (plain)
-  * Not Required (not currently required but should this be?)
+  * **Required:** Yes
   * Max Characters: 250
   * Tooltip Text: Enter the youtube ID for the video.
-  * **Translatable:** Yes
+  * **Translatable:**
 
 ### Video Templates still needed
 * Video Right, 50%, No title (gloSnVideo50NoTitleRight)
