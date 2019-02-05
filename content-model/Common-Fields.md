@@ -318,6 +318,7 @@ Users should be able to select any(?) nodes, select media types (videos, infogra
           * **Translatable:** Yes
 
 ### Recommended Content
+Header that appears above Recommended Content cards is determined on the specific content type where this common field is used.
 * **Machine Readable Name** cgov_recommended_content
 * **Display Name:** Recommended Content
 * **Description:** Only 3 should display
