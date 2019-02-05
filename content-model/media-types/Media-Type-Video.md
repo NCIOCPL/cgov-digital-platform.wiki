@@ -36,8 +36,8 @@ See [Media Type Images](Media-Type-Images#Common-Media-Fields)
   * **Label:** YouTube Video ID
   * **Type:** Text (plain)
   * **Required:** Yes
-  * Max Characters: 100
-  * Tooltip Text: Enter the youtube ID for the video.
+  * **Max Characters:** 100
+  * **Tooltip Text:** Enter the youtube ID for the video.
   * **Translatable:**
 
 ### Video Templates still needed
