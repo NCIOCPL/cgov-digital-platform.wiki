@@ -1,4 +1,5 @@
 ## Things to Discuss
+* Thumbnail card row/block – in removing lists, DCEG needs to migrate content to a mini landing page that does not display a thumbnail image crop. Can we have two options for this thumbnail card block (one that displays the image and one that does not)?
 * Remove Related Resources (as a navigation page, we shouldn't include this. If RR is needed, this should likely be an Article)
 * Potentially use paragraphs (and remove intro text field)
 
@@ -36,6 +37,7 @@ Landing page for lower-level content, which helps users navigate to child sectio
   * **Cardinality:** 
   * **Translatable:** No 
 #### Thumbnail Cards (works like home/landing pages)
+Should have two options – one that displays thumbnail image crop and one that does not.
   * **Field Name:** field_thumbnail_cards
   * **Label:** Thumbnail Cards
   * **Type:** 
