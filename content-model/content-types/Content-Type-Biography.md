@@ -100,7 +100,7 @@ Create as a repeating field so users can enter multiple titles
 * **Label:** Title 
 * **Type:** Text (plain)
 * **Required:** No
-* **Max characters:** 50 
+* **Max characters:** 150 
 * **Tooltip Text:** Official titles for roles within NCI
 * **Cardinality:** Multi
 * **Translatable:** Yes
@@ -111,7 +111,7 @@ Create as a repeating field so users can enter multiple titles
 * **Label:** Organization 1 Name
 * **Type:** Text (plain)
 * **Required:** No
-* **Max characters:** 50
+* **Max characters:** 255
 * **Tooltip Text:** Generally a Division name  
 * **Cardinality:** 1
 * **Translatable:** Yes
@@ -122,7 +122,7 @@ Create as a repeating field so users can enter multiple titles
 * **Label:** Organization 1 URL
 * **Type:** Text (plain)
 * **Required:** No
-* **Max characters:** 50
+* **Max characters:** 100
 * **Tooltip Text:** URL of organization, if applicable. Include the http://
 * **Cardinality:** 1
 * **Translatable:** Yes
@@ -133,7 +133,7 @@ Create as a repeating field so users can enter multiple titles
 * **Label:** Organization 2 Name
 * **Type:** Text (plain)
 * **Required:** No
-* **Max characters:** 50 
+* **Max characters:** 255 
 * **Tooltip Text:** Generally a Subdivision or Lab 
 * **Cardinality:** 1
 * **Translatable:** Yes
@@ -144,7 +144,7 @@ Create as a repeating field so users can enter multiple titles
 * **Label:** Organization 2 URL
 * **Type:** Text (plain)
 * **Required:** No
-* **Max characters:** 50
+* **Max characters:** 100
 * **Tooltip Text:** URL of organization, if applicable. Include the http://
 * **Cardinality:** 1
 * **Translatable:** Yes
@@ -188,7 +188,7 @@ Create as a repeating field so users can enter multiple titles
 * **Label:** Email Address 
 * **Type:** Text (plain)
 * **Required:** No
-* **Max characters:** 50
+* **Max characters:** 100
 * **Tooltip Text:** 
 * **Cardinality:** 1
 * **Translatable:** Yes
@@ -221,7 +221,7 @@ Create as a repeating field so users can enter multiple titles
 * **Label:** Scientific Publications 
 * **Type:** Text (plain)
 * **Required:** No
-* **Max characters:** 50
+* **Max characters:** Unlimited
 * **Validation Rules**
    * Valid URL
 * **Tooltip Text:** Link to individual publication or listing of scientific publications. Include the http://.  Text on front end will read “Scientific Publications” 
