@@ -25,6 +25,7 @@ A page to provide a staff member's basic information (such as title, organizatio
 * [Promotional Image](Common-Fields#Promotional-Image)
 * [Related Resources](Common-Fields#Related-Resources)
 * [Search Engine Restrictions](Common-Fields#Search-Engine-Restrictions)
+* [Recommended Content](Common-Fields#Recommended-Content)
 
 ### Unique Fields to This Content Type
 #### System Title* 
@@ -47,7 +48,7 @@ A page to provide a staff member's basic information (such as title, organizatio
 * **Max characters:** 50
 * **Tooltip Text:** 
 * **Cardinality:** 1
-* **Translatable:** Yes
+* **Translatable:** No
 
 #### Middle Name/Middle Initial 
 
@@ -58,7 +59,7 @@ A page to provide a staff member's basic information (such as title, organizatio
 * **Max characters:** 50
 * **Tooltip Text:** 
 * **Cardinality:** 1
-* **Translatable:** Yes
+* **Translatable:** No
 
 #### Last Name* 
 
@@ -69,7 +70,7 @@ A page to provide a staff member's basic information (such as title, organizatio
 * **Max characters:** 50
 * **Tooltip Text:** 
 * **Cardinality:** 1
-* **Translatable:** Yes
+* **Translatable:** No
 
 #### Prefix
 
@@ -147,15 +148,17 @@ Create as a repeating field so users can enter multiple titles
 * **Max characters:** 100
 * **Tooltip Text:** URL of organization, if applicable. Include the http://
 * **Cardinality:** 1
-* **Translatable:** Yes
+* **Translatable:** No
 
 #### Campus 
 
 * **Field Name:** field_campus
 * **Label:** Campus 
-* **Type:** Dropdown
+* **Type:** Dropdown:
+  * NCI Shady Grove Campus
+  * NIH Bethesda Campus
+  * NCI Frederick Campus
 * **Required:** No
-* **Max characters:** 50
 * **Tooltip Text:** 
 * **Cardinality:** 1
 * **Translatable:** Yes
@@ -180,7 +183,7 @@ Create as a repeating field so users can enter multiple titles
 * **Max characters:** 50 
 * **Tooltip Text:** Phone numbers should only use dashes, no parentheses. Extensions should be indicated with a comma and then ext. 555-555-5555, ext. 555      1-800-555-5555
 * **Cardinality:** 1
-* **Translatable:** Yes
+* **Translatable:** No
 
 #### Email Address 
 
@@ -191,7 +194,7 @@ Create as a repeating field so users can enter multiple titles
 * **Max characters:** 100
 * **Tooltip Text:** 
 * **Cardinality:** 1
-* **Translatable:** Yes
+* **Translatable:** No
 
 #### LinkedIn Profile handle 
 
@@ -202,7 +205,7 @@ Create as a repeating field so users can enter multiple titles
 * **Max characters:** 100
 * **Tooltip Text:** Enter just the profile name for the LinkedIn page, as it appears at the end of the profile URL:  https://www.linkedin.com/in/profilename  is profilename 
 * **Cardinality:** 1
-* **Translatable:** Yes
+* **Translatable:** No
 
 #### Twitter Profile handle 
 
@@ -213,7 +216,7 @@ Create as a repeating field so users can enter multiple titles
 * **Max characters:** 50
 * **Tooltip Text:** Enter just the twitter profile name, as it would appear at the end of the profile URL: https://www.twitter.com/profilename is profilename
 * **Cardinality:** 1
-* **Translatable:** Yes
+* **Translatable:** No
 
 #### Scientific Publications 
 
@@ -229,12 +232,12 @@ Create as a repeating field so users can enter multiple titles
 * **Translatable:** Yes
 
 
-## Other Things
-* Feature Cards (aka clickbait)
-
 ## Form Display Order
 How the fields should display on the form
-### (Lindsay to  finalize order)
+
+* Language Dropdown
+* Site Sections
+* Pretty URL
 * System Title
 * Short Title
 * Card Title
@@ -252,14 +255,13 @@ How the fields should display on the form
 * Organization 1 URL
 * Organization 2 Name
 * Organization 2 URL
-* Campus 
+* Campus dropdown 
 * Building/Room Number 
 * Phone Number 
 * Email Address 
 * LinkedIn Profile handle 
 * Twitter Profile handle 
 * Scientific Publications 
-* Pretty URL
 * Posted Date
 * Updated Date
 * Reviewed Date
