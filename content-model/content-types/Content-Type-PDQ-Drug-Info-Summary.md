@@ -39,4 +39,3 @@ Fields are loaded from PDQ Summary XML documents.
 * Updated Date
 * Public Use 
 * Syndicate (set to do not syndicate)
-* Search Engine Restrictions
