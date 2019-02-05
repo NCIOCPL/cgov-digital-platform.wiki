@@ -316,6 +316,7 @@ This is used on articles, factsheets, and blogs. Should be able to add multiple 
           * **Tooltip Text:**
           * **Cardinality:** 1
           * **Translatable:** Yes
+
 Users should be able to select the following content types as Related Resources:
 * Article
 * Blog Post
