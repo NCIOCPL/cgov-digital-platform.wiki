@@ -11,6 +11,7 @@ Landing page for a specific blog that displays a dynamic listing (in reverse chr
 
 ## Fields
 ### Common Fields
+* [Site Section](Vocabularies-Site-Sections)
 * [Page Title](Common-Fields#Page-Title)
 * [Short Title](Common-Fields#Short-Title)
 * [Card Title](Common-Fields#Card-Title)
@@ -106,6 +107,8 @@ This is the text that appears on blog posts in the blog series, above Recommende
 
 ## Form Display Order
 How the fields should display on the form
+* Language Dropdown
+* Site Section
 * Page Title
 * Browser Title
 * Short Title
@@ -117,7 +120,7 @@ How the fields should display on the form
 * Number of Posts to Display
 * Allow  Comments (checkbox)
 * About Blog (streamlined wysiwyg)
-* Pretty URL (group with selecting site section?)
+* Pretty URL 
 * Feedburner URL
 * Recommended Content Header
 * Banner Image 
