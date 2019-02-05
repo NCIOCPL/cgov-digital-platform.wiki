@@ -5,7 +5,7 @@ These pages currently do not display public use or syndication text. Can we remo
 * [Syndication Keywords](Common-Fields#Syndication-Keywords)
 
 ## Naming
-* **Display Name:** Cancer Research
+* **Display Name:** Cancer Research List Page
 * **Machine-readable Name:** cgov_cancer_research
 
 ## Description
@@ -13,6 +13,7 @@ Serves as a listing page for research articles on a specific type of cancer, whi
 
 ## Fields
 ### Common Fields
+* [Site Sections](Vocabularies-Site-Sections)
 * [Page Title](Common-Fields#Page-Title)
 * [Short Title](Common-Fields#Short-Title)
 * [Card Title](Common-Fields#Card-Title)
@@ -32,7 +33,7 @@ Serves as a listing page for research articles on a specific type of cancer, whi
 
 ### Unique Fields to This Content Type
 #### Selected Research Pages
-Users should be able to select any(?) (article, general, blog post, press release) nodes, select file media type
+Users should be able to select any(?) (article, blog post, press release) nodes, select file media type
 * **Field Name:** field_selected_research
 * **Label:** Selected Research Pages
 * **Type:** Link (TBD)
@@ -41,27 +42,25 @@ Users should be able to select any(?) (article, general, blog post, press releas
 * **Translatable:** Yes
 
 ## Form Display Order
-How the fields should display on the form
-
+How the fields should display on the form (note: placement of Site Section and Pretty URL within the form fields is intentional. With these site sections, the Page Title will provide users with better context of where this page lives) 
+* Language Dropdown
 * Page Title
 * Browser Title
 * Short Title
 * Card Title
-
 * Meta Description
 * List Description
 * Feature Card Description
-
-* Pretty URL (group with selecting site section?)
-
+* Site Section
+* Pretty URL
 * Body
 * Selected Research Pages
-
-* Dates (Posted, Updated, Reviewed)
-
+* Posted Date
+* Updated Date
+* Reviewed Date
+* Date Display Mode
 * Lead Image
 * Promotional Image
-
 * Search Engine Restrictions
 
 
