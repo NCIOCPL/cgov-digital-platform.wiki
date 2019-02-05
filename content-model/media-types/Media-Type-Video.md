@@ -1,6 +1,4 @@
 ## Items to Discuss/ Recommendations
-   1. Remove Related Resources from the video page as it's not being used.
-   2. Dates – most video pages currently on C.gov do not select a date to display (requested report to confirm for all videos). Do we want to continue to have Posted, Updated, Reviewed dates & date display mode on this content type? - Pending convo with Content Owners
    3. The following are barely in use (or not in use at all) and may not be migrated - Pending convo with content owners ahead of sprint 7 (2/19):
       * source
       * link to source
@@ -18,15 +16,23 @@ While videos are hosted on YouTube, this content type is used to embed a YouTube
 
 ## Fields
 ### Common Fields
-* Page Title
-* Short Title
-* Browser Title
-* Card Title
-* Meta Description
-* List Description
-* Feature Card Description
-* Pretty URL (group with selecting site section?)
-* Body
+* [Page Title](Common-Fields#Page-Title)
+* [Short Title](Common-Fields#Short-Title)
+* [Browser Title](Common-Fields#Browser-Title)
+* [Card Title](Common-Fields#Card-Title)
+* [Meta Description](Common-Fields#Meta-Description)
+* [List Description](Common-Fields#List-Description)
+* [Feature Card Description](Common-Fields#Feature-Card-Description)
+* [Site Sections](Vocabularies-Site-Sections)
+* [Pretty URL](Common-Fields#Pretty-URL)
+* [Body](Common-Fields#Body)
+* [Posted Date](Common-Fields#Content-Dates)
+* [Updated Date](Common-Fields#Content-Dates)
+* [Reviewed Date](Common-Fields#Content-Dates)
+* [Date Display Mode](Common-Fields#Content-Dates)
+  * Date display rules - when more than one date is selected in Date Display Mode - use the most recent of the dates selected.  Display the label of that date, and that date.  If only one is selected, show the label and the date.  If nothing is selected, no date displays.
+* [Search Engine Restrictions](Common-Fields#Search-Engine-Restrictions)
+* [Related Resources](Common-Fields#Related-Resources)
 
 See [Media Type Images](Media-Type-Images#Common-Media-Fields)
 * [Caption](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Media-Type-Images#caption)
@@ -50,6 +56,32 @@ See [Media Type Images](Media-Type-Images#Common-Media-Fields)
 * Video centered, 75%, Title (gloSnVideo75Title)
 * Video centered, 100%, No Title (gloSnVideo100NoTitle)
 * Video centered, 100%, Title (gloSnVideo100Title)
+
+### Form Display Order 
+How the fields should display on the form
+* Language Dropdown
+* Site Sections
+* Pretty URL
+* Page Title
+* Short Title
+* Browser Title
+* Card Title
+* Meta Description
+* List Description
+* Feature Card Description
+
+* YouTube ID
+* Body
+* Caption
+* YouTube Video ID
+* Original Source
+
+* Posted Date
+* Updated Date
+* Reviewed Date
+* Date Display Mode
+* Related Resources
+* Search Engine Restrictions
 
 ### Deprecated Fields:
 * Thumbnail image upload - this is a holdover from a previous video implementation? Since we use gloimage now, this does not do anything.
