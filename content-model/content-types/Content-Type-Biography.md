@@ -1,4 +1,5 @@
-**Need to discuss [Use of Feature Cards](Content-Type-Biography#Other-Things)**
+## Things to Discuss
+* Wireframe uses Recommended Content (feature cards/clickbait) at the bottom of the page. These should not have (or at least not display) a header. This is different than the requirements for the [blog series](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Content-Type-Blog-Series).
 
 ## Naming
 * **Display Name:** Biography
@@ -25,7 +26,7 @@ A page to provide a staff member's basic information (such as title, organizatio
 * [Promotional Image](Common-Fields#Promotional-Image)
 * [Related Resources](Common-Fields#Related-Resources)
 * [Search Engine Restrictions](Common-Fields#Search-Engine-Restrictions)
-* [Recommended Content](Common-Fields#Recommended-Content)
+* [Recommended Content](Common-Fields#Recommended-Content) — Biographies should **not** have/display a recommended content header (unlike [Blog Series](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Content-Type-Blog-Series))
 
 ### Unique Fields to This Content Type
 #### System Title* 
