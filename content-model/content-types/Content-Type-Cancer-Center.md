@@ -10,6 +10,7 @@ A page to display cancer center information.
 
 ## Fields
 ### Common Fields
+* [Site Section](Vocabularies-Site-Sections)
 * [Short Title](Common-Fields#Short-Title)
 * [Card Title](Common-Fields#Card-Title)
 * [Browser Title](Common-Fields#Browser-Title)
@@ -238,7 +239,7 @@ Displays below title of page (institution name). See wireframe link at the botto
 * **Translatable:** No
 
 ## Form Display Order
-
+* Site Section
 * Institution Name
 * Sort Title
 * Short Title
@@ -247,7 +248,6 @@ Displays below title of page (institution name). See wireframe link at the botto
 * Meta Description
 * List Description
 * Feature Card Description
-
 * Parent University/Institution Name 
 * Institution Type 
 * Organization Head Name
@@ -264,7 +264,6 @@ Displays below title of page (institution name). See wireframe link at the botto
 * Phone 2 Number
 * Website Title 
 * Website URL
-
 * Body
 * Lead Image
 * Promotional Image
