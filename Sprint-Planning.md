@@ -57,15 +57,8 @@
 * Mobile Menu/Navigation [#345](https://github.com/NCIOCPL/cgov-digital-platform/issues/345) 
 * Breadcrumbs on Desktop and Tablet [#346](https://github.com/NCIOCPL/cgov-digital-platform/issues/346) 
 
-### Application Modules (Sarina)
-* Sitewide Search [#484](https://github.com/NCIOCPL/cgov-digital-platform/issues/484) 
-* Results Page [#292](https://github.com/NCIOCPL/cgov-digital-platform/issues/292) 
-* Best Bets Display [#294](https://github.com/NCIOCPL/cgov-digital-platform/issues/294) [#291](https://github.com/NCIOCPL/cgov-digital-platform/issues/291) [#485](https://github.com/NCIOCPL/cgov-digital-platform/issues/485) 
-* Definition Match [#293](https://github.com/NCIOCPL/cgov-digital-platform/issues/293) 
-
 ### Content Types (Adrian/Bryan/Brendan)
 * Landing Page Components (feature cards [#308](https://github.com/NCIOCPL/cgov-digital-platform/issues/308), guide cards [#309](https://github.com/NCIOCPL/cgov-digital-platform/issues/309), image banner [#310](https://github.com/NCIOCPL/cgov-digital-platform/issues/310))
-* Mini Landing Page (Topic Page content type will migrate into this) [#461](https://github.com/NCIOCPL/cgov-digital-platform/issues/461) 
 
 ### Common Image fields for content types (Bryan)
 * Attach Images to Home/Landing [#244](https://github.com/NCIOCPL/cgov-digital-platform/issues/244)
@@ -73,7 +66,7 @@
 ### Cancer-Center (Sarina)
 * Create Cancer Center Content Type [#156](https://github.com/NCIOCPL/cgov-digital-platform/issues/156) 
 
-### Blogs (Brian)
+### Blogs (Dion)
 * Blogs [#347](https://github.com/NCIOCPL/cgov-digital-platform/issues/347)
 * Blog Definition [#348](https://github.com/NCIOCPL/cgov-digital-platform/issues/348)
 * Blog Post Content Type [#154](https://github.com/NCIOCPL/cgov-digital-platform/issues/154) 
@@ -119,7 +112,7 @@
 * Build data structure [#165](https://github.com/NCIOCPL/cgov-digital-platform/issues/165)
 * Define & Implement PDQ workflow [#166](https://github.com/NCIOCPL/cgov-digital-platform/issues/166)
 
-### Security and Access (Blair?)
+### Security and Access (Blair)
 * NIH Login Authentication [#505](https://github.com/NCIOCPL/cgov-digital-platform/issues/505) 
 * NIH Federated Login [#506](https://github.com/NCIOCPL/cgov-digital-platform/issues/506) 
 * Single Sign On (SSO) [#507](https://github.com/NCIOCPL/cgov-digital-platform/issues/507) 
@@ -156,10 +149,13 @@
 * Paul Acre (Available 1/28 at 75%???)
 
 ### Content Types (Adrian/Brendan)
-* Cancer Types Landing page with A-Z List [#330](https://github.com/NCIOCPL/cgov-digital-platform/issues/330)
+* Biography [#418](https://github.com/NCIOCPL/cgov-digital-platform/issues/418)
+* Infographic [#219](https://github.com/NCIOCPL/cgov-digital-platform/issues/219)
+* Video  [#419](https://github.com/NCIOCPL/cgov-digital-platform/issues/419)* Cancer Types Landing page with A-Z List [#330](https://github.com/NCIOCPL/cgov-digital-platform/issues/330)
 * Spanish Grants Landing page [#332](https://github.com/NCIOCPL/cgov-digital-platform/issues/332)
 * Landing Page - News & Events Layout
 * Cancer Research Page [#162](https://github.com/NCIOCPL/cgov-digital-platform/issues/162)
+* Mini Landing Page (Topic Page content type will migrate into this) [#461](https://github.com/NCIOCPL/cgov-digital-platform/issues/461) 
 
 ### Press Release (Brian)
 * Press Release Content Type [#155](https://github.com/NCIOCPL/cgov-digital-platform/issues/155)
@@ -167,6 +163,17 @@
 * Press Release RSS Feed [#298](https://github.com/NCIOCPL/cgov-digital-platform/issues/298)
 * Listing Block for landing pages [#299](https://github.com/NCIOCPL/cgov-digital-platform/issues/299)
 * Contact Us Block [#300](https://github.com/NCIOCPL/cgov-digital-platform/issues/300)
+
+### Blogs (Dion)
+* Recommended Content (Clickbait) [#447](https://github.com/NCIOCPL/cgov-digital-platform/issues/447) [#450](https://github.com/NCIOCPL/cgov-digital-platform/issues/450) 
+* Blog Navigation (Prev/Next) [#349](https://github.com/NCIOCPL/cgov-digital-platform/issues/349)
+* Topic Taxonomy [#350](https://github.com/NCIOCPL/cgov-digital-platform/issues/350)
+* Blog Landing Page (Blog Series)[#153](https://github.com/NCIOCPL/cgov-digital-platform/issues/153)
+* Featured Posts[#462](https://github.com/NCIOCPL/cgov-digital-platform/issues/462) 
+* Blog Archive [#351](https://github.com/NCIOCPL/cgov-digital-platform/issues/351)
+* Blog Category [#352](https://github.com/NCIOCPL/cgov-digital-platform/issues/352)
+* Blog RSS Feeds [#356](https://github.com/NCIOCPL/cgov-digital-platform/issues/356)
+* Blog Commenting (Disqus) [#357](https://github.com/NCIOCPL/cgov-digital-platform/issues/357)
 
 ### Cancer Type Home Pages
 * Cancer type homepages [#152](https://github.com/NCIOCPL/cgov-digital-platform/issues/152)
@@ -176,11 +183,11 @@
 * Overview "Card"
 * Cancer Research Page
 
-### PDQ
+### PDQ (Bob/Blair)
 * Patient and Health Professional Summary Presentation
 * Spanish Summaries
 * CDR Integration
-
+* Drug Info Summaries
 
 ### Common Display Elements
 * Microsite Name "Area"(not www)
@@ -196,7 +203,7 @@
 ### WYSIWYG Functionality - Embedded Node (Bryan)
 * Inline Feature Card [#301](https://github.com/NCIOCPL/cgov-digital-platform/issues/301)
 
-### SEO & Metadata (Dion)
+### SEO & Metadata (TBD)
 * Open Graph Tags [#197](https://github.com/NCIOCPL/cgov-digital-platform/issues/197)
 * SEO Metadata [#185](https://github.com/NCIOCPL/cgov-digital-platform/issues/185)
 * href lang (metadata toggle between English & Spanish) [#195](https://github.com/NCIOCPL/cgov-digital-platform/issues/195)
@@ -210,7 +217,7 @@
 * Sitewide Search API Integration [#212](https://github.com/NCIOCPL/cgov-digital-platform/issues/212)
 * Best Bets API [#213](https://github.com/NCIOCPL/cgov-digital-platform/issues/213)
 
-### APIs and Loaders
+### APIs and Loaders (Bob)
 **Drug Dictionary + autosuggest [#215](https://github.com/NCIOCPL/cgov-digital-platform/issues/215)**
 
 ## Sprint 7: 2/19 - 3/1
@@ -228,18 +235,19 @@
 * Brian Gallagher (100%)
 
 ### Content Type
-* Biography [#418](https://github.com/NCIOCPL/cgov-digital-platform/issues/418)
 * Event [#158](https://github.com/NCIOCPL/cgov-digital-platform/issues/158)
-* Infographic [#219](https://github.com/NCIOCPL/cgov-digital-platform/issues/219)
-* Video  [#419](https://github.com/NCIOCPL/cgov-digital-platform/issues/419)
 
 ### Supporting Content
 * PubMed Citations
 * Non-PubMed Citations
 * Citations [#390](https://github.com/NCIOCPL/cgov-digital-platform/issues/390) [#426](https://github.com/NCIOCPL/cgov-digital-platform/issues/426) [#425](https://github.com/NCIOCPL/cgov-digital-platform/issues/425) [#206](https://github.com/NCIOCPL/cgov-digital-platform/issues/206) [#249](https://github.com/NCIOCPL/cgov-digital-platform/issues/249)
 
-### PDQ
-* Drug Info Summaries
+### Application Modules (Sarina)
+* Sitewide Search [#484](https://github.com/NCIOCPL/cgov-digital-platform/issues/484) 
+* Results Page [#292](https://github.com/NCIOCPL/cgov-digital-platform/issues/292) 
+* Best Bets Display [#294](https://github.com/NCIOCPL/cgov-digital-platform/issues/294) [#291](https://github.com/NCIOCPL/cgov-digital-platform/issues/291) [#485](https://github.com/NCIOCPL/cgov-digital-platform/issues/485) 
+* Definition Match [#293](https://github.com/NCIOCPL/cgov-digital-platform/issues/293) 
+
 
 ### Redirects
 * 301 Redirects
