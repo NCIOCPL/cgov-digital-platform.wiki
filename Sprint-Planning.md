@@ -12,7 +12,6 @@
 
 ### Begin Navigation Structure (Adrian)
 * Navigation Structure Epic [#341](https://github.com/NCIOCPL/cgov-digital-platform/issues/341)
-* Attach common fields to content types (article, home & landing page) [#211](https://github.com/NCIOCPL/cgov-digital-platform/issues/211) (#211 completed in Sprint 3)
 
 ### Articles (Adrian/Brendan)
 * Article Epic [#116](https://github.com/NCIOCPL/cgov-digital-platform/issues/116)
@@ -60,6 +59,7 @@
 
 ### Common Image fields for content types (Bryan)
 * Technical Item: Create the Common Image reference fields [#421](https://github.com/NCIOCPL/cgov-digital-platform/issues/421)
+ * Technical Item: Create Common Media Fields [#416](https://github.com/NCIOCPL/cgov-digital-platform/issues/416)
 
 ### Home/Landing Page rev 2 [#168](https://github.com/NCIOCPL/cgov-digital-platform/issues/168) (Bryan)
 * Build out Home/Landing Page using Paragraphs Module, using Asymmetrical Translation Widget
