@@ -19,6 +19,7 @@
   * Article Date [#129](https://github.com/NCIOCPL/cgov-digital-platform/issues/129)
   * Public Use Text Field on Article [#251](https://github.com/NCIOCPL/cgov-digital-platform/issues/251)
   * View Article Page [#138](https://github.com/NCIOCPL/cgov-digital-platform/issues/138)
+  * Technical Item: Create Article Image Medium Template [#453](https://github.com/NCIOCPL/cgov-digital-platform/issues/453)
 
 ### PDQ Cancer Info Summary (Bob, Blair)
 * Define data structure of PDQ summary (Bob, Blair) – [#257](https://github.com/NCIOCPL/cgov-digital-platform/issues/257), [#258](https://github.com/NCIOCPL/cgov-digital-platform/issues/258) 
