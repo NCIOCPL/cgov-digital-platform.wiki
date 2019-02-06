@@ -21,6 +21,7 @@
   * View Article Page [#138](https://github.com/NCIOCPL/cgov-digital-platform/issues/138)
   * Technical Item: Create Article Image Medium Template [#453](https://github.com/NCIOCPL/cgov-digital-platform/issues/453)
   * Attach Article/Promo Image fields to Article content type [#245] (https://github.com/NCIOCPL/cgov-digital-platform/issues/245)
+* PMO Dry Run Content for 1/10/2019 [#460](https://github.com/NCIOCPL/cgov-digital-platform/issues/460)
 
 ### Image Media Type (Bryan)
 * Build Image Media Type [#114](https://github.com/NCIOCPL/cgov-digital-platform/issues/114)
