@@ -29,6 +29,8 @@
   * Technical Item: Create the Common Image reference field [#421](https://github.com/NCIOCPL/cgov-digital-platform/issues/421)
   * Technical Item: Create Common Media Fields [#416](https://github.com/NCIOCPL/cgov-digital-platform/issues/416)
 
+### Press Release (Brian)
+* Press Release Content Type [#155](https://github.com/NCIOCPL/cgov-digital-platform/issues/155)
 
 ### PDQ Cancer Info Summary (Bob, Blair)
 * Define data structure of PDQ summary (Bob, Blair) – [#257](https://github.com/NCIOCPL/cgov-digital-platform/issues/257), [#258](https://github.com/NCIOCPL/cgov-digital-platform/issues/258) 
@@ -170,7 +172,6 @@
 * Mini Landing Page (Topic Page content type will migrate into this) [#461](https://github.com/NCIOCPL/cgov-digital-platform/issues/461) 
 
 ### Press Release (Brian)
-* Press Release Content Type [#155](https://github.com/NCIOCPL/cgov-digital-platform/issues/155)
 * Press Release Listings Page (and listing by year) [#297](https://github.com/NCIOCPL/cgov-digital-platform/issues/297)
 * Press Release RSS Feed [#298](https://github.com/NCIOCPL/cgov-digital-platform/issues/298)
 * Listing Block for landing pages [#299](https://github.com/NCIOCPL/cgov-digital-platform/issues/299)
