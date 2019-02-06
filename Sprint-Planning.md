@@ -16,8 +16,8 @@
 
 ### Content Types (Adrian/Brendan)
 * Article Epic [#116](https://github.com/NCIOCPL/cgov-digital-platform/issues/116)
-* Article Date [#129](https://github.com/NCIOCPL/cgov-digital-platform/issues/129)
-* Public Use Text Field on Article [#251](https://github.com/NCIOCPL/cgov-digital-platform/issues/251)
+  * Article Date [#129](https://github.com/NCIOCPL/cgov-digital-platform/issues/129)
+  * Public Use Text Field on Article [#251](https://github.com/NCIOCPL/cgov-digital-platform/issues/251)
   * View Article Page [#138](https://github.com/NCIOCPL/cgov-digital-platform/issues/138)
 
 ### PDQ Cancer Info Summary (Bob, Blair)
