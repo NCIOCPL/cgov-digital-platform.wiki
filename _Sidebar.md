@@ -1,7 +1,7 @@
 * [Drupal Issues Watchlist](Drupal-Issues-Watchlist)
 * [Onboarding](Onboarding)
 * Our SOPs
-  * [Deploying Code to an ODE](Deploying-Code-to-an-ODE)
+  * [Building and Deploying Artifacts to AC](Building-and-Deploying-Artifacts-to-AC)
   * [Source Control](Project-Git-Process)
   * [Module Development](Drupal-Design-Module-Development)
   * [Pipelines](Pipelines-Configuration)
