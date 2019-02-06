@@ -37,6 +37,19 @@
 * Press Release Field - Subtitle [#441](https://github.com/NCIOCPL/cgov-digital-platform/issues/441)
 * Attach Public Use Text Field to Press Release [#391](https://github.com/NCIOCPL/cgov-digital-platform/issues/391)
 * Change PR.SER field to single value SELECT list [#427](https://github.com/NCIOCPL/cgov-digital-platform/issues/427)
+
+### Workflow (Bob)
+* Workflow: Content editors can delete content that is in an archived state [#385](https://github.com/NCIOCPL/cgov-digital-platform/issues/385
+
+### Demo Site Assets (Lindsay)
+* Back to Top - www. Demo Assets [#314](https://github.com/NCIOCPL/cgov-digital-platform/issues/314)
+* Footer - www. Demo Assets [#315](https://github.com/NCIOCPL/cgov-digital-platform/issues/315)
+* Utility Bar - www. Demo Assets [#313](https://github.com/NCIOCPL/cgov-digital-platform/issues/313)
+* Banner - www. Demo Assets [#312](https://github.com/NCIOCPL/cgov-digital-platform/issues/312)
+* Footer - Microsite Demo Assets [#305](https://github.com/NCIOCPL/cgov-digital-platform/issues/305)
+* Utility Bar - Microsite Demo Assets [#303](https://github.com/NCIOCPL/cgov-digital-platform/issues/303)
+* Banner - Microsite Demo Assets [#302](https://github.com/NCIOCPL/cgov-digital-platform/issues/302)
+* Back to Top - Microsite Demo Assets [#304](https://github.com/NCIOCPL/cgov-digital-platform/issues/304)
 * 
 
 ### PDQ Cancer Info Summary (Bob, Blair)
