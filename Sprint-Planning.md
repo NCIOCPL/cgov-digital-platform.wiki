@@ -31,6 +31,13 @@
 
 ### Press Release (Brian)
 * Press Release Content Type [#155](https://github.com/NCIOCPL/cgov-digital-platform/issues/155)
+* Change to Press Release Type Field [#440](https://github.com/NCIOCPL/cgov-digital-platform/issues/440)
+* Attach Article/Promo Image fields to Press Release content type [#389](https://github.com/NCIOCPL/cgov-digital-platform/issues/389)
+* Remove Press Release Field - Sort Date [#442](https://github.com/NCIOCPL/cgov-digital-platform/issues/442)
+* Press Release Field - Subtitle [#441](https://github.com/NCIOCPL/cgov-digital-platform/issues/441)
+* Attach Public Use Text Field to Press Release [#391](https://github.com/NCIOCPL/cgov-digital-platform/issues/391)
+* Change PR.SER field to single value SELECT list [#427](https://github.com/NCIOCPL/cgov-digital-platform/issues/427)
+* 
 
 ### PDQ Cancer Info Summary (Bob, Blair)
 * Define data structure of PDQ summary (Bob, Blair) – [#257](https://github.com/NCIOCPL/cgov-digital-platform/issues/257), [#258](https://github.com/NCIOCPL/cgov-digital-platform/issues/258) 
