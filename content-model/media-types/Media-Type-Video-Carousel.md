@@ -19,15 +19,46 @@ A set of related videos put together in one collection that can be added to a pa
 * [Meta Description](Common-Fields#Meta-Description)
 * [List Description](Common-Fields#List-Description)
 * [Feature Card Description](Common-Fields#Feature-Card-Description)
+* [Site Sections](Vocabularies-Site-Sections)
 * [Pretty URL](Common-Fields#Pretty-URL)
 * [Posted Date](Common-Fields#Content-Dates)
 * [Updated Date](Common-Fields#Content-Dates)
 * [Reviewed Date](Common-Fields#Content-Dates)
 * [Date Display Mode](Common-Fields#Content-Dates)
 * [Body](Common-Fields#body)
+* [Related Resources](Common-Fields#Related-Resources)
 * [Search Engine Restrictions](Common-Fields#search-engine-restrictions)
 
 ### Local Fields
-* YouTube Playlist ID
+#### YouTube Playlist ID
+  * **Field Name:** field_youtube_playlist_id
+  * **Label:** YouTube Playlist ID
+  * **Type:** Text (plain)
+  * **Required:** Yes
+  * **Max Characters:** 100
+  * **Translatable:**
 
 ## Form Display Order
+How the fields should display on the form:
+* Language Dropdown
+* Site Section
+* Pretty URL
+* Page Title
+* Short Title
+* Browser Title
+* Card Title
+* Meta Description
+* List Description
+* Feature Card Description
+* YouTube Playlist ID
+* Body
+* Posted Date
+* Updated Date
+* Reviewed Date
+* Date Display Mode
+* Related Resources
+* Search Engine Restrictions
+
+## Page Display
+Playlist with more than 2 videos: https://www.cancer.gov/about-nci/leadership/director/lowy-social-media-clips
+Playlist with 2 videos: https://www.cancer.gov/research/nci-role/partners-collaborators/research-and-funding-partnerships-playlist
