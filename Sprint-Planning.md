@@ -14,13 +14,21 @@
 * Navigation Structure Epic [#341](https://github.com/NCIOCPL/cgov-digital-platform/issues/341)
 * Attach common fields to content types (article, home & landing page) [#211](https://github.com/NCIOCPL/cgov-digital-platform/issues/211) (#211 completed in Sprint 3)
 
-### Content Types (Adrian/Brendan)
+### Articles (Adrian/Brendan)
 * Article Epic [#116](https://github.com/NCIOCPL/cgov-digital-platform/issues/116)
   * Article Date [#129](https://github.com/NCIOCPL/cgov-digital-platform/issues/129)
   * Public Use Text Field on Article [#251](https://github.com/NCIOCPL/cgov-digital-platform/issues/251)
   * View Article Page [#138](https://github.com/NCIOCPL/cgov-digital-platform/issues/138)
   * Technical Item: Create Article Image Medium Template [#453](https://github.com/NCIOCPL/cgov-digital-platform/issues/453)
   * Attach Article/Promo Image fields to Article content type [#245] (https://github.com/NCIOCPL/cgov-digital-platform/issues/245)
+
+### Image Media Type (Bryan)
+* Build Image Media Type [#114](https://github.com/NCIOCPL/cgov-digital-platform/issues/114)
+  * Technical Item: Create Image Media Type Entity [#420](https://github.com/NCIOCPL/cgov-digital-platform/issues/420)
+  * Technical Item: Create the image workflow [#431](https://github.com/NCIOCPL/cgov-digital-platform/issues/431)
+  * Technical Item: Create the Common Image reference field [#421](https://github.com/NCIOCPL/cgov-digital-platform/issues/421)
+  * Technical Item: Create Common Media Fields [#416](https://github.com/NCIOCPL/cgov-digital-platform/issues/416)
+
 
 ### PDQ Cancer Info Summary (Bob, Blair)
 * Define data structure of PDQ summary (Bob, Blair) – [#257](https://github.com/NCIOCPL/cgov-digital-platform/issues/257), [#258](https://github.com/NCIOCPL/cgov-digital-platform/issues/258) 
