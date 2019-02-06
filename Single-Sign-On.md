@@ -7,12 +7,13 @@ The CancerGov digital platform integrates with the NIH single sign on system usi
 ## Acquia Support Docs for SimpleSaml
 * [Older SimpleSAMLphp configurations do not account for on-demand environments](https://support.acquia.com/hc/en-us/articles/360008830834-Older-SimpleSAMLphp-configurations-do-not-account-for-on-demand-environments)
 
+Setup notes from Forrest Livengood
 >  We have some general docs around setting up SimpleSAMLphp for SSO here: https://docs.acquia.com/resource/using-simplesamlphp-acquia-cloud-site/
-
+> 
 > One of the most important parts on that page is the snippet you can include or paste into the bottom of the /simplesamlphp/config/config.php file: https://raw.githubusercontent.com/acquia/blt/9.x/scripts/simplesamlphp/acquia_config.php
-
+> 
 > That snippet handles the connection to the database on Acquia Cloud. The database is used to store information about the user sessions.
-
+> 
 > A partner of ours has a very in-depth writeup of the process here: https://www.chapterthree.com/blog/how-to-configure-simplesamlphp-for-drupal-8-on-acquia
 
 
