@@ -59,9 +59,7 @@
 * Define data structure of PDQ summary (Bob, Blair) – [#257](https://github.com/NCIOCPL/cgov-digital-platform/issues/257), [#258](https://github.com/NCIOCPL/cgov-digital-platform/issues/258) 
 
 ### Common Image fields for content types (Bryan)
-* Create Promo Image [#169](https://github.com/NCIOCPL/cgov-digital-platform/issues/169)
-* Create Article Image [#170](https://github.com/NCIOCPL/cgov-digital-platform/issues/170)
-* Attach Images to Article [#245](https://github.com/NCIOCPL/cgov-digital-platform/issues/245)
+* Technical Item: Create the Common Image reference fields [#421](https://github.com/NCIOCPL/cgov-digital-platform/issues/421)
 
 ### Home/Landing Page rev 2 [#168](https://github.com/NCIOCPL/cgov-digital-platform/issues/168) (Bryan)
 * Build out Home/Landing Page using Paragraphs Module, using Asymmetrical Translation Widget
