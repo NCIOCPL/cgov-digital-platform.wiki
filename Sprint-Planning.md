@@ -51,7 +51,9 @@
 * Utility Bar - Microsite Demo Assets [#303](https://github.com/NCIOCPL/cgov-digital-platform/issues/303)
 * Banner - Microsite Demo Assets [#302](https://github.com/NCIOCPL/cgov-digital-platform/issues/302)
 * Back to Top - Microsite Demo Assets [#304](https://github.com/NCIOCPL/cgov-digital-platform/issues/304)
-* 
+
+### Default Content on Install (Adrian/Brendan)
+* Technical Item: Import and Place block_content through YAML Content module [#353](https://github.com/NCIOCPL/cgov-digital-platform/issues/353)
 
 ### PDQ Cancer Info Summary (Bob, Blair)
 * Define data structure of PDQ summary (Bob, Blair) – [#257](https://github.com/NCIOCPL/cgov-digital-platform/issues/257), [#258](https://github.com/NCIOCPL/cgov-digital-platform/issues/258) 
