@@ -60,10 +60,9 @@ How the fields should display on the form
 * Meta Description
 * List Description
 * Feature Card Description
-* YouTube ID
+* YouTube Video ID
 * Body
 * Caption
-* YouTube Video ID
 * Original Source
 * Posted Date
 * Updated Date
