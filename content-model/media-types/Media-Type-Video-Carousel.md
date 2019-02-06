@@ -60,5 +60,5 @@ How the fields should display on the form:
 * Search Engine Restrictions
 
 ## Page Display
-Playlist with more than 2 videos: https://www.cancer.gov/about-nci/leadership/director/lowy-social-media-clips
-Playlist with 2 videos: https://www.cancer.gov/research/nci-role/partners-collaborators/research-and-funding-partnerships-playlist
+* Playlist with more than 2 videos: https://www.cancer.gov/about-nci/leadership/director/lowy-social-media-clips
+* Playlist with 2 videos: https://www.cancer.gov/research/nci-role/partners-collaborators/research-and-funding-partnerships-playlist
