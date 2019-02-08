@@ -11,7 +11,8 @@
 2. Make sure your develop branch is up to date (`fetch upstream && merge upstream/develop`)
 3. `composer cgov-clean` to remove current packages
 4. `composer install` to install a fresh set
-
+5. Checkout a new branch e.g `git checkout -b ticket/123-update-pkg-name`
+6. 
 
 ## Steps to Update Drupal Core
 
