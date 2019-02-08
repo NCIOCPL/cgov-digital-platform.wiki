@@ -19,3 +19,4 @@ Setup notes from Forrest Livengood
 My own notes:
 
 1. `composer require simplesamlphp/simplesamlphp`. (For me, this requires increasing the PHP memory limit.)
+2. `composer require drupal/simplesamlphp_auth`
