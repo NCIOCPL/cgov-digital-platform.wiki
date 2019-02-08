@@ -20,6 +20,7 @@
      * Does the site look like a web site?
    * `blt test`
      * Did the tests pass?
+   * Review the changes to `composer.lock.json` at a high-level. Check and see if only those items you expected were updated. (e.g. if you update the acquia connector module you should not see an update to Drupal core.)
 8. If testing works, commit your code and submit a PR
 
 ## Steps to Update Drupal Core
