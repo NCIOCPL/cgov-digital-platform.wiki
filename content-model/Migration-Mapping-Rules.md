@@ -1,3 +1,8 @@
+##Site section migration rules
+RULES:
+1. If the navon Nav Label is set, make that the name
+2. If not use the short title of the nav landing page
+3. if there is no nav landing page use the Section name. (I think that ends up being the same as the folder name) 
 ## Descriptions
 * Meta-description goes to Meta-description
   * If meta-description is empty, push long description to meta-description
