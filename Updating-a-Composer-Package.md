@@ -4,6 +4,9 @@
 
 ## Steps to Update a Composer Package
 1. Checkout your develop branch
+2. Make sure your develop branch is up to date (`fetch upstream && merge upstream/develop`)
+3. `composer cgov-clean` to remove current packages
+4. `composer install` to install a fresh set
 
 
 ## Steps to Update Drupal Core
