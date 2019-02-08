@@ -7,6 +7,8 @@
 ***
 
 ## Steps to Update a Composer Package
+1. Make sure the package that you are updating does not have any patches defined in our composer.json.
+   * If it does, abort and document how to re-roll the patch...
 1. Checkout your develop branch
 2. Make sure your develop branch is up to date (`fetch upstream && merge upstream/develop`)
 3. `composer cgov-clean` to remove current packages
@@ -23,5 +25,8 @@
      * Did the tests pass?
 8. If testing works, commit your code and submit a PR
 
-## Steps to Update Drupal Core
+## Steps to Update Drupal Core (*for dev branch*)
+1. Review Patches
+1. Do Stuff <TBD>
+1. Update the [core upgrade log](Drupal-Core-Update-Log).
 
