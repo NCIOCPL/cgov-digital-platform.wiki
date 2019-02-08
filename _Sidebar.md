@@ -2,6 +2,7 @@
 * [Onboarding](Onboarding)
 * Our SOPs
   * [Building and Deploying Artifacts to AC](Building-and-Deploying-Artifacts-to-AC)
+  * [Updating a Composer Package](Updating-a-Composer-Package)
   * [Source Control](Project-Git-Process)
   * [Module Development](Drupal-Design-Module-Development)
   * [Pipelines](Pipelines-Configuration)
