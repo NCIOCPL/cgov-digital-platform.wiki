@@ -1,7 +1,7 @@
 
 ```diff
 - ¡¡¡¡¡NEVER RUN `composer update` EVER!!!!!
-- ## ¡¡¡¡¡NEVER try to update a composer package without having done an install first!!!!!
+- ¡¡¡¡¡NEVER try to update a composer package without having done an install first!!!!!
 ```
 
 ***
