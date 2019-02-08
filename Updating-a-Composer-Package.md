@@ -14,6 +14,13 @@
 5. Checkout a new branch e.g `git checkout -b ticket/123-update-pkg-name`
 6. Upgrade your package: `composer require <PACKAGE_NAME>:<VERSION> --update-with-dependencies`
    * E.g. `composer require drupal/acquia_connector:^1.16 --update-with-dependencies`
+7. Test, including, but not limited to:
+   * `blt cgov:rebuild-feq && blt cgov:reinstall --no-interaction`
+     * Did drupal install correctly, did the content load?
+     * Does the site look like a web site?
+   * `blt test`
+     * Did the tests pass?
+8. If testing works, commit your code and submit a PR
 
 ## Steps to Update Drupal Core
 
