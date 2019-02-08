@@ -1,4 +1,7 @@
-# ¡¡¡¡¡NEVER RUN `composer update` EVER!!!!!
+
+```diff
+- ¡¡¡¡¡NEVER RUN `composer update` EVER!!!!!
+```
 ## ¡¡¡¡¡NEVER try to update a composer package without having done an install first!!!!! 
 ***
 
