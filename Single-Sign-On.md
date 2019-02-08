@@ -16,4 +16,6 @@ Setup notes from Forrest Livengood
 > 
 > A partner of ours has a very in-depth writeup of the process here: https://www.chapterthree.com/blog/how-to-configure-simplesamlphp-for-drupal-8-on-acquia
 
+My own notes:
 
+1. `composer require simplesamlphp/simplesamlphp`. (For me, this requires increasing the PHP memory limit.)
