@@ -15,12 +15,12 @@
 6. Upgrade your package: `composer require <PACKAGE_NAME>:<VERSION> --update-with-dependencies`
    * E.g. `composer require drupal/acquia_connector:^1.16 --update-with-dependencies`
 7. Test, including, but not limited to:
+   * Review the changes to `composer.lock.json` at a high-level. Check and see if only those items you expected were updated. (e.g. if you update the acquia connector module you should not see an update to Drupal core.)
    * `blt cgov:rebuild-feq && blt cgov:reinstall --no-interaction`
      * Did drupal install correctly, did the content load?
      * Does the site look like a web site?
    * `blt test`
      * Did the tests pass?
-   * Review the changes to `composer.lock.json` at a high-level. Check and see if only those items you expected were updated. (e.g. if you update the acquia connector module you should not see an update to Drupal core.)
 8. If testing works, commit your code and submit a PR
 
 ## Steps to Update Drupal Core
