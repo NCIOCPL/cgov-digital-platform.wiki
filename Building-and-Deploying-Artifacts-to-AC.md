@@ -17,6 +17,7 @@ High-level Process
    1. `cd ~`
    2. Ensure that the two files, `cgov-drupal-users.yml` and `slack_settings` exist in the home directory.
       * If they do not exist, *STOP!* Feel free to document how to update those files if this happens to you.
+        * Basically, copy the two files from the dev server.
    3. Log out.
 10. Go back to the main application screen where the listing of environments are.
 11. Go to your environment's card and click the `Switch Code` button (it is the one with the two arrows)
