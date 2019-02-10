@@ -1,7 +1,11 @@
 High-level Process
 1. Develop something on your own branch
 2. Create a Pull Request into a branch within the NCIOCPL/cgov-digital-platform repository.
-3. Wait for the status checks to pass. 
+3. Wait for the status checks to pass.
+4. Spin up an ODE and let the product team know which environment to review
+5. Begin Review Cycle
+   1. Product team reviews work and requests changes
+   2. Developers make changes pushing to their branch
 
 ## Spinning Up an On-Demand Environment (ODE)
 1. Login to the cloud dashboard, and go to the `ncigovcd` application.
