@@ -158,7 +158,7 @@ How the fields should display on the form
 ### Section Navigation Rules
 * If a Site Section does not have a "Landing Page" then the Site Section will not show in any navigation.
   * Additionally none of its children will not show in navigation as well.
-* 
+* Example: https://www.cancer.gov/research/key-initiatives/ras — If a Site Section should not display as a child in its parent section, it should be set to hide in section nav and show as nav root.
 
 ### Main Navigation Rules
 
