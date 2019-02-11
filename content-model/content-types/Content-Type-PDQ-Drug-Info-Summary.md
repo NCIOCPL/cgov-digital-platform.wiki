@@ -35,9 +35,10 @@ Fields are loaded from PDQ Summary XML documents.
 * Language dropdown
 * PDQ URL (this is set in the CDR, but should be visible to Drupal users)
 * Page Title
-* Meta Description
 * CDR ID
+* Meta Description
 * Body
 * Posted Date
 * Updated Date
 * Syndicate (set to do not syndicate)
+* Syndication Keywords
