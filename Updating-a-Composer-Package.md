@@ -28,5 +28,7 @@
 ## Steps to Update Drupal Core (*for dev branch*)
 1. Review Patches
 1. Do Stuff <TBD>
+1. `composer require drupal/core:^8.7.0 --update-with-dependencies`
+   * if you see `The package has modified files:` answer *yes* to discarding the changes. These were most likely files that patched after the last update. (I assume you did not edit your core by hand...)
 1. Update the [core upgrade log](Drupal-Core-Update-Log).
 
