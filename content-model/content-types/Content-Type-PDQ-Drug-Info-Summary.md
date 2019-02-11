@@ -18,11 +18,15 @@ Fields are loaded from PDQ Summary XML documents.
 * [Public Use](Common-Fields#public-use) Always set false
 * [Meta Description](Common-Fields#meta-description) - load from `/DrugInformationSummary/DrugInfoMetaData/DrugInfoDescription`
 * [Body](Common-Fields#Body) - The markup for the document summary.
+* [Syndicate](Common-Fields#Syndicate) - set to do not syndicate for DIS.
+* [Syndication Keywords](Common-Fields#Syndication-Keywords)
+
 
 ### PDQ Common Fields
 * [CDR ID](PDQ-Common-Fields#cdr-id) Database identifier from the CDR
 * [Pronunciation Key](PDQ-Common-Fields#pronunciation-key) The drug's pronunciation key in the node's language. Load from `/DrugInformationSummary/DrugInfoMetaData/PronunciationInfo/TermPronunciation`.
 * [Pronunciation Audio ID](PDQ-Common-Fields#pronunciation-audio-id) CDR ID of the audio file for the drug's pronunciation. Load from `/DrugInformationSummary/DrugInfoMetaData/PronunciationInfo/MediaLink[@language='en']`.
+* PDQ URL
 
 ### Unique Fields to This Content Type
 
@@ -30,7 +34,7 @@ Fields are loaded from PDQ Summary XML documents.
 
 ## Form Display Order
 * Language dropdown
-* Pretty URL (this is set in the CDR, but should be visible to Drupal users)
+* PDQ URL (this is set in the CDR, but should be visible to Drupal users)
 * Page Title
 * Meta Description
 * CDR ID
