@@ -15,7 +15,6 @@ Fields are loaded from PDQ Summary XML documents.
 * [Page Title](Common-Fields#Page-Title) - load from `/DrugInformationSummary/DrugInfoTitle`
 * [Posted Date](Common-Fields#posted-date) date_first_published - load from `/DrugInformationSummary/DateFirstPublished` if present, null otherwise.
 * [Updated Date](Common-Fields#updated-date-) - load from `/DrugInformationSummary/DateLastModified` if present, null otherwise.
-* [Public Use](Common-Fields#public-use) Always set false
 * [Meta Description](Common-Fields#meta-description) - load from `/DrugInformationSummary/DrugInfoMetaData/DrugInfoDescription`
 * [Body](Common-Fields#Body) - The markup for the document summary.
 * [Syndicate](Common-Fields#Syndicate) - set to do not syndicate for DIS.
@@ -26,7 +25,7 @@ Fields are loaded from PDQ Summary XML documents.
 * [CDR ID](PDQ-Common-Fields#cdr-id) Database identifier from the CDR
 * [Pronunciation Key](PDQ-Common-Fields#pronunciation-key) The drug's pronunciation key in the node's language. Load from `/DrugInformationSummary/DrugInfoMetaData/PronunciationInfo/TermPronunciation`.
 * [Pronunciation Audio ID](PDQ-Common-Fields#pronunciation-audio-id) CDR ID of the audio file for the drug's pronunciation. Load from `/DrugInformationSummary/DrugInfoMetaData/PronunciationInfo/MediaLink[@language='en']`.
-* PDQ URL
+* PDQ URL - the full URL entered in the CDR (https://)
 
 ### Unique Fields to This Content Type
 
@@ -41,5 +40,4 @@ Fields are loaded from PDQ Summary XML documents.
 * Body
 * Posted Date
 * Updated Date
-* Public Use 
 * Syndicate (set to do not syndicate)
