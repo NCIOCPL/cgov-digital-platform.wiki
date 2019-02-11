@@ -1,6 +1,6 @@
 # APPLIED PATCHES
-* "2599228 : Programmatically created translatable content type returns SQL error on content creation" 
-  * "https://www.drupal.org/files/issues/2018-11-29/2599228-104.patch"
+* "[2599228](https://www.drupal.org/project/drupal/issues/2599228) : Programmatically created translatable content type returns SQL error on content creation" 
+  * "https://www.drupal.org/files/issues/2019-01-23/2599228-128_.patch"
   * REASON: Translation Config Issues
 
 # Issues to Track
