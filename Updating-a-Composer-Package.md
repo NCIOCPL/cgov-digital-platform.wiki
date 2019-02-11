@@ -26,9 +26,21 @@
 8. If testing works, commit your code and submit a PR
 
 ## Steps to Update Drupal Core (*for dev branch*)
-1. Review Patches
-1. Do Stuff <TBD>
+1. Checkout your develop branch
+2. Make sure your develop branch is up to date (`fetch upstream && merge upstream/develop`)
+3. `composer cgov-clean` to remove current packages
+4. `composer install` to install a fresh set
+5. Checkout a new branch e.g `git checkout -b ticket/123-update-core`
 1. `composer require drupal/core:^8.7.0 --update-with-dependencies`
    * if you see `The package has modified files:` answer *yes* to discarding the changes. These were most likely files that patched after the last update. (I assume you did not edit your core by hand...)
+   * IF A PATCH CANNOT BE APPLIED:
+     1. Find the issue for the patch
+     2. See if there is an updated patch on the issue
+        * If there is:
+          1. Rollback any changes so far in your branch. We will need to start fresh.
+          1. `composer cgov-clean` && `composer install`
+          1. Update the URL of the patch file in composer.json
+          2. Now try `composer require drupal/core:^8.7.0 --update-with-dependencies`
+     4. If there is no updated patch or the patch did not work [log the outcome with details](Drupal-Core-Update-Log)
 1. Update the [core upgrade log](Drupal-Core-Update-Log).
 
