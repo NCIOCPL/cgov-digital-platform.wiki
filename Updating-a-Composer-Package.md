@@ -41,6 +41,6 @@
           1. `composer cgov-clean` && `composer install`
           1. Update the URL of the patch file in composer.json
           2. Now try `composer require drupal/core:^8.7.0 --update-with-dependencies`
-     4. If there is no updated patch or the patch did not work [log the outcome with details](Drupal-Core-Update-Log)
+        * If there is no updated patch or the patch did not work [log the outcome with details](Drupal-Core-Update-Log)
 1. Update the [core upgrade log](Drupal-Core-Update-Log).
 
