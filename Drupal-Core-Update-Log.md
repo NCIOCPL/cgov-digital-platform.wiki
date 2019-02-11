@@ -15,3 +15,12 @@ Image browser does not work -- this was one of the reasons for updating. To remo
 
 ### Outcome
 Abandoned update for now.
+
+## 2/11/2019
+Updated to [bf90583](https://github.com/drupal/core/commit/bf90583df029f8c6ecdf06cd3f4707a06dad815c)
+
+Steps:
+1. `composer cgov-clean`
+1. `composer install`
+1. Found new patch for issue 2599228
+1. `composer require drupal/core:^8.7.0 --update-with-dependencies`
