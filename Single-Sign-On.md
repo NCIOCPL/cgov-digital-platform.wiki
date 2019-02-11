@@ -20,3 +20,9 @@ My own notes:
 
 1. `composer require simplesamlphp/simplesamlphp`. (For me, this requires increasing the PHP memory limit.)
 2. `composer require drupal/simplesamlphp_auth`
+
+In the `.htaccess` file, there's a group of RewriteCond clauses for denying access to most PHP files. The block starts around line 141, but a good one to search for is `RewriteCond %{REQUEST_URI} !/core/modules/statistics/statistics.php$.`. An additional condition needs to be added to allow access to the `/simplsaml` directory.
+
+```
+RewriteCond %{REQUEST_URI} !^/simplesaml
+```
