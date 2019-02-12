@@ -47,7 +47,7 @@ Pathway to specific cancer type information for patients and health professional
 #### CTHP Guide Card
 * **Machine Name:** cgov_cthp_guide_card
 * **Label:** CTHP Guide Card
-* **Description:**
+* **Description:** Guide card to display on CTHP
 * **Validation:** When no guide card references exist, a editable text field is needed to display that there is no information (e.g. causes and prevention).  If this text field is populated, we also don't display the PDQ Link Heading.
 * **Fields**
   * CTHP Card Title*
@@ -77,9 +77,9 @@ Pathway to specific cancer type information for patients and health professional
     * **Tooltip Text:**
     * **Cardinality:** 1
     * **Translatable:** Yes
-  * CTHP Guide Card Description Field 
+  * CTHP Guide Card Description 
     * **Field Name:** field_cthp_guide_card_description
-    * **Label:** CTHP Guide Card Description Field 
+    * **Label:** CTHP Guide Card Description 
     * **Required:** 
     * **Type:** Streamlined WYSIWYG
     * **Tooltip Text:**
@@ -89,7 +89,7 @@ Pathway to specific cancer type information for patients and health professional
     * **Field Name:** field_pdq_links
     * **Label:** PDQ Links
     * **Required:** 
-    * **Type:** URL
+    * **Type:** Entity Reference
     * **Tooltip Text:**
     * **Cardinality:** Infinite 
     * **Translatable:** Yes
@@ -105,7 +105,7 @@ Pathway to specific cancer type information for patients and health professional
     * **Field Name:** field_view_more_information
     * **Label:** View More Information
     * **Required:** 
-    * **Type:** Link
+    * **Type:** Entity Reference
     * **Tooltip Text:**
     * **Cardinality:** Infinite
     * **Translatable:** Yes
@@ -148,11 +148,10 @@ Pathway to specific cancer type information for patients and health professional
      * This pulls the panoramic image from the selected content type
     * **Field Name:** featured_content
     * **Label:** Featured Content
-    * **Required:** 
-    * **Type:** 
+    * **Type:** Entity Reference
     * **Tooltip Text:**
     * **Cardinality:** 1
-    * **Translatable:** 
+    * **Translatable:** Yes
 
 #### CTHP Raw HTML Card
 * **Field Name:** cgov_cthp_raw_html_card
@@ -186,14 +185,15 @@ Pathway to specific cancer type information for patients and health professional
     * **Tooltip Text:**
     * **Cardinality:** 1
     * **Translatable:** Yes
-  * RAW HTML 
-    * **Field Name:** field_cthp_raw_html
-    * **Label:** RAW HTML 
-    * **Required:** 
-    * **Type:** HTML 
+  * **HTML Content**
+    * **Field Name:** field_html_content
+    * **Label:** HTML Content
+    * **Type:** Full HTML Field
+    * **Required:** No
+    * **Max characters:** N/A
     * **Tooltip Text:**
-    * **Cardinality:**
-    * **Translatable:** Yes
+    * **Cardinality:** 1
+    * **Translatable:** No
 
 #### CTHP Research Card
 * **Field Name:** cgov_cthp_research_card
@@ -241,7 +241,7 @@ Pathway to specific cancer type information for patients and health professional
     * **Field Name:** field_research_page
     * **Label:** Research Page
     * **Required:** 
-    * **Type:** 
+    * **Type:** Entity Reference
     * **Tooltip Text:**
     * **Cardinality:** 1
     * **Translatable:** Yes
