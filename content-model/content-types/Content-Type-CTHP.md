@@ -44,6 +44,47 @@ Pathway to specific cancer type information for patients and health professional
 
 
 ### Paragraph Types:
+#### CTHP Overview Card
+* **Machine Name:** cgov_cthp_overview_card
+* **Label:** CTHP Overview Card
+* **Description:** Overview card to display on CTHP
+* **Fields**
+  * CTHP Card Title*
+    * **Field Name:** field_cthp_card_title
+    * **Label:** CTHP Card Title 
+    * **Required:** Yes
+    * **Type:** Text Field
+    * **Tooltip Text:**
+    * **Cardinality:** 1
+    * **Translatable:** Yes
+  * CTHP Card Theme*
+    * **Field Name:** field_cthp_card_theme
+    * **Label:** CTHP Card Theme 
+    * **Required:** Yes
+    * **Type:** Dropdown
+      * Values:
+        * Treatment (CSS Class: cthp-treatment)
+        * Research  (CSS Class: cthp-research)
+        * Causes & Prevention (CSS Class: cthp-causes)
+        * Screening (CSS Class: cthp-screening)
+        * Genetics (CSS Class: cthp-genetics)
+        * Survival Rates & Prognosis (CSS Class: cthp-survival)
+        * General Resources on Coping (CSS Class: cthp-general)
+        * Overview 
+        * Pink Feature 
+        * Yellow Feature 
+    * **Tooltip Text:**
+    * **Cardinality:** 1
+    * **Translatable:** Yes
+  * CTHP Overview Card Text
+    * **Field Name:** field_cthp_overview_card_text
+    * **Label:** CTHP Overview Card Text
+    * **Required:** No
+    * **Type:** Full WYSIWYG
+    * **Tooltip Text:**
+    * **Cardinality:** 1
+    * **Translatable:** Yes
+
 #### CTHP Guide Card
 * **Machine Name:** cgov_cthp_guide_card
 * **Label:** CTHP Guide Card
