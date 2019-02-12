@@ -28,3 +28,19 @@ RewriteCond %{REQUEST_URI} !^/simplesaml
 ```
 
 Oh look, there's a [Setting up SSO with SimpleSAMLphp](https://blt.readthedocs.io/en/9.x/simplesamlphp-setup/) page in the BLT docs! This looks like it might be some of the missing steps.
+
+
+
+```
+  To complete the setup you must manually modify several files:                                                                             
+                                                                                                                                            
+  * /var/www/simplesamlphp/config/acquia_config.php                                                                                         
+  * /var/www/simplesamlphp/config/authsources.php                                                                                           
+  * /var/www/simplesamlphp/metadata/saml20-idp-remote.php                                                                                   
+                                                                                                                                            
+  After editing these files execute the following command to copy the modified files to the correct location in the SimpleSAMLphp library:  
+                                                                                                                                            
+  'blt source:build:simplesamlphp-config'                                                                                                   
+                                                                                                                                            
+  See http://blt.readthedocs.io/en/latest/readme/simplesamlphp-setup/ for details on how to modify the files.  
+```
