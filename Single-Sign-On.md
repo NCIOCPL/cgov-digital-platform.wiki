@@ -27,7 +27,7 @@ In the `.htaccess` file, there's a group of RewriteCond clauses for denying acce
 RewriteCond %{REQUEST_URI} !^/simplesaml
 ```
 
-Oh look, there's a [Setting up SSO with SimpleSAMLphp](https://blt.readthedocs.io/en/9.x/simplesamlphp-setup/) page in the BLT docs! This looks like it might be some of the missing steps.
+Oh look, there's a [Setting up SSO with SimpleSAMLphp](https://blt.readthedocs.io/en/9.x/simplesamlphp-setup/) page in the BLT docs! This looks like it include some of the missing steps.
 
 
 
