@@ -44,6 +44,8 @@ Oh look, there's a [Setting up SSO with SimpleSAMLphp](https://blt.readthedocs.i
                                                                                                                                             
   See http://blt.readthedocs.io/en/latest/readme/simplesamlphp-setup/ for details on how to modify the files.  
 ```
+## Config file
+Among other things, running `blt recipes:simplesamlphp:init` generates configuration files at `{project_root}/simplesamlphp/config`.
 
 ## Test environment
 * Branch from pipelines-build-pr-750
