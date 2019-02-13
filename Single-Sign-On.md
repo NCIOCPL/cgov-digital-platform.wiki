@@ -44,3 +44,6 @@ Oh look, there's a [Setting up SSO with SimpleSAMLphp](https://blt.readthedocs.i
                                                                                                                                             
   See http://blt.readthedocs.io/en/latest/readme/simplesamlphp-setup/ for details on how to modify the files.  
 ```
+
+## Test environment
+* Branch from pipelines-build-pr-750
