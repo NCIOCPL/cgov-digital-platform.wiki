@@ -1,4 +1,4 @@
-##Site section migration rules
+## Site section migration rules
 RULES:
 1. If the navon Nav Label is set, make that the name
 2. If not use the short title of the nav landing page
