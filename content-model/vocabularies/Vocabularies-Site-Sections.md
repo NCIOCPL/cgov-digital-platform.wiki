@@ -84,7 +84,7 @@ Used as the "tail" of the URL. When building URL aliases for the section, the pa
 * Migration Rule: This is the number of levels to display for the section nav that is slotted into the source navon's section nav slot
 
 ### Show in Navigation
-* **Field Name:** field_show_in_navigation
+* **Field Name:** field_navigation_display_options
 * **Label:** Show in Navigation
 * **Type:** List of check boxes (allows for more than one to be checked)
 * **Max Characters:** 
