@@ -88,7 +88,7 @@
 * Path auto (url generation, pretty url) [#184](https://github.com/NCIOCPL/cgov-digital-platform/issues/184)
 
 ### Content Types (Adrian/Bryan/Brendan)
-* Landing Page Components (feature cards [#308](https://github.com/NCIOCPL/cgov-digital-platform/issues/308), guide cards [#309](https://github.com/NCIOCPL/cgov-digital-platform/issues/309), image banner [#310](https://github.com/NCIOCPL/cgov-digital-platform/issues/310))
+* Landing Page Components (feature cards [#308](https://github.com/NCIOCPL/cgov-digital-platform/issues/308), guide cards [#309](https://github.com/NCIOCPL/cgov-digital-platform/issues/309)
 
 ### Common Image fields for content types (Bryan)
 * Attach Images to Home/Landing [#244](https://github.com/NCIOCPL/cgov-digital-platform/issues/244)
@@ -99,8 +99,6 @@
 ### Blogs (Dion)
 * Blogs [#347](https://github.com/NCIOCPL/cgov-digital-platform/issues/347)
 * Blog Definition [#348](https://github.com/NCIOCPL/cgov-digital-platform/issues/348)
-* Blog Post Content Type [#154](https://github.com/NCIOCPL/cgov-digital-platform/issues/154) 
-* Recommended Content (Clickbait) [#447](https://github.com/NCIOCPL/cgov-digital-platform/issues/447) [#450](https://github.com/NCIOCPL/cgov-digital-platform/issues/450) 
 * Blog Navigation (Prev/Next) [#349](https://github.com/NCIOCPL/cgov-digital-platform/issues/349)
 * Topic Taxonomy [#350](https://github.com/NCIOCPL/cgov-digital-platform/issues/350)
 * Blog Landing Page (Blog Series)[#153](https://github.com/NCIOCPL/cgov-digital-platform/issues/153)
@@ -184,14 +182,20 @@
 * Mobile Menu/Navigation [#345](https://github.com/NCIOCPL/cgov-digital-platform/issues/345) 
 * Breadcrumbs on Desktop and Tablet [#346](https://github.com/NCIOCPL/cgov-digital-platform/issues/346) 
 
-### Content Types (Adrian/Brendan)
+### Content Types (Adrian/Brendan/Lindsay)
 * Biography [#418](https://github.com/NCIOCPL/cgov-digital-platform/issues/418)
 * Infographic [#219](https://github.com/NCIOCPL/cgov-digital-platform/issues/219)
 * Video  [#419](https://github.com/NCIOCPL/cgov-digital-platform/issues/419)* Cancer Types Landing page with A-Z List [#330](https://github.com/NCIOCPL/cgov-digital-platform/issues/330)
 * Spanish Grants Landing page [#332](https://github.com/NCIOCPL/cgov-digital-platform/issues/332)
 * Landing Page - News & Events Layout
 * Cancer Research Page [#162](https://github.com/NCIOCPL/cgov-digital-platform/issues/162)
-* Mini Landing Page (Topic Page content type will migrate into this) [#461](https://github.com/NCIOCPL/cgov-digital-platform/issues/461) 
+* Mini Landing Page (Topic Page content type will migrate into this) [#461](https://github.com/NCIOCPL/cgov-digital-platform/issues/461)
+* Landing Page - Image banner [#310](https://github.com/NCIOCPL/cgov-digital-platform/issues/310)
+
+### Blogs (Dion)
+* Blogs [#347](https://github.com/NCIOCPL/cgov-digital-platform/issues/347)
+* Blog Post Content Type [#154](https://github.com/NCIOCPL/cgov-digital-platform/issues/154) 
+
 
 ### Press Release (Brian)
 * Press Release Listings Page (and listing by year) [#297](https://github.com/NCIOCPL/cgov-digital-platform/issues/297)
@@ -314,6 +318,9 @@
 * George Popkhadze (50%)
 * Bob Kline (100%)
 * Brian Gallagher (100%)
+
+### Blogs (Dion)
+* Recommended Content (Clickbait) [#447](https://github.com/NCIOCPL/cgov-digital-platform/issues/447) [#450](https://github.com/NCIOCPL/cgov-digital-platform/issues/450) 
 
 ### Supporting Content
 * Video Carousel [#221](https://github.com/NCIOCPL/cgov-digital-platform/issues/221)
