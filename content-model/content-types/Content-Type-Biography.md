@@ -263,13 +263,13 @@ How the fields should display on the form
 * LinkedIn Profile handle 
 * Twitter Profile handle 
 * Scientific Publications 
+* Body Text
+* Lead Image
+* Promotional Image
 * Posted Date
 * Updated Date
 * Reviewed Date
 * Date Display Mode
-* Body Text
-* Lead Image
-* Promotional Image
 * Related Resources
 * Search Engine Restrictions
 
