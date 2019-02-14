@@ -86,11 +86,6 @@
 * Attach pretty url common field with the validator [#182](https://github.com/NCIOCPL/cgov-digital-platform/issues/182) & [#180](https://github.com/NCIOCPL/cgov-digital-platform/issues/180)
 * Attach site section common field [#183](https://github.com/NCIOCPL/cgov-digital-platform/issues/183) & [#181](https://github.com/NCIOCPL/cgov-digital-platform/issues/181)
 * Path auto (url generation, pretty url) [#184](https://github.com/NCIOCPL/cgov-digital-platform/issues/184)
-* Mega Menu [#342](https://github.com/NCIOCPL/cgov-digital-platform/issues/342) 
-* Section Navigation [#343](https://github.com/NCIOCPL/cgov-digital-platform/issues/343) 
-* Desktop/Tablet Menu/Navigation [#344](https://github.com/NCIOCPL/cgov-digital-platform/issues/344) 
-* Mobile Menu/Navigation [#345](https://github.com/NCIOCPL/cgov-digital-platform/issues/345) 
-* Breadcrumbs on Desktop and Tablet [#346](https://github.com/NCIOCPL/cgov-digital-platform/issues/346) 
 
 ### Content Types (Adrian/Bryan/Brendan)
 * Landing Page Components (feature cards [#308](https://github.com/NCIOCPL/cgov-digital-platform/issues/308), guide cards [#309](https://github.com/NCIOCPL/cgov-digital-platform/issues/309), image banner [#310](https://github.com/NCIOCPL/cgov-digital-platform/issues/310))
@@ -182,6 +177,12 @@
 * Brian Gallagher (100%)
 * Frank Ali (50%)
 * Paul Acre (Available 1/28 at 75%???)
+
+### Complete Navigation Structure (Adrian / Brendan)
+* Mega Menu [#342](https://github.com/NCIOCPL/cgov-digital-platform/issues/342) 
+* Section Navigation [#343](https://github.com/NCIOCPL/cgov-digital-platform/issues/343) 
+* Mobile Menu/Navigation [#345](https://github.com/NCIOCPL/cgov-digital-platform/issues/345) 
+* Breadcrumbs on Desktop and Tablet [#346](https://github.com/NCIOCPL/cgov-digital-platform/issues/346) 
 
 ### Content Types (Adrian/Brendan)
 * Biography [#418](https://github.com/NCIOCPL/cgov-digital-platform/issues/418)
