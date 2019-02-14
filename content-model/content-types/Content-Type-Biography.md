@@ -26,7 +26,6 @@ A page to provide a staff member's basic information (such as title, organizatio
 * [Promotional Image](Common-Fields#Promotional-Image)
 * [Related Resources](Common-Fields#Related-Resources)
 * [Search Engine Restrictions](Common-Fields#Search-Engine-Restrictions)
-* [Recommended Content](Common-Fields#Recommended-Content) — Biographies should **not** have/display a recommended content header (unlike [Blog Series](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Content-Type-Blog-Series))
 
 ### Unique Fields to This Content Type
 #### System Title* 
