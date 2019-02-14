@@ -14,13 +14,13 @@
 1. open Visual Studio Code and install PHP Debug (press `F1` and type `ext install php-debug`)
 1. click on the debug symbol in the left sidebar (⇧⌘D)
 1. click on the dropdown in the "Debug" panel in the upper left portion of the application window
-   * If there is a `Listen for Debug` option:
-     1. Select the `Listen for Debug` option
+   * If there is a `Listen for XDebug` option:
+     1. Select the `Listen for XDebug` option
      1. click on the gear icon in the "Debug" panel to bring up `launch.json` for editing
    * If there is not:
      1. Select `add configuration`
      1. Select PHP for the environment type. This will bring up the `launch.json` for editing.
-1. edit the `Listen for Debug` configuration to set `pathMappings` so that it maps `"/var/www/docroot"` to the location of `docroot` on your host machine
+1. edit the `Listen for XDebug` configuration to set `pathMappings` so that it maps `"/var/www/docroot"` to the location of `docroot` on your host machine
 ```
             "pathMappings": {
               "/var/www/docroot": "${workspaceRoot}/docroot",
