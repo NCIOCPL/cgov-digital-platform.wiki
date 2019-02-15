@@ -37,9 +37,16 @@ Landing page for lower-level content, which helps users navigate to child sectio
   * **Cardinality:** 
   * **Translatable:** No 
 #### List (previously known as thumbnail cards; works like home/landing pages)
-Should have two options – one that displays thumbnail image crop and one that does not.
-  * **Field Name:** field_thumbnail_cards
-  * **Label:** Thumbnail Cards
+List has:
+* Heading (optional)
+* Display Option — display with thumbnail image crop or without image
+* Items - one or more of:
+  * Managed List Item
+  * External List Item
+  * Media List Item
+
+  * **Field Name:** field_thumbnail_cards <-- BRYAN TO UPDATE NOW THAT THE NAME HAS CHANGED
+  * **Label:** List
   * **Type:** 
   * **Required**: 
   * **Tooltip Text:**
@@ -69,7 +76,7 @@ How the fields should display on the form
 * Promotional Image
 * Banner Image
 * Primary Feature Cards
-* Thumbnail Cards
+* List
 * Search Engine Restrictions
 
 ## Page Display
