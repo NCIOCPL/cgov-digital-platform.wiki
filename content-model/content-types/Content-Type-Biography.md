@@ -238,8 +238,13 @@ When the biography content type is installed, the content block for the journali
 * **Required:** No
 * **Cardinality:** 1
 * **Translatable:** Yes
-
-
+* **Notes:**:
+  In order to allow content owners to edit a reusable content block on the biography content type:
+    * We need to add a "bio_press_info" region into which the content block is placed
+    * Then, on install:
+      * Create a content block (name of the block should be Press Information for Journalists)
+      * Add the block to the bio_press_info region
+    * In the template for displaying Biography, if Show Press Information for Journalists is selected, then draw the bio_press_info region.  If not, don't draw it.
 
 ## Form Display Order
 How the fields should display on the form
