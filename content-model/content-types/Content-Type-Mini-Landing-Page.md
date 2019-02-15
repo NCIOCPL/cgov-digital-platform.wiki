@@ -36,7 +36,7 @@ Landing page for lower-level content, which helps users navigate to child sectio
   * **Tooltip Text:**
   * **Cardinality:** 
   * **Translatable:** No 
-#### Thumbnail Cards (works like home/landing pages)
+#### List (previously known as thumbnail cards; works like home/landing pages)
 Should have two options – one that displays thumbnail image crop and one that does not.
   * **Field Name:** field_thumbnail_cards
   * **Label:** Thumbnail Cards
