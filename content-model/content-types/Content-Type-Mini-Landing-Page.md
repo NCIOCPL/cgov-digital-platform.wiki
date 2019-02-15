@@ -38,13 +38,12 @@ Landing page for lower-level content, which helps users navigate to child sectio
   * **Translatable:** No 
 #### List (previously known as thumbnail cards; works like home/landing pages)
 List has:
-* Heading (optional)
-* Display Option — display with thumbnail image crop or without image
-* Items - one or more of:
-  * Managed List Item
-  * External List Item
-  * Media List Item
-
+  * Heading (optional)
+  * Display Option — display with thumbnail image crop or without image
+  * Items - one or more of: 
+    * Managed List Item
+    * External List Item
+    * Media List Item
   * **Field Name:** field_thumbnail_cards <-- BRYAN TO UPDATE NOW THAT THE NAME HAS CHANGED
   * **Label:** List
   * **Type:** 
