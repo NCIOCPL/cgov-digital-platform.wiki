@@ -1,3 +1,9 @@
+# Approach
+
+SAML can be configured in development by running the command `blt recipes:simplesamlphp:init`. This will install the `simplesamlphp` composer package and the `simplesamlphp_auth` module, but it won't enable the module. By leaving the module disabled in the codebase, local development is able to take place with SSO only enabled in the cloud environment.
+
+# Notes
+
 The CancerGov digital platform integrates with the NIH single sign on system using [SAML](https://en.wikipedia.org/wiki/Security_Assertion_Markup_Language).
 
 
