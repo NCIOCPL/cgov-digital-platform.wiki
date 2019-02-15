@@ -230,6 +230,10 @@ Create as a repeating field so users can enter multiple titles
 * **Cardinality:** 1
 * **Translatable:** Yes
 
+#### Information for Journalists
+When the biography content type is installed, the content block for the journalists needs to be created.
+
+
 
 ## Form Display Order
 How the fields should display on the form
