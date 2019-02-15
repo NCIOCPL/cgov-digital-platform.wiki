@@ -99,14 +99,6 @@
 ### Blogs (Dion)
 * Blogs [#347](https://github.com/NCIOCPL/cgov-digital-platform/issues/347)
 * Blog Definition [#348](https://github.com/NCIOCPL/cgov-digital-platform/issues/348)
-* Blog Navigation (Prev/Next) [#349](https://github.com/NCIOCPL/cgov-digital-platform/issues/349)
-* Topic Taxonomy [#350](https://github.com/NCIOCPL/cgov-digital-platform/issues/350)
-* Blog Landing Page (Blog Series)[#153](https://github.com/NCIOCPL/cgov-digital-platform/issues/153)
-* Featured Posts[#462](https://github.com/NCIOCPL/cgov-digital-platform/issues/462) 
-* Blog Archive [#351](https://github.com/NCIOCPL/cgov-digital-platform/issues/351)
-* Blog Category [#352](https://github.com/NCIOCPL/cgov-digital-platform/issues/352)
-* Blog RSS Feeds [#356](https://github.com/NCIOCPL/cgov-digital-platform/issues/356)
-* Blog Commenting (Disqus) [#357](https://github.com/NCIOCPL/cgov-digital-platform/issues/357)
 
 ### Supporting Content (Bryan)
 * Image Content Type  [#420](https://github.com/NCIOCPL/cgov-digital-platform/issues/420)
@@ -192,11 +184,6 @@
 * Mini Landing Page (Topic Page content type will migrate into this) [#461](https://github.com/NCIOCPL/cgov-digital-platform/issues/461)
 * Landing Page - Image banner [#310](https://github.com/NCIOCPL/cgov-digital-platform/issues/310)
 
-### Blogs (Dion)
-* Blogs [#347](https://github.com/NCIOCPL/cgov-digital-platform/issues/347)
-* Blog Post Content Type [#154](https://github.com/NCIOCPL/cgov-digital-platform/issues/154) 
-
-
 ### Press Release (Brian)
 * Press Release Listings Page (and listing by year) [#297](https://github.com/NCIOCPL/cgov-digital-platform/issues/297)
 * Press Release RSS Feed [#298](https://github.com/NCIOCPL/cgov-digital-platform/issues/298)
@@ -204,15 +191,14 @@
 * Contact Us Block [#300](https://github.com/NCIOCPL/cgov-digital-platform/issues/300)
 
 ### Blogs (Dion)
+* Blogs [#347](https://github.com/NCIOCPL/cgov-digital-platform/issues/347)
+* Blog Post Content Type [#154](https://github.com/NCIOCPL/cgov-digital-platform/issues/154)
 * Recommended Content (Clickbait) [#447](https://github.com/NCIOCPL/cgov-digital-platform/issues/447) [#450](https://github.com/NCIOCPL/cgov-digital-platform/issues/450) 
 * Blog Navigation (Prev/Next) [#349](https://github.com/NCIOCPL/cgov-digital-platform/issues/349)
 * Topic Taxonomy [#350](https://github.com/NCIOCPL/cgov-digital-platform/issues/350)
 * Blog Landing Page (Blog Series)[#153](https://github.com/NCIOCPL/cgov-digital-platform/issues/153)
 * Featured Posts[#462](https://github.com/NCIOCPL/cgov-digital-platform/issues/462) 
-* Blog Archive [#351](https://github.com/NCIOCPL/cgov-digital-platform/issues/351)
 * Blog Category [#352](https://github.com/NCIOCPL/cgov-digital-platform/issues/352)
-* Blog RSS Feeds [#356](https://github.com/NCIOCPL/cgov-digital-platform/issues/356)
-* Blog Commenting (Disqus) [#357](https://github.com/NCIOCPL/cgov-digital-platform/issues/357)
 
 ### Cancer Type Home Pages
 * Cancer type homepages [#152](https://github.com/NCIOCPL/cgov-digital-platform/issues/152)
@@ -275,6 +261,11 @@
 
 ### Content Type
 * Event [#158](https://github.com/NCIOCPL/cgov-digital-platform/issues/158)
+
+### Blogs (Dion)
+* Blog Archive [#351](https://github.com/NCIOCPL/cgov-digital-platform/issues/351)
+* Blog RSS Feeds [#356](https://github.com/NCIOCPL/cgov-digital-platform/issues/356)
+* Blog Commenting (Disqus) [#357](https://github.com/NCIOCPL/cgov-digital-platform/issues/357)
 
 ### Supporting Content
 * PubMed Citations
