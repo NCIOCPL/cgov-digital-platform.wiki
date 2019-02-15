@@ -172,7 +172,7 @@ This is used for promotional images
 ## Other Common Fields
 ### Pretty URL 
 Used as the "tail" of the URL. When building URL aliases for the page, the parent section's pretty URL path is pre-pended to this. If empty, then the page inherits the parent section's pretty URL path as its alias.
-* **Field Name:** pretty_url
+* **Field Name:** field_pretty_url
 * **Label:** Pretty URL
 * **Required**: No
 * Max Characters: 100
