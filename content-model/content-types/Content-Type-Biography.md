@@ -30,7 +30,7 @@ A page to provide a staff member's basic information (such as title, organizatio
 #### System Title* 
 
 * **Field Name:** *This should be the Entity(node, media) Title*
-* **Label:** 
+* **Label:** Full Name
 * **Type:** *This should be the Entity(node, media) Title*
 * **Required:** Yes
 * **Max characters:** 255
