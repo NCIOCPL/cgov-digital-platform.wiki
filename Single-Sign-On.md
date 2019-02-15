@@ -1,17 +1,24 @@
+The CancerGov digital platform integrates with the NIH single sign on system by using [Security Assertion Markup Language (SAML)](https://en.wikipedia.org/wiki/Security_Assertion_Markup_Language).
+
 # Approach
 
-## Local development vs. Cloud deployment
+## Setup
 
-Installing SAML authentication (by running `blt recipes:simplesamlphp:init`) adds the `simplesamlphp` composer package and the `simplesamlphp_auth` module, but doesn't enable the module. Leaving the module disabled in the codebase allows local development is able to take place and the module need only be enabled in the cloud environment.
+SAML authentication is installed by running the command `blt recipes:simplesamlphp:init`. The SimpleSAMLphp Authentication module must be enabled `drush en simplesamlphp_auth` before Drupal will start using SAML authentication.
+
+**NOTE:** Installing SimpleSAML creates a set of configuration files in `{project_root}/simplesamlphp/config`. These files _must_ be copied to `{project_root}/vendor/simplesamlphp/simplesamlphp/config` (e.g. by the deployment process) before accessing the site; otherwise, all web requests will fail.
+
+Additionally, the `acquia_config.php` file requires some edits (technical contact name and email, salt, admin password). 
 
 ## Secrets
 
 
+## Local development vs. Cloud deployment
+
+Installing SAML authentication adds the `simplesamlphp` composer package and the `simplesamlphp_auth` module, but doesn't enable the module. Leaving the module disabled in the codebase allows local development is able to take place and the module need only be enabled in the cloud environment.
+
 
 # Notes
-
-The CancerGov digital platform integrates with the NIH single sign on system using [SAML](https://en.wikipedia.org/wiki/Security_Assertion_Markup_Language).
-
 
 * [NIH Login Services](https://auth.nih.gov/docs/)
 * [Acquia SSO documentation](https://docs.acquia.com/site-factory/manage/sso/)
