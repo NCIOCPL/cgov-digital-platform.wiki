@@ -16,6 +16,8 @@ Additionally, the `acquia_config.php` file requires some edits (technical contac
 
 A proposed method of handling additional secrets (e.g. configuration values for `acquia.config`) is to store them in a `secrets.settings.php` file stored in `/mnt/files/$AH_SITE_GROUP.$AH_SITE_ENVIRONMENT/`. This file would then be referenced from our code.
 
+**To Be Resolved:** The `/mnt/files/$AH_SITE_GROUP.$AH_SITE_ENVIRONMENT/` file location is _not_ shared between environments. As such, the file would need to be manually deployed every time a new on demand environment is created.
+
 ## Local development vs. Cloud deployment
 
 Installing SAML authentication adds the `simplesamlphp` composer package and the `simplesamlphp_auth` module, but doesn't enable the module. Leaving the module disabled in the codebase allows local development is able to take place and the module need only be enabled in the cloud environment.
