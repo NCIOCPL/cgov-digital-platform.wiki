@@ -1,6 +1,12 @@
 # Approach
 
-SAML can be configured in development by running the command `blt recipes:simplesamlphp:init`. This will install the `simplesamlphp` composer package and the `simplesamlphp_auth` module, but it won't enable the module. By leaving the module disabled in the codebase, local development is able to take place with SSO only enabled in the cloud environment.
+## Local development vs. Cloud deployment
+
+Installing SAML authentication (by running `blt recipes:simplesamlphp:init`) adds the `simplesamlphp` composer package and the `simplesamlphp_auth` module, but doesn't enable the module. Leaving the module disabled in the codebase allows local development is able to take place and the module need only be enabled in the cloud environment.
+
+## Secrets
+
+
 
 # Notes
 
