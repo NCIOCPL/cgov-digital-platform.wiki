@@ -12,6 +12,9 @@ Additionally, the `acquia_config.php` file requires some edits (technical contac
 
 ## Secrets
 
+`acquia_config.php` retrieves database and other credentials from `/var/www/site-php/$AH_SITE_GROUP.$AH_SITE_ENVIRONMENT/creds.json`. These values vary between environments.
+
+A proposed method of handling additional secrets (e.g. configuration values for `acquia.config`) is to store them in a `secrets.settings.php` file stored in `/mnt/files/$AH_SITE_GROUP.$AH_SITE_ENVIRONMENT/`. This file would then be referenced from our code.
 
 ## Local development vs. Cloud deployment
 
@@ -46,7 +49,7 @@ In the `.htaccess` file, there's a group of RewriteCond clauses for denying acce
 RewriteCond %{REQUEST_URI} !^/simplesaml
 ```
 
-Oh look, there's a [Setting up SSO with SimpleSAMLphp](https://blt.readthedocs.io/en/9.x/simplesamlphp-setup/) page in the BLT docs! This looks like it include some of the missing steps.
+Oh look, there's a [Setting up SSO with SimpleSAMLphp](https://blt.readthedocs.io/en/9.x/simplesamlphp-setup/) page in the BLT docs! This looks like it includes some of the missing steps.
 
 
 
