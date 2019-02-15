@@ -238,7 +238,7 @@ When the biography content type is installed, the content block for the journali
 * **Required:** No
 * **Cardinality:** 1
 * **Translatable:** Yes
-* **Notes:**:
+* **Notes:**
   In order to allow content owners to edit a reusable content block on the biography content type:
     * We need to add a "bio_press_info" region into which the content block is placed
     * Then, on install:
