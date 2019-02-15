@@ -52,6 +52,14 @@ Official newsworthy statement issued from the National Cancer Institute.
 * **Cardinality:** 1 
 * **Translatable:** Yes
 
+#### Content block for Press Info 
+In order to allow content owners to edit a reusable content block on the press release content type, which appears for contact info:
+  * We need to add a "press_release_contact" region into which the content block is placed
+    * Then, on install:
+      * Create a content block for the Press Release contact info
+      * Add the block to the press_release_contact
+  * Have the template display the press release contact on all press releases
+
 ## Form Display Order (updated by Lindsay on 2/4)
 How the fields should display on the form
 * Language
