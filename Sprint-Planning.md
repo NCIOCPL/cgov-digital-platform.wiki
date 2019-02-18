@@ -154,12 +154,12 @@
 * Mobile Menu/Navigation [#345](https://github.com/NCIOCPL/cgov-digital-platform/issues/345) 
 * Breadcrumbs on Desktop and Tablet [#346](https://github.com/NCIOCPL/cgov-digital-platform/issues/346) 
 
-### Content Types (Adrian/Brendan/Lindsay)
-* Create Biography Page [#157](https://github.com/NCIOCPL/cgov-digital-platform/issues/157)
-* Infographic [#219](https://github.com/NCIOCPL/cgov-digital-platform/issues/219)
-* Create Video Content Type [#220](https://github.com/NCIOCPL/cgov-digital-platform/issues/220)
+### Content Types 
+* Create Biography Page [#157](https://github.com/NCIOCPL/cgov-digital-platform/issues/157) (Sarina)
+* Infographic [#219](https://github.com/NCIOCPL/cgov-digital-platform/issues/219) (Bryan)
+* Create Video Content Type [#220](https://github.com/NCIOCPL/cgov-digital-platform/issues/220) (Bryan)
 * Cancer Research Page [#162](https://github.com/NCIOCPL/cgov-digital-platform/issues/162)
-* Mini Landing Page (Topic Page content type will migrate into this) [#461](https://github.com/NCIOCPL/cgov-digital-platform/issues/461)
+* Mini Landing Page (Topic Page content type will migrate into this) [#461](https://github.com/NCIOCPL/cgov-digital-platform/issues/461) (Bryan)
 * Landing Page - Image banner [#310](https://github.com/NCIOCPL/cgov-digital-platform/issues/310)
 
 ### YAML Content
