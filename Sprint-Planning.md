@@ -91,6 +91,7 @@
 
 ### YAML Content
 * Create YAML Content for Cancer Center Content Type [#632] (https://github.com/NCIOCPL/cgov-digital-platform/issues/632)
+* Create YAML Content for Guide Card Display on Home & Landing [#575] (https://github.com/NCIOCPL/cgov-digital-platform/issues/575)
 
 ### Common Image fields for content types (Bryan)
 * Attach Images to Home/Landing [#244](https://github.com/NCIOCPL/cgov-digital-platform/issues/244)
