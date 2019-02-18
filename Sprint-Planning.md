@@ -19,7 +19,7 @@
   * Public Use Text Field on Article [#251](https://github.com/NCIOCPL/cgov-digital-platform/issues/251)
   * View Article Page [#138](https://github.com/NCIOCPL/cgov-digital-platform/issues/138)
   * Technical Item: Create Article Image Medium Template [#453](https://github.com/NCIOCPL/cgov-digital-platform/issues/453)
-  * Attach Article/Promo Image fields to Article content type [#245] (https://github.com/NCIOCPL/cgov-digital-platform/issues/245)
+  * Attach Article/Promo Image fields to Article content type [#245](https://github.com/NCIOCPL/cgov-digital-platform/issues/245)
 * PMO Dry Run Content for 1/10/2019 [#460](https://github.com/NCIOCPL/cgov-digital-platform/issues/460)
 
 ### Image Media Type (Bryan)
@@ -39,7 +39,7 @@
 * Change PR.SER field to single value SELECT list [#427](https://github.com/NCIOCPL/cgov-digital-platform/issues/427)
 
 ### Workflow (Bob)
-* Workflow: Content editors can delete content that is in an archived state [#385](https://github.com/NCIOCPL/cgov-digital-platform/issues/385
+* Workflow: Content editors can delete content that is in an archived state [#385](https://github.com/NCIOCPL/cgov-digital-platform/issues/385)
 
 ### Demo Site Assets (Lindsay)
 * Footer - www. Demo Assets [#315](https://github.com/NCIOCPL/cgov-digital-platform/issues/315)
@@ -88,12 +88,12 @@
 
 ### Home/Landing (Adrian/Bryan/Brendan)
 * Landing Page Components (feature cards [#308](https://github.com/NCIOCPL/cgov-digital-platform/issues/308), guide cards [#309](https://github.com/NCIOCPL/cgov-digital-platform/issues/309)
-* Build out Home/Landing Page using Paragraphs module [#486] (https://github.com/NCIOCPL/cgov-digital-platform/issues/486)
+* Build out Home/Landing Page using Paragraphs module [#486](https://github.com/NCIOCPL/cgov-digital-platform/issues/486)
 
 ### YAML Content
-* Create YAML Content for Cancer Center Content Type [#632] (https://github.com/NCIOCPL/cgov-digital-platform/issues/632)
-* Create YAML Content for Guide Card Display on Home & Landing [#575] (https://github.com/NCIOCPL/cgov-digital-platform/issues/575)
-* Create YAML Content for Feature Card Display on home and landing pages [#574] (https://github.com/NCIOCPL/cgov-digital-platform/issues/574)
+* Create YAML Content for Cancer Center Content Type [#632](https://github.com/NCIOCPL/cgov-digital-platform/issues/632)
+* Create YAML Content for Guide Card Display on Home & Landing [#575](https://github.com/NCIOCPL/cgov-digital-platform/issues/575)
+* Create YAML Content for Feature Card Display on home and landing pages [#574](https://github.com/NCIOCPL/cgov-digital-platform/issues/574)
 
 ### Common Image fields for content types (Bryan)
 * Attach Images to Home/Landing [#244](https://github.com/NCIOCPL/cgov-digital-platform/issues/244)
@@ -114,7 +114,7 @@
 * Define & Implement PDQ workflow [#166](https://github.com/NCIOCPL/cgov-digital-platform/issues/166)
 
 ### PDQ Drug Info Summary (Bob, Blair)
-* Create PDQ Drug Information Summaries [#159] (https://github.com/NCIOCPL/cgov-digital-platform/issues/159)
+* Create PDQ Drug Information Summaries [#159](https://github.com/NCIOCPL/cgov-digital-platform/issues/159)
 
 ### Migration Framework (Lindsay / Min)
 * Migration Framework [#509](https://github.com/NCIOCPL/cgov-digital-platform/issues/509) 
