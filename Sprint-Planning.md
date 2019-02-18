@@ -112,6 +112,7 @@
 * Define data structure of PDQ summary (Bob, Blair) – create ticket in this sprint [#164](https://github.com/NCIOCPL/cgov-digital-platform/issues/164)
 * Build data structure [#165](https://github.com/NCIOCPL/cgov-digital-platform/issues/165)
 * Define & Implement PDQ workflow [#166](https://github.com/NCIOCPL/cgov-digital-platform/issues/166)
+* Technical Item: Define the PDQ Summary Page paragraph type [#492](https://github.com/NCIOCPL/cgov-digital-platform/issues/492)
 
 ### PDQ Drug Info Summary (Bob, Blair)
 * Create PDQ Drug Information Summaries [#159](https://github.com/NCIOCPL/cgov-digital-platform/issues/159)
