@@ -37,6 +37,10 @@ blt drupal:install # To skip the database prompt, include --no-interaction
 blt drupal:toggle:modules
 drush uli
 ```
+or
+```
+blt cgov:reinstall
+```
 
 ## Import dummy content
 ```
