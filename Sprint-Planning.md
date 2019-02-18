@@ -86,12 +86,14 @@
 * Attach site section common field [#183](https://github.com/NCIOCPL/cgov-digital-platform/issues/183) & [#181](https://github.com/NCIOCPL/cgov-digital-platform/issues/181)
 * Path auto (url generation, pretty url) [#184](https://github.com/NCIOCPL/cgov-digital-platform/issues/184)
 
-### Content Types (Adrian/Bryan/Brendan)
+### Home/Landing (Adrian/Bryan/Brendan)
 * Landing Page Components (feature cards [#308](https://github.com/NCIOCPL/cgov-digital-platform/issues/308), guide cards [#309](https://github.com/NCIOCPL/cgov-digital-platform/issues/309)
+* Build out Home/Landing Page using Paragraphs module [#486] (https://github.com/NCIOCPL/cgov-digital-platform/issues/486)
 
 ### YAML Content
 * Create YAML Content for Cancer Center Content Type [#632] (https://github.com/NCIOCPL/cgov-digital-platform/issues/632)
 * Create YAML Content for Guide Card Display on Home & Landing [#575] (https://github.com/NCIOCPL/cgov-digital-platform/issues/575)
+* Create YAML Content for Feature Card Display on home and landing pages [#574] (https://github.com/NCIOCPL/cgov-digital-platform/issues/574)
 
 ### Common Image fields for content types (Bryan)
 * Attach Images to Home/Landing [#244](https://github.com/NCIOCPL/cgov-digital-platform/issues/244)
