@@ -113,6 +113,9 @@
 * Build data structure [#165](https://github.com/NCIOCPL/cgov-digital-platform/issues/165)
 * Define & Implement PDQ workflow [#166](https://github.com/NCIOCPL/cgov-digital-platform/issues/166)
 
+### PDQ Drug Info Summary (Bob, Blair)
+* Create PDQ Drug Information Summaries [#159] (https://github.com/NCIOCPL/cgov-digital-platform/issues/159)
+
 ### Migration Framework (Lindsay / Min)
 * Migration Framework [#509](https://github.com/NCIOCPL/cgov-digital-platform/issues/509) 
 * Content Mapping [#511](https://github.com/NCIOCPL/cgov-digital-platform/issues/511) 
