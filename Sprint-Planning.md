@@ -197,29 +197,10 @@
 * Create Related Resources [#202](https://github.com/NCIOCPL/cgov-digital-platform/issues/202)
 
 ### PDQ (Bob/Blair)
+* Technical Item: Import PDQ Drug Information Summaries [#569](https://github.com/NCIOCPL/cgov-digital-platform/issues/569)
 * Patient and Health Professional Summary Presentation
 * Spanish Summaries
 * CDR Integration
-* Drug Info Summaries
-
-### Common Display Elements (Brendan)
-* Notification Area [#407](https://github.com/NCIOCPL/cgov-digital-platform/issues/407)
-* Global Search Bar [#408](https://github.com/NCIOCPL/cgov-digital-platform/issues/408)
-* Microsite Name "Area"(not www)
-* Linkback Bar(not www)
-
-### Other Display Elements
-* Proactive Chat Modal
-* Homepage and Social Media Delighter
-* High Charts
-* Exit Disclaimer (External Links)
-* Reference Tool Tips
-
-### WYSIWYG Functionality - Embedded Node (Bryan)
-* Inline Feature Card [#301](https://github.com/NCIOCPL/cgov-digital-platform/issues/301)
-
-### APIs and Loaders (Bob)
-* Drug Dictionary + autosuggest [#215](https://github.com/NCIOCPL/cgov-digital-platform/issues/215)
 
 ### QA
 * Create Test Plan [#487](https://github.com/NCIOCPL/cgov-digital-platform/issues/487)
@@ -256,6 +237,22 @@ YAML Content
 
 ### Image Media Content Type (Bryan)
 * Enlarge Field [#471](https://github.com/NCIOCPL/cgov-digital-platform/issues/471)
+
+### Common Display Elements (Brendan)
+* Notification Area [#407](https://github.com/NCIOCPL/cgov-digital-platform/issues/407)
+* Global Search Bar [#408](https://github.com/NCIOCPL/cgov-digital-platform/issues/408)
+* Microsite Name "Area"(not www)
+* Linkback Bar(not www)
+
+### Other Display Elements
+* Proactive Chat Modal
+* Homepage and Social Media Delighter
+* High Charts
+* Exit Disclaimer (External Links)
+* Reference Tool Tips
+
+### WYSIWYG Functionality - Embedded Node (Bryan)
+* Inline Feature Card [#301](https://github.com/NCIOCPL/cgov-digital-platform/issues/301)
 
 ### Common Fields - Containers
 * Attach Related Resources to Article [#248](https://github.com/NCIOCPL/cgov-digital-platform/issues/248) 
