@@ -103,13 +103,6 @@
 ### Supporting Content (Bryan)
 * Image Content Type  [#420](https://github.com/NCIOCPL/cgov-digital-platform/issues/420)
 
-### Common Display Elements (Brendan)
-* Main Nav/Megamenu [#406](https://github.com/NCIOCPL/cgov-digital-platform/issues/406)
-* Notification Area [#407](https://github.com/NCIOCPL/cgov-digital-platform/issues/407)
-* Global Search Bar [#408](https://github.com/NCIOCPL/cgov-digital-platform/issues/408)
-* Section Navigation [#410](https://github.com/NCIOCPL/cgov-digital-platform/issues/410)
-* Mobile Section Navigation [#411](https://github.com/NCIOCPL/cgov-digital-platform/issues/411)
-
 ### Microsite Demo Assets (Adrian/ Brendan) ([Built out in #111](https://github.com/NCIOCPL/cgov-digital-platform/issues/111))
 * Banner [#302](https://github.com/NCIOCPL/cgov-digital-platform/issues/302)
 * Utility Bar [#303](https://github.com/NCIOCPL/cgov-digital-platform/issues/303)
@@ -213,7 +206,9 @@
 * CDR Integration
 * Drug Info Summaries
 
-### Common Display Elements
+### Common Display Elements (Brendan)
+* Notification Area [#407](https://github.com/NCIOCPL/cgov-digital-platform/issues/407)
+* Global Search Bar [#408](https://github.com/NCIOCPL/cgov-digital-platform/issues/408)
 * Microsite Name "Area"(not www)
 * Linkback Bar(not www)
 
