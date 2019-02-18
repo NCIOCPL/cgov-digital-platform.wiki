@@ -89,6 +89,9 @@
 ### Content Types (Adrian/Bryan/Brendan)
 * Landing Page Components (feature cards [#308](https://github.com/NCIOCPL/cgov-digital-platform/issues/308), guide cards [#309](https://github.com/NCIOCPL/cgov-digital-platform/issues/309)
 
+### YAML Content
+* Create YAML Content for Cancer Center Content Type [#632] (https://github.com/NCIOCPL/cgov-digital-platform/issues/632)
+
 ### Common Image fields for content types (Bryan)
 * Attach Images to Home/Landing [#244](https://github.com/NCIOCPL/cgov-digital-platform/issues/244)
 
