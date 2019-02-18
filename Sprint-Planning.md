@@ -102,34 +102,15 @@
 ### Supporting Content (Bryan)
 * Image Content Type  [#420](https://github.com/NCIOCPL/cgov-digital-platform/issues/420)
 
-### Microsite Buildout (Bryan)
-* Demo Microsite [#217](https://github.com/NCIOCPL/cgov-digital-platform/issues/217) 
-* Demo Cancer.gov site [#394](https://github.com/NCIOCPL/cgov-digital-platform/issues/394) 
-
 ### PDQ Cancer Info Summary (Bob, Blair)
 * Define data structure of PDQ summary (Bob, Blair) – create ticket in this sprint [#164](https://github.com/NCIOCPL/cgov-digital-platform/issues/164)
 * Build data structure [#165](https://github.com/NCIOCPL/cgov-digital-platform/issues/165)
 * Define & Implement PDQ workflow [#166](https://github.com/NCIOCPL/cgov-digital-platform/issues/166)
 
-### Security and Access (Blair)
-* NIH Login Authentication [#505](https://github.com/NCIOCPL/cgov-digital-platform/issues/505) 
-* NIH Federated Login [#506](https://github.com/NCIOCPL/cgov-digital-platform/issues/506) 
-* Single Sign On (SSO) [#507](https://github.com/NCIOCPL/cgov-digital-platform/issues/507) 
-* Drupal-managed Roles and Permissions [#508](https://github.com/NCIOCPL/cgov-digital-platform/issues/508) 
-
 ### Migration Framework (Lindsay / Min)
 * Migration Framework [#509](https://github.com/NCIOCPL/cgov-digital-platform/issues/509) 
-* Migration Scripts [#510](https://github.com/NCIOCPL/cgov-digital-platform/issues/510) 
 * Content Mapping [#511](https://github.com/NCIOCPL/cgov-digital-platform/issues/511) 
 
-### Related Resources (Dion?)
-* Create [#202](https://github.com/NCIOCPL/cgov-digital-platform/issues/202)
-* Attach [#248](https://github.com/NCIOCPL/cgov-digital-platform/issues/248) [#446](https://github.com/NCIOCPL/cgov-digital-platform/issues/446)
-
-### Misc
-* Enlarge Field [#471](https://github.com/NCIOCPL/cgov-digital-platform/issues/471)
-* Press Release Date Display Rules [#439](https://github.com/NCIOCPL/cgov-digital-platform/issues/439)
-* Create Test Plan [#487](https://github.com/NCIOCPL/cgov-digital-platform/issues/487)
 
 ## Sprint 6: 2/4 - 2/15
 
@@ -168,6 +149,7 @@
 * Press Release RSS Feed [#298](https://github.com/NCIOCPL/cgov-digital-platform/issues/298)
 * Listing Block for landing pages [#299](https://github.com/NCIOCPL/cgov-digital-platform/issues/299)
 * Contact Us Block [#300](https://github.com/NCIOCPL/cgov-digital-platform/issues/300)
+* Press Release Date Display Rules [#439](https://github.com/NCIOCPL/cgov-digital-platform/issues/439)
 
 ### Blogs (Dion)
 * Blogs [#347](https://github.com/NCIOCPL/cgov-digital-platform/issues/347)
@@ -178,6 +160,23 @@
 * Blog Landing Page (Blog Series)[#153](https://github.com/NCIOCPL/cgov-digital-platform/issues/153)
 * Featured Posts[#462](https://github.com/NCIOCPL/cgov-digital-platform/issues/462) 
 * Blog Category [#352](https://github.com/NCIOCPL/cgov-digital-platform/issues/352)
+
+### Microsite Buildout (Bryan)
+* Demo Microsite [#217](https://github.com/NCIOCPL/cgov-digital-platform/issues/217) 
+* Demo Cancer.gov site [#394](https://github.com/NCIOCPL/cgov-digital-platform/issues/394) 
+
+### Security and Access (Blair)
+* NIH Login Authentication [#505](https://github.com/NCIOCPL/cgov-digital-platform/issues/505)  
+* Single Sign On (SSO) [#507](https://github.com/NCIOCPL/cgov-digital-platform/issues/507) 
+* Drupal-managed Roles and Permissions [#508](https://github.com/NCIOCPL/cgov-digital-platform/issues/508) 
+
+### Migration Framework (Lindsay / Min)
+* Migration Framework [#509](https://github.com/NCIOCPL/cgov-digital-platform/issues/509) 
+* Migration Scripts [#510](https://github.com/NCIOCPL/cgov-digital-platform/issues/510) 
+* Content Mapping [#511](https://github.com/NCIOCPL/cgov-digital-platform/issues/511) 
+
+### Related Resources (Bryan)
+* Create Related Resources [#202](https://github.com/NCIOCPL/cgov-digital-platform/issues/202)
 
 ### Cancer Type Home Pages
 * Cancer type homepages [#152](https://github.com/NCIOCPL/cgov-digital-platform/issues/152)
@@ -224,7 +223,10 @@
 * Best Bets API [#213](https://github.com/NCIOCPL/cgov-digital-platform/issues/213)
 
 ### APIs and Loaders (Bob)
-**Drug Dictionary + autosuggest [#215](https://github.com/NCIOCPL/cgov-digital-platform/issues/215)**
+* Drug Dictionary + autosuggest [#215](https://github.com/NCIOCPL/cgov-digital-platform/issues/215)
+
+### QA
+* Create Test Plan [#487](https://github.com/NCIOCPL/cgov-digital-platform/issues/487)
 
 ## Sprint 7: 2/19 - 3/1
 
@@ -248,6 +250,13 @@
 * Blog RSS Feeds [#356](https://github.com/NCIOCPL/cgov-digital-platform/issues/356)
 * Blog Commenting (Disqus) [#357](https://github.com/NCIOCPL/cgov-digital-platform/issues/357)
 
+### Image Media Content Type (Bryan)
+* Enlarge Field [#471](https://github.com/NCIOCPL/cgov-digital-platform/issues/471)
+
+### Common Fields - Containers
+* Attach Related Resources to Article [#248](https://github.com/NCIOCPL/cgov-digital-platform/issues/248) 
+* Attached Related Resources to Press Release [#446](https://github.com/NCIOCPL/cgov-digital-platform/issues/446)
+
 ### Supporting Content
 * PubMed Citations
 * Non-PubMed Citations
@@ -258,7 +267,6 @@
 * Results Page [#292](https://github.com/NCIOCPL/cgov-digital-platform/issues/292) 
 * Best Bets Display [#294](https://github.com/NCIOCPL/cgov-digital-platform/issues/294) [#291](https://github.com/NCIOCPL/cgov-digital-platform/issues/291) [#485](https://github.com/NCIOCPL/cgov-digital-platform/issues/485) 
 * Definition Match [#293](https://github.com/NCIOCPL/cgov-digital-platform/issues/293) 
-
 
 ### Redirects
 * 301 Redirects
