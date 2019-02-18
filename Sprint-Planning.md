@@ -155,14 +155,16 @@
 * Breadcrumbs on Desktop and Tablet [#346](https://github.com/NCIOCPL/cgov-digital-platform/issues/346) 
 
 ### Content Types (Adrian/Brendan/Lindsay)
-* Biography [#418](https://github.com/NCIOCPL/cgov-digital-platform/issues/418)
+* Create Biography Page [#157](https://github.com/NCIOCPL/cgov-digital-platform/issues/157)
 * Infographic [#219](https://github.com/NCIOCPL/cgov-digital-platform/issues/219)
-* Video  [#419](https://github.com/NCIOCPL/cgov-digital-platform/issues/419)* Cancer Types Landing page with A-Z List [#330](https://github.com/NCIOCPL/cgov-digital-platform/issues/330)
-* Spanish Grants Landing page [#332](https://github.com/NCIOCPL/cgov-digital-platform/issues/332)
-* Landing Page - News & Events Layout
+* Create Video Content Type [#220](https://github.com/NCIOCPL/cgov-digital-platform/issues/220)
 * Cancer Research Page [#162](https://github.com/NCIOCPL/cgov-digital-platform/issues/162)
 * Mini Landing Page (Topic Page content type will migrate into this) [#461](https://github.com/NCIOCPL/cgov-digital-platform/issues/461)
 * Landing Page - Image banner [#310](https://github.com/NCIOCPL/cgov-digital-platform/issues/310)
+
+### YAML Content
+* Cancer Types Landing Page - YAML content [#330](https://github.com/NCIOCPL/cgov-digital-platform/issues/330)
+* Spanish Grants Landing page - YAML content [#332](https://github.com/NCIOCPL/cgov-digital-platform/issues/332)
 
 ### Press Release (Brian)
 * Press Release Listings Page (and listing by year) [#297](https://github.com/NCIOCPL/cgov-digital-platform/issues/297)
@@ -264,6 +266,9 @@
 
 ### Content Type
 * Event [#158](https://github.com/NCIOCPL/cgov-digital-platform/issues/158)
+
+YAML Content
+* Landing Page - News & Events Layout 
 
 ### Blogs (Dion)
 * Blog Archive [#351](https://github.com/NCIOCPL/cgov-digital-platform/issues/351)
