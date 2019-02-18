@@ -42,7 +42,6 @@
 * Workflow: Content editors can delete content that is in an archived state [#385](https://github.com/NCIOCPL/cgov-digital-platform/issues/385
 
 ### Demo Site Assets (Lindsay)
-* Back to Top - www. Demo Assets [#314](https://github.com/NCIOCPL/cgov-digital-platform/issues/314)
 * Footer - www. Demo Assets [#315](https://github.com/NCIOCPL/cgov-digital-platform/issues/315)
 * Utility Bar - www. Demo Assets [#313](https://github.com/NCIOCPL/cgov-digital-platform/issues/313)
 * Banner - www. Demo Assets [#312](https://github.com/NCIOCPL/cgov-digital-platform/issues/312)
@@ -102,18 +101,6 @@
 
 ### Supporting Content (Bryan)
 * Image Content Type  [#420](https://github.com/NCIOCPL/cgov-digital-platform/issues/420)
-
-### Microsite Demo Assets (Adrian/ Brendan) ([Built out in #111](https://github.com/NCIOCPL/cgov-digital-platform/issues/111))
-* Banner [#302](https://github.com/NCIOCPL/cgov-digital-platform/issues/302)
-* Utility Bar [#303](https://github.com/NCIOCPL/cgov-digital-platform/issues/303)
-* Back to Top [#304](https://github.com/NCIOCPL/cgov-digital-platform/issues/304)
-* Footer [#305](https://github.com/NCIOCPL/cgov-digital-platform/issues/305)
-
-### www.cancer Demo Assets (Adrian / Brendan)
-* Banner [#312](https://github.com/NCIOCPL/cgov-digital-platform/issues/312)
-* Utility Bar [#313](https://github.com/NCIOCPL/cgov-digital-platform/issues/313)
-* Back to Top [#314](https://github.com/NCIOCPL/cgov-digital-platform/issues/314)
-* Footer [#315](https://github.com/NCIOCPL/cgov-digital-platform/issues/315)
 
 ### Microsite Buildout (Bryan)
 * Demo Microsite [#217](https://github.com/NCIOCPL/cgov-digital-platform/issues/217) 
