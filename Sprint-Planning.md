@@ -107,7 +107,6 @@
 * Main Nav/Megamenu [#406](https://github.com/NCIOCPL/cgov-digital-platform/issues/406)
 * Notification Area [#407](https://github.com/NCIOCPL/cgov-digital-platform/issues/407)
 * Global Search Bar [#408](https://github.com/NCIOCPL/cgov-digital-platform/issues/408)
-* Mobile Site Navigation [#409](https://github.com/NCIOCPL/cgov-digital-platform/issues/409)
 * Section Navigation [#410](https://github.com/NCIOCPL/cgov-digital-platform/issues/410)
 * Mobile Section Navigation [#411](https://github.com/NCIOCPL/cgov-digital-platform/issues/411)
 
