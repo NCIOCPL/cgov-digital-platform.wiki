@@ -79,6 +79,16 @@ Image media type that includes appropriate crops for use on the page, in feature
   * Article (we can get rid of as it will pull the original image and size it down) 
   * Thumbnail (we can get rid of as it will pull the feature card image and size it down) 
 
+#### Override Image (use manual upload)
+  * Not required (and not preferred!)
+  * Field Names:
+    * Article Override
+    * Feature Card Override
+    * Social Media Override
+    * Thumbnail Override
+    * Panoramic Override
+    * Enlarge Override
+
 
 #### Name
 Image name in system 
@@ -105,7 +115,7 @@ Image name in system
 * If accessible text is provided, the text needs to become a page.
 * If there's no accessible text provided, display a 404 error.
 
-## Form Display Order (As Is, Lindsay to finalize order)
+## Form Display Order 
 * Language
 * Name
 * The Actual Image + Crops (use cropping widget)*
