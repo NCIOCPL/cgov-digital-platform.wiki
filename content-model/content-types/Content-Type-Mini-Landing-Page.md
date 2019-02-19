@@ -23,7 +23,6 @@ Landing page for lower-level content, which helps users navigate to child sectio
 * [Intro Text](Common-Fields#intro-text) 
   * displays as regular text (no special styling on front-end).  
 * [Body](Common-Fields#Body) --> remove???
-* [Lead Image](Common-Fields#Lead-Image)
 * [Promotional Image](Common-Fields#Promotional-Image)
 * [Search Engine Restrictions](Common-Fields#Search-Engine-Restrictions)
 
@@ -71,7 +70,6 @@ How the fields should display on the form
 * Feature Card Description
 * Pretty URL
 * Intro Text
-* Lead Image
 * Promotional Image
 * Banner Image
 * Primary Feature Cards
