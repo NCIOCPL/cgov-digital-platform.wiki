@@ -27,7 +27,6 @@ While videos are hosted on YouTube, this content type is used to embed a YouTube
 
 See [Media Type Images](Media-Type-Images#Common-Media-Fields)
 * [Caption](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Media-Type-Images#caption)
-* [Original Source](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Media-Type-Images#original-source)
 
 ### Unique Fields to This Content Type
 
