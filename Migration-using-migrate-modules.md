@@ -26,3 +26,10 @@ e.g. migrate_plus.migration.sitesectionsql_migration.yml
 `drush en cgov_migration`
 
 `drush mim sitesectionsql_migration`
+
+NOTES: all source xml files are under private-files-migXXX folders
+private-files-mig is for CGOV
+private-files-migdceg for DCEG
+private-files-mignono for NANO
+private-files-migconnector for ici connector
+private-files-migmypart for myPART
