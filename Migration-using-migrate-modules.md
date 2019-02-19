@@ -29,7 +29,7 @@ e.g. migrate_plus.migration.sitesectionsql_migration.yml
 
 NOTES: all source xml files are under private-files-migXXX folders<br />
 private-files-mig is for CGOV<br />
-private-files-migdceg for DCEG
-private-files-mignono for NANO
-private-files-migconnector for ici connector
-private-files-migmypart for myPART
+private-files-migdceg for DCEG<br />
+private-files-mignono for NANO<br />
+private-files-migconnector for ici connector<br />
+private-files-migmypart for myPART<br />
