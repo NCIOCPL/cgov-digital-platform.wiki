@@ -3,6 +3,7 @@
 `composer require drupal/migrate_plus`
 
 `composer require drupal/migrate_tools`
+
 `composer require drupal/migrate_upgrade:^3`
 
 
@@ -20,5 +21,7 @@ e.g. migrate_plus.migration.sitesectionsql_migration.yml
 `git clone https://github.com/zhuomingao/cgov-digital-platform`
 
 `git checkout ticket/509-migration-framework`
+
+
 `drush en cgov_migration`
 `drush mim sitesectionsql_migration`
