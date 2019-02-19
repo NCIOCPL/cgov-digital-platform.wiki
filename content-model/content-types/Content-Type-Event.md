@@ -17,7 +17,6 @@ Common Fields:
 * [Feature Card Description](Common-Fields#Feature-Card-Description)
 * [Pretty URL](Common-Fields#Pretty-URL)
 * [Site Section](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Vocabularies-Site-Sections) 
-   * Should default to Events -- can we make this field appear but not be editable?  (or just hide the field)
 * [Body Field](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Common-Fields#body) 
    * Full WYSIWYG
 * [Lead Image](Common-Fields#Lead-Image)
@@ -27,9 +26,10 @@ Common Fields:
 
 ### Local Fields
 #### Event Series 
+This should be an h4. If nothing is in this field, do not display (and adjust spacing accordingly). 
 * **Field Name:** field_event_series
 * **Label:** Event Series
-* **Type:** Free Form Taxonomy by Microsite, autosuggest drop down
+* **Type:** Free Form Taxonomy by Microsite, autosuggest drop down (this is not an "official" taxonomy, but stores terms that are added; when a user begins typing letters of a stored term, autosuggest will kick in)
 * **Required:** No
 * **Max Characters:** 
 * **Tooltip Text:** 
@@ -70,10 +70,10 @@ Common Fields:
 #### Venue 
 * **Field Name:** field_venue
 * **Label:** Venue
-* **Type:** Free Form Taxonomy by Microsite, autosuggest drop down
+* **Type:** Free Form Taxonomy by Microsite, autosuggest drop down (this is not an "official" taxonomy, but stores terms that are added; when a user begins typing letters of a stored term, autosuggest will kick in)
 * **Required:** No
 * **Max Characters:** 
-* **Tooltip Text:** 
+* **Tooltip Text:** Begin typing location of event and if applicable, select venue from autosuggest dropdown. 
 * **Cardinality:** 1
 * **Translatable:** Yes
 
@@ -102,6 +102,27 @@ Common Fields:
 #### Add to Outlook Button
 
 ## Form Display Order
+* Site Section
+* Pretty URL
+* Event Title
+* Short Title
+* Card Title
+* Browser Title
+* Meta Description
+* List Description
+* Feature Card Description
+* Event Series
+* Event Start Date & Time
+* Event End Date & Time
+* All Day Event
+* Venue
+* Room Number
+* City/State/Country
+* Body
+* Lead Image
+* Promotional Image
+* Related Resources
+* Search Engine Restrictions
 
 ## [Events Landing Page](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Event-Landing-Page)
 ### Views Variation
