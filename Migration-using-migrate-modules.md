@@ -16,7 +16,7 @@ e.g. migrate_plus.migration.sitesectionsql_migration.yml
 
 ### How to run migration for sitesection
 
-git clone https://github.com/zhuomingao/cgov-digital-platform
-git checkout ticket/509-migration-framework
-crush en cgov_migration
-drush mim sitesectionsql_migration
+`git clone https://github.com/zhuomingao/cgov-digital-platform`
+`git checkout ticket/509-migration-framework`
+`crush en cgov_migration`
+`drush mim sitesectionsql_migration`
