@@ -37,3 +37,4 @@ private-files-migmypart for myPART<br />
 for example, to load DCEG site sections: <br />
 `mv private-files-mig private-files-migcgov`<br />
 `mv private-files-migdceg private-files-mig`<br />
+`drush mim sitesectionsql_migration`<br />
