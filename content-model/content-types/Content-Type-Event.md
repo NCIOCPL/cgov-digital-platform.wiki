@@ -125,6 +125,7 @@ This should be an h4. If nothing is in this field, do not display (and adjust sp
 * Search Engine Restrictions
 
 ## [Events Landing Page](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Event-Landing-Page)
+On the landing page, display upcoming and past events by start date in ascending order.
 ### Views Variation
 * Previous Events
 * Upcoming Events
