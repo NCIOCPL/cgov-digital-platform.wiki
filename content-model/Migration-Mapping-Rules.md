@@ -36,3 +36,8 @@ RULES:
   * Thumbnail cards 
     * Override card title > card title > short title
     * Override card desc > listing description > nothing 
+
+## Topic to Mini Landing Rules
+  * Items slotted into Primary Feature Card Slot should be mapped to the two item feature card row.
+  * Items slotted into Thumbnail Slot should be mapped to thumbnail card row (in the same order).
+  * Anything in the body of a topic page should be mapped to content block on mini landing page.
