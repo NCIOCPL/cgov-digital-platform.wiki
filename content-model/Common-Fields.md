@@ -70,7 +70,7 @@ Used for all manual and dynamic lists (except compact list) , and thumbnail card
 * **Label:** List Description
 * **Type:** Text (plain)
 * **Required**: No
-* Max Characters: 320
+* Max Characters: unlimited
 * Validation Rules:
   * No HTML allowed in this field
   * If this field is empty, on display, we would use meta-description
