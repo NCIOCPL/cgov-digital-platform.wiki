@@ -1,3 +1,6 @@
+## Things to Discuss:
+* How will inline templates get migrated/mapped? For example, how will an inline image (right/left, small/medium etc.) get properly migrated onto the page in Drupal? 
+
 ## Site Section Migration Rules
 RULES:
 1. If the navon Nav Label is set, make that the name
