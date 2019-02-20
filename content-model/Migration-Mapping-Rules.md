@@ -1,8 +1,9 @@
-## Site section migration rules
+## Site Section Migration Rules
 RULES:
 1. If the navon Nav Label is set, make that the name
 2. If not use the short title of the nav landing page
 3. if there is no nav landing page use the Section name. (I think that ends up being the same as the folder name)
+4. For a section nav root, this is true if the source navon has a section nav content item slotted into the section nav slot.
 
   * IF there is no pretty URL for a page, it becomes the landing page for that folder.
  
@@ -40,4 +41,5 @@ RULES:
 ## Topic to Mini Landing Rules
   * Items slotted into Primary Feature Card Slot should be mapped to the two item feature card row.
   * Items slotted into Thumbnail Slot should be mapped to thumbnail card row (in the same order).
-  * Anything in the body of a topic page should be mapped to content block on mini landing page.
+  * Anything in the intro text field should be mapped to a content block at the top of the page.
+  * Anything in the body field should be mapped to a content block at the top of the page.
