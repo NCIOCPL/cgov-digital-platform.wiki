@@ -23,8 +23,11 @@ RULES:
   * If a glo image that has been slotted into an article has an article image in that field, then the glo image is migrated to the Lead Image field.
   * If a glo image that has been slotted into an article does not have an article image in that field, then the glo image is migrated to the Promotional field.
 
-## Related Resources - Custom Links 
+## Related Resources 
+### Custom Links 
   * If a custom link has been slotted into related resources, that custom link's title field need to be mapped to override title
+### External Links
+  * If an external link has been slotted into related resources, that external link's title field should be mapped to the title and the URL field mapped to the link.
 
 ## Card Fallback Rules 
   * Feature Cards:
