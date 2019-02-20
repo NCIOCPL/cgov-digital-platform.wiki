@@ -162,9 +162,9 @@ Create as a repeating field so users can enter multiple titles
 * **Cardinality:** 1
 * **Translatable:** Yes
 
-#### Building/Room Number 
+#### Building/Office Room Number 
 
-* **Field Name:** field_room_number
+* **Field Name:** field_office_location
 * **Label:** Building/Room Number 
 * **Type:** Text (plain)
 * **Required:** No
