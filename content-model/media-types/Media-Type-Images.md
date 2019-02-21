@@ -76,22 +76,23 @@ Image media type that includes appropriate crops for use on the page, in feature
 #### The Actual Image + Crops (use cropping widget)*
   * Required
   * Crops for the widget:
+    * Freeform (min width 970px) (required) - maps to Article
+    * Thumbnail (required) - 4x3 aspect ratio, but needs a tighter crop
     * 4x3 (required) - maps to Featured, Thumbnail and Social Media
     * 3x4 (required)
+    * 1x1 (required)
     * 16x9 (not required) - Maps to Pano
     * 9x16 (not required)
-    * 1x1 (required)
-    * Freeform (min width 970px) (required) - maps to Article
 
 #### Override Image (use manual upload)
   * Not required (and not preferred!)
   * Field Names:
-    * Article Override
-    * Feature Card Override
-    * Social Media Override
-    * Thumbnail Override
-    * Panoramic Override
-    * Enlarge Override
+    * Lead Override (overrides freeform crop) - is this one still necessary??
+    * Feature Card Override (overrides 4x3 for feature card)
+    * Social Media Override (overrides 4x3 for social media)
+    * Thumbnail Override (overrides thumbnail crop)
+    * Panoramic Override (overrides panoramic crop)
+
 
 
 #### Name
