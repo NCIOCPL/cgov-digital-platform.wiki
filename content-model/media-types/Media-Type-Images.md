@@ -75,13 +75,13 @@ Image media type that includes appropriate crops for use on the page, in feature
 
 #### The Actual Image + Crops (use cropping widget)*
   * Required
-  * Crops for the widget (these are all required):
-    * 4x3 
+  * Crops for the widget:
+    * 4x3
     * 3x4
     * 16x9
     * 9x16
     * 1x1
-    * Freeform
+    * Freeform (min width 970px)
   * Article (we can get rid of as it will pull the original image and size it down) 
   * Thumbnail (we can get rid of as it will pull the feature card image and size it down) 
 
