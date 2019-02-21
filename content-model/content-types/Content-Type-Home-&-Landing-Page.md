@@ -383,29 +383,6 @@ This is for use by the bottom part of the News & Events Landing Page.
     * **Translatable:** No
 
 
-
-
-
-
-
-  
-# Form Display Order
-How the fields should display on the form
-## As Is (Lindsay to finalize)
-* Title
-* Language
-* Short Title
-* Card Title
-* Browser Title
-* Meta Description
-* Feature Card Description
-* List Description
-* Posted Date
-* Reviewed Date
-* Updated Date
-* Date Display Mode
-* Search Engine Restrictions
-
 # Page Display
 * News & Events Home/Landing Page: https://hzgfzw.axshare.com/#g=1&p=news___events_landing_homepage
 * On Tablet and Mobile, "Featured Content" appears as an H3 above the primary feature card zone (within the teal box), but this label does not appear on desktop.
