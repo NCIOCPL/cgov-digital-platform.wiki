@@ -38,3 +38,13 @@ for example, to load DCEG site sections: <br />
 `mv private-files-mig private-files-migcgov`<br />
 `mv private-files-migdceg private-files-mig`<br />
 `drush mim sitesectionsql_migration`<br />
+
+
+
+
+
+
+## Technical detail
+### Spanish translation
+* Spanish translation needs to have separate migration and dependent on English.
+* Spanish translation nodes will have same nid as its English nodes, and this cause extra work in all kinds of relationships mapping.
