@@ -7,7 +7,7 @@ While videos are hosted on YouTube, this content type is used to embed a YouTube
 
 ## Fields
 ### Common Fields
-* [Page Title](Common-Fields#Page-Title) (AC: Removing per BP.)
+* [Page Title](Common-Fields#Page-Title)
 * [Short Title](Common-Fields#Short-Title)
 * [Browser Title](Common-Fields#Browser-Title)
 * [Card Title](Common-Fields#Card-Title)
