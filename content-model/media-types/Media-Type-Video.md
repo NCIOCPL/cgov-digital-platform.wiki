@@ -7,7 +7,7 @@ While videos are hosted on YouTube, this content type is used to embed a YouTube
 
 ## Fields
 ### Common Fields
-* [Page Title](Common-Fields#Page-Title)
+* [Name](Common-Fields#Page-Title) - in the common fields listing, this is referred to as Page Title (the H1). For media entities, Drupal calls this the 'Name' field and does not allow you to override the label unlike node.
 * [Short Title](Common-Fields#Short-Title)
 * [Browser Title](Common-Fields#Browser-Title)
 * [Card Title](Common-Fields#Card-Title)
