@@ -3,13 +3,16 @@
 
 ## Site Section Migration Rules
 RULES:
-1. If the navon Nav Label is set, make that the name
-2. If not use the short title of the nav landing page
-3. If there is no nav landing page use the Section name. (I think that ends up being the same as the folder name)
-4. For a section nav root, this is true if the source navon has a section nav content item slotted into the section nav slot.
-* For Cgov - if there is a nav landing page set in a navon, make that the site section landing page
+* For Cgov - if there is a nav landing page set in a navon, make that the site section landing page.
 * For DCEG - if there is no pretty URL for a page, it should become the landing page for that folder.
+* For a section nav root, this is true if the source navon has a section nav content item slotted into the section nav slot.
 
+These still need to be discussed/vetted:
+1. If the navon Nav Label (Section Name) is set, make that the Section Name
+2. If navon Nav Label (Section Name) is not set, use the short title of the nav landing page
+3. If there is no navon Nav Label (Section Name) set, and no nav landing page slotted into the navon, use the System Title (that actually is the folder name) 
+
+The issue is that IAs are finding these may not be detailed enough for Section Name in Drupal without the folder structure to provide context. These rules work for the most part, but not in all cases. Need to determine how IAs can provide Section Name Overrides.
  
 ## Descriptions
 * Meta-description goes to Meta-description
