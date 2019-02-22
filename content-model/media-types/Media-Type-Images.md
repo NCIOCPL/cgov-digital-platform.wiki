@@ -19,6 +19,45 @@ What should the pathing be?  year/month seems to be fine since this will not be 
 
 Also to note: In Drupal the image field contains the alt text too. It is set to required on the file.
 
+# System Wide Crops
+* Freeform
+  * **Machine Name:** freeform
+  * **Description:** This is a freeform crop to be used by lead or contextual images.
+  * **Aspect Ratio:** N/A
+  * **Soft Limits**
+    * **Width:** 970
+    * **Height:** N/A
+* Thumbnail
+  * **Machine Name:** thumbnail
+  * **Description:** A crop used for lists.
+  * **Aspect Ratio:** 4:3
+  * **Soft Limits**
+    * **Width:** 194
+    * **Height:** 146
+* 4x3
+  * **Machine Name:** 4x3
+  * **Description:** This is the crop that is used for feature cards.
+  * **Aspect Ratio:** 4:3
+  * **Soft Limits**
+    * **Width:** 324
+    * **Height:** 243
+* 3x4
+  * **Machine Name:** 3x4
+  * **Description:** For future use.
+  * **Aspect Ratio:** 3:4
+  * **Soft Limits**
+    * **Width:** 243
+    * **Height:** 324
+
+* Thumbnail (required) - 4x3 aspect ratio, but needs a tighter crop  
+* 4x3 (required) - maps to Featured, Thumbnail and Social Media
+* 3x4 (required)
+* 1x1 (required)
+* 16x9 (not required) - Maps to Pano
+* 9x16 (not required)
+
+
+
 ## Naming
 * **Display Name:** Image
 * **Machine-readable Name:** cgov_image
@@ -73,16 +112,14 @@ Image media type that includes appropriate crops for use on the page, in feature
   * **Cardinality:** 1
   * **Translatable:** Yes?? (if Spanish is using same image, wouldn't the source be the same?)
 
-#### The Actual Image + Crops (use cropping widget)*
-  * Required
-  * Crops for the widget:
-    * Freeform (min width 970px) (required) - maps to Article
-    * Thumbnail (required) - 4x3 aspect ratio, but needs a tighter crop
-    * 4x3 (required) - maps to Featured, Thumbnail and Social Media
-    * 3x4 (required)
-    * 1x1 (required)
-    * 16x9 (not required) - Maps to Pano
-    * 9x16 (not required)
+#### The Image
+  * **Field Name:**
+  * **Label:**
+  * **Type:** Image
+    * **Form Widget:** Widget Cropping Tool with Crops:
+       Freeform (Required)
+
+
 
 #### Override Image (use manual upload)
   * Not required (and not preferred!)
