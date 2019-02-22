@@ -142,11 +142,15 @@ Pathway to specific cancer type information for patients and health professional
     * **Tooltip Text:**
     * **Cardinality:** Infinite 
     * **Translatable:** Yes
-  * View More Information
+  * View More Information *NOTE: Copy Related Resources structure
     * **Field Name:** field_view_more_information
     * **Label:** View More Information
     * **Required:** 
-    * **Type:** Entity Reference
+    * **Type:** Paragraph
+      * **Allowed types:**
+        * cgov_external_link
+        * cgov_internal_link
+        * cgov_media_link? (TBD)
     * **Tooltip Text:**
     * **Cardinality:** Infinite
     * **Translatable:** Yes
