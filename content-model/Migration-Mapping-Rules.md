@@ -5,11 +5,10 @@
 RULES:
 1. If the navon Nav Label is set, make that the name
 2. If not use the short title of the nav landing page
-3a. For Cgov - if there is a nav landing page set in a navon, make that the site section landing page
-3b. For DCEG - if there is no pretty URL for a page, it should become the landing page for that folder.
-4. If there is no nav landing page use the Section name. (I think that ends up being the same as the folder name)
-5. For a section nav root, this is true if the source navon has a section nav content item slotted into the section nav slot.
-
+3. If there is no nav landing page use the Section name. (I think that ends up being the same as the folder name)
+4. For a section nav root, this is true if the source navon has a section nav content item slotted into the section nav slot.
+* For Cgov - if there is a nav landing page set in a navon, make that the site section landing page
+* For DCEG - if there is no pretty URL for a page, it should become the landing page for that folder.
 
  
 ## Descriptions
