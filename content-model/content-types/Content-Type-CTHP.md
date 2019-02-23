@@ -365,9 +365,10 @@ How the fields should display on the form
 * Meta Description
 * List Description
 * Feature Card Description
+* Audience Toggle
 * Site Section
 * Pretty URL 
-* Body
+* Body <-- probably going away
 * CTHP cards
 * Promotional Image
 * Search Engine Restrictions
