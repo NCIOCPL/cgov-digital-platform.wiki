@@ -1,3 +1,9 @@
+## THINGS LINDSAY ISN'T 100% SURE ABOUT:
+* Our current nciFile has dates + date display mode, but the date doesn't display on the front-end... doesn't it make sense to remove Date Display Mode??
+* See [File Size](#File-Size) further down the page – how does this work? It currently doesn't display on the form field. Displays when files are added to Related Resources. 
+### Fields to Deprecate?
+* File Extension (item_file_attachment_ext) - automatically is added to the form after user uploads file. Is this necessary?
+
 ## Naming
 * **Display Name:** File
 * **Machine-readable Name:** cgov_file
@@ -8,7 +14,81 @@ Used to upload all downloadable file types, such as PDFs, Excel spreadsheets, an
 ## Fields
 
 ### Common Fields
+* [Site Section](Vocabularies-Site-Sections)
+* [Name](Common-Fields#Page-Title) - in the common fields listing, this is referred to as Page Title (the H1). For media entities, Drupal calls this the 'Name' field and does not allow you to override the label unlike node.
+* [Short Title](Common-Fields#Short-Title)
+* [Browser Title](Common-Fields#Browser-Title)
+* [Card Title](Common-Fields#Card-Title)
+* [Meta Description](Common-Fields#Meta-Description)
+* [List Description](Common-Fields#List-Description)
+* [Feature Card Description](Common-Fields#Feature-Card-Description)
+* [Pretty URL](Common-Fields#Pretty-URL)
+* [Promotional Image](Common-Fields#Promotional-Image)
+* [Search Engine Restrictions](Common-Fields#Search-Engine-Restrictions)
+
+### Remove these?
+* [Posted Date](Common-Fields#Content-Dates)
+* [Updated Date](Common-Fields#Content-Dates)
+* [Reviewed Date](Common-Fields#Content-Dates)
+* [Date Display Mode](Common-Fields#Content-Dates)
+  * Date display rules - when more than one date is selected in Date Display Mode - use the most recent of the dates selected.  Display the label of that date, and that date.  If only one is selected, show the label and the date.  If nothing is selected, no date displays.
+
+
 
 ### Local Fields
 
+#### File Attachment/Upload
+  * **Field Name:** field_file_attachment
+  * **Label:** File
+  * **Type:** file upload
+  * **Required:** Yes
+  * **Max Characters:** N/A
+  * **Tooltip Text:** Browse to the file on your computer that you want to upload into Drupal.
+  * **Translatable:**
+
+#### Uploaded Filename
+Once a user uploads/saves a file into the system, this field should populate with the filename of the attached file. This field **should not** be editable.
+  * **Field Name:** field_file_attachment_filename
+  * **Label:** Uploaded Filename
+  * **Type:** text (plain)
+  * **Required:**
+  * **Max Characters:** N/A
+  * **Translatable:**
+
+#### File Type
+Once a user uploads/saves a file into the system, this field should populate with the type of file that was uploaded to the field_file_attachment. This field **should not** be editable.
+  * **Field Name:** field_file_attachment_type
+  * **Label:** File Type
+  * **Type:** text (plain)
+  * **Required:**
+  * **Tooltip Text:** Automatically appears once you upload the file.
+  * **Max Characters:** N/A
+  * **Translatable:**
+
+#### File Size
+  * **Field Name:** field_file_attachment_size
+  * **Label:** File Size
+  * **Type:** 
+  * **Required:**
+  * **Tooltip Text:** 
+  * **Max Characters:** N/A
+  * **Translatable:**
+
+
 ## Form Display Order
+* Language Dropdown
+* Site Sections
+* Pretty URL
+* Name
+* Short Title
+* Browser Title
+* Card Title
+* Meta Description
+* List Description
+* Feature Card Description
+* File Attachment
+* Uploaded Filename
+* File Type
+* File Size (if this does actually display)
+* Promotional Image
+* Search Engine Restrictions
