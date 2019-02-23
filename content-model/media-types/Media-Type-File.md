@@ -1,4 +1,4 @@
-## THINGS LINDSAY ISN'T 100% SURE ABOUT:
+## Thing Lindsay Isn't 100% Sure About: 
 * Our current nciFile has dates + date display mode, but the date doesn't display on the front-end... doesn't it make sense to remove Date Display Mode??
 * See [File Size](#File-Size) further down the page – how does this work? It currently doesn't display on the form field. Displays when files are added to Related Resources. 
 ### Fields to Deprecate?
