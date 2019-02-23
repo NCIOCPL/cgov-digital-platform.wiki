@@ -80,7 +80,7 @@ The following are all of the crops that are available to be configured within th
   * **Height:** 577
 
 # Image Styles
-These are the definitions of the various image "uses" throughout the site. 
+These are the definitions of the various image "uses" throughout the site. You can produce multiple images from a single crop and use them in different ways across the site. Currently our crops match pretty closely to not only the aspect ratio but size. However, for example if we want the 4x3 crop that is used for social media to be 800x600, and the feature card image to be 324x243, we could configure that in the styles. 
 
 * Thumbnail (required) - 4x3 aspect ratio, but needs a tighter crop  
 * 4x3 (required) - maps to Featured, Thumbnail and Social Media
@@ -90,6 +90,7 @@ These are the definitions of the various image "uses" throughout the site.
 * 9x16 (not required)
 
 
+# cgov_image
 
 ## Naming
 * **Display Name:** Image
