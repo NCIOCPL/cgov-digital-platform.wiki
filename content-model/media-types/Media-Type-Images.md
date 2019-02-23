@@ -22,55 +22,62 @@ Also to note: In Drupal the image field contains the alt text too. It is set to 
 # System Wide Crops
 The following are all of the crops that are available to be configured within the system. Not every image type needs to use these crops, but they should be reused whenever the same aspect ratio/sizes are needed.
 
-* Freeform
-  * **Machine Name:** freeform
-  * **Description:** This is a freeform crop to be used by lead or contextual images.
-  * **Aspect Ratio:** N/A
-  * **Soft Limits**
-    * **Width:** 970
-    * **Height:** N/A
-* Thumbnail
-  * **Machine Name:** thumbnail
-  * **Description:** A crop used for lists.
-  * **Aspect Ratio:** 4:3
-  * **Soft Limits**
-    * **Width:** 194
-    * **Height:** 146
-* 4x3
-  * **Machine Name:** 4x3
-  * **Description:** This is the crop that is used for feature cards.
-  * **Aspect Ratio:** 4:3
-  * **Soft Limits**
-    * **Width:** 324
-    * **Height:** 243
-* 3x4
-  * **Machine Name:** 3x4
-  * **Description:** For future use.
-  * **Aspect Ratio:** 3:4
-  * **Soft Limits**
-    * **Width:** 243
-    * **Height:** 324
-* 1x1
-  * **Machine Name:** 1x1
-  * **Description:** For future use.
-  * **Aspect Ratio:** 1x1
-  * **Soft Limits**
-    * **Width:** N/A (?)
-    * **Height:** N/A (?)
-* 16x9
-  * **Machine Name:** 16x9
-  * **Description:** This is used on CTHP and Multimedia cards.
-  * **Aspect Ratio:** 16x9
-  * **Soft Limits**
-    * **Width:** 577
-    * **Height:** 324
-* 9x16
-  * **Machine Name:** 9x16
-  * **Description:** For future use.
-  * **Aspect Ratio:** 9x16
-  * **Soft Limits**
-    * **Width:** 324
-    * **Height:** 577
+## Freeform
+* **Name**: Freeform
+* **Machine Name:** freeform
+* **Description:** This is a freeform crop to be used by lead or contextual images.
+* **Aspect Ratio:** N/A
+* **Soft Limits**
+  * **Width:** 970
+  * **Height:** N/A
+## Thumbnail
+* **Name**: Thumbnail
+* **Machine Name:** thumbnail
+* **Description:** A crop used for lists.
+* **Aspect Ratio:** 4:3
+* **Soft Limits**
+  * **Width:** 194
+  * **Height:** 146
+## 4x3
+* **Name**: 4x3
+* **Machine Name:** 4x3
+* **Description:** This is the crop that is used for feature cards.
+* **Aspect Ratio:** 4:3
+* **Soft Limits**
+  * **Width:** 324
+  * **Height:** 243
+## 3x4
+* **Name**: 3x4
+* **Machine Name:** 3x4
+* **Description:** For future use.
+* **Aspect Ratio:** 3:4
+* **Soft Limits**
+  * **Width:** 243
+  * **Height:** 324
+## 1x1
+* **Name**: 1x1
+* **Machine Name:** 1x1
+* **Description:** For future use.
+* **Aspect Ratio:** 1x1
+* **Soft Limits**
+  * **Width:** N/A (?)
+  * **Height:** N/A (?)
+## 16x9
+* **Name**: 16x9
+* **Machine Name:** 16x9
+* **Description:** This is used on CTHP and Multimedia cards.
+* **Aspect Ratio:** 16x9
+* **Soft Limits**
+  * **Width:** 577
+  * **Height:** 324
+## 9x16
+* **Name**: 9x16
+* **Machine Name:** 9x16
+* **Description:** For future use.
+* **Aspect Ratio:** 9x16
+* **Soft Limits**
+  * **Width:** 324
+  * **Height:** 577
 
 # Image Styles
 These are the definitions of the various image "uses" throughout the site. 
