@@ -20,6 +20,8 @@ What should the pathing be?  year/month seems to be fine since this will not be 
 Also to note: In Drupal the image field contains the alt text too. It is set to required on the file.
 
 # System Wide Crops
+The following are all of the crops that are available to be configured within the system. Not every image type needs to use these crops, but they should be reused whenever the same aspect ratio/sizes are needed.
+
 * Freeform
   * **Machine Name:** freeform
   * **Description:** This is a freeform crop to be used by lead or contextual images.
@@ -48,6 +50,30 @@ Also to note: In Drupal the image field contains the alt text too. It is set to 
   * **Soft Limits**
     * **Width:** 243
     * **Height:** 324
+* 1x1
+  * **Machine Name:** 1x1
+  * **Description:** For future use.
+  * **Aspect Ratio:** 1x1
+  * **Soft Limits**
+    * **Width:** N/A (?)
+    * **Height:** N/A (?)
+* 16x9
+  * **Machine Name:** 16x9
+  * **Description:** This is used on CTHP and Multimedia cards.
+  * **Aspect Ratio:** 16x9
+  * **Soft Limits**
+    * **Width:** 577
+    * **Height:** 324
+* 9x16
+  * **Machine Name:** 9x16
+  * **Description:** For future use.
+  * **Aspect Ratio:** 9x16
+  * **Soft Limits**
+    * **Width:** 324
+    * **Height:** 577
+
+# Image Styles
+These are the definitions of the various image "uses" throughout the site. 
 
 * Thumbnail (required) - 4x3 aspect ratio, but needs a tighter crop  
 * 4x3 (required) - maps to Featured, Thumbnail and Social Media
