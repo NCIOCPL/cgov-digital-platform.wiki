@@ -87,6 +87,13 @@ These are the definitions of the various image "uses" throughout the site. You c
 * **Machine Name:** cgov_article
 * **Effects:**
   * Manual Crop using *Freeform* crop
+  * Scale width 970
+
+## Enlarged
+* **Name:** Enlarged
+* **Machine Name:** cgov_enlarged
+* **Effects:**
+  * Manual Crop using *Freeform* crop
 
 ## Thumbnail
 *Unfortunately Drupal ships with its own thumbnail generator for every image. We want to use it in the editing interfaces, so we can't remove it. Its name is "Crop thumbnail" and has an additional "Thumbnail (100x100)" -- please do not confuse them with our thumbnail image.*
