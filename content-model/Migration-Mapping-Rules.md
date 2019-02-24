@@ -50,3 +50,5 @@ The issue is that IAs are finding these may not be detailed enough for Section N
   * Items slotted into Thumbnail Slot should be mapped to thumbnail card row (in the same order).
   * Anything in the intro text field should be mapped to a content block at the top of the page.
   * Anything in the body field should be mapped to a content block at the top of the page.
+
+## Article to Mini Landing Rules
