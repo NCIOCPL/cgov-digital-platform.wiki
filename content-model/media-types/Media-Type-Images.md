@@ -94,12 +94,14 @@ These are the definitions of the various image "uses" throughout the site. You c
 * **Machine Name:** cgov_thumbnail
 * **Effects:**
   * Manual Crop using *Thumbnail* crop
+  * Scale 194x146
 
 ## Featured
 * **Name:** Featured
 * **Machine Name:** cgov_featured
 * **Effects:**
   * Manual Crop using *4x3* crop
+  * Scale 324x243
 
 ## Social Media
 * **Name:** Social Media
@@ -112,6 +114,7 @@ These are the definitions of the various image "uses" throughout the site. You c
 * **Machine Name:** cgov_panoramic
 * **Effects:**
   * Manual Crop using *16x9* crop
+  * Scale 577x324
 
 
 Notes:
