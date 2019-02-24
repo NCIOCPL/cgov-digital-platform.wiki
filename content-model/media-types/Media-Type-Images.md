@@ -82,6 +82,34 @@ The following are all of the crops that are available to be configured within th
 # Image Styles
 These are the definitions of the various image "uses" throughout the site. You can produce multiple images from a single crop and use them in different ways across the site. Currently our crops match pretty closely to not only the aspect ratio but size. However, for example if we want the 4x3 crop that is used for social media to be 800x600, and the feature card image to be 324x243, we could configure that in the styles. 
 
+## Article
+* **Name:** Article
+* **Machine Name:** cgov_article
+* **Effects:**
+  * Manual Crop using *Freeform* crop
+
+## Thumbnail
+*Unfortunately Drupal ships with its own thumbnail generator for every image. We want to use it in the editing interfaces, so we can't remove it. Its name is "Crop thumbnail" and has an additional "Thumbnail (100x100)" -- please do not confuse them with our thumbnail image.*
+* **Name:** Thumbnail
+* **Machine Name:** cgov_thumbnail
+* **Effects:**
+  * Manual Crop using *Thumbnail* crop
+
+## Featured
+* **Name:** Featured
+* **Machine Name:** cgov_featured
+* **Effects:**
+  * Manual Crop using *4x3* crop
+
+## Social Media
+* **Name:** Social Media
+* **Machine Name:** cgov_social_media
+* **Effects:**
+  * Manual Crop using *4x3* crop
+
+
+
+
 * Thumbnail (required) - 4x3 aspect ratio, but needs a tighter crop  
 * 4x3 (required) - maps to Featured, Thumbnail and Social Media
 * 3x4 (required)
