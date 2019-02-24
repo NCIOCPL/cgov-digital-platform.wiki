@@ -114,7 +114,7 @@ These are the definitions of the various image "uses" throughout the site. You c
   * Manual Crop using *16x9* crop
 
 
-
+Notes:
 * Thumbnail (required) - 4x3 aspect ratio, but needs a tighter crop  
 * 4x3 (required) - maps to Featured, Thumbnail and Social Media
 * 3x4 (required)
