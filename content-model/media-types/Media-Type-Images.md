@@ -123,6 +123,21 @@ These are the definitions of the various image "uses" throughout the site. You c
   * Manual Crop using *16x9* crop
   * Scale 577x324
 
+## Placeholders
+In order for a crop to be added to the image upload, it must be used in a style. So these are placeholders for the future images.
+* **Name:** 1x1_placeholder
+  * **Machine Name:** cgov_1x1_placeholder
+  * **Effects:**
+    * Manual Crop using *1x1* crop
+* **Name:** 3x4_placeholder
+  * **Machine Name:** cgov_3x4_placeholder
+  * **Effects:**
+    * Manual Crop using *3x4* crop
+* **Name:** 9x16_placeholder
+  * **Machine Name:** cgov_9x16_placeholder
+  * **Effects:**
+    * Manual Crop using *9x16* crop
+
 
 Notes:
 * Thumbnail (required) - 4x3 aspect ratio, but needs a tighter crop  
