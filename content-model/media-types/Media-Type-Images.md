@@ -107,6 +107,11 @@ These are the definitions of the various image "uses" throughout the site. You c
 * **Effects:**
   * Manual Crop using *4x3* crop
 
+## Panoramic
+* **Name:** Panoramic
+* **Machine Name:** cgov_panoramic
+* **Effects:**
+  * Manual Crop using *16x9* crop
 
 
 
