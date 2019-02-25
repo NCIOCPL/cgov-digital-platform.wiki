@@ -119,7 +119,7 @@ Pathway to specific cancer type information for patients and health professional
     * **Cardinality:** 1
     * **Translatable:** Yes
   * CTHP Guide Card Description 
-    * **Field Name:** field_cthp_guide_card_description
+    * **Field Name:** field_cthp_guide_card_desc
     * **Label:** CTHP Guide Card Description 
     * **Required:** 
     * **Type:** Streamlined WYSIWYG
