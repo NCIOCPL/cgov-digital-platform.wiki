@@ -265,7 +265,7 @@ Image name in system
 * Original Source
 * Photo Credit
 * Accessible Text Version
-* Enlarge
+* Display Enlarge
 * Thumbnail Override
 * Social Media Override
 * Feature Card Override
