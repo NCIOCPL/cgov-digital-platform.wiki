@@ -29,8 +29,9 @@ The issue is that IAs are finding these may not be detailed enough for Section N
   * For infographics - there are currently glo images slotted to the infographics for the different crops.  These will migrate to promotional image field on the infographic.
 
 ## Images
-  * If a glo image that has been slotted into an article has an article image in that field, then the glo image is migrated to the Lead Image field.
-  * If a glo image that has been slotted into an article does not have an article image in that field, then the glo image is migrated to the Promotional field.
+  * If a glo image that has been slotted into image slot has an article image in that field, then the glo image is migrated to the Lead Image field.
+  * If a glo image that has been slotted into image slot does not have an article image in that field, then the glo image is migrated to the Promotional Image field.
+  * When migrating the glo image into Drupal, if there is no article crop, use the feature card crop to populate this required field. This rule has no impact on the first two bullets above — this glo image should still be migrated to the Promotional Image field.
 
 ## Related Resources 
 #### Custom Links 
