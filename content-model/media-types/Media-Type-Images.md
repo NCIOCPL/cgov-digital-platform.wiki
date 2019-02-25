@@ -216,11 +216,18 @@ Image media type that includes appropriate crops for use on the page, in feature
 #### Override Image (use manual upload)
   * Not required (and not preferred!)
   * Field Names:
-    * Lead Override (overrides freeform crop) - is this one still necessary??
     * Feature Card Override (overrides 4x3 for feature card)
+      * **field name:** field_feature_card_override_img
+      * **label:** Feature Card Override 
     * Social Media Override (overrides 4x3 for social media)
+      * **field name:** field_social_media_override_img
+      * **label:** Social Media Override 
     * Thumbnail Override (overrides thumbnail crop)
+      * **field name:** field_thumbnail_override_img
+      * **label:** Thumbnail Override 
     * Panoramic Override (overrides panoramic crop)
+      * **field name:** field_panoramic_override_img
+      * **label:** Panoramic Override 
 
 
 
