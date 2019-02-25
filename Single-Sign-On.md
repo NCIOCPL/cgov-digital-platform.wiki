@@ -71,5 +71,13 @@ Oh look, there's a [Setting up SSO with SimpleSAMLphp](https://blt.readthedocs.i
 ## Config file
 Among other things, running `blt recipes:simplesamlphp:init` generates configuration files at `{project_root}/simplesamlphp/config`.
 
+* `acquia_config.php` includes a "secretsalt" key. Presumably, this is used for encryption (session keys?), but there are no guidelines for what the value should be. Notes at [https://github.com/SU-HSDO/mrc_blt#acquia-configs](https://github.com/SU-HSDO/mrc_blt#acquia-configs) suggest that the output of
+
+```
+LC_CTYPE=C tr -c -d '0123456789abcdefghijklmnopqrstuvwxyz' </dev/urandom | dd bs=32 count=1 2>/dev/null;echo
+```
+(32 random alphanumeric characters) would be a suitable value.
+
+
 ## Test environment
 * Branch from pipelines-build-pr-750
