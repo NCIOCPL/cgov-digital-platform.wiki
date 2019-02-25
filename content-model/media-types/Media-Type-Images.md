@@ -41,7 +41,7 @@ The following are all of the crops that are available to be configured within th
 ## 4x3
 * **Name**: 4x3
 * **Machine Name:** 4x3
-* **Description:** This is the crop that is used for feature cards.
+* **Description:** This is the crop that is used for feature cards, social media, and thumbnail cards. 
 * **Aspect Ratio:** 4:3
 * **Soft Limits**
   * **Width:** 324
@@ -266,7 +266,10 @@ Image name in system
 * Photo Credit
 * Accessible Text Version
 * Enlarge
-*
+* Thumbnail Override
+* Social Media Override
+* Feature Card Override
+* Panoramic Override 
 
 `<table>
 <th>image crops</th>
