@@ -89,9 +89,9 @@ These are the definitions of the various image "uses" throughout the site. You c
   * Manual Crop using *Freeform* crop
   * Scale width 970
 
-## Enlarged
-* **Name:** Enlarged
-* **Machine Name:** cgov_enlarged
+## Display Enlarge
+* **Name:** Display Enlarge
+* **Machine Name:** cgov_display_enlarge
 * **Effects:**
   * Manual Crop using *Freeform* crop
 
@@ -242,12 +242,12 @@ Image name in system
   * **Cardinality:** 1
   * **Translatable:** Yes 
 
-#### Enlarge
-  * **Field Name:** field_enlarge
-  * **Label:** Enlarge
+#### Display Enlarge 
+  * **Field Name:** field_display_enlarge
+  * **Label:** Display Enlarge
   * **Type:** Checkbox
   * **Required:** No
-  * **Tooltip Text:** This is the name of the image, to be displayed in the system.
+  * **Tooltip Text:** When checked, this will display the Enlarge overlay when the image is embedded on a page.
   * **Cardinality:** 1
   * **Translatable:** Yes 
   * Validations/Rules: When this is checked, enlarge options appears on the lead image, and links to the full original image
@@ -266,6 +266,7 @@ Image name in system
 * Photo Credit
 * Accessible Text Version
 * Enlarge
+*
 
 `<table>
 <th>image crops</th>
