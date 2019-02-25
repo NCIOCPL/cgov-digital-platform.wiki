@@ -6,6 +6,7 @@ RULES:
 * For Cgov - if there is a nav landing page set in a navon, make that the site section landing page.
 * For DCEG - if there is no pretty URL for a page, it should become the landing page for that folder.
 * For a section nav root, this is true if the source navon has a section nav content item slotted into the section nav slot.
+* For Cgov - if hide_in_section_nav is true, and there is **not** another piece of page-level content in the folder, do not create site section.
 
 These still need to be discussed/vetted:
 1. If the navon Nav Label (Section Name) is set, make that the Section Name
