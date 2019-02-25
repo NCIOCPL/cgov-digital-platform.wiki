@@ -217,16 +217,16 @@ Image media type that includes appropriate crops for use on the page, in feature
   * Not required (and not preferred!)
   * Field Names:
     * Feature Card Override (overrides 4x3 for feature card)
-      * **field name:** field_feature_card_override_img
+      * **field name:** field_override_img_featured
       * **label:** Feature Card Override 
     * Social Media Override (overrides 4x3 for social media)
-      * **field name:** field_social_media_override_img
+      * **field name:** field_override_img_social_media
       * **label:** Social Media Override 
     * Thumbnail Override (overrides thumbnail crop)
-      * **field name:** field_thumbnail_override_img
+      * **field name:** field_override_img_thumbnail
       * **label:** Thumbnail Override 
     * Panoramic Override (overrides panoramic crop)
-      * **field name:** field_panoramic_override_img
+      * **field name:** field_override_img_panoramic
       * **label:** Panoramic Override 
 
 
