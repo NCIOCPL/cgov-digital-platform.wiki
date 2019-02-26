@@ -14,6 +14,9 @@ These still need to be discussed/vetted:
 3. If there is no navon Nav Label (Section Name) set, and no nav landing page slotted into the navon, use the System Title (that actually is the folder name) 
 
 The issue is that IAs are finding these may not be detailed enough for Section Name in Drupal without the folder structure to provide context. These rules work for the most part, but not in all cases. Need to determine how IAs can provide Section Name Overrides.
+
+## Pretty URLs
+* These should all migrate in as lower case pretty URL name
  
 ## Descriptions
 * Meta-description goes to Meta-description
