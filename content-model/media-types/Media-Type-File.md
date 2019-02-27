@@ -1,6 +1,6 @@
 ## Thing Lindsay Isn't 100% Sure About: 
-* Our current nciFile has dates + date display mode, but the date doesn't display on the front-end... doesn't it make sense to remove Date Display Mode??
-* See [File Size](#File-Size) further down the page – how does this work? It currently doesn't display on the form field. Displays when files are added to Related Resources. 
+* Our current nciFile has dates + date display mode, but the date doesn't display on the front-end... doesn't it make sense to remove Date Display Mode?  Date display mode would be used if the file is placed in a list which has a template that displays the date.  We should keep this.
+* See [File Size](#File-Size) further down the page – how does this work? It currently doesn't display on the form field. Displays when files are added to Related Resources or lists. 
 
 ### Fields to Deprecate?
 * File Extension (item_file_attachment_ext) - automatically is added to the form after user uploads file. Is this necessary?
