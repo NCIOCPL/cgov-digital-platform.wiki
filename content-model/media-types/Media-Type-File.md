@@ -1,6 +1,7 @@
 ## Thing Lindsay Isn't 100% Sure About: 
 * Our current nciFile has dates + date display mode, but the date doesn't display on the front-end... doesn't it make sense to remove Date Display Mode??
 * See [File Size](#File-Size) further down the page – how does this work? It currently doesn't display on the form field. Displays when files are added to Related Resources. 
+
 ### Fields to Deprecate?
 * File Extension (item_file_attachment_ext) - automatically is added to the form after user uploads file. Is this necessary?
 
@@ -73,6 +74,25 @@ Once a user uploads/saves a file into the system, this field should populate wit
   * **Tooltip Text:** 
   * **Max Characters:** N/A
   * **Translatable:**
+
+# Display Rules:
+* For each file added to a list, the following should be displayed"
+  * an icon based on the file type. Files that will have icons are:  
+    * pdf
+    * MS Word (.doc and .docx)
+    * MS Excel (.xls and .xlsx)
+    * MS Powerpoint (.ppt and .pptx)
+    * mobi
+    * epub
+    * exe
+    * txt
+  * the file size  
+    * Display the file size for all file content types, rounded to the nearest integer.
+* if no icon is available, then show the file type extension 
+  * Example of what should display: File Title (.filetype) (5.3 MB)
+* If file type is HTML:
+  * Do not show file file type extension
+  * Do not display the file size
 
 
 ## Form Display Order
