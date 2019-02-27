@@ -271,6 +271,109 @@ Image name in system
 * Feature Card Override
 * Panoramic Override 
 
+# cgov_context_image
+
+## Naming
+* **Display Name:** Contextual Image
+* **Machine-readable Name:** cgov_context_image
+
+## Description
+Image media type that for use within the WYSIWYG or body content of the page (contextually).  Only includes the freeform crop.
+
+### Common Media Fields
+#### Caption
+  * **Field Name:** field_caption
+  * **Label:** Caption
+  * **Type:** [simple wysiwyg](Common-Fields-WYSIWYG#simple)
+  * Not required
+  * Tooltip Text: Enter image caption [Displays below image]
+  * **Cardinality:** 1
+  * **Translatable:** Yes
+
+#### Alt Text
+  * **Field Name:** field_alt_text
+  * **Label:** Image Alt Text
+  * **Type:** Text (plain)
+  * Required 
+  * Tooltip Text: Description of the image to be used by screen readers. Should not be the same as caption. Images that are only decorative should have empty alt text.
+  * **Translatable:** Yes
+
+#### Accessible Text Version
+  * **Field Name:** field_accessible_version
+  * **Label:** Accessible Text Version
+  * **Type:** Text (plain)
+  * Not Required
+  * Max Characters: currently no limit
+  * Tooltip Text: Details to supplement alt text. [Used when an alt tag alone is not sufficient to describe a complex chart, diagram, and/or infographic]
+  * **Translatable:** Yes
+
+### Unique Fields to This Content Type
+#### Credit
+  * **Field Name:** field_credit
+  * **Label:** Photo Credit
+  * **Type:** Text (plain)
+  * Not Required (not currently required but should this be?)
+  * Max Characters: 250
+  * Tooltip Text: Enter full name of photographer or copyright owner, such as Jane Doe, Getty Images, or iStock.
+  * **Translatable:** Yes
+
+#### Original Source
+  * **Field Name:** field_original_source
+  * **Label:** Original Source
+  * **Type:** Text (plain)
+  * Not required
+  * Max Characters: 250
+  * Tooltip Text: Used to provide a source for the content, such as VOL id or link from external site. [Does not display on front-end]
+  * **Cardinality:** 1
+  * **Translatable:** Yes?? (if Spanish is using same image, wouldn't the source be the same?)
+
+#### The Image
+  * **Field Name:**
+  * **Label:**
+  * **Type:** Image
+    * **Form Widget:** Widget Cropping with Crops:
+       Freeform (Required)
+
+#### Name
+Image name in system 
+  * **Field Name:** *This should be the Entity(node, media) Title*
+  * **Label:** Name 
+  * **Type:** *This should be the Entity(node, media) Title*
+  * **Required:** Yes
+  * **Max characters:** 255
+  * **Tooltip Text:** This is the name of the image, to be displayed in the system.
+  * **Cardinality:** 1
+  * **Translatable:** Yes 
+
+#### Display Enlarge 
+  * **Field Name:** field_display_enlarge
+  * **Label:** Display Enlarge
+  * **Type:** Checkbox
+  * **Required:** No
+  * **Tooltip Text:** When checked, this will display the Enlarge overlay when the image is embedded on a page.
+  * **Cardinality:** 1
+  * **Translatable:** Yes 
+  * Validations/Rules: When this is checked, enlarge options appears on the image, and links to the full original image
+
+### Additional Behaviors
+* If accessible text is provided, the text needs to become a page.
+* If there's no accessible text provided, display a 404 error.
+
+## Form Display Order 
+* Language
+* Name
+* The Actual Image + Crops (use cropping widget)*
+* Alt Text
+* Caption
+* Original Source
+* Photo Credit
+* Accessible Text Version
+* Display Enlarge
+* Thumbnail Override
+* Social Media Override
+* Feature Card Override
+* Panoramic Override 
+
 `<table>
 <th>image crops</th>
 <th>1441</th>
