@@ -373,8 +373,10 @@ How the fields should display on the form
 * Promotional Image
 * Search Engine Restrictions
 
-## Page Display
-https://www.cancer.gov/types/breast
-https://www.cancer.gov/types/breast/hp
-https://www.cancer.gov/types/colorectal
-https://www.cancer.gov/types/colorectal/hp
+# Example URLs:
+* Regular CTHP: 
+  * https://www.cancer.gov/types/breast
+  * https://www.cancer.gov/types/breast/hp
+* CTHPs with Linkable Multimedia:
+  * https://www.cancer.gov/types/uterine (statistics card)
+  * https://www.cancer.gov/types/thyroid (statistics card)
