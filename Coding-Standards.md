@@ -6,9 +6,9 @@
 * Blocks of content such as the public reuse or commenting block are not. This is due to the fact that:
   * Content owners "own" that content and should be able to update it when the need arises.
   * Embedding it in templates means that we cannot have different blocks for different sites.
-## **Do** translate any strings added in templates.
+### **Do** translate any strings added in templates.
 This should **always** be done through the translation systems. `{% trans %}Your Text{% endtrans %}` or `t()`
-## **Don't** use preprocessors for manipulating content structures.
+### **Don't** use preprocessors for manipulating content structures.
 Preprocessors should be the last line of defense for manipulating content structures. For content types that we create, we have alternate ways of manipulating the content object. Such alternatives could be:
 * `hook_ENTITY_TYPE_view()` or `hook_ENTITY_TYPE_view_alter()`
 * Field Formatters
@@ -19,4 +19,4 @@ Additionally, since we are working on multiple themes, it is *extremely* importa
 * Available to any third party theme developer.
 
 ## CSS
-* **Don't** target entity identifiers is 
+* **Don't** target entity identifiers
