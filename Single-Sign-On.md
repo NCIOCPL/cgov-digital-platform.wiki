@@ -79,5 +79,34 @@ LC_CTYPE=C tr -c -d '0123456789abcdefghijklmnopqrstuvwxyz' </dev/urandom | dd bs
 (32 random alphanumeric characters) would be a suitable value.
 
 
+In `acquia_config.php`, load SAML secrets with
+```
+$secrets_file = sprintf('/mnt/files/%s.%s/secrets.settings.php', $_ENV['AH_SITE_GROUP'],$_ENV['AH_SITE_ENVIRONMENT']);
+
+if (file_exists($secrets_file)) {
+  require_once($secrets_file);
+}
+```
+
+The `require_once` for some reason doesn't prevent the file being loaded multiple times, so the secrets class needs to be written with a `class_exists()` to guard against redefinition.:
+
+```
+<?php
+
+if(!class_exists('SamlSecrets')) {
+  class SamlSecrets {
+
+    public const SECRET_SALT = 'some 32 alpha-numeric string';
+
+    public const TECH_CONTACT_NAME = 'a name';
+    public const TECH_CONTACT_EMAIL = 'an email address';
+
+    public const AUTH_ADMIN_PASSWORD = 'a strong password.';
+
+  }
+}
+```
+
+
 ## Test environment
 * Branch from pipelines-build-pr-750
