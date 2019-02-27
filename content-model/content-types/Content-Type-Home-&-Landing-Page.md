@@ -439,6 +439,6 @@ Layout builder will not be used as the large number of pending issues.
     * Raw HTML Block
 
 # Example URLs:
-Landing Page with Raw HTML: https://www.cancer.gov/types
-Landing Page with Raw HTML in Primary Card Row, Secondary Feature Cards, Guide Cards and Thumbnail Cards: https://www.cancer.gov/grants-training
-Landing page with Content and Multimedia row: https://www.cancer.gov/espanol/subvenciones-capacitacion
+* Landing Page with Raw HTML: https://www.cancer.gov/types
+* Landing Page with Raw HTML in Primary Card Row, Secondary Feature Cards, Guide Cards and Thumbnail Cards: https://www.cancer.gov/grants-training
+* Landing page with Content and Multimedia row: https://www.cancer.gov/espanol/subvenciones-capacitacion
