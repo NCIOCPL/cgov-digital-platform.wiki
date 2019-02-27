@@ -94,6 +94,8 @@ Once a user uploads/saves a file into the system, this field should populate wit
   * Do not show file file type extension
   * Do not display the file size
 
+# Example URLs
+* List with files: https://www.cancer.gov/sites/nano/research/plan
 
 ## Form Display Order
 * Language Dropdown
