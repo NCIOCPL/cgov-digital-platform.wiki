@@ -155,11 +155,18 @@
 * Breadcrumbs on Desktop and Tablet [#346](https://github.com/NCIOCPL/cgov-digital-platform/issues/346) 
 
 ### Content Types 
-* Create Biography Page [#157](https://github.com/NCIOCPL/cgov-digital-platform/issues/157) (Sarina)
+
 * Infographic [#219](https://github.com/NCIOCPL/cgov-digital-platform/issues/219) (Bryan)
 * Create Video Content Type [#220](https://github.com/NCIOCPL/cgov-digital-platform/issues/220) (Bryan)
 * Mini Landing Page (Topic Page content type will migrate into this) [#461](https://github.com/NCIOCPL/cgov-digital-platform/issues/461) (Bryan)
 * Landing Page - Image banner [#310](https://github.com/NCIOCPL/cgov-digital-platform/issues/310) (Lindsay)
+
+### Biography (Sarina)
+* Create Biography Page [#157](https://github.com/NCIOCPL/cgov-digital-platform/issues/157)
+* Biography Change Request: Change Promotional Image label to Bio Image [#794](Biography Change Request: Change Promotional Image label to Bio Image)
+
+### Cancer-Center (Sarina)
+* Prototype Cancer Center Address Field Approach [#751](https://github.com/NCIOCPL/cgov-digital-platform/issues/751)
 
 ### YAML Content
 * Cancer Types Landing Page - YAML content [#330](https://github.com/NCIOCPL/cgov-digital-platform/issues/330)
