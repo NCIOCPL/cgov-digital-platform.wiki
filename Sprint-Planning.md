@@ -152,7 +152,8 @@
 * Mega Menu [#342](https://github.com/NCIOCPL/cgov-digital-platform/issues/342) 
 * Section Navigation [#343](https://github.com/NCIOCPL/cgov-digital-platform/issues/343) 
 * Mobile Menu/Navigation [#345](https://github.com/NCIOCPL/cgov-digital-platform/issues/345) 
-* Breadcrumbs on Desktop and Tablet [#346](https://github.com/NCIOCPL/cgov-digital-platform/issues/346) 
+* Breadcrumbs on Desktop and Tablet [#346](https://github.com/NCIOCPL/cgov-digital-platform/issues/346)
+* Common Display Elements - Main Nav [#406](https://github.com/NCIOCPL/cgov-digital-platform/issues/406)
 
 ### Content Types 
 
@@ -164,13 +165,18 @@
 ### Biography (Sarina)
 * Create Biography Page [#157](https://github.com/NCIOCPL/cgov-digital-platform/issues/157)
 * Biography Change Request: Change Promotional Image label to Bio Image [#794](Biography Change Request: Change Promotional Image label to Bio Image)
+* Bio: Campus Field should be a dropdown, not a type-ahead [798](https://github.com/NCIOCPL/cgov-digital-platform/issues/798)
+* Bio Change Request: Change System Title to Full Name [797](https://github.com/NCIOCPL/cgov-digital-platform/issues/797)
+* Remove Lead Image from Biography [763](https://github.com/NCIOCPL/cgov-digital-platform/issues/763)
 
 ### Cancer-Center (Sarina)
 * Prototype Cancer Center Address Field Approach [#751](https://github.com/NCIOCPL/cgov-digital-platform/issues/751)
+* Cancer Centers Change Request: Change Promotional Image to Cancer Center Image [795](https://github.com/NCIOCPL/cgov-digital-platform/issues/795)
 
 ### YAML Content
 * Cancer Types Landing Page - YAML content [#330](https://github.com/NCIOCPL/cgov-digital-platform/issues/330)
 * Spanish Grants Landing page - YAML content [#332](https://github.com/NCIOCPL/cgov-digital-platform/issues/332)
+* Make image_banner a shared field [#788](https://github.com/NCIOCPL/cgov-digital-platform/issues/788)
 
 ### Press Release (Brian)
 * Press Release Listings Page (and listing by year) [#297](https://github.com/NCIOCPL/cgov-digital-platform/issues/297)
