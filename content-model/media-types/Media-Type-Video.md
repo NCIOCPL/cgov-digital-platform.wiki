@@ -62,7 +62,6 @@ How the fields should display on the form
 * YouTube Video ID
 * Body
 * Caption
-* Original Source
 * Posted Date
 * Updated Date
 * Reviewed Date
