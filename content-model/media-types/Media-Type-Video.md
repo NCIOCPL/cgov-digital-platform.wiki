@@ -39,13 +39,9 @@ See [Media Type Images](Media-Type-Images#Common-Media-Fields)
   * **Tooltip Text:** Enter the youtube ID for the video.
   * **Translatable:**
 
-### Video Templates still needed
-* Video Right, 50%, No title (gloSnVideo50NoTitleRight)
-* Video Right, 50%, Title (gloSnVideo50TitleRight)
-* Video centered, 75%, No Title (gloSnVideo75NoTitle)
-* Video centered, 75%, Title (gloSnVideo75Title)
-* Video centered, 100%, No Title (gloSnVideo100NoTitle)
-* Video centered, 100%, Title (gloSnVideo100Title)
+
+
+
 
 ### Form Display Order 
 How the fields should display on the form
@@ -115,5 +111,13 @@ Most of the general content type view modes do not apply to videos, as well as t
   * List
 ### Deprecated Fields:
 * Thumbnail image upload - this is a holdover from a previous video implementation? Since we use gloimage now, this does not do anything.
+
+### Video Templates still needed
+* Video Right, 50%, No title (gloSnVideo50NoTitleRight)
+* Video Right, 50%, Title (gloSnVideo50TitleRight)
+* Video centered, 75%, No Title (gloSnVideo75NoTitle)
+* Video centered, 75%, Title (gloSnVideo75Title)
+* Video centered, 100%, No Title (gloSnVideo100NoTitle)
+* Video centered, 100%, Title (gloSnVideo100Title)
 
 
