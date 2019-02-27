@@ -75,9 +75,15 @@ Most of the general content type view modes do not apply to videos, as well as t
 * Video Display: Small: No Title
   * **Name:** `Video Display: Small: No Title`
   * **Machine Name:** video_display_small_no_title
+* Video Display: Small: Title
+  * **Name:** `Video Display: Small: Title`
+  * **Machine Name:** video_display_small_title
 * Video Display: Medium: No Title
   * **Name:** `Video Display: Medium: No Title`
   * **Machine Name:** video_display_medium_no_title
+* Video Display: Medium: Title
+  * **Name:** `Video Display: Medium: Title`
+  * **Machine Name:** video_display_medium_title
 * Video Display: Large: No Title
   * **Name:** `Video Display: Large: No Title`
   * **Machine Name:** video_display_large_no_title
