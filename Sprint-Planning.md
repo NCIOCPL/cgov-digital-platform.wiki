@@ -161,6 +161,7 @@
 * Create Video Content Type [#220](https://github.com/NCIOCPL/cgov-digital-platform/issues/220) (Bryan)
 * Mini Landing Page (Topic Page content type will migrate into this) [#461](https://github.com/NCIOCPL/cgov-digital-platform/issues/461) (Bryan)
 * Landing Page - Image banner [#310](https://github.com/NCIOCPL/cgov-digital-platform/issues/310) (Lindsay)
+* Implement front-end look and feel for article pages [#597](https://github.com/NCIOCPL/cgov-digital-platform/issues/597)
 
 ### Biography (Sarina)
 * Create Biography Page [#157](https://github.com/NCIOCPL/cgov-digital-platform/issues/157)
@@ -172,11 +173,13 @@
 ### Cancer-Center (Sarina)
 * Prototype Cancer Center Address Field Approach [#751](https://github.com/NCIOCPL/cgov-digital-platform/issues/751)
 * Cancer Centers Change Request: Change Promotional Image to Cancer Center Image [795](https://github.com/NCIOCPL/cgov-digital-platform/issues/795)
+* Update Cancer Center with Site Section and Pretty URL fields [#692](https://github.com/NCIOCPL/cgov-digital-platform/issues/692)
 
 ### YAML Content
 * Cancer Types Landing Page - YAML content [#330](https://github.com/NCIOCPL/cgov-digital-platform/issues/330)
 * Spanish Grants Landing page - YAML content [#332](https://github.com/NCIOCPL/cgov-digital-platform/issues/332)
 * Make image_banner a shared field [#788](https://github.com/NCIOCPL/cgov-digital-platform/issues/788)
+* Technical Item: Yaml Importer Updates for process and translated url aliases [#768](https://github.com/NCIOCPL/cgov-digital-platform/issues/768)
 
 ### Press Release (Brian)
 * Press Release Listings Page (and listing by year) [#297](https://github.com/NCIOCPL/cgov-digital-platform/issues/297)
