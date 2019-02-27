@@ -95,7 +95,9 @@ Once a user uploads/saves a file into the system, this field should populate wit
   * Do not display the file size
 
 # Example URLs
-* Related Resources with files: https://www.cancer.gov/about-nci/organization/crchd/blog/2017/mentor-spotlight-baskin
+* Related Resources with files: 
+  * Blog Post: https://www.cancer.gov/about-nci/organization/crchd/blog/2017/mentor-spotlight-baskin
+  * Article: https://www.cancer.gov/about-cancer/causes-prevention/risk/radiation/i-131
 
 ## Form Display Order
 * Language Dropdown
