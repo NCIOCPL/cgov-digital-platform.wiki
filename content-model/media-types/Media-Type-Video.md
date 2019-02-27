@@ -69,6 +69,27 @@ How the fields should display on the form
 * Related Resources
 * Search Engine Restrictions
 
+## Display View Modes
+Most of the general content type view modes do not apply to videos, as well as there a multiple custom display modes. Below is the list of display modes that should be configured for Video. 
+* Full - The full.
+* Video Display: Medium: No Title
+  * **Name:** `Video Display: Medium: No Title`
+  * **Machine Name:** video_display_medium_no_title
+* Video Display: Large: No Title
+  * **Name:** `Video Display: Large: No Title`
+  * **Machine Name:** video_display_large_no_title
+* Video Display: Full: No Title
+  * **Name:** `Video Display: Full: No Title`
+  * **Machine Name:** video_display_full_no_title
+* Video Display: Full: Title
+  * **Name:** `Video Display: Full: Title`
+  * **Machine Name:** video_display_full_title
+
+***Others TBD, also names might change.***
+
+
+
+
 ## Example URLS
 * Video Pages
   * Body Content, with caption
@@ -78,9 +99,9 @@ How the fields should display on the form
   * No Body, Without Caption
     * https://www.cancer.gov/news-events/events/social-media/conversation-nci-director-2019
 * Embedded Videos
-  * 40% with caption
+  * 50% with caption
     * https://www.cancer.gov/grants-training/training/at-nci/jhu-nci
-  * 40% without caption
+  * 50% without caption
     *
   * ...
 * Listings 
