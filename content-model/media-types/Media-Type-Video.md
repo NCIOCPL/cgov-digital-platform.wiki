@@ -69,6 +69,24 @@ How the fields should display on the form
 * Related Resources
 * Search Engine Restrictions
 
+## Example URLS
+* Video Pages
+  * Body Content, with caption
+    * https://www.cancer.gov/about-cancer/treatment/types/immunotherapy/t-cell-transfer-video
+  * No Body, With Caption
+    * https://www.cancer.gov/about-cancer/treatment/types/immunotherapy/immunotherapy-video
+  * No Body, Without Caption
+    * https://www.cancer.gov/news-events/events/social-media/conversation-nci-director-2019
+* Embedded Videos
+  * 40% with caption
+    * https://www.cancer.gov/grants-training/training/at-nci/jhu-nci
+  * 40% without caption
+    *
+  * ...
+* Listings 
+  * Related Resources
+  * List
 ### Deprecated Fields:
 * Thumbnail image upload - this is a holdover from a previous video implementation? Since we use gloimage now, this does not do anything.
+
 
