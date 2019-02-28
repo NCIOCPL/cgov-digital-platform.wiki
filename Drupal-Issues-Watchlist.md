@@ -27,6 +27,10 @@
 * https://www.drupal.org/project/drupal/issues/784672 - Allow text field to enforce a specific text format
   * This is needed so that we can set the caption field to only allow simple html, and intro text to use our streamlined, etc. 
 
+## Config
+* https://www.drupal.org/project/token_filter/issues/3036541 - Token Filter schema is missing
+  * This is needed to prevent `Drupal\Core\Config\Schema\SchemaIncompleteException: Schema errors for editor.editor.streamlined with the following errors: editor.editor.streamlined:settings.plugins.tokenbrowser missing schema` errors when running Functional tests due to broken schema.   Module needs to be reworked to use the ThirdPartySettings interface for Config Entities (`*.third_party.module_name`, `getThirdPartySetting`, `setThirdPartySetting` etc)
+
 # NOTES
 # Lightning Patches (8.6):
 These are the patches in the Drupal 8.6 version Lightning Core
