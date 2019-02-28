@@ -31,13 +31,13 @@ See [Media Type Images](Media-Type-Images#Common-Media-Fields)
 ### Unique Fields to This Content Type
 
 #### YouTube Video ID
-  * **Field Name:** field_youtube_video_id
-  * **Label:** YouTube Video ID
+  * **Field Name:** field_media_oembed_video
+  * **Label:** Youtube Video URL
   * **Type:** Text (plain)
   * **Required:** Yes
-  * **Max Characters:** 100
-  * **Tooltip Text:** Enter the youtube ID for the video.
-  * **Translatable:**
+  * **Max Characters:** 255 (This is a special field, so we should use what Drupal wants.)
+  * **Tooltip Text:** The full URL to the Youtube video.
+  * **Translatable:** yes
 
 
 
