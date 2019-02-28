@@ -221,6 +221,7 @@
 
 ### QA
 * Create Test Plan [#487](https://github.com/NCIOCPL/cgov-digital-platform/issues/487)
+* CGov Digital Platform QA Framework [#709](https://github.com/NCIOCPL/cgov-digital-platform/issues/709)
 
 ## Sprint 7: 2/19 - 3/1
 
