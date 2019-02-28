@@ -26,15 +26,122 @@ Landing page for lower-level content, which helps users navigate to child sectio
 * [Promotional Image](Common-Fields#Promotional-Image)
 * [Search Engine Restrictions](Common-Fields#Search-Engine-Restrictions)
 
-### Unique Fields to This Content Type
-#### Primary Feature Cards (works like home/landing pages)
-  * **Field Name:** field_primary_feature_cards
-  * **Label:** Primary Feature Cards
-  * **Type:** 
-  * **Required**: 
-  * **Tooltip Text:**
-  * **Cardinality:** 
-  * **Translatable:** No 
+# Paragraph Types (reuse from home and landing pages?)
+
+## Contents
+
+### Raw HTML Content Block
+* **Display Name:** Raw Html Content
+* **Machine-readable Name:** cgov_card_raw_html
+* **Description:** Raw HTML to be used as a Card or content in a Column.
+* **Fields**
+  * **HTML Content**
+    * **Field Name:** field_html_content
+    * **Label:** HTML Content
+    * **Type:** Full HTML Field
+    * **Required:** No
+    * **Max characters:** N/A
+    * **Tooltip Text:**
+    * **Cardinality:** 1
+    * **Translatable:** No
+
+### Internal Promotional Card
+This is used for both Primary feature, Secondary feature and thumbnail cards to promote content from within the web site.
+* **Display Name:** Promo Card
+* **Machine-readable Name:** cgov_card_internal
+* **Description:** Feature content in a card display.
+* **Fields**
+  * **Override Card Title**
+    * **Field Name:** field_override_card_title
+    * **Label:** Override Card Title
+    * **Type:** Text (plain)
+    * **Required:** No
+    * **Max characters:** 100
+    * **Tooltip Text:** Used to override the page's card title. Leave blank if no need to override.
+    * **Cardinality:** 1
+    * **Translatable:** No
+  * **Override Card Description**
+    * **Field Name:** field_override_card_description
+    * **Label:** Override Card Description
+    * **Type:**  Text (plain)
+    * **Required:** No
+    * **Max characters:** 255
+    * **Tooltip Text:** Used to override the page's card description. Leave blank if no need to override.
+    * **Cardinality:** 1
+    * **Translatable:** No
+  * **Featured Item**
+    * **Field Name:** field_featured_item
+    * **Label:** Featured Item
+    * **Type:**  Entity Reference
+      * Use Content Browser
+      * **Allowed Types:**
+        * Nodes - If we limit the types, then we will have issues with sub-profiles needing to control what is allowed. So we should NOT limit the Node type - then it will allow whatever types exist in the profile.
+    * **Required:** Yes
+    * **Max characters:** N/A
+    * **Tooltip Text:**
+    * **Cardinality:** 1
+    * **Translatable:** No
+
+### External Promotional Card
+This is used for both Primary and Secondary feature cards to promote content outside of the web site.
+NOTE: This uses the same override fields as above to hopefully simplify templates used for the cards.
+* **Display Name:** External Promo Card
+* **Machine-readable Name:** cgov_card_external
+* **Description:** Featured external content in a card display.
+* **Fields**
+  * **Card Title**
+    * **Field Name:** field_override_card_title
+    * **Label:** Card Title
+    * **Type:** Text (plain)
+    * **Required:** No
+    * **Max characters:** 100
+    * **Tooltip Text:** 
+    * **Cardinality:** 1
+    * **Translatable:** No
+  * **Card Description**
+    * **Field Name:** field_override_card_description
+    * **Label:** Card Description
+    * **Type:**  Text (plain)
+    * **Required:** No
+    * **Max characters:** 255
+    * **Tooltip Text:** 
+    * **Cardinality:** 1
+    * **Translatable:** No
+  * **Promotional Image**
+    * **Field Name:** field_image_promotional
+    * **Label:** Promotional Image
+    * **Type:** Entity Reference
+      * **Allowed Content**
+        * cgov_image
+    * **Required:** Yes
+    * **Max characters:** 
+    * **Tooltip Text:** 
+    * **Cardinality:** 1
+    * **Translatable:** No
+  * **Featured Item Url**
+    * **Field Name:** field_featured_url
+    * **Label:** Featured Item Url
+    * **Type:**  Text (plain)?? or Link?
+    * **Required:** Yes
+    * **Max characters:** N/A
+    * **Tooltip Text:** 
+    * **Cardinality:** 1
+    * **Translatable:** No
+### View Block
+* **Display Name:** View Display
+* **Machine-readable Name:** cgov_card_view
+* **Description:** Dynamic listing of content to be used as a Card or content in a Column.
+* **Fields**
+  * **View Content**
+    * **Field Name:** field_view
+    * **Label:** View Content
+    * **Type:** Views Reference
+    * **Required:** No
+    * **Max characters:** N/A
+    * **Tooltip Text:**
+    * **Cardinality:** 1
+    * **Translatable:** No
+
 #### List (previously known as thumbnail cards; works like home/landing pages)
 List has:
   * Heading (optional)
