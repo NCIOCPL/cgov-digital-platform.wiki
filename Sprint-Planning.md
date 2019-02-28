@@ -173,6 +173,7 @@
 * Prototype Cancer Center Address Field Approach [#751](https://github.com/NCIOCPL/cgov-digital-platform/issues/751)
 * Cancer Centers Change Request: Change Promotional Image to Cancer Center Image [795](https://github.com/NCIOCPL/cgov-digital-platform/issues/795)
 * Update Cancer Center with Site Section and Pretty URL fields [#692](https://github.com/NCIOCPL/cgov-digital-platform/issues/692)
+* Implement front-end look and feel for Cancer Centers & Cancer Center Dynamic Page [#591](https://github.com/NCIOCPL/cgov-digital-platform/issues/591)
 
 ### YAML Content
 * Cancer Types Landing Page - YAML content [#330](https://github.com/NCIOCPL/cgov-digital-platform/issues/330)
