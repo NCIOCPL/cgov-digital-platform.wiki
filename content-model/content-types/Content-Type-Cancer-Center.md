@@ -238,6 +238,9 @@ Displays below title of page (institution name). See wireframe link at the botto
 * **Cardinality:** 1
 * **Translatable:** No
 
+# Example URLs
+* Cancer Center with Updated Date: https://www.cancer.gov/research/nci-role/cancer-centers/find/dfharvard
+
 ## Form Display Order
 * Site Section
 * Institution Name
