@@ -45,7 +45,7 @@ Used to upload all downloadable file types, such as PDFs, Excel spreadsheets, an
   * **Required:** Yes
   * **Max Characters:** N/A
   * **Tooltip Text:** Browse to the file on your computer that you want to upload into Drupal.
-  * **Translatable:**
+  * **Translatable:** Yes
 
 #### Uploaded Filename
 Once a user uploads/saves a file into the system, this field should populate with the filename of the attached file. This field **should not** be editable.
@@ -54,7 +54,7 @@ Once a user uploads/saves a file into the system, this field should populate wit
   * **Type:** text (plain)
   * **Required:**
   * **Max Characters:** N/A
-  * **Translatable:**
+  * **Translatable:** Yes
 
 #### File Type
 Once a user uploads/saves a file into the system, this field should populate with the type of file that was uploaded to the field_file_attachment. This field **should not** be editable.
@@ -64,7 +64,7 @@ Once a user uploads/saves a file into the system, this field should populate wit
   * **Required:**
   * **Tooltip Text:** Automatically appears once you upload the file.
   * **Max Characters:** N/A
-  * **Translatable:**
+  * **Translatable:** Yes
 
 #### File Size
   * **Field Name:** field_file_attachment_size
