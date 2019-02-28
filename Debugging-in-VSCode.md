@@ -9,6 +9,11 @@
    * WARNING: You can set it to cli as well to test PHP on the command line, but things like drush and composer get VERY slow. In fact, it will cause our cgov_site profile test to segfault! (Debugging individual tests work ok.)
 1. Start your docker stack, but when running `docker-compose` add an additional `-f <project_root>/docker/docker-compose.override.yml` 
 
+```
+NOTE: If you are trying to debug drush you need to configure the cli SAPI and run the following command:
+DRUSH_ALLOW_XDEBUG=1 drush [command]
+```
+
 # Configure VSCode
 
 1. open Visual Studio Code and install PHP Debug (press `F1` and type `ext install php-debug`)
