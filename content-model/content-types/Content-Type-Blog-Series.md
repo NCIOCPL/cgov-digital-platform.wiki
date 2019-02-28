@@ -128,6 +128,10 @@ How the fields should display on the form
 * Public Use Text
 * Search Engine Restrictions 
 
+# Example URLs:
+* Blog series with featured posts, year+month archive, categories, comments: https://www.cancer.gov/news-events/cancer-currents-blog
+* Blog series with archive (year only) and comments: https://www.cancer.gov/research/key-initiatives/ras/ras-central/blog
+* Blog seris with archive (year only) and no comments: https://www.cancer.gov/about-nci/organization/cgh/blog/
 
 ## Page Display
 https://hzgfzw.axshare.com/#g=1&p=blog_series_desktop
