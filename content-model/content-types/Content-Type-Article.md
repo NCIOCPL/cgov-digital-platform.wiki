@@ -108,6 +108,19 @@ How the fields should display on the form
 * Syndication Keywords
 * Search Engine Restrictions
 
+# Example URLs:
+* Article with Posted Date: https://www.cancer.gov/about-cancer/coping/feelings/relaxation
+* Article with Reviewed Date: https://www.cancer.gov/about-cancer/coping/feelings/stress-fact-sheet
+* Article with Updated Date: https://www.cancer.gov/about-cancer/coping/feelings
+* Article with Syndicate Text: 
+  * https://www.cancer.gov/research/areas/genomics
+  * https://www.cancer.gov/about-cancer/understanding/what-is-cancer
+* Article with Public Use Text: https://www.cancer.gov/about-cancer/understanding/what-is-cancer
+* Article with Intro Text (above OTP): https://www.cancer.gov/about-cancer/coping/self-image
+* Article with Citations: https://www.cancer.gov/about-cancer/coping/feelings/stress-fact-sheet
+* Article with Related Resources: https://www.cancer.gov/about-cancer/coping/feelings
+* Article with Lead Image: https://www.cancer.gov/research/areas/genomics
+
 ## On this page
 This will auto-generate using the Article Body Field with repeating sections
 * Sometimes the first heading on the page is an H3 (H2 font size was "too big"). Example: [all Cancer Causing Substances](https://www.cancer.gov/about-cancer/causes-prevention/risk/substances) **We should not have to accommodate this, if you want an accordion on mobile, it must be an H2**
