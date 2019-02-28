@@ -64,6 +64,15 @@ Used to assign (tag) a blog post to an already created category for that blog
   * **Cardinality:** 
   * **Translatable:** 
 
+# Example URLs:
+* Blog Post with Posted Date (all blog posts should have posted date): https://www.cancer.gov/news-events/cancer-currents-blog/2018/hpv-vaccine-presidents-cancer-panel-improving-uptake
+* Blog Post with Lead Image: https://www.cancer.gov/news-events/cancer-currents-blog/2019/translation-inhibitor-immune-checkpoint-protein
+* Article with Public Use Text (any blog post should display this): https://www.cancer.gov/news-events/cancer-currents-blog/2018/hpv-vaccine-presidents-cancer-panel-improving-uptake
+* Blog Post with Intro Text: https://www.cancer.gov/news-events/cancer-currents-blog/2018/hpv-vaccine-presidents-cancer-panel-improving-uptake
+* Blog Post with Citations: https://www.cancer.gov/research/key-initiatives/ras/ras-central/blog/2018/baccarini-rok
+* Blog Post with Related Resources: https://www.cancer.gov/news-events/cancer-currents-blog/2016/targeting-gist-resistance
+* Blog Post with Recommended Content: https://www.cancer.gov/news-events/cancer-currents-blog/2019/translation-inhibitor-immune-checkpoint-protein
+
 ## Form Display Order
 How the fields should display on the form
 * Language
