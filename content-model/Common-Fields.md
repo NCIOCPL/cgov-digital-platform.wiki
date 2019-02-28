@@ -247,7 +247,7 @@ Used to display whether the information on the page is considered to be for publ
 * Uses the [WYSIWYG](Common-Fields-WYSIWYG#Full) as body field (Full WYSIWYG)
 
 ## Citations 
-This is used on articles, factsheets, and blogs. Should be able to add multiple citations.
+This is used on articles, factsheets, blogs, and press releases. Should be able to add multiple citations.
 
 ### Citation 
 * **Field Name:** field_citation
