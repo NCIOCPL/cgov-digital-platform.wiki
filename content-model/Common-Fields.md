@@ -243,6 +243,7 @@ Used to display whether the information on the page is considered to be for publ
 * Uses the [WYSIWYG](Common-Fields-WYSIWYG#Streamlined) as body field (Streamlined WYSIWYG)
 * Tooltip Text: Introductory text for the content on the page. [Displays above the body content; no character limit]
 * Front-end styling depends on the content type (blogs has a special styling that others do not)
+
 ### Body
 * Field Storage for Body is unique
   * NODES:
@@ -252,7 +253,7 @@ Used to display whether the information on the page is considered to be for publ
       * This is a copy of the Core Node `body` field storage with media replacing node.
 * **Label:** Body
 * **Type:** Text (formatted, long, with summary)
-  * *Future Requirement:* Uses the [WYSIWYG](Common-Fields-WYSIWYG#Full) as body field (Full WYSIWYG)
+  * *Future Requirement:* "Full HTML" Editor [WYSIWYG](Common-Fields-WYSIWYG#Full) as body field (Full WYSIWYG)
 * **Required**: No
 * Tooltip Text: N/A
 * **Cardinality:** 1
