@@ -13,3 +13,7 @@ The CDR DEV tier was refreshed from CDR PROD six months earlier, and is pointed 
 ## Scenario 2 - broken link
 
 A variation on the previous scenario might have the same summary in the CDR and in the Drupal CMS, but under a different CDR ID. Once we have implemented software to recognize and track links from non-PDQ content items to PDQ content, the attempt to replace the PDQ content on the CMS would fail because deletion of the linked content would be blocked. Until such impact analysis software is in place, the PDQ content replacement would either fail (because PDQ node deletion has been forbidden), or leave behind broken links (in the absence of such a prohibition).
+
+## Scenario 3 - links to other CDR content
+
+I don't really know where the other CDR documents will be coming from, so I don't know if (a) we will have as many separate sources for media documents (audio clips, images, etc.), terminology, dictionary entries, and so forth as we have tiers in the CDR. If we don't, we'll be unable to point to the right content from the PDQ summaries.
