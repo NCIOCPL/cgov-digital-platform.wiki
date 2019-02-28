@@ -244,7 +244,19 @@ Used to display whether the information on the page is considered to be for publ
 * Tooltip Text: Introductory text for the content on the page. [Displays above the body content; no character limit]
 * Front-end styling depends on the content type (blogs has a special styling that others do not)
 ### Body
-* Uses the [WYSIWYG](Common-Fields-WYSIWYG#Full) as body field (Full WYSIWYG)
+* Field Storage for Body is unique
+  * NODES:
+    * Body should use the Core Node `body` field storage.
+  * MEDIA:
+    * For media items, it should use the `body` field storage as defined in `cgov_media`.
+      * This is a copy of the Core Node `body` field storage with media replacing node.
+* **Label:** Body
+* **Type:** Text (formatted, long, with summary)
+  * *Future Requirement:* Uses the [WYSIWYG](Common-Fields-WYSIWYG#Full) as body field (Full WYSIWYG)
+* **Required**: No
+* Tooltip Text: N/A
+* **Cardinality:** 1
+* **Translatable:** Yes
 
 ## Citations 
 This is used on articles, factsheets, blogs, and press releases. Should be able to add multiple citations.
