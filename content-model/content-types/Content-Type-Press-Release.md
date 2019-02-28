@@ -60,6 +60,13 @@ In order to allow content owners to edit a reusable content block on the press r
       * Add the block to the press_release_contact
   * Have the template display the press release contact on all press releases
 
+# Example URLs
+* Press Release with Posted Date: https://www.cancer.gov/news-events/press-releases/2019/BRCA-exchange
+* Press Release with Posted and Updated Date: https://www.cancer.gov/news-events/press-releases/2013/PanCanPerspective2013
+* Press Release with Lead Image: https://www.cancer.gov/news-events/press-releases/2019/BRCA-exchange
+* Press Release with Public Use Text: https://www.cancer.gov/news-events/press-releases/2019/BRCA-exchange
+* Press Release with Citations: https://www.cancer.gov/news-events/press-releases/2018/annual-report-nation-2018
+
 ## Form Display Order (updated by Lindsay on 2/4)
 How the fields should display on the form
 * Language
