@@ -156,7 +156,6 @@
 * Common Display Elements - Main Nav [#406](https://github.com/NCIOCPL/cgov-digital-platform/issues/406)
 
 ### Content Types 
-
 * Infographic [#219](https://github.com/NCIOCPL/cgov-digital-platform/issues/219) (Bryan)
 * Create Video Content Type [#220](https://github.com/NCIOCPL/cgov-digital-platform/issues/220) (Bryan)
 * Mini Landing Page (Topic Page content type will migrate into this) [#461](https://github.com/NCIOCPL/cgov-digital-platform/issues/461) (Bryan)
@@ -188,6 +187,7 @@
 * Contact Us Block [#300](https://github.com/NCIOCPL/cgov-digital-platform/issues/300)
 * Press Release Date Display Rules [#439](https://github.com/NCIOCPL/cgov-digital-platform/issues/439)
 * Attach Pretty URL to Press Release Content Type with Validation [#388](https://github.com/NCIOCPL/cgov-digital-platform/issues/388)
+* Implement Press Releases front-end look and feel [#607](https://github.com/NCIOCPL/cgov-digital-platform/issues/607)
 
 ### Blogs (Dion)
 * Blog Epic [#347](https://github.com/NCIOCPL/cgov-digital-platform/issues/347)
@@ -198,6 +198,7 @@
 * Blog Landing Page (Blog Series)[#153](https://github.com/NCIOCPL/cgov-digital-platform/issues/153)
 * Featured Posts[#462](https://github.com/NCIOCPL/cgov-digital-platform/issues/462) 
 * Blog Category [#352](https://github.com/NCIOCPL/cgov-digital-platform/issues/352)
+* SPIKE: Investigate use of page manager to handle blog series with regards to category and archives [#631](https://github.com/NCIOCPL/cgov-digital-platform/issues/631)
 
 ### Security and Access (Blair)
 * NIH Login Authentication [#505](https://github.com/NCIOCPL/cgov-digital-platform/issues/505)  
