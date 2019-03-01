@@ -56,8 +56,15 @@ Media type for visual representations of information and data. This content type
 * On the infographic page, the infographic is always scaled to fit into the page, with an option to "enlarge" to see the full scale infographic.
 
 # Example URLs:
-## Infographic Page: https://www.cancer.gov/about-nci/overview/nci-at-a-glance
-## Infographic featured:
+## Infographic Pages: 
+* With body text: 
+  * https://www.cancer.gov/about-nci/overview/nci-at-a-glance
+  * https://www.cancer.gov/research/areas/biology/human-tumor-atlas-network-infographic
+* Without body text: 
+  * https://www.cancer.gov/about-cancer/treatment/clinical-trials/nci-supported/pediatric-match/pediatric-match-infographic
+  * https://www.cancer.gov/about-nci/organization/crchd/inp/screen-to-save/connect/screen-to-save-infographic
+
+## Embedded Infographic:
 * On a landing page: https://www.cancer.gov/research
 * Media Highlight Right Small: https://www.cancer.gov/grants-training/apply-grant
 * Media Highlight Right Medium: 
