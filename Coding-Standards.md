@@ -50,7 +50,7 @@ This example is rendering a string field, escaping bad characters†, stripping 
 <a href="https://www.google.com/search?q={{ content.field_search_string[0] }}">{{ content.field_search_button }}</a>
 ```
 
-** BETTER (Twig Field Value)**
+**BETTER (Twig Field Value)**
 We have the *Twig Field Value* template and you can get the value of a field by doing the following:
 ```
 <a href="https://www.google.com/search?q={{ content.field_search_string | field_value }}">{{ content.field_search_button }}</a>
@@ -61,10 +61,21 @@ We have the *Twig Field Value* template and you can get the value of a field by 
 #### Leverage Field Templates When Possible
 **BAD**
 ```
-{% 
+{% if content.field_search_string|field_value %} 
 <a href="https://www.google.com/search?q={{ content.field_search_string|field_value|escape('url')}}">Search Results</a>
+{% endif %}
 ```
+This example is basically doing a check that the Drupal theming would normally do inside a field template. Additionally, it clutters up the Entity template.
+**GOOD**
+```
+field--field_search_string.html.twig:
+{% for item in items %}
+  <a href="https://www.google.com/search?q={{ item.content|escape('url')}}">Search Results</a>
+{% endfor %}
 
+entity--bundle.html.twig:
+{{ content.field_search_string }}
+```
 
 ## CSS
 * **Don't** target entity identifiers
