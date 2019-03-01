@@ -36,6 +36,9 @@ The issue is that IAs are finding these may not be detailed enough for Section N
   * If a glo image that has been slotted into image slot does not have an article image in that field, then the glo image is migrated to the Promotional Image field.
   * When migrating the glo image into Drupal, if there is no article crop, use the feature card crop to populate this required field. This rule has no impact on the first two bullets above — this glo image should still be migrated to the Promotional Image field.
 
+## Videos
+  * For all video pages, we will need to append the youtube URL to the YouTube ID that has been provided in percussion when we migrate the youtube ID field to youtube URL field
+
 ## Related Resources 
 #### Custom Links 
   * If a custom link has been slotted into related resources, that custom link's title field need to be mapped to override title
