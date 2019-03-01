@@ -169,6 +169,7 @@ List has:
 # Example URLs
 * Mini Landing Page with Banner, Call Out Box, Thumbnails: https://www.cancer.gov/about-nci/organization/dcb
 * Mini Landing Page with Banner, Call Out Box, 2 Feature Cards, Thumbnails: https://www.cancer.gov/about-nci/organization/crchd
+* Mini Landing Page with Banner and Thumbnails: https://www.cancer.gov/about-cancer/treatment/clinical-trials
 
 
 ## Form Display Order
