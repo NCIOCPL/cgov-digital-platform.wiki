@@ -349,7 +349,10 @@ Users should be able to select the following content types as Related Resources:
 * App Module
 
 ### Recommended Content
-Header that appears above Recommended Content cards is determined on the specific content type where this common field is used.
+Appears as feature cards on the bottom of blog posts.  
+_Note: _
+The header that appears above recommended content is currently controlled by a field on blog series. https://github.com/NCIOCPL/cgov-digital-platform/wiki/Content-Type-Blog-Series#recommended-content-header-aka-clickbait-header
+
 * **Machine Readable Name** cgov_recommended_content
 * **Display Name:** Recommended Content
 * **Description:** Only 3 should display
