@@ -30,7 +30,7 @@ See [Media Type Images](Media-Type-Images#Common-Media-Fields)
 
 ### Unique Fields to This Content Type
 
-#### YouTube Video ID
+#### Youtube Video URL
   * **Field Name:** field_media_oembed_video
   * **Label:** Youtube Video URL
   * **Type:** Text (plain)
