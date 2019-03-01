@@ -18,5 +18,22 @@ Additionally, since we are working on multiple themes, it is *extremely* importa
 * Available to any theme that could use that content type
 * Available to any third party theme developer.
 
+### Field Handling
+#### Don't check if a field is empty just to output the field
+**BAD**
+```
+{% if content.field_to_display[0] %}
+   {{content.field_to_display}}
+{% endif %}
+```
+**GOOD**
+```
+{{content.field_to_display}}
+```
+
+
+
+#### Use Field 
+
 ## CSS
 * **Don't** target entity identifiers
