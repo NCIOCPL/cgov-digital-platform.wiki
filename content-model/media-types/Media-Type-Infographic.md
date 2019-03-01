@@ -70,7 +70,9 @@ Media type for visual representations of information and data. This content type
 * Media Highlight Right Medium: 
   * https://www.cancer.gov/grants-training/policies-process/overview
   * https://www.cancer.gov/grants-training/training/about
-* Media Highlight Center: https://www.cancer.gov/research/areas/clinical-trials/nctn 
+* Media Highlight Center: 
+  * https://www.cancer.gov/research/areas/clinical-trials/nctn 
+  * https://www.cancer.gov/about-nci/organization/ccg/research/genomic-pipeline
 
 ## Form Display Order
 * Name/Title
