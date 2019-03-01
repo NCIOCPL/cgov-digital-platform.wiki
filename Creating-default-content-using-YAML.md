@@ -1,3 +1,19 @@
+# Field Mapping
+
+## Image Fields
+
+When populating `field_media_image`, if the corresponding Percussion Image Global content has an enlarge image available:
+
+* Use the enlarge image
+* Set `field_display_enlarge` to `1`.
+
+Otherwise, use the regular article image.
+
+**NOTE:** When creating a content item with images, use the actual images from the corresponding page on www.cancer.gov.
+
+
+# Examples
+
 **Example Article:**
 
 Below is example YAML for the creation of an Article content item.
