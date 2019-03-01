@@ -353,73 +353,14 @@ Appears as feature cards on the bottom of blog posts.
 _Note:_
 The header that appears above recommended content is currently controlled by a field on blog series. https://github.com/NCIOCPL/cgov-digital-platform/wiki/Content-Type-Blog-Series#recommended-content-header-aka-clickbait-header
 
-* **Machine Readable Name** cgov_recommended_content
-* **Display Name:** Recommended Content
-* **Description:** Only 3 should display
-* **Fields**
-   * Managed Link
-     * **Display Name:** Managed Link
-     * **Machine Readable Name:** cgov_managed_link
-     * **Description:**
-     * **Fields**
-       * Override Title 
-         * **Field Name:** field_override_title
-         * **Label:** Override Title 
-         * **Type:** Text Field
-         * **Required:**
-         * **Tooltip Text:**
-         * **Cardinality:** 1
-         * **Translatable:** Yes
-       * Override Description
-         * **Field Name:** field_override_description
-         * **Label:** Override Description
-         * **Type:** Text Field
-         * **Required:**
-         * **Tooltip Text:**
-         * **Cardinality:** 1
-         * **Translatable:** Yes
-       * Link Entity
-         * **Field Name:** field_link_entity
-         * **Label:** Link Entity
-         * **Type:** 
-         * **Required:**
-         * **Tooltip Text:**
-         * **Cardinality:**
-         * **Translatable:**
-   * External Link
-     * **Display Name:** External Link
-     * **Machine Readable Name:** cgov_external_link
-     * **Description:**
-     * **Fields**
-       * External Link
-          * **Field Name:** field_external_link
-          * **Label:** External Link
-          * **Type:** URL
-          * **Required:**
-          * **Tooltip Text:**
-          * **Cardinality:** 1 
-          * **Translatable:** Yes
-       * External Link Title
-          * **Field Name:** field_external_link_title
-          * **Label:** External Link Title
-          * **Type:** Text Field
-          * **Required:**
-          * **Tooltip Text:**
-          * **Cardinality:** 1
-          * **Translatable:** Yes
-       * External Link Description
-         * **Field Name:** field_external_link_description
-         * **Label:** External Link Description
-         * **Type:** Text Field
-         * **Required:**
-         * **Tooltip Text:**
-         * **Cardinality:** 1
-         * **Translatable:** Yes
-       * External Link Image
-          * **Field Name:** field_external_link_image
-          * **Label:** External Link Image
-          * **Type:** Image
-          * **Required:**
-          * **Tooltip Text:**
-          * **Cardinality:** 1
-          * **Translatable:** Yes
+* **Field Name:** field_recommended_content
+* **Label:** Recommended Content
+* **Type:** Paragraphs Asymmetric 
+   * **Types Allowed**:
+     * cgov_card_external
+     * cgov_card_internal
+* **Required**: No
+* Validations: N/A
+* Tooltip Text: 
+* **Cardinality:** 3
+* **Translatable:** Yes
