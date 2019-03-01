@@ -359,8 +359,18 @@ Image name in system
 * If accessible text is provided, the text needs to become a page.
 * If there's no accessible text provided, display a 404 error.
 
+# Image Templates:
+* Image Centered
+* Image Centered Full
+* Image Left Medium
+* Image Left Small
+* Image Right Medium
+* Image Right Small
+
 # Example URLs:
-* Image Medium Right Centered: https://www.cancer.gov/about-cancer/understanding/what-is-cancer
+* Image Right Medium: https://www.cancer.gov/about-cancer/understanding/what-is-cancer
+* Image Centered (see middle of the page): https://www.cancer.gov/about-cancer/understanding/what-is-cancer
+
 
 ## Form Display Order 
 * Language
