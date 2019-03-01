@@ -350,7 +350,7 @@ Users should be able to select the following content types as Related Resources:
 
 ### Recommended Content
 Appears as feature cards on the bottom of blog posts.  
-_Note: _
+_Note:_
 The header that appears above recommended content is currently controlled by a field on blog series. https://github.com/NCIOCPL/cgov-digital-platform/wiki/Content-Type-Blog-Series#recommended-content-header-aka-clickbait-header
 
 * **Machine Readable Name** cgov_recommended_content
