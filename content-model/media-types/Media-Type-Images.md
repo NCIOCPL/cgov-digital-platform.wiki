@@ -359,6 +359,9 @@ Image name in system
 * If accessible text is provided, the text needs to become a page.
 * If there's no accessible text provided, display a 404 error.
 
+# Example URLs:
+* Image Medium Right Centered: https://www.cancer.gov/about-cancer/understanding/what-is-cancer
+
 ## Form Display Order 
 * Language
 * Name
