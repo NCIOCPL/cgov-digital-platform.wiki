@@ -30,10 +30,41 @@ Additionally, since we are working on multiple themes, it is *extremely* importa
 ```
 {{content.field_to_display}}
 ```
+**GOOD**
+```
+{% if content.field_to_display[0] %}
+  <div class="alignRight">{{content.field_to_display}}</div>
+{% endif %}
+```
+This example adds markup around the field content, so you should check for a value before outputting unnecessary markup.
 
+#### Avoid Complicated Twig Gymnastics to Get at Data
+**BAD**
+```
+<a href="https://www.google.com/search?q={{ content.field_search_string|escape|striptags('<!-- -->')|trim}}">{{ content.field_search_button }}</a>
+```
+This example is rendering a string field, escaping bad characters†, stripping twig hints and removing white space.
 
+**OK (Native Twig)**
+```
+<a href="https://www.google.com/search?q={{ content.field_search_string[0] }}">{{ content.field_search_button }}</a>
+```
 
-#### Use Field 
+** BETTER (Twig Field Value)**
+We have the *Twig Field Value* template and you can get the value of a field by doing the following:
+```
+<a href="https://www.google.com/search?q={{ content.field_search_string | field_value }}">{{ content.field_search_button }}</a>
+```
+
+† ***NOTE:*** In the above example, `escape` may be a good choice in order to [escape special characters](https://twig.symfony.com/doc/2.x/filters/escape.html) from the url.
+
+#### Leverage Field Templates When Possible
+**BAD**
+```
+{% 
+<a href="https://www.google.com/search?q={{ content.field_search_string|field_value|escape('url')}}">Search Results</a>
+```
+
 
 ## CSS
 * **Don't** target entity identifiers
