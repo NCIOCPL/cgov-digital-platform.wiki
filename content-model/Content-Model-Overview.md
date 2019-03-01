@@ -25,7 +25,7 @@
 | [Event](Content-Type-Event) (new!) | Content Type | All |
 | [PDQ Cancer Info Summary](Content-Type-PDQ-Cancer-Information-Summary) (also determine what to do with summaries that had the general/treatment split) | Content Type | www |
 | [PDQ Drug Info Summary](Content-Type-PDQ-Drug-Info-Summary) | Content Type | www |
-| [General](Content-Type-General) (mix of navigational and content pages) | Special Content Type | All |
+| [General](Content-Type-General) (mix of navigational and content pages - moving to Article) | Special Content Type | All |
 | [Mini Landing Page](Content-Type-Mini-Landing-Page) | Special Content Type | All |
 | [Cancer Research](Content-Type-Cancer-Research-Page) (mix of navigational and content pages) | Special Content Type | www |
 | [App Module](Content-Type-App-Module) | Special Content Type | All |
