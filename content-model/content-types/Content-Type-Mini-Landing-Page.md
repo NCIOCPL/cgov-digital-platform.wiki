@@ -166,6 +166,11 @@ List has:
   * **Cardinality:** 
   * **Translatable:** 
 
+# Example URLs
+* Mini Landing Page with Banner, Call Out Box, Thumbnails: https://www.cancer.gov/about-nci/organization/dcb
+* Mini Landing Page with Banner, Call Out Box, 2 Feature Cards, Thumbnails: https://www.cancer.gov/about-nci/organization/crchd
+
+
 ## Form Display Order
 How the fields should display on the form
 * Page Title
