@@ -1,20 +1,27 @@
 ## WYSIWYG Fields
 
-### Simple
-* Formatting
+### Simple (Used in captions)
+* WYSIWYG Features
   * Bold
   * Italicize
-### Streamlined
-* Formatting
+* Allowed elements:
+  * \<strong>
+  * \<em>
+
+### Streamlined (Used for intro text on blog posts, articles)
+* WYSIWYG Features
   * Bold
   * Italicize
   * Headings
   * Bulleted list
   * Ordered list
-* Allows links (managed and external)
+  * Allows links (internal and external)
+  * Glossification 
+* Allowed elements:
+  * ADRIAN TO DEFINE
 
-### Full
-* Formatting
+### Full HTML (Used for body content)
+* WYSIWYG Features (Formatting)
   * Bold
   * Italicize
   * Headings
@@ -53,6 +60,10 @@
     * List Item Title | No Description | No Image
   * Tweet This
   * Raw HTML Block
-* Links:
-  * Managed links
-  * External links
+  * Links:
+    * Managed links
+    * External links
+* Not allowed:
+  * Script tags
+  * Form tags
+  * Style tags (Style elements, not style attributes)
