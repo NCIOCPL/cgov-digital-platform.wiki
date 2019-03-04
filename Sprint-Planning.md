@@ -154,6 +154,12 @@
 * Mobile Menu/Navigation [#345](https://github.com/NCIOCPL/cgov-digital-platform/issues/345) 
 * Breadcrumbs on Desktop and Tablet [#346](https://github.com/NCIOCPL/cgov-digital-platform/issues/346)
 * Common Display Elements - Main Nav [#406](https://github.com/NCIOCPL/cgov-digital-platform/issues/406)
+* Set Site Section Taxonomy Terms Language in Presave Hook [#707](https://github.com/NCIOCPL/cgov-digital-platform/issues/707)
+* Technical Item: Limit Site Section Field Vocabulary Options [#690](https://github.com/NCIOCPL/cgov-digital-platform/issues/690)
+* Technical Item: Move hooks and constraints to the Site Sections module [#605](https://github.com/NCIOCPL/cgov-digital-platform/issues/605)
+* Technical Item: Validate the Computed Path field for a site section would be unique [#604](https://github.com/NCIOCPL/cgov-digital-platform/issues/604)
+* Site Section Field Storage is not Configured to be Shared [#644](https://github.com/NCIOCPL/cgov-digital-platform/issues/644)
+* Technical Item: Optimize Site Section Pre-Save hook [#600](https://github.com/NCIOCPL/cgov-digital-platform/issues/600)
 
 ### Content Types 
 * Infographic [#219](https://github.com/NCIOCPL/cgov-digital-platform/issues/219) (Bryan)
@@ -175,11 +181,14 @@
 * Update Cancer Center with Site Section and Pretty URL fields [#692](https://github.com/NCIOCPL/cgov-digital-platform/issues/692)
 * Implement front-end look and feel for Cancer Centers & Cancer Center Dynamic Page [#591](https://github.com/NCIOCPL/cgov-digital-platform/issues/591)
 
-### YAML Content
+### Content
 * Cancer Types Landing Page - YAML content [#330](https://github.com/NCIOCPL/cgov-digital-platform/issues/330)
 * Spanish Grants Landing page - YAML content [#332](https://github.com/NCIOCPL/cgov-digital-platform/issues/332)
 * Make image_banner a shared field [#788](https://github.com/NCIOCPL/cgov-digital-platform/issues/788)
 * Technical Item: Yaml Importer Updates for process and translated url aliases [#768](https://github.com/NCIOCPL/cgov-digital-platform/issues/768)
+* Technical Epic: Create Default Content [#224] (https://github.com/NCIOCPL/cgov-digital-platform/issues/224)
+* YAML Demo Content for PDQ Cancer Info Summaries [#651](https://github.com/NCIOCPL/cgov-digital-platform/issues/651)
+* Create YAML content for Biography Content Type  [#708](https://github.com/NCIOCPL/cgov-digital-platform/issues/708)
 
 ### Press Release (Brian)
 * Press Release Listings Page (and listing by year) [#297](https://github.com/NCIOCPL/cgov-digital-platform/issues/297)
@@ -189,6 +198,7 @@
 * Press Release Date Display Rules [#439](https://github.com/NCIOCPL/cgov-digital-platform/issues/439)
 * Attach Pretty URL to Press Release Content Type with Validation [#388](https://github.com/NCIOCPL/cgov-digital-platform/issues/388)
 * Implement Press Releases front-end look and feel [#607](https://github.com/NCIOCPL/cgov-digital-platform/issues/607)
+* Updates to Press Release Content Type [#387](https://github.com/NCIOCPL/cgov-digital-platform/issues/387)
 
 ### Blogs (Dion)
 * Blog Epic [#347](https://github.com/NCIOCPL/cgov-digital-platform/issues/347)
@@ -211,16 +221,21 @@
 * Migration Scripts EPIC [#510](https://github.com/NCIOCPL/cgov-digital-platform/issues/510) 
 * Content Mapping [#511](https://github.com/NCIOCPL/cgov-digital-platform/issues/511) 
 
+### Common Fields
+* Confirm Specs on Common Fields [#382](https://github.com/NCIOCPL/cgov-digital-platform/issues/382)
+
 ### Related Resources (Bryan)
 * Create Related Resources [#202](https://github.com/NCIOCPL/cgov-digital-platform/issues/202)
 
 ### PDQ (Bob/Blair)
 * Technical Item: Import PDQ Drug Information Summaries (Including Spanish) [#569](https://github.com/NCIOCPL/cgov-digital-platform/issues/569)
 
-
 ### QA
 * Create Test Plan [#487](https://github.com/NCIOCPL/cgov-digital-platform/issues/487)
 * CGov Digital Platform QA Framework [#709](https://github.com/NCIOCPL/cgov-digital-platform/issues/709)
+
+### Other
+* Update acquia_connector package [#718](https://github.com/NCIOCPL/cgov-digital-platform/issues/718)
 
 ## Sprint 7: 2/19 - 3/1
 
