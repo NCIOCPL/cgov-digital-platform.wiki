@@ -276,6 +276,7 @@ How the fields should display on the form
 * LinkedIn Profile handle 
 * Twitter Profile handle 
 * Scientific Publications 
+* Press Information for Journalists
 * Body Text
 * Promotional Image
 * Posted Date
@@ -286,6 +287,6 @@ How the fields should display on the form
 * Search Engine Restrictions
 
 ## Page Display
-https://publicis.invisionapp.com/d/main#/projects/prototypes/15695431
+https://publicis.invisionapp.com/share/DENSHOENKBR#/screens
 * This will reuse the same template for display as Cancer Centers Content Type
   * Image will need to be flexible - max width, flexible height
