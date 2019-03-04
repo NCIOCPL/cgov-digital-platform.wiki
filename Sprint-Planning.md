@@ -214,7 +214,6 @@
 * Technical Item: Import PDQ Drug Information Summaries (Including Spanish) [#569](https://github.com/NCIOCPL/cgov-digital-platform/issues/569)
 
 ### QA
-* Create Test Plan [#487](https://github.com/NCIOCPL/cgov-digital-platform/issues/487)
 * CGov Digital Platform QA Framework [#709](https://github.com/NCIOCPL/cgov-digital-platform/issues/709)
 
 ### Other
