@@ -149,7 +149,6 @@
 * Paul Acre (Available 1/28 at 75%???)
 
 ### Complete Navigation Structure (Adrian / Brendan)
-* Mega Menu [#342](https://github.com/NCIOCPL/cgov-digital-platform/issues/342) 
 * Section Navigation [#343](https://github.com/NCIOCPL/cgov-digital-platform/issues/343) 
 * Mobile Menu/Navigation [#345](https://github.com/NCIOCPL/cgov-digital-platform/issues/345) 
 * Breadcrumbs on Desktop and Tablet [#346](https://github.com/NCIOCPL/cgov-digital-platform/issues/346)
@@ -170,7 +169,7 @@
 
 ### Biography (Sarina)
 * Create Biography Page [#157](https://github.com/NCIOCPL/cgov-digital-platform/issues/157)
-* Biography Change Request: Change Promotional Image label to Bio Image [#794](Biography Change Request: Change Promotional Image label to Bio Image)
+* Biography Change Request: Change Promotional Image label to Bio Image [#794](https://github.com/NCIOCPL/cgov-digital-platform/issues/794)
 * Bio: Campus Field should be a dropdown, not a type-ahead [#798](https://github.com/NCIOCPL/cgov-digital-platform/issues/798)
 * Bio Change Request: Change System Title to Full Name [#797](https://github.com/NCIOCPL/cgov-digital-platform/issues/797)
 * Remove Lead Image from Biography [#763](https://github.com/NCIOCPL/cgov-digital-platform/issues/763)
@@ -183,38 +182,22 @@
 
 ### Content
 * Cancer Types Landing Page - YAML content [#330](https://github.com/NCIOCPL/cgov-digital-platform/issues/330)
-* Spanish Grants Landing page - YAML content [#332](https://github.com/NCIOCPL/cgov-digital-platform/issues/332)
 * Make image_banner a shared field [#788](https://github.com/NCIOCPL/cgov-digital-platform/issues/788)
 * Technical Item: Yaml Importer Updates for process and translated url aliases [#768](https://github.com/NCIOCPL/cgov-digital-platform/issues/768)
-* Technical Epic: Create Default Content [#224] (https://github.com/NCIOCPL/cgov-digital-platform/issues/224)
+* Technical Epic: Create Default Content [#224](https://github.com/NCIOCPL/cgov-digital-platform/issues/224)
 * YAML Demo Content for PDQ Cancer Info Summaries [#651](https://github.com/NCIOCPL/cgov-digital-platform/issues/651)
 * Create YAML content for Biography Content Type  [#708](https://github.com/NCIOCPL/cgov-digital-platform/issues/708)
 
 ### Press Release (Brian)
 * Press Release Listings Page (and listing by year) [#297](https://github.com/NCIOCPL/cgov-digital-platform/issues/297)
-* Press Release RSS Feed [#298](https://github.com/NCIOCPL/cgov-digital-platform/issues/298)
 * Listing Block for landing pages [#299](https://github.com/NCIOCPL/cgov-digital-platform/issues/299)
 * Contact Us Block [#300](https://github.com/NCIOCPL/cgov-digital-platform/issues/300)
-* Press Release Date Display Rules [#439](https://github.com/NCIOCPL/cgov-digital-platform/issues/439)
-* Attach Pretty URL to Press Release Content Type with Validation [#388](https://github.com/NCIOCPL/cgov-digital-platform/issues/388)
 * Implement Press Releases front-end look and feel [#607](https://github.com/NCIOCPL/cgov-digital-platform/issues/607)
 * Updates to Press Release Content Type [#387](https://github.com/NCIOCPL/cgov-digital-platform/issues/387)
 
 ### Blogs (Dion)
-* Blog Epic [#347](https://github.com/NCIOCPL/cgov-digital-platform/issues/347)
 * Blog Post Content Type [#154](https://github.com/NCIOCPL/cgov-digital-platform/issues/154)
-* Older/Newer Post (Previous/Next) Links (on the Blog Post) [#349](https://github.com/NCIOCPL/cgov-digital-platform/issues/349)
-* Older Posts/Newer Posts Links on Blog Landing Page [#697](https://github.com/NCIOCPL/cgov-digital-platform/issues/697)
-* Topic Taxonomy [#350](https://github.com/NCIOCPL/cgov-digital-platform/issues/350)
-* Blog Landing Page (Blog Series)[#153](https://github.com/NCIOCPL/cgov-digital-platform/issues/153)
-* Featured Posts[#462](https://github.com/NCIOCPL/cgov-digital-platform/issues/462) 
-* Blog Category [#352](https://github.com/NCIOCPL/cgov-digital-platform/issues/352)
 * SPIKE: Investigate use of page manager to handle blog series with regards to category and archives [#631](https://github.com/NCIOCPL/cgov-digital-platform/issues/631)
-
-### Security and Access (Blair)
-* NIH Login Authentication [#505](https://github.com/NCIOCPL/cgov-digital-platform/issues/505)  
-* Single Sign On (SSO) [#507](https://github.com/NCIOCPL/cgov-digital-platform/issues/507) 
-* Drupal-managed Roles and Permissions [#508](https://github.com/NCIOCPL/cgov-digital-platform/issues/508) 
 
 ### Migration Framework (Lindsay / Min)
 * Migration Framework [#509](https://github.com/NCIOCPL/cgov-digital-platform/issues/509) 
@@ -251,21 +234,41 @@
 * Bob Kline (100%)
 * Brian Gallagher (100%)
 
+### Navigation Structure / Display
+* Mega Menu [#342](https://github.com/NCIOCPL/cgov-digital-platform/issues/342) 
+
 ### Content Type
 * Event [#158](https://github.com/NCIOCPL/cgov-digital-platform/issues/158)
 * Cancer Research Page [#162](https://github.com/NCIOCPL/cgov-digital-platform/issues/162)
+
+### Video
+* Create Video Content Type [#220](https://github.com/NCIOCPL/cgov-digital-platform/issues/220)
 
 ### Microsite Buildout (Bryan)
 * Demo Microsite [#217](https://github.com/NCIOCPL/cgov-digital-platform/issues/217) 
 * Demo Cancer.gov site [#394](https://github.com/NCIOCPL/cgov-digital-platform/issues/394) 
 
 YAML Content
+* Add Hero Banner to Home/Landing Page [#310](https://github.com/NCIOCPL/cgov-digital-platform/issues/310)
+* Spanish Grants Landing page - YAML content [#332](https://github.com/NCIOCPL/cgov-digital-platform/issues/332)
 * Landing Page - News & Events Layout 
 
+### Press Release
+* Press Release RSS Feed [#298](https://github.com/NCIOCPL/cgov-digital-platform/issues/298)
+* Press Release Date Display Rules [#439](https://github.com/NCIOCPL/cgov-digital-platform/issues/439)
+* Attach Pretty URL to Press Release Content Type with Validation [#388](https://github.com/NCIOCPL/cgov-digital-platform/issues/388)
+
 ### Blogs (Dion)
+* Blog Epic [#347](https://github.com/NCIOCPL/cgov-digital-platform/issues/347)
+* Blog Landing Page (Blog Series)[#153](https://github.com/NCIOCPL/cgov-digital-platform/issues/153)
 * Blog Archive [#351](https://github.com/NCIOCPL/cgov-digital-platform/issues/351)
+* Featured Posts[#462](https://github.com/NCIOCPL/cgov-digital-platform/issues/462) 
 * Blog RSS Feeds [#356](https://github.com/NCIOCPL/cgov-digital-platform/issues/356)
 * Blog Commenting (Disqus) [#357](https://github.com/NCIOCPL/cgov-digital-platform/issues/357)
+* Older/Newer Post (Previous/Next) Links (on the Blog Post) [#349](https://github.com/NCIOCPL/cgov-digital-platform/issues/349)
+* Older Posts/Newer Posts Links on Blog Landing Page [#697](https://github.com/NCIOCPL/cgov-digital-platform/issues/697)
+* Topic Taxonomy [#350](https://github.com/NCIOCPL/cgov-digital-platform/issues/350)
+* Blog Category [#352](https://github.com/NCIOCPL/cgov-digital-platform/issues/352)
 
 ### Image Media Content Type (Bryan)
 * Enlarge Field [#471](https://github.com/NCIOCPL/cgov-digital-platform/issues/471)
@@ -320,6 +323,11 @@ YAML Content
 * Sitewide Search API Integration [#212](https://github.com/NCIOCPL/cgov-digital-platform/issues/212)
 * Best Bets API [#213](https://github.com/NCIOCPL/cgov-digital-platform/issues/213)
 
+### Security and Access (Blair)
+* NIH Login Authentication [#505](https://github.com/NCIOCPL/cgov-digital-platform/issues/505)  
+* Single Sign On (SSO) [#507](https://github.com/NCIOCPL/cgov-digital-platform/issues/507) 
+* Drupal-managed Roles and Permissions [#508](https://github.com/NCIOCPL/cgov-digital-platform/issues/508) 
+
 ### Application Modules (Sarina)
 * Sitewide Search [#484](https://github.com/NCIOCPL/cgov-digital-platform/issues/484) 
 * Results Page [#292](https://github.com/NCIOCPL/cgov-digital-platform/issues/292) 
@@ -359,6 +367,9 @@ YAML Content
 
 ### Blogs (Dion)
 * Recommended Content (Clickbait) [#447](https://github.com/NCIOCPL/cgov-digital-platform/issues/447) [#450](https://github.com/NCIOCPL/cgov-digital-platform/issues/450) 
+
+### Infographic (Bryan)
+* Create Infographic Multimedia Content Type [#219](https://github.com/NCIOCPL/cgov-digital-platform/issues/219)
 
 ### Supporting Content
 * Video Carousel [#221](https://github.com/NCIOCPL/cgov-digital-platform/issues/221)
