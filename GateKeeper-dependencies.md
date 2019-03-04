@@ -36,6 +36,4 @@ Render in the CDR with the same XSL Transforms as are used for sending the conte
 
 #### Other document types
 
-Do the thing with the stuff.
-
 This needs more details, but it would be good to do the rendering and then embed the result in the same "C-clamp" as mentioned above.  Possibly change from returning a full-blown page to just returning the rendered result, ready to be injected into the C-clamp by the calling system.
