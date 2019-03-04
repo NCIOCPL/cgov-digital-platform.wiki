@@ -70,3 +70,4 @@
 
 ### Raw HTML 
 * Allows everything (no WYSIWYG)
+* No changes to what the user has entered
