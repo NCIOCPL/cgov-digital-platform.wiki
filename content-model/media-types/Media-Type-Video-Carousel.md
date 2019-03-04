@@ -60,5 +60,11 @@ How the fields should display on the form:
 * Search Engine Restrictions
 
 # Example URLs
-* Playlist with more than 2 videos: https://www.cancer.gov/about-nci/leadership/director/lowy-social-media-clips
-* Playlist with 2 videos: https://www.cancer.gov/research/nci-role/partners-collaborators/research-and-funding-partnerships-playlist
+* Playlist with more than 2 videos: 
+  * https://www.cancer.gov/about-nci/leadership/director/lowy-social-media-clips
+  * https://www.cancer.gov/about-cancer/treatment/clinical-trials/questions/clinical-trials-video-playlist
+  * https://www.cancer.gov/espanol/cancer/tratamiento/estudios-clinicos/preguntas
+* https://www.cancer.gov/about-cancer/diagnosis-staging/prognosis
+* Playlist with 2 videos: 
+  * https://www.cancer.gov/research/nci-role/partners-collaborators/research-and-funding-partnerships-playlist
+  * https://www.cancer.gov/resources-for/industry
