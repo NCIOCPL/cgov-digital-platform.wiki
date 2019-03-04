@@ -234,20 +234,17 @@
 * Brian Gallagher (100%)
 
 ### Navigation Structure / Display
-* Mega Menu [#342](https://github.com/NCIOCPL/cgov-digital-platform/issues/342) 
+* Mega Menu [#342](https://github.com/NCIOCPL/cgov-digital-platform/issues/342)
+* Site Sections for Content that Does Not Display in Left Nav [#904](https://github.com/nciocpl/cgov-digital-platform/issues/904) 
 
-### Content Type
+### Event
 * Event [#158](https://github.com/NCIOCPL/cgov-digital-platform/issues/158)
-* Cancer Research Page [#162](https://github.com/NCIOCPL/cgov-digital-platform/issues/162)
+* Implement Event Look and Feel [#928](https://github.com/nciocpl/cgov-digital-platform/issues/928)
 
 ### Video
 * Create Video Content Type [#220](https://github.com/NCIOCPL/cgov-digital-platform/issues/220)
 
-### Microsite Buildout (Bryan)
-* Demo Microsite [#217](https://github.com/NCIOCPL/cgov-digital-platform/issues/217) 
-* Demo Cancer.gov site [#394](https://github.com/NCIOCPL/cgov-digital-platform/issues/394) 
-
-YAML Content
+### YAML Content
 * Add Hero Banner to Home/Landing Page [#310](https://github.com/NCIOCPL/cgov-digital-platform/issues/310)
 * Spanish Grants Landing page - YAML content [#332](https://github.com/NCIOCPL/cgov-digital-platform/issues/332)
 * Landing Page - News & Events Layout 
@@ -274,9 +271,6 @@ YAML Content
 
 ### Common Display Elements (Brendan)
 * Notification Area [#407](https://github.com/NCIOCPL/cgov-digital-platform/issues/407)
-* Global Search Bar [#408](https://github.com/NCIOCPL/cgov-digital-platform/issues/408)
-* Microsite Name "Area"(not www)
-* Linkback Bar(not www)
 
 ### Other Display Elements
 * Proactive Chat Modal
@@ -287,6 +281,7 @@ YAML Content
 
 ### WYSIWYG Functionality - Embedded Node (Bryan)
 * Inline Feature Card [#301](https://github.com/NCIOCPL/cgov-digital-platform/issues/301)
+* WYSIWYG: Ability to control which type to use [#835](https://github.com/nciocpl/cgov-digital-platform/issues/835)
 
 ### Common Fields - Containers
 * Attach Related Resources to Article [#248](https://github.com/NCIOCPL/cgov-digital-platform/issues/248) 
@@ -304,51 +299,7 @@ YAML Content
 * CDR Integration
 
 ### Supporting Content
-* PubMed Citations
-* Non-PubMed Citations
 * Citations [#390](https://github.com/NCIOCPL/cgov-digital-platform/issues/390) [#426](https://github.com/NCIOCPL/cgov-digital-platform/issues/426) [#425](https://github.com/NCIOCPL/cgov-digital-platform/issues/425) [#206](https://github.com/NCIOCPL/cgov-digital-platform/issues/206) [#249](https://github.com/NCIOCPL/cgov-digital-platform/issues/249)
-
-### SEO & Metadata (TBD)
-* Open Graph Tags [#197](https://github.com/NCIOCPL/cgov-digital-platform/issues/197)
-* SEO Metadata [#185](https://github.com/NCIOCPL/cgov-digital-platform/issues/185)
-* href lang (metadata toggle between English & Spanish) [#195](https://github.com/NCIOCPL/cgov-digital-platform/issues/195)
-* NCI Search Metadata [#196](https://github.com/NCIOCPL/cgov-digital-platform/issues/196)
-* Canonical URL [#322](https://github.com/NCIOCPL/cgov-digital-platform/issues/321)
-* DTM Analytics Metadata [#321](https://github.com/NCIOCPL/cgov-digital-platform/issues/321)
-* Favicon [#504](https://github.com/NCIOCPL/cgov-digital-platform/issues/504)
-
-### Sitewide Search (Sarina)
-* Autosuggest [#290](https://github.com/NCIOCPL/cgov-digital-platform/issues/290)
-* Sitewide Search API Integration [#212](https://github.com/NCIOCPL/cgov-digital-platform/issues/212)
-* Best Bets API [#213](https://github.com/NCIOCPL/cgov-digital-platform/issues/213)
-
-### Security and Access (Blair)
-* NIH Login Authentication [#505](https://github.com/NCIOCPL/cgov-digital-platform/issues/505)  
-* Single Sign On (SSO) [#507](https://github.com/NCIOCPL/cgov-digital-platform/issues/507) 
-* Drupal-managed Roles and Permissions [#508](https://github.com/NCIOCPL/cgov-digital-platform/issues/508) 
-
-### Application Modules (Sarina)
-* Sitewide Search [#484](https://github.com/NCIOCPL/cgov-digital-platform/issues/484) 
-* Results Page [#292](https://github.com/NCIOCPL/cgov-digital-platform/issues/292) 
-* Best Bets Display [#294](https://github.com/NCIOCPL/cgov-digital-platform/issues/294) [#291](https://github.com/NCIOCPL/cgov-digital-platform/issues/291) [#485](https://github.com/NCIOCPL/cgov-digital-platform/issues/485) 
-* Definition Match [#293](https://github.com/NCIOCPL/cgov-digital-platform/issues/293) 
-
-### Redirects
-* 301 Redirects
-* 302 Redirects
-* Promo URLs
-* Redirect Map
-
-### Caching
-* Caching
-* Server-Level Caching
-* CDN Caching (Akamai)
-* Browser Caching
-* Application-Level Caching
-* Test Caching (clearing cache, performance, etc.)
-
-### API and Loader
-**Genetics Professional Search [#216](https://github.com/NCIOCPL/cgov-digital-platform/issues/216)**
 
 ## Sprint 8: 3/4 - 3/15
 
@@ -370,6 +321,18 @@ YAML Content
 ### Infographic (Bryan)
 * Create Infographic Multimedia Content Type [#219](https://github.com/NCIOCPL/cgov-digital-platform/issues/219)
 
+### CTHP
+* Cancer Research Page [#162](https://github.com/NCIOCPL/cgov-digital-platform/issues/162) (Sarina)
+* Guide Cards
+* Feature Cards (Clickbait)
+* Research Cards
+* Overview "Card"
+
+### Microsite Buildout (Bryan)
+* Demo Microsite [#217](https://github.com/NCIOCPL/cgov-digital-platform/issues/217) 
+* Demo Cancer.gov site [#394](https://github.com/NCIOCPL/cgov-digital-platform/issues/394) 
+* DCEG
+
 ### Supporting Content
 * Video Carousel [#221](https://github.com/NCIOCPL/cgov-digital-platform/issues/221)
 * File [#233](https://github.com/NCIOCPL/cgov-digital-platform/issues/233)
@@ -378,16 +341,17 @@ YAML Content
 * Video Player
 * Infographic
 * Images
-
-### WYSIWYG Functionality - Links
 * Managed links
 * External Links
 
 ### Syndication
+* Create Syndicate and Syndication Keywords Common Fields [#203](https://github.com/nciocpl/cgov-digital-platform/issues/203)
 * Attach common fields to content types (article, home & landing page) [#210](https://github.com/NCIOCPL/cgov-digital-platform/issues/210)
 
-### Microsite Buildout 
-* DCEG
+### Security and Access (Blair)
+* NIH Login Authentication [#505](https://github.com/NCIOCPL/cgov-digital-platform/issues/505)  
+* Single Sign On (SSO) [#507](https://github.com/NCIOCPL/cgov-digital-platform/issues/507) 
+* Drupal-managed Roles and Permissions [#508](https://github.com/NCIOCPL/cgov-digital-platform/issues/508) 
 
 ## Sprint 9: 3/18 - 3/29
 
@@ -402,6 +366,48 @@ YAML Content
 * George Popkhadze (75%???)
 * Bob Kline (100%)
 * Brian Gallagher (100%)
+
+### Redirects
+* 301 Redirects
+* 302 Redirects
+* Promo URLs
+* Redirect Map
+
+### Caching
+* Caching
+* Server-Level Caching
+* CDN Caching (Akamai)
+* Browser Caching
+* Application-Level Caching
+* Test Caching (clearing cache, performance, etc.)
+
+### SEO & Metadata (TBD)
+* Open Graph Tags [#197](https://github.com/NCIOCPL/cgov-digital-platform/issues/197)
+* SEO Metadata [#185](https://github.com/NCIOCPL/cgov-digital-platform/issues/185)
+* href lang (metadata toggle between English & Spanish) [#195](https://github.com/NCIOCPL/cgov-digital-platform/issues/195)
+* NCI Search Metadata [#196](https://github.com/NCIOCPL/cgov-digital-platform/issues/196)
+* Canonical URL [#322](https://github.com/NCIOCPL/cgov-digital-platform/issues/321)
+* DTM Analytics Metadata [#321](https://github.com/NCIOCPL/cgov-digital-platform/issues/321)
+* Favicon [#504](https://github.com/NCIOCPL/cgov-digital-platform/issues/504)
+
+### Sitewide Search (Sarina)
+* Autosuggest [#290](https://github.com/NCIOCPL/cgov-digital-platform/issues/290)
+* Sitewide Search API Integration [#212](https://github.com/NCIOCPL/cgov-digital-platform/issues/212)
+* Best Bets API [#213](https://github.com/NCIOCPL/cgov-digital-platform/issues/213)
+
+### API and Loader
+* Genetics Professional Search [#216](https://github.com/NCIOCPL/cgov-digital-platform/issues/216)**
+
+### Application Modules (Sarina) - TBD
+* Sitewide Search [#484](https://github.com/NCIOCPL/cgov-digital-platform/issues/484) 
+* Results Page [#292](https://github.com/NCIOCPL/cgov-digital-platform/issues/292) 
+* Best Bets Display [#294](https://github.com/NCIOCPL/cgov-digital-platform/issues/294) [#291](https://github.com/NCIOCPL/cgov-digital-platform/issues/291) [#485](https://github.com/NCIOCPL/cgov-digital-platform/issues/485) 
+* Definition Match [#293](https://github.com/NCIOCPL/cgov-digital-platform/issues/293) 
+
+### Common Display Elements (Brendan)
+* Global Search Bar [#408](https://github.com/NCIOCPL/cgov-digital-platform/issues/408)
+* Microsite Name "Area"(not www)
+* Linkback Bar(not www)
 
 ### Forms
 * Form Content Type [#218](https://github.com/NCIOCPL/cgov-digital-platform/issues/218)
