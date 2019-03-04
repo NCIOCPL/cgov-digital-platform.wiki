@@ -38,6 +38,7 @@ The issue is that IAs are finding these may not be detailed enough for Section N
 
 ## Videos
   * For all video pages, we will need to append the youtube URL to the YouTube ID that has been provided in percussion when we migrate the youtube ID field to youtube URL field
+    ** This should be appended before the YouTube ID: https://www.youtube.com/watch?v=
 
 ## Related Resources 
 #### Custom Links 
