@@ -123,9 +123,9 @@
 * Technical Item: Attach the Posted Date field to PDQ Summary (#165) [#400](https://github.com/NCIOCPL/cgov-digital-platform/issues/400)
 * Technical Item: Attach the Short Title field to PDQ Summary [#397](https://github.com/NCIOCPL/cgov-digital-platform/issues/397)
 * Technical Item: Attach the Page Title field to the PDQ Summary [#396](https://github.com/NCIOCPL/cgov-digital-platform/issues/396)
-
-### PDQ Drug Info Summary (Bob, Blair)
 * Create PDQ Drug Information Summaries [#159](https://github.com/NCIOCPL/cgov-digital-platform/issues/159)
+* Technical Item: Import PDQ Cancer Information Summaries (Including Spanish) [#568](https://github.com/NCIOCPL/cgov-digital-platform/issues/568)
+
 
 ### Migration Framework (Lindsay / Min)
 * Migration Framework [#509](https://github.com/NCIOCPL/cgov-digital-platform/issues/509) 
@@ -165,13 +165,13 @@
 ### Biography (Sarina)
 * Create Biography Page [#157](https://github.com/NCIOCPL/cgov-digital-platform/issues/157)
 * Biography Change Request: Change Promotional Image label to Bio Image [#794](Biography Change Request: Change Promotional Image label to Bio Image)
-* Bio: Campus Field should be a dropdown, not a type-ahead [798](https://github.com/NCIOCPL/cgov-digital-platform/issues/798)
-* Bio Change Request: Change System Title to Full Name [797](https://github.com/NCIOCPL/cgov-digital-platform/issues/797)
-* Remove Lead Image from Biography [763](https://github.com/NCIOCPL/cgov-digital-platform/issues/763)
+* Bio: Campus Field should be a dropdown, not a type-ahead [#798](https://github.com/NCIOCPL/cgov-digital-platform/issues/798)
+* Bio Change Request: Change System Title to Full Name [#797](https://github.com/NCIOCPL/cgov-digital-platform/issues/797)
+* Remove Lead Image from Biography [#763](https://github.com/NCIOCPL/cgov-digital-platform/issues/763)
 
 ### Cancer-Center (Sarina)
 * Prototype Cancer Center Address Field Approach [#751](https://github.com/NCIOCPL/cgov-digital-platform/issues/751)
-* Cancer Centers Change Request: Change Promotional Image to Cancer Center Image [795](https://github.com/NCIOCPL/cgov-digital-platform/issues/795)
+* Cancer Centers Change Request: Change Promotional Image to Cancer Center Image [#795](https://github.com/NCIOCPL/cgov-digital-platform/issues/795)
 * Update Cancer Center with Site Section and Pretty URL fields [#692](https://github.com/NCIOCPL/cgov-digital-platform/issues/692)
 * Implement front-end look and feel for Cancer Centers & Cancer Center Dynamic Page [#591](https://github.com/NCIOCPL/cgov-digital-platform/issues/591)
 
@@ -215,10 +215,8 @@
 * Create Related Resources [#202](https://github.com/NCIOCPL/cgov-digital-platform/issues/202)
 
 ### PDQ (Bob/Blair)
-* Technical Item: Import PDQ Drug Information Summaries [#569](https://github.com/NCIOCPL/cgov-digital-platform/issues/569)
-* Patient and Health Professional Summary Presentation
-* Spanish Summaries
-* CDR Integration
+* Technical Item: Import PDQ Drug Information Summaries (Including Spanish) [#569](https://github.com/NCIOCPL/cgov-digital-platform/issues/569)
+
 
 ### QA
 * Create Test Plan [#487](https://github.com/NCIOCPL/cgov-digital-platform/issues/487)
@@ -283,6 +281,10 @@ YAML Content
 * Feature Cards (Clickbait)
 * Research Cards
 * Overview "Card"
+
+### PDQ
+* Patient and Health Professional Summary Presentation
+* CDR Integration
 
 ### Supporting Content
 * PubMed Citations
