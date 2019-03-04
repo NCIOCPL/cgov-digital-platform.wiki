@@ -67,3 +67,6 @@
   * Script tags
   * Form tags
   * Style tags (Style elements, not style attributes)
+
+### Raw HTML 
+* Allows everything (no WYSIWYG)
