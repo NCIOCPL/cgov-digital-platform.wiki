@@ -171,10 +171,10 @@ Image media type that includes appropriate crops for use on the page, in feature
   * **Field Name:** field_alt_text
   * **Label:** Image Alt Text
   * **Type:** Text (plain)
-  * Required 
+  * Not Required 
   * Tooltip Text: Description of the image to be used by screen readers. Should not be the same as caption. Images that are only decorative should have empty alt text.
   * **Translatable:** Yes
-
+  * Should output "" when no alt text is not entered
 #### Accessible Text Version
   * **Field Name:** field_accessible_version
   * **Label:** Accessible Text Version
