@@ -20,17 +20,18 @@ Landing page for a specific blog that displays a dynamic listing (in reverse chr
 * [List Description](Common-Fields#List-Description)
 * [Feature Card Description](Common-Fields#Feature-Card-Description)
 * [Pretty URL](Common-Fields#Pretty-URL)
+  * on the blog series, tooltip text should be: Used as the last segment of the URL, not including slash. Leave blank if blog series is the designated landing page in the site section.
 * [Promotional Image](Common-Fields#Promotional-Image)
 * [Search Engine Restrictions](Common-Fields#Search-Engine-Restrictions)
 
 ### Unique Fields for This Content Type
 #### Allow Comments 
-If checked, display comment policy text (appears directly below public use text on each blog post)
+If Allow Comments is selected, display comment policy text (appears directly below public use text on each blog post)
   * **Field Name:** field_allow_comments
   * **Label:** Allow Comments 
-  * **Type:** Checkbox
+  * **Type:** Dropdown (default to Do Not Allow Comments)
   * **Required**: 
-  * **Tooltip Text:**
+  * **Tooltip Text:** n/a
   * **Cardinality:** 1
   * **Translatable:** 
 #### Blog Series Shortname
@@ -121,9 +122,10 @@ How the fields should display on the form
 * Feature Card Description
 * Blog Series Shortname
 * Number of Posts to Display
-* Allow  Comments (checkbox)
+* Allow  Comments (dropdown)
 * About Blog (streamlined wysiwyg)
 * Pretty URL 
+  * On the blog series, tooltip text should be: _Used as the last segment of the URL, not including slash. Leave blank if blog series is the designated landing page in the site section._
 * Feedburner URL
 * Featured Posts
 * Recommended Content Header
