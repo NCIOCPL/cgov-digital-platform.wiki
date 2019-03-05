@@ -26,12 +26,16 @@ The dueling approaches are
 
 #### Tradeoffs
 
+**Change the CDR**
+
 Altering the CDR to not contact GateKeeper for these document types involves modifying the subsystem which handles those communications. This subsystem needs to remain in place until GateKeeper is eventually retired, at which point the subsystem can be excised en masse.
 
 Specific challenges include:
 * Tracking which documents were sent to GateKeeper.
 * Handling dependency groups where some documents are sent and some aren't (e.g. Dictionary term and pronunciation).
 
+
+**Change GateKeeper**
 
 Similarly, changing GateKeeper also requires changes to a system which will needs to continue running. This also gets complicated if the results of sending to GateKeeper vs. Drupal are different.
 
