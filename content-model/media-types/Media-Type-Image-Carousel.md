@@ -3,7 +3,7 @@
 * **Machine-readable Name:** cgov_image_carousel
 
 ## Description
-A collection of graphics (images, infographics) that can be added to a page for users to rotate through.
+A collection of graphics (images) that can be added to a page for users to rotate through.
 
 ### Additional Behaviors
 * Example: https://www.cancer.gov/types/skin/moles-fact-sheet
