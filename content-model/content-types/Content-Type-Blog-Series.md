@@ -73,7 +73,10 @@ If checked, display comment policy text (appears directly below public use text 
 Featured Posts appear as a list in the top right rail of the blog series and all posts associated with the series. [See wireframe](#Page-Display). 
   * **Field Name:** field_featured_posts
   * **Label:** Featured Posts
+  * **Type:** Entity Reference
   * **Required:** No
+  * Cardinality: Infinite
+  * Translatable: Yes
 
 #### Categories
 Currently, only the Cancer Currents blog has categories. When DCEG migrates onto C.gov as a microsite, their blog will likely also need categories.
@@ -122,6 +125,7 @@ How the fields should display on the form
 * About Blog (streamlined wysiwyg)
 * Pretty URL 
 * Feedburner URL
+* Featured Posts
 * Recommended Content Header
 * Banner Image 
 * Promotional Image
