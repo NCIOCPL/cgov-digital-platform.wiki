@@ -24,9 +24,12 @@ The dueling approaches are
 1. Alter the CDR publish process to not contact GateKeeper for these document types.
 1. Continue to send the data and modify GateKeeper to throw it away.
 
-The tradeoffs are that on the one hand, continuing to send data to GateKeeper helps avoid breaking any unknown dependencies where something in one of the two system. On the other hand, changing GateKeeper also has risks, plus added effort which doesn't contribute to the system long term.
+#### Tradeoffs
 
-See also: [Changes required to remove GateKeeper's Percussion dependencies](/NCIOCPL/wcms-gatekeeper/wiki/Remove-Percussion-Dependency)
+Altering the CDR to not contact GateKeeper for these document types involves modifying the subsystem which handles those communications. This subsystem needs to remain in place until GateKeeper is eventually retired, at which point the subsystem can be excised en masse.
+
+Similarly, changing GateKeeper also requires changes to a system which will needs to continue running. This also gets complicated if the results of sending to GateKeeper vs. Drupal are different.
+
 
 ### CDR Publish Preview
 
@@ -37,3 +40,7 @@ Render in the CDR with the same XSL Transforms as are used for sending the conte
 #### Other document types
 
 This needs more details, but it would be good to do the rendering and then embed the result in the same "C-clamp" as mentioned above.  Possibly change from returning a full-blown page to just returning the rendered result, ready to be injected into the C-clamp by the calling system.
+
+## Related Resources
+
+* [Changes required to remove GateKeeper's Percussion dependencies](/NCIOCPL/wcms-gatekeeper/wiki/Remove-Percussion-Dependency)
