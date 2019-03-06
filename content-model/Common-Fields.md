@@ -329,7 +329,15 @@ This is used on articles, factsheets, blogs, and press releases. Should be able 
           * **Tooltip Text:**
           * **Cardinality:** 1
           * **Translatable:** Yes
-
+       * Promotional Image
+         * **Field Name:** field_image_promotional
+         * **Label:** Promotional Image
+         * **Type:** Entity Reference
+           * Allows media:image
+         * **Required**: No
+* Tooltip Text: 
+* **Cardinality:** 1
+* **Translatable:** Yes
 Users should be able to select the following content types as Related Resources:
 * Article
 * Blog Post
