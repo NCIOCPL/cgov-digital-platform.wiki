@@ -41,6 +41,7 @@ A collection of graphics (images) that can be added to a page for users to rotat
 * https://www.cancer.gov/types/skin/moles-fact-sheet
 * https://www.cancer.gov/espanol/tipos/piel/hoja-informativa-lunares
 
+# Display Rules
 
 ## Form Display Order
 * Name
