@@ -278,83 +278,17 @@ This is used on articles, factsheets, blogs, and press releases. Should be able 
 ## Containers
 
 ### Related Resources
-* **Machine Readable Name** cgov_related_resources
-* **Display Name:** Related Resources
-* **Description:**
-* **Fields**
-   * Managed Link
-     * **Display Name:** Managed Link
-     * **Machine Readable Name:** cgov_managed_link
-     * **Description:**
-     * **Fields**
-       * Override Title 
-         * **Field Name:** field_override_title
-         * **Label:** Override Title 
-         * **Type:** Text Field
-           * **Length:** 255 characters
-         * **Required:**
-         * **Tooltip Text:**
-         * **Cardinality:** 1
-         * **Translatable:** No
-       * Link Entity
-         * **Field Name:** field_link_entity
-         * **Label:** Link Entity
-         * **Type:** Entity Reference
-           * **Allowed Types:**
-             * All nodes
-         * **Required:** Yes
-         * **Tooltip Text:**
-         * **Cardinality:** Unlimited
-         * **Translatable:** No
-   * External Link
-     * **Display Name:** External Link
-     * **Machine Readable Name:** cgov_external_link
-     * **Description:**
-     * **Fields**
-       * External Link
-          * **Field Name:** field_external_link
-          * **Label:** External Link
-          * **Type:** Link
-            * Only allows external links
-          * **Required:**
-          * **Tooltip Text:**
-          * **Cardinality:** 1 
-          * **Translatable:** Yes
-       * External Link Title
-          * **Field Name:** field_external_link_title
-          * **Label:** External Link Title
-          * **Type:** Text Field
-            * **Length:** 255 characters
-          * **Required:** Yes
-          * **Tooltip Text:**
-          * **Cardinality:** 1
-          * **Translatable:** Yes
-       * Promotional Image
-         * **Field Name:** field_image_promotional
-         * **Label:** Promotional Image
-         * **Type:** Entity Reference
-           * Allows media:image
-         * **Required**: No
+* **Field Name:** field_related_resources
+* **Label:** Related Resources
+* **Type:** Paragraphs Asymmetric 
+   * **Types Allowed**:
+     * cgov_external_link
+     * cgov_internal_link
+* **Required**: No
+* Validations: N/A
 * Tooltip Text: 
-* **Cardinality:** 1
+* **Cardinality:** Infinite
 * **Translatable:** Yes
-Users should be able to select the following content types as Related Resources:
-* Article
-* Blog Post
-* CTHP
-* Cancer Research List Page
-* Biography
-* Event
-* Infographic
-* Press Release
-* Video 
-* Video Carousel
-* File
-* Home/Landing Page
-* Mini Landing Page
-* PDQ Cancer Info Summary
-* PDQ Drug Info Summary
-* App Module
 
 ### Recommended Content
 Appears as feature cards on the bottom of blog posts.  
