@@ -28,6 +28,8 @@ A collection of graphics (images) that can be added to a page for users to rotat
   * **Label:** Images
   * **Type:** Entity Reference
     * Allowed types: 
+      * Image
+        * Note: Displays using article image style
       * Contextual Image
         * Note: Displays using article image style
   * **Required:** Yes
