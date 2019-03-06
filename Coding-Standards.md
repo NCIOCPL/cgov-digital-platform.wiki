@@ -77,5 +77,19 @@ entity--bundle.html.twig:
 {{ content.field_search_string }}
 ```
 
+#### Only Display Modes/Field Formatters for Rendering Fields
+If you have a flag or some sort of display mode setting that dictates which fields to show, BUT does NOT render, do not add that field to the display mode. Instead in your twig template access the entity field directly.
+**BAD**
+```
+{% set style = content.field_list_item_style[0][`#markup`] %}
+{% if style ... %}
+```
+**GOOD**
+```
+{% set style = paragraph.field_list_item_style.value %}
+{% if style ... %}
+```
+Where paragraph could also be node, user, etc... Check that entity types twig documentation for the entity object name.
+
 ## CSS
 * **Don't** target entity identifiers
