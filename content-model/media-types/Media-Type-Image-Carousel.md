@@ -1,3 +1,5 @@
+For phase 1 of the migration - this is being implemented as a custom block
+
 ## Naming
 * **Display Name:** Image Carousel
 * **Machine-readable Name:** cgov_image_carousel
