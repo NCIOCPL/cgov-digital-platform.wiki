@@ -1,3 +1,5 @@
+**NOTE** The bulk of the documentation for the cgov_yaml_content module is in [The README.md](../tree/develop/docroot/profiles/custom/cgov_site/modules/custom/cgov_yaml_content/README.md).
+
 # Field Mapping
 
 ## Image Fields
