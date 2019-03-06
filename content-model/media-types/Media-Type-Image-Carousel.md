@@ -14,7 +14,15 @@ A collection of graphics (images) that can be added to a page for users to rotat
 * Display photo credit associated with image. If no credit, leave blank.
 
 ## Fields
-* Name (Title?)
+* [Name](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Common-Fields#Page-Title) - in the common fields listing, this is referred to as Page Title (the H1). For media entities, Drupal calls this the 'Name' field and does not allow you to override the label unlike node.
+* Carousel Title
+  * **Field Name:** field_carousel_image_title
+  * **Label:** Image Carousel Title
+  * **Type:** Text (plain)
+  * **Required:** No
+  * **Tooltip Text:** Optional title to display above the image carousel on the front end.
+  * **Translatable:** yes
+  * Cardinality: Unlimited
 * Images
   * **Field Name:** field_carousel_images
   * **Label:** Images
@@ -23,7 +31,7 @@ A collection of graphics (images) that can be added to a page for users to rotat
       * Contextual Image
         * Note: Displays using article image style
   * **Required:** Yes
-  * **Tooltip Text:** The images to include in the Image Carousel.
+  * **Tooltip Text:** Select the images to include in the Image Carousel.
   * **Translatable:** yes
   * Cardinality: Unlimited
 
@@ -33,3 +41,6 @@ A collection of graphics (images) that can be added to a page for users to rotat
 
 
 ## Form Display Order
+* Name
+* Carousel Title
+* Images
