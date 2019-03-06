@@ -44,6 +44,8 @@
 * [Site Sections](Vocabularies-Site-Sections)
   * Breadcrumbs, Section Nav, Main Nav
 
+## [Metadata](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Metadata)
+
 ## Content Types to be Deprecated
 * Translation Image - no longer necessary since we can translate the text fields while using the same graphic
 * Utility Image - If an image is used in content, it should either be an image in our system or part of our theme (e.g. sprites)
