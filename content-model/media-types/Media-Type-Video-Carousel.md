@@ -82,9 +82,10 @@ How the fields should display on the form:
 # Front-end Display Rules/Requirements:
 * Video carousel will be centered when added to a page
 * Video carousel will display thumbnail images for every video, and the page title for each video 
-* The carousel should have a number that displays, letting users know how many videos are in the carousel.
+* Users select the thumbnail image for the video to load a selected video within the player window for the carousel
+* The carousel should have a number that displays, letting users know how many videos are in the carousel (only where there are more than 3 videos in the carousel).
 * When the page loads, the carousel should always default to the first video in the carousel
-* The carousel will allow users to click arrows to navigate between the videos 
+* The carousel will allow users to click arrows to navigate between the videos (when there are more than 3 videos)
 * The carousel rotates on a loop:
   * If the user is on the first video, and clicks left, the user will be able to go to the last video in the carousel
   * If the user is on the last video, and clicks right, the user will be able to go to the first video in the carousel
