@@ -78,3 +78,5 @@ How the fields should display on the form:
   * https://www.cancer.gov/about-cancer/diagnosis-staging/prognosis
 * Playlist with 2 videos: 
   * https://www.cancer.gov/resources-for/industry
+
+# Display Rules
