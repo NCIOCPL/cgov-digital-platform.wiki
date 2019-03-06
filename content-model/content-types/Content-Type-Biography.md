@@ -234,7 +234,9 @@ Create as a repeating field so users can enter multiple titles
 When the biography content type is installed, the content block for the journalists needs to be created.
 * **Field Name:** field_bio_press_info 
 * **Label:** Show Press Information for Journalists
-* **Type:** Checkbox (defaults to unchecked)
+* **Type:** Dropdown
+  * Display
+  * Do Not Display
 * **Required:** No
 * **Cardinality:** 1
 * **Translatable:** Yes
