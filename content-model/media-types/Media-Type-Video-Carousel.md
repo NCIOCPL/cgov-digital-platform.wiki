@@ -79,4 +79,12 @@ How the fields should display on the form:
 * Playlist with 2 videos: 
   * https://www.cancer.gov/resources-for/industry
 
-# Display Rules
+# Front-end Display Rules/Requirements:
+* Video carousel will be centered when added to a page
+* Video carousel will display thumbnail images for every video, and the page title for each video 
+* The carousel should have a number that displays, letting users know how many videos are in the carousel.
+* When the page loads, the carousel should always default to the first video in the carousel
+* The carousel will allow users to click arrows to navigate between the videos 
+* The carousel rotates on a loop:
+  * If the user is on the first video, and clicks left, the user will be able to go to the last video in the carousel
+  * If the user is on the last video, and clicks right, the user will be able to go to the first video in the carousel
