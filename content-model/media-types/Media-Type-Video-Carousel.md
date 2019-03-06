@@ -10,7 +10,18 @@ A set of related videos put together in one collection that can be added to a pa
 * Example: https://www.cancer.gov/about-cancer/diagnosis-staging/prognosis
 
 ## Fields
+* Name (Title?)
+* Video Playlist URL
+  * **Field Name:** field_carousel_video
+  * **Label:** Video Carousel URL
+  * **Type:** link (to youtube)
+  * **Required:** Yes
+  * **Tooltip Text:** Enter the full YouTube URL for the video playlist.
+  * **Translatable:** yes
+  * Cardinality: 1
 
+
+## FUTURE REQUIREMENTS (When we build a content type)
 ### Common Fields
 * [Page Title](Common-Fields#page-title)
 * [Short Title](Common-Fields#short-title)
