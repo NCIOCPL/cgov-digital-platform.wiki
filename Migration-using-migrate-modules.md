@@ -42,7 +42,9 @@ for example, to load DCEG site sections: <br />
 
 
 
-
+##NOTE
+###1. if any of the migration definition yml files is changed, need to run below so the change can take effect.
+`drush config-import --partial --source=/var/www/docroot/profiles/custom/cgov_site/modules/custom/cgov_migration/config/install -y`
 
 ## Technical detail
 ### Spanish translation
