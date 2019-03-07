@@ -87,6 +87,21 @@ Currently, only the Cancer Currents blog has categories. When DCEG migrates onto
 
 #### Archive
 Most blogs on Cancer.gov have an Archive by year only, as they do not post multiple times per month ([see RAS blog as an example](https://www.cancer.gov/research/key-initiatives/ras/ras-central/blog)). [Cancer Currents blog](https://www.cancer.gov/news-events/cancer-currents-blog), which posts often, has an Archive that shows year and then links the number of posts by month.
+* Number of Years to Archive
+  * **Field Name:** field_archive_years
+  * **Label:** Years to Archive
+  * **Type:** text or dropdown? 
+  * **Required**: Yes 
+  * **Tooltip Text:** Indicate the number of years the blog should go back to in its archive.
+
+* Group Archive By
+  * **Field Name:** field_group_archive
+  * **Label:** Group Archive By
+  * **Type:** Dropdown 
+    * Years
+    * Month
+  * **Required**: Yes 
+  * **Tooltip Text:** Select if the blog archive should be listed by month or only by year. 
   
 
 #### Recommended Content Header (aka clickbait header)
