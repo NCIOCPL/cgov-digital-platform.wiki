@@ -17,6 +17,7 @@
 * [Vocabularies: Site Sections](Vocabularies-Site-Sections)
 * [UX Features](UX-Overview)
   * [Navigation UX](UX-Navigation)
+  * [Lists](UX-Lists)
 * Drupal Implementation Design
   * [Overview](Drupal-Design-Overview)
   * [Installation Profiles](Drupal-Design-Installation-Profiles)
