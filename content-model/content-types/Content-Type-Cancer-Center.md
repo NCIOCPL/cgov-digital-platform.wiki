@@ -23,8 +23,7 @@ A page to display cancer center information.
 * [Reviewed Date](Common-Fields#Content-Dates)
 * [Date Display Mode](Common-Fields#Content-Dates)
 * [Body](Common-Fields#Body)
-* [Lead Image](Common-Fields#Lead-Image)
-* [Promotional Image](Common-Fields#Promotional-Image)
+* [Promotional Image](Common-Fields#Promotional-Image) - locally named Cancer Center Image
 * [Related Resources](Common-Fields#Related-Resources)
 * [Search Engine Restrictions](Common-Fields#Search-Engine-Restrictions)
 
