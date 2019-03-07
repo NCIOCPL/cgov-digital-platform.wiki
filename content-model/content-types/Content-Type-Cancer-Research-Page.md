@@ -34,6 +34,7 @@ Serves as a listing page for research articles on a specific type of cancer, whi
 ### Unique Fields to This Content Type
 #### Selected Research Pages
 Users should be able to select any(?) (article, blog post, press release) nodes, select file media type
+The most recent DATE of the selected item should display in between the item title and description (see https://www.cancer.gov/types/liver/research)
 * **Field Name:** field_selected_research
 * **Label:** Selected Research Pages
 * **Type:** Link (TBD)
