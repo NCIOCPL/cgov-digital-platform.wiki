@@ -19,9 +19,10 @@ Common Fields:
 * [Site Section](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Vocabularies-Site-Sections) 
 * [Body Field](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Common-Fields#body) 
    * Full WYSIWYG
+* [Lead Image](Common-Fields#Lead-Image)
 * [Promotional Image](Common-Fields#Promotional-Image)
 * [Related Resources](Common-Fields#Related-Resources)
-* [Search Engine Restrictions](Common-Fields#Search-Engine-Restrictions)
+* [Search Engine Restrictions](Common-Fields#Search-Engine-Restrictions) - default to include in search
 
 ### Local Fields
 #### Event Series 
@@ -118,9 +119,10 @@ This should be an h4. If nothing is in this field, do not display (and adjust sp
 * Room Number
 * City/State/Country
 * Body
+* Lead Image
 * Promotional Image
 * Related Resources
-* Search Engine Restrictions
+* Search Engine Restrictions (defaults to include in search)
 
 ## Page Display
 Event page: https://lm1a12.axshare.com/#g=1&p=event_page
