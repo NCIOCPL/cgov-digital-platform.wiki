@@ -67,7 +67,8 @@ In order to allow content owners to edit a reusable content block on the press r
 * Press Release with Public Use Text: https://www.cancer.gov/news-events/press-releases/2019/BRCA-exchange
 * Press Release with Citations: https://www.cancer.gov/news-events/press-releases/2018/annual-report-nation-2018
 
-## Form Display Order (updated by Lindsay on 2/4)
+## Form Display Order 
+(updated by Lindsay on 2/4)
 How the fields should display on the form
 * Language
 * Site Section
