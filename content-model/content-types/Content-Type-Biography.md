@@ -22,7 +22,7 @@ A page to provide a staff member's basic information (such as title, organizatio
 * [Reviewed Date](Common-Fields#Content-Dates)
 * [Date Display Mode](Common-Fields#Content-Dates)
 * [Body Text](Common-Fields#Body)
-* [Promotional Image](Common-Fields#Promotional-Image)
+* [Promotional Image](Common-Fields#Promotional-Image) - locally named Biography Image
 * [Related Resources](Common-Fields#Related-Resources)
 * [Search Engine Restrictions](Common-Fields#Search-Engine-Restrictions)
 
