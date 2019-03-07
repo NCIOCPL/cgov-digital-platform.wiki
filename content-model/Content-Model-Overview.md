@@ -30,23 +30,24 @@
 | [Cancer Research](Content-Type-Cancer-Research-Page) (mix of navigational and content pages) | Special Content Type | www |
 | [App Module](Content-Type-App-Module) | Special Content Type | All |
 | [Forms](Content-Type-Forms) | Special Content Type | All |
-| [Infographic](Media-Type-Infographic) | Multimedia Pages | All |
-| [Video](Media-Type-Video) | Multimedia Pages | All |
-| [Images](Media-Type-Images) | Supporting Media | All |
 | [Video Carousel](Media-Type-Video-Carousel) | Supporting Media | All |
 | [Image Carousel](Media-Type-Image-Carousel) | Supporting Media | All |
-| [File](Media-Type-File) | Supporting Media | All |
 | [Image Banner](Media-Image-Banner) (new?) | Supporting Media | All |
-| [Raw HTML Content Blocks](Content-Type-Raw-HTML-Content-Blocks) | Supporting Content Types | All |
-| [Content Blocks](Content-Type-Content-Blocks) | Supporting Content Types | All |
 
 ## Block (block_content)
-|     Bundle      |  Profile   |
-| --------------- | ---------- |
+|     Bundle      |    Embeddable  |  Profile |
+| --------------- | -------------- | -------- |
+| [Raw HTML Content Blocks](Content-Type-Raw-HTML-Content-Blocks) | YES | All |
+| [Content Blocks](Content-Type-Content-Blocks) | YES | All |
 
 ### Media
 |       Bundle    | Base Type  | Profile   |
 | --------------- | ---------- | --------- |
+| [Infographic](Media-Type-Infographic) | Image | All |
+| [Video](Media-Type-Video) | Image | All |
+| [Image](Media-Type-Images) | Image | All |
+| [Contextual Image](Media-Type-Images) | Image | All |
+| [File](Media-Type-File) | File | All |
 
 ### Paragraphs
 |    Bundle       | Uses       | Profile   |
