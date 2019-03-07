@@ -5,13 +5,13 @@
 * Secondary URLs --  also discuss redirects and redirect map
 * Linkable Multimedia (should be deprecated, but still in use for some CTHP Statistics cards)
 
-## Content Types 
-
+## Entity Types
 * All = all sites ([microsites](Microsites-Layout-(not-www.cancer.gov)) and www.cancer.gov) aka cgov_site profile
 * www = ONLY www.cancer.gov
 
+### Content Types (Nodes)
 
-| Content Type    | Type       | Profile   |
+|      Bundle     | Type       | Profile   |
 | --------------- | ---------- | --------- |
 | [Home & Landing Page](Content-Type-Home-&-Landing-Page) | Navigational | All |
 | [Cancer Type Home Pages](Content-Type-CTHP) | Navigational | www |
@@ -40,7 +40,20 @@
 | [Raw HTML Content Blocks](Content-Type-Raw-HTML-Content-Blocks) | Supporting Content Types | All |
 | [Content Blocks](Content-Type-Content-Blocks) | Supporting Content Types | All |
 
-## Vocabularies - belongs to All sites
+## Block (block_content)
+|     Bundle      |  Profile   |
+| --------------- | ---------- |
+
+### Media
+|       Bundle    | Base Type  | Profile   |
+| --------------- | ---------- | --------- |
+
+### Paragraphs
+|    Bundle       | Uses       | Profile   |
+| --------------- | ---------- | --------- |
+
+
+### Vocabularies - belongs to All sites
 * [Site Sections](Vocabularies-Site-Sections)
   * Breadcrumbs, Section Nav, Main Nav
 
