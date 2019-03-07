@@ -60,4 +60,5 @@ The issue is that IAs are finding these may not be detailed enough for Section N
   * Anything in the intro text field should be mapped to a content block at the top of the page.
   * Anything in the body field should be mapped to a content block at the top of the page.
 
-## Article to Mini Landing Rules
+## DCEG Content Block on Biography
+  * The Information for Journalists content block (content ID: 303494) should migrate to field_bio_press_info on the Biography content type only. Any Biography that this content block is used on should have field_bio_press_info selected as Display.
