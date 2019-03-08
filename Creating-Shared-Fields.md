@@ -6,7 +6,7 @@ Creating shared fields has two major parts. First the field's configuration is c
    * From inside the `web` container, run the command: 
      ```
      drupal config:export --directory="../files-private/baseline-config" --remove-uuid --remove-config-hash
-     ````
+     ```
 1. Launch the Drupal UI
 1. In the Drupal UI, create a throwaway type.
    1. `Structure` > `Content types` > `Add content type`
