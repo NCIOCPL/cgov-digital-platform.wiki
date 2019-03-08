@@ -65,7 +65,7 @@ See https://github.com/NCIOCPL/cgov-digital-platform/issues/917 for a more subst
 ## Response
 
 ```
-
+[
   {
     "start": "3",
     "length": "4",
