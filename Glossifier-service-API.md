@@ -18,7 +18,7 @@ The `glossifier` service scans an HTML fragment and identifies portions of that 
 
 # Response
 
-A possibly empty array of objects, each of which represents a single match of a segment of the input fragment with a PDQ glossary term name.  Only names which are published on Cancer.gov will be included in the array.  Matching names in a given language for which the PDQ glossary does not have a published definition in that language will not be included in the array.  The following members are defined for the Term objects:
+A possibly empty array of objects, each of which represents a single match of a segment of the input fragment with a PDQ glossary term name.  Only names which are published on Cancer.gov will be included in the array.  Matching names in a given language for which the PDQ glossary does not have a published definition in that language will not be included in the array.  The following members are defined for the term elements of the array:
 
 * `start`
 
@@ -34,11 +34,11 @@ A possibly empty array of objects, each of which represents a single match of a 
 
 * `dictionary`
 
-     Optional string identifying a dictionary in which the term is reported.  If more than one dictionary is reported for a term, a separate Term object will be included in the array for each dictionary reported.
+     Optional string identifying a dictionary in which the term is reported.  If more than one dictionary is reported for a term, a separate entry array will be included in the array for each dictionary reported.
 
 * `language`
 
-     Required string identifying the language of the term.  If the same string is used in more than one language for a term, and the clients requests matches in those languages, then separate Term objects will be included in the array for each such language.
+     Required string identifying the language of the term.  If the same string is used in more than one language for a term, and the clients requests matches in those languages, then separate term elements will be included in the array for each such language.
 
 * `first_occurrence`
 
