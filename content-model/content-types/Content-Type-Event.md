@@ -3,6 +3,7 @@
 * **Machine-readable Name:** cgov_event
 
 ## Description
+A page to provide specific information about an event, including date(s), time, location, and description of the event.
 
 ## Fields
 
