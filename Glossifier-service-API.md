@@ -46,6 +46,7 @@ A possibly empty array of objects, each of which represents a single match of a 
 
 # Example
 
+See https://github.com/NCIOCPL/cgov-digital-platform/issues/917 for a more substantial request/response example pair (the wiki won't let me attach files, it seems).
 
 ## Request
 
