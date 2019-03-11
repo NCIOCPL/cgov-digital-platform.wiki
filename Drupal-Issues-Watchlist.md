@@ -2,7 +2,9 @@
 * "[2599228](https://www.drupal.org/project/drupal/issues/2599228) : Programmatically created translatable content type returns SQL error on content creation" 
   * "https://www.drupal.org/files/issues/2019-01-23/2599228-128_.patch"
   * REASON: Translation Config Issues
-
+* "[2877994](https://www.drupal.org/project/drupal/issues/2877994) : Path field deprecation and backwards compatibility for existing views"
+  * "https://www.drupal.org/files/issues/2019-02-24/2877994-98.patch"
+  * REASON: Paths cannot be developed in the 
 # Issues to Track
 
 ## Translation:
