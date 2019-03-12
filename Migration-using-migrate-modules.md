@@ -2,7 +2,7 @@
 
 `composer require 'drupal/migrate_plus:4.x'`<br />
 `composer require 'drupal/migrate_tools:4.x-dev'`<br />
-`composer require drupal/migrate_upgrade:^3`<br />
+~~`composer require drupal/migrate_upgrade:^3`<br />~~
 
 
 Add cgov_module: /Users/gaoz/gitgao/cgov-digital-platform/docroot/profiles/custom/cgov_site/modules/custom/cgov_migration/cgov_migration.info.yml
