@@ -24,3 +24,21 @@ Steps:
 1. `composer install`
 1. Found new patch for issue 2599228
 1. `composer require drupal/core:^8.7.0 --update-with-dependencies`
+
+3/12/2019
+Updated to [8e41d63](https://github.com/drupal/core/commit/8e41d63c4396647d7b5782b8522ddecb10fd70b0)
+Steps:
+1. `composer cgov-clean`
+1. `composer install`
+1. Commented out old patch from composer.json
+1. `composer cgov-clean`
+1. `composer install`
+1. `composer require drupal/core:^8.7.0 --update-with-dependencies`
+1. Found new patch for issue 2599228
+1. Added new patch to composer.json
+1. `composer cgov-clean`
+1. `composer install`
+
+The normal steps from 2/11 kept saying the patch could not be applied. Additionally, due to an issue in Twig, the core update bumped up the version (v1.38.0), but that had an issue. So we had to downgrade to 1.37.1.
+
+
