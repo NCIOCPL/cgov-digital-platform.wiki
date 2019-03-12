@@ -1,9 +1,7 @@
 ### Modules needed:
 
-`composer require drupal/migrate_plus`
-
-`composer require drupal/migrate_tools`
-
+`composer require 'drupal/migrate_plus:4.x'`
+`composer require 'drupal/migrate_tools:4.x-dev'`
 `composer require drupal/migrate_upgrade:^3`
 
 
