@@ -1,6 +1,6 @@
 ## WYSIWYG Fields
 
-### Simple (Used in captions)
+### Simple (Used in captions and Body Section Heading)
 * WYSIWYG Features
   * Bold
   * Italicize
@@ -27,6 +27,7 @@
   * Headings
   * Bulleted list
   * Ordered list
+  * Tables
 * Embedded node:
   * Inline feature card
     * Feature card left, with image
@@ -50,14 +51,6 @@
   * Sortable tables
   * Normal tables
   * Glossification
-  * Managed list of links (https://github.com/NCIOCPL/cgov-digital-platform/issues/113)
-    * List Item Title | Date | Description | Image
-    * List Item Title | Date | Description | No Image
-    * List Item Title | Date | No Description | Image
-    * List Item Title | Date | No Description | No Image
-    * List Item Title | Description | Image
-    * List Item Title | Description | No Image
-    * List Item Title | No Description | No Image
   * Tweet This
   * Raw HTML Block
   * Links:
