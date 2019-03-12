@@ -25,7 +25,7 @@ Steps:
 1. Found new patch for issue 2599228
 1. `composer require drupal/core:^8.7.0 --update-with-dependencies`
 
-3/12/2019
+## 3/12/2019
 Updated to [8e41d63](https://github.com/drupal/core/commit/8e41d63c4396647d7b5782b8522ddecb10fd70b0)
 Steps:
 1. `composer cgov-clean`
