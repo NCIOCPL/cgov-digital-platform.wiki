@@ -46,7 +46,7 @@ blt cgov:reinstall
 ```
 drush ycim cgov_yaml_content
 ```
-_Pending Update_
+_**Begin Pending Update**_
 ```
 blt cgov:install:site-sections
 drush ycim cgov_yaml_content
@@ -55,3 +55,4 @@ drush ycim cgov_yaml_content
 ```
 blt cgov:yaml:load
 ```
+_**End Pending Update**_
