@@ -41,8 +41,27 @@
           1. `composer cgov-clean` && `composer install`
           1. Update the URL of the patch file in composer.json
           2. Now try `composer require drupal/core:^8.7.0 --update-with-dependencies`
-        * If there is no updated patch or the patch did not work:
+        * If there is no updated patch:
           1. [log the outcome with details](Drupal-Core-Update-Log)
           1. Wait for an updated patch
+        * If the patch did not work
+          * Try and apply the patch to a clone of https://github.com/drupal/core in a separate folder.
+            1. `mkdir drupal-test`
+            1. `cd drupal-test`
+            1. `clone https://github.com/drupal/core.git`
+            1. Download the patch file to `drupal-test`
+            1. `git apply --check -v XXXXXX.patch`
+               * See https://www.drupal.org/patch/apply for more information. Also `git help apply`.
+          * If you have errors, then it won't ever work. Stop.
+            1. [log the outcome with details](Drupal-Core-Update-Log)
+            1. Wait for an updated patch
+          * If you do not have errors:
+            1. Comment out the original patch in the composer.json
+            1. `composer cgov-clean && composer install`
+            1. Add in the new version of the patch 
+            1. `composer cgov-clean && composer install`
+          * if it still does not work. Stop.
+            1. [log the outcome with details](Drupal-Core-Update-Log)
+            1. Wait for an updated patch
 1. Update the [core upgrade log](Drupal-Core-Update-Log).
 
