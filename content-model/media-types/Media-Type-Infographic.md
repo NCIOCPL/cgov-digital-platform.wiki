@@ -75,6 +75,9 @@ Media type for visual representations of information and data. This content type
   * https://www.cancer.gov/about-nci/organization/ccg/research/genomic-pipeline
 
 ## Form Display Order
+* Language Dropdown
+* Site Section
+* Pretty URL
 * Name/Title
 * Short Title
 * Browser Title
@@ -83,10 +86,13 @@ Media type for visual representations of information and data. This content type
 * List Description
 * Feature Card Description
 * Body
-* Pretty URL (group with selecting site section?)
 * Accessible Text Version
 * The Actual Infographic
 * Promotional Image
+* Posted Date
+* Updated Date
+* Reviewed Date
+* Date Display Mode
 * Public Use
 * Syndicate
 * Syndication Keywords
