@@ -35,7 +35,7 @@ Media type for visual representations of information and data. This content type
 * [Accessible Text Version](Media-Type-Images#accessible-text-version)
 
 ### Unique Fields to This Content Type
-#### The Actual Infographic* 
+#### Infographic *
 * **Field Name:** field_infographic
   * **Label:** Infographic
   * **Type:** Upload
@@ -88,7 +88,7 @@ Media type for visual representations of information and data. This content type
 * Feature Card Description
 * Body
 * Accessible Text Version
-* The Actual Infographic
+* Infographic
 * Promotional Image
 * Posted Date
 * Updated Date
