@@ -25,6 +25,26 @@ e.g. migrate_plus.migration.sitesectionsql_migration.yml
 
 `drush mim sitesectionsql_migration`
 
+`drush mim summary_migration
+drush mim summaryes_migration
+drush mim dis_migration
+drush mim sitesectionsql_migration
+drush mim paragraph_en_migration
+drush mim paragraph_es_migration
+drush mim internallinksql_migration
+drush mim externallinksql_migration
+drush mim article_en_migration
+drush mim article_es_migration
+drush mim pressrelease_en_migration
+drush mim pressrelease_es_migration
+drush mim blogpost_en_migration
+drush mim blogpost_es_migration`
+
+
+
+
+
+
 NOTES: all source xml files are under private-files-migXXX folders<br />
 private-files-mig is for CGOV by default<br />
 private-files-migdceg for DCEG<br />
