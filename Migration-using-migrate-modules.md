@@ -25,7 +25,7 @@ e.g. migrate_plus.migration.sitesectionsql_migration.yml
 
 `drush mim sitesectionsql_migration`
 
-`drush mim summary_migration
+`drush mim summary_migration <br />
 drush mim summaryes_migration
 drush mim dis_migration
 drush mim sitesectionsql_migration
