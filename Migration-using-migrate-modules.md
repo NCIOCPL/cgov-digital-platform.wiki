@@ -25,7 +25,8 @@ e.g. migrate_plus.migration.sitesectionsql_migration.yml
 
 `drush mim sitesectionsql_migration`
 
-```drush mim summary_migration
+```
+drush mim summary_migration
 drush mim summaryes_migration
 drush mim dis_migration
 drush mim sitesectionsql_migration
@@ -38,7 +39,8 @@ drush mim article_es_migration
 drush mim pressrelease_en_migration
 drush mim pressrelease_es_migration
 drush mim blogpost_en_migration
-drush mim blogpost_es_migration```
+drush mim blogpost_es_migration
+```
 
 
 
