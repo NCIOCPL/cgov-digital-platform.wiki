@@ -56,3 +56,8 @@ drush ycim cgov_yaml_content
 blt cgov:yaml:load
 ```
 _**End Pending Update**_
+
+## Export configuration
+```
+drupal config:export --directory="../files-private/DIRECTORY_NAME" --remove-uuid --remove-config-hash
+```
