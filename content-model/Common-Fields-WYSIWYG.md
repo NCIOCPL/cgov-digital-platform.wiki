@@ -1,6 +1,6 @@
 ## WYSIWYG Fields
 
-### Simple (Used in captions and Body Section Heading)
+### Simple (Used in captions, Body Section Headings, and About Blog on blog series)
 * WYSIWYG Features
   * Bold
   * Italicize
