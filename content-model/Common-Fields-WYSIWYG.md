@@ -1,6 +1,6 @@
 ## WYSIWYG Fields
 
-### Simple (Used in captions, Body Section Headings, and About Blog on blog series)
+### Simple (Used in captions, Body Section Headings)
 * WYSIWYG Features
   * Bold
   * Italicize
@@ -8,7 +8,7 @@
   * \<strong>
   * \<em>
 
-### Streamlined (Used for intro text on blog posts, articles)
+### Streamlined (Used for intro text on blog posts, About Blog field on blog series, and articles)
 * WYSIWYG Features
   * Bold
   * Italicize
