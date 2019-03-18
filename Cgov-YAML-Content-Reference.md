@@ -1,6 +1,6 @@
 
 
-## CGOV YAML Content Refernce (In Progress)
+## CGOV YAML Content Reference (In Progress)
 This page contains a listing of the cgov_yaml_content coverage.
 
 * Article - cgov_article 
