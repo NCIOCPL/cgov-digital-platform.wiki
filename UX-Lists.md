@@ -64,7 +64,7 @@ Displays the title.
     * https://www.cancer.gov/policies
     * https://www.cancer.gov/types/brain/clinical-trials
   * Dev:
-    * TBD
+    * http://www.devbox/test/mini-landing/li-title
 *Note: this list style has a bullet (see example links). These should **not** be h3s, but just an anchor.*
 
 ### Dynamic Lists
@@ -131,7 +131,7 @@ Displays the title and a Date. Can optionally display a pager.
     * PAGER - https://www.cancer.gov/news-events/press-releases/2014
   * Dev:
     * NO-PAGER - http://www.devbox/news-events/press-releases/2019
-    * PAGER - ***
+    * PAGER - http://www.devbox/news-events/press-releases/test-paging
 
 ### Other Uses
 Not Used
@@ -157,4 +157,13 @@ Displays the title and a Date. Can optionally display a pager, no live examples 
 ### Other Uses
 Not Used
 
+# Templating Approach
+* cgov_common/templates/listing
+  * Managed List Template
+  * Cgov Internal & External Link Templates for the various View Displays
+  * list_item_macros.twig -- List item templates to be used by anything that generates a list item
+* cgov_common/templates/content/press_releases
+  * Archive view templates
+  * Press Release templates
+  * News & Events Homepage Templates
 
