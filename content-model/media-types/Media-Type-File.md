@@ -103,14 +103,8 @@ Once a user uploads/saves a file into the system, this field should populate wit
 * Pretty URL
 * Name
 * Short Title
-* Browser Title
 * Card Title
-* Meta Description
 * List Description
 * Feature Card Description
-* File Attachment
-* Uploaded Filename
-* File Type
-* File Size (if this does actually display)
 * Promotional Image
 * Search Engine Restrictions
