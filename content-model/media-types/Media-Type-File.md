@@ -25,7 +25,6 @@ Used to upload all downloadable file types, such as PDFs, Excel spreadsheets, an
 * [Promotional Image](Common-Fields#Promotional-Image)
 * [Search Engine Restrictions](Common-Fields#Search-Engine-Restrictions)
 
-### Remove these?
 * [Posted Date](Common-Fields#Content-Dates)
 * [Updated Date](Common-Fields#Content-Dates)
 * [Reviewed Date](Common-Fields#Content-Dates)
