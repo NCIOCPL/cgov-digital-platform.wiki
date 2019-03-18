@@ -21,7 +21,6 @@ Add Metadata rules for how it flows (take from existing Metadata tickets)
 |     og:url|       |   Based on meta property=og:url  | Use the Canonical URL (link rel="canonical") when the OpenGraph URL does not exist|
 |     og:description|       |   Map to Meta-Description|
 |     og:sitename|       |   Cancer.gov: National Cancer Institute, DCEG: Division of Cancer Epidemiology & Genetics - National Cancer Institute|
-
 |     twitter:card|       |   default value of "summary" |
 
 
