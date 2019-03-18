@@ -1,5 +1,7 @@
-## CGOV YAML Content 
 
+
+## CGOV YAML Content Refernce (In Progress)
+This page contains a listing of the cgov_yaml_content coverage.
 
 * Article - cgov_article 
 * Biography - cgov_biography
