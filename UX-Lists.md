@@ -54,22 +54,23 @@ We also have a number of more places where we display list items:
 # List Styles
 This is where the meat of the list story comes into play.
 
-### Title Only
+## Title Only
 Displays the Page Title linked to the page. 
 
-**Managed List Examples**
+### Managed List Examples
 * https://www.cancer.gov/policies
 * https://www.cancer.gov/types/brain/clinical-trials
 *Note: this list style has a bullet (see example links). These should **not** be h3s, but just an anchor.*
-**Other Examples:**
+
+### Other Examples
   * TODO
 
-### Title and Description
+## Title and Description
 The title should be an h3. See #979 for additional markup changes
    * https://www.cancer.gov/about-cancer/treatment/clinical-trials/nci-supported
       * See Testing and Screening Trials
    * http://www.devbox/test/mini-landing/li-title-desc
-### Title, Description and Image 
+## Title, Description and Image 
 The title should be an h3. See #979 for additional markup changes
    * **Landing Page**
       * https://www.cancer.gov/research
