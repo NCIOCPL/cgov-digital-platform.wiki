@@ -57,24 +57,104 @@ This is where the meat of the list story comes into play.
 ## Title Only
 Displays the Page Title linked to the page. 
 
-### Managed List Examples
-* https://www.cancer.gov/policies
-* https://www.cancer.gov/types/brain/clinical-trials
+### Managed Lists
+Displays the title.
+* **Examples*
+  * Live:
+    * https://www.cancer.gov/policies
+    * https://www.cancer.gov/types/brain/clinical-trials
+  * Dev:
+    * TBD
 *Note: this list style has a bullet (see example links). These should **not** be h3s, but just an anchor.*
 
-### Other Examples
+### Dynamic Lists
+Not Used
+
+### Other Uses
+* Related Resources
   * TODO
 
 ## Title and Description
-The title should be an h3. See #979 for additional markup changes
-   * https://www.cancer.gov/about-cancer/treatment/clinical-trials/nci-supported
+* **Displays**
+  * Title
+  * `field_list_description`, or if that is empty, the `field_page_description`. 
+
+### Managed List
+* **Special Display Rules**
+  * The title should be an h3.
+* **Examples:**
+  * Live:
+    * https://www.cancer.gov/about-cancer/treatment/clinical-trials/nci-supported
       * See Testing and Screening Trials
-   * http://www.devbox/test/mini-landing/li-title-desc
-## Title, Description and Image 
-The title should be an h3. See #979 for additional markup changes
-   * **Landing Page**
-      * https://www.cancer.gov/research
-         * See Video Stories item
-      * http://www.devbox/test/mini-landing/li-title-desc-img
-   * **Non-landingpage** 
-      * https://www.cancer.gov/about-cancer/managing-care
+  * Dev:
+    * http://www.devbox/test/mini-landing/li-title-desc
+### Dynamic Lists
+Not Used
+### Other Uses
+TBD - Cancer Research Pages
+
+## Title, Description and Image
+* **Displays the page/nodes:**
+  * Title
+  * `field_list_description`, or if that is empty, the `field_page_description`. 
+  * `field_image_promotional` if set, otherwise `field_image_article` if it exists and is set.
+
+### Managed List
+This is a special implementation case in our "as-is" migration. We actually have two competing list markup/css for this style. We are going to use the list markup of the one way, but style it visually the same as the other. 
+* **Special Display Rules**
+  * The title should be an h3.
+  * Other Notes TBD
+* **Examples:**
+  * Live:
+    * Right Style, Wrong Markup - https://www.cancer.gov/grants-training (see the list at the bottom)
+    * Right Markup, Wrong Style - https://www.cancer.gov/about-cancer/managing-care
+  * Dev:
+    * http://www.devbox/test/mini-landing/li-title-desc-img
+
+### Dynamic Lists
+Not Used
+
+### Other Uses
+Not Used
+
+## Title and Date
+Displays the Page Title linked to the page. 
+
+### Managed Lists
+Not Used
+
+### Dynamic Lists
+Displays the title and a Date. Can optionally display a pager.
+* **Examples*
+  * Live:
+    * NO-PAGER - https://www.cancer.gov/news-events/press-releases/2019
+    * PAGER - https://www.cancer.gov/news-events/press-releases/2014
+  * Dev:
+    * NO-PAGER - http://www.devbox/news-events/press-releases/2019
+    * PAGER - ***
+
+### Other Uses
+Not Used
+
+## Title, Date and Description
+N/A - I do not have an example of this yet.
+
+## Title, Date, Description and Image
+
+### Managed Lists
+Not Used
+
+### Dynamic Lists
+Displays the title and a Date. Can optionally display a pager, no live examples with pager.
+* **Examples*
+  * Live:
+    * https://www.cancer.gov/news-events (two-thirds width)
+    * https://www.cancer.gov/news-events/media-resources ("full-width")
+  * Dev:
+    * http://www.devbox/news-events
+    * TBD - http://www.devbox/news-events/media-resources ("full-width")
+
+### Other Uses
+Not Used
+
+
