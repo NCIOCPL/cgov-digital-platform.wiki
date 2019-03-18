@@ -2,11 +2,11 @@ Add Metadata rules for how it flows (take from existing Metadata tickets)
 
 
 
-| Meta Tag |      Example      |  Data Source | The system shall set a default value of "website" to og:type
+| Meta Tag |      Example      |  Data Source | 
 |----------|:-------------:|------:|
 | title    |   | Browser Title or Short Title if not set  |
-| col 2 is |       |   $12 |
-| col 3 is |  |    $1 |
+| col 2 is |       |    |
+| col 3 is |  |     |
 
 
 
