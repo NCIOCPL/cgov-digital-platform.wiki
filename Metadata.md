@@ -1,5 +1,15 @@
 Add Metadata rules for how it flows (take from existing Metadata tickets)
 
+
+
+| Meta Tag |      Example      |  Data Source |
+|----------|:-------------:|------:|
+| title    |  left-aligned | $1600 |
+| col 2 is |    centered   |   $12 |
+| col 3 is | right-aligned |    $1 |
+
+
+
 https://github.com/NCIOCPL/cgov-digital-platform/issues/185
 
     browser title
