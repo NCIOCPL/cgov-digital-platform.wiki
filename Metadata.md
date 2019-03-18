@@ -18,8 +18,7 @@ Add Metadata rules for how it flows (take from existing Metadata tickets)
 |     og:description|       |   Map to Meta-Description|
 |     og:type |  |    $1 |The system shall set a default value of "website" to og:type|
 |     og:image|       |   Map to Meta-Description| If no promotional Image has been provided, the system will add og:image tag to Lead Image
-|     og:url|       |   Based on meta property=og:url
-        Use the Canonical URL (link rel="canonical") when the OpenGraph URL does not exist|
+|     og:url|       |   Based on meta property=og:url  | Use the Canonical URL (link rel="canonical") when the OpenGraph URL does not exist|
 |     og:description|       |   Map to Meta-Description|
 |     og:sitename|       |   Cancer.gov: National Cancer Institute
             DCEG: Division of Cancer Epidemiology & Genetics - National Cancer Institute|
