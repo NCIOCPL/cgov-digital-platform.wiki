@@ -40,7 +40,6 @@
 * [Views RSS display always outputs ‘submitted’ by and ‘authored on date’ inside the description tag](https://www.drupal.org/project/drupal/issues/2946812)
 
   * Despite not being in the RSS display at all, the RSS feed (Content format) is adding Author/Changed Date/Title to all `<item>.<description>` tags, eg: `Anonymous (not verified) Sun, 03/17/2019 - 17:31 AI approach outperformed human experts in identifying cervical precancer`
-```
 
 * [RSS views do not show nodes in the correct language](https://www.drupal.org/project/drupal/issues/2891923)
   * Spanish titles display in English
