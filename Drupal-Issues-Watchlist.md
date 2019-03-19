@@ -42,8 +42,10 @@
   * Despite not being in the RSS display at all, the RSS feed (Content format) is adding Author/Changed Date/Title to all `<item>.<description>` tags, eg: `Anonymous (not verified) Sun, 03/17/2019 - 17:31 AI approach outperformed human experts in identifying cervical precancer`
 
 * [RSS views do not show nodes in the correct language](https://www.drupal.org/project/drupal/issues/2891923)
-  * Spanish titles display in English
+  * Spanish titles display in English, nodes are rendered in English despite `Content Revision.Language = Spanish` in View Filter and Language selector.
 
+* [How to get feed title in correct language?](https://www.drupal.org/project/drupal/issues/2816447)
+  * When viewing feed in spanish (requiring /espanol/ in front of URL) node titles are in English, though Body is in Spanish
 
 # NOTES
 # Lightning Patches (8.6):
