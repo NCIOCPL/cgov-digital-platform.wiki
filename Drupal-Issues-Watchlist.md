@@ -47,6 +47,9 @@
 * [How to get feed title in correct language?](https://www.drupal.org/project/drupal/issues/2816447)
   * When viewing feed in spanish (requiring /espanol/ in front of URL) node titles are in English, though Body is in Spanish
 
+* [Content language of view row" rendering option does not work in rss feed display](https://www.drupal.org/project/drupal/issues/2930265)
+  * Feed doesn't filter on language unless /espanol/ is being used
+
 # NOTES
 # Lightning Patches (8.6):
 These are the patches in the Drupal 8.6 version Lightning Core
