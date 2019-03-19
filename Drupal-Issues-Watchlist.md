@@ -30,7 +30,8 @@
 * https://www.drupal.org/project/drupal/issues/3021222 - Available states determined incorrectly for new content translations
   * When an English content item is published, its new translation will not be able to be saved as a draft. We will investigate to see if we can come up with a patch. Temporary workaround would be to adopt a modified (simpler) workflow which does not distinguish between editing/review of content before and after it has been published.
 * https://www.drupal.org/project/drupal/issues/3029219 - State transition validation ignores language when determining "first time moderation" (see https://github.com/NCIOCPL/cgov-digital-platform/issues/475, which has a patch we might use until the core team addresses the problem)
-* [Node revision routes don't convert {node} param(https://www.drupal.org/project/drupal/issues/2730631) - The {node} parameter passed on an `entity.node.revision` route (such as http://www.devbox/node/88/revisions/200/view = entity.node.revision) is passed as a numeric NID, not as a processed Node object.   Currently using manual type checking to workaround in docroot/profiles/custom/cgov_site/themes/custom/cgov/cgov_common/cgov_common.theme:cgov_common_theme_suggestions_page_alter()
+* https://www.drupal.org/project/drupal/issues/2730631 - Node revision routes don't convert {node} param
+  * The {node} parameter passed on an `entity.node.revision` route (such as http://www.devbox/node/88/revisions/200/view = entity.node.revision) is passed as a numeric NID, not as a processed Node object.   Currently using manual type checking to workaround in docroot/profiles/custom/cgov_site/themes/custom/cgov/cgov_common/cgov_common.theme:cgov_common_theme_suggestions_page_alter()
 
 
 ## Fields
