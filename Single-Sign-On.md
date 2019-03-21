@@ -122,6 +122,3 @@ if(!class_exists('SamlSecrets')) {
 }
 ```
 
-
-## Test environment
-* Branch from pipelines-build-pr-750
