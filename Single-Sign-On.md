@@ -1,5 +1,11 @@
 The CancerGov digital platform integrates with the NIH single sign on system by using [Security Assertion Markup Language (SAML)](https://en.wikipedia.org/wiki/Security_Assertion_Markup_Language).
 
+# Steps
+
+1. Run `blt recipes:simplesamlphp:init`.
+2. Edit `acquia_config.php` to load secrets....
+
+
 # Approach
 
 ## Setup
