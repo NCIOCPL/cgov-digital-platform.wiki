@@ -4,6 +4,7 @@ The CancerGov digital platform integrates with the NIH single sign on system by 
 
 1. Run `blt recipes:simplesamlphp:init`.
 1. Edit `acquia_config.php`
+   * Add this block to the top of the file.
    ```
    $secrets_file = sprintf('/mnt/files/%s.%s/secrets.settings.php', $_ENV['AH_SITE_GROUP'],$_ENV['AH_SITE_ENVIRONMENT']);
    if (file_exists($secrets_file)) {
