@@ -42,7 +42,6 @@ Pathway to specific cancer type information for patients and health professional
 * **Cardinality:** 1
 * **Translatable:** Yes
 
-### Unique Fields to This Content Type
 #### Audience Toggle
 * **Field Name:** field_audience_toggle
 * **Label:** Audience Toggle
