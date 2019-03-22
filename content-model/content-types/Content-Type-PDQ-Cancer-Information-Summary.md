@@ -18,9 +18,10 @@ Fields are loaded from PDQ Summary XML documents.
 * [Meta Description](Common-Fields#meta-description) - load from `/Summary/SummaryMetaData/SummaryDescription`
 * [Syndication Keywords](Common-Fields#syndication-keywords) - load from `/Summary/SummaryMetaData/SummaryKeyWords/SummaryKeyWord`
 * [Posted Date](Common-Fields#posted-date) - load from `/Summary/DateFirstPublished` if present, null otherwise.
-  * **This field is required for summaries.**
+  * **This field is required for summaries.** Posted date will be a required field on PDQ Cancer Info Summaries, and if they do not have a date, it will default to `1/1/0001: 00:00:00.00`.  However, we will never actually display that, because we should default the "Updated Date" checkbox on the Date Display mode option to always be checked.
 * [Updated Date](Common-Fields#updated-date-) - load from `/Summary/DateLastModified` if present, null otherwise.
-  * **This field is required for summaries.**
+  * **This field is required for summaries.** - if there isn’t one, this is set to the current date and that’s the last updated date going forward.
+
 * [Public Use](Common-Fields#public-use) Always set true
 
 
