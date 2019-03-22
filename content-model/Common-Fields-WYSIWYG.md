@@ -18,7 +18,7 @@
   * Allows links (internal and external)
   * Glossification 
 * Allowed elements:
-  * ADRIAN TO DEFINE
+  * <a href hreflang> <em> <strong> <cite>  <code> <ul type> <li> <dl> <dt> <dd> <h2 id> <h3 id> <h4 id> <h5 id> <h6 id> <p>
 
 ### Full HTML (Used for body content)
 * WYSIWYG Features (Formatting)
