@@ -32,16 +32,26 @@ Pathway to specific cancer type information for patients and health professional
 * [Search Engine Restrictions](Common-Fields#Search-Engine-Restrictions)
 
 ### Unique Fields to This Content Type
-#### Audience Toggle 
-* **Field Name:** audience_toggle
-* **Label:** Audience Toggle
+#### Audience 
+* **Field Name:** field_audience
+* **Label:** Audience
 * **Required:** Yes
 * **Type:** Dropdown
   * defaults to Patient, with the option to change to Health Professional
 * **Tooltip Text:** n/a
-* **Cardinality:**
+* **Cardinality:** 1
 * **Translatable:** Yes
 
+### Unique Fields to This Content Type
+#### Audience Toggle
+* **Field Name:** field_audience_toggle
+* **Label:** Audience Toggle
+* **Required:** Yes
+* **Type:** Entity reference
+  * Allows user to only select CTHPs
+* **Tooltip Text:** n/a
+* **Cardinality:** 1
+* **Translatable:** Yes
 
 ### Paragraph Types:
 #### CTHP Overview Card
