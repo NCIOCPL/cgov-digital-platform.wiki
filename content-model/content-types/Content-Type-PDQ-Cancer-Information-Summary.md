@@ -18,9 +18,9 @@ Fields are loaded from PDQ Summary XML documents.
 * [Meta Description](Common-Fields#meta-description) - load from `/Summary/SummaryMetaData/SummaryDescription`
 * [Syndication Keywords](Common-Fields#syndication-keywords) - load from `/Summary/SummaryMetaData/SummaryKeyWords/SummaryKeyWord`
 * [Posted Date](Common-Fields#posted-date) - load from `/Summary/DateFirstPublished` if present, null otherwise.
-  * **This field is optional for summaries.**
+  * **This field is required for summaries.**
 * [Updated Date](Common-Fields#updated-date-) - load from `/Summary/DateLastModified` if present, null otherwise.
-  * **This field is optional for summaries.**
+  * **This field is required for summaries.**
 * [Public Use](Common-Fields#public-use) Always set true
 
 
