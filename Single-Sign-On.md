@@ -11,7 +11,7 @@ The CancerGov digital platform integrates with the NIH single sign on system by 
      require $secrets_file;
    }
    ````
-1. Define `secrets.settings.php` in the directory `/mnt/files/$AH_SITE_GROUP.$AH_SITE_ENVIRONMENT`
+1. Define `secrets.settings.php` in the directory `/mnt/files/$AH_SITE_GROUP.$AH_SITE_ENVIRONMENT`. (Note the use of environment variables in the directory name).
    ```
    <?php
 
