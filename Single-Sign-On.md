@@ -3,18 +3,19 @@ The CancerGov digital platform integrates with the NIH single sign on system by 
 # Steps
 
 1. Run `blt recipes:simplesamlphp:init`.
-1. Edit `acquia_config.php`
+1. Edit `acquia_config.php` as follows:
    * Add this block to the top of the file.
    ```
    $secrets_file = sprintf('/mnt/files/%s.%s/secrets.settings.php', $_ENV['AH_SITE_GROUP'],$_ENV['AH_SITE_ENVIRONMENT']);
    if (file_exists($secrets_file)) {
      require $secrets_file;
    }
-   ````
-   2. Set `$config['technicalcontact_name'] = SamlSecrets::TECH_CONTACT_NAME;`
-   2. Set `$config['technicalcontact_email'] = SamlSecrets::TECH_CONTACT_EMAIL`
-   2. Set `$config['secretsalt'] = SamlSecrets::SECRET_SALT;`
-   2. Set `$config['auth.adminpassword'] = SamlSecrets::AUTH_ADMIN_PASSWORD;`
+   ```
+   * Change these settings to use values from the secrets file:
+      * `$config['technicalcontact_name'] = SamlSecrets::TECH_CONTACT_NAME;`
+      * `$config['technicalcontact_email'] = SamlSecrets::TECH_CONTACT_EMAIL`
+      * `$config['secretsalt'] = SamlSecrets::SECRET_SALT;`
+      * `$config['auth.adminpassword'] = SamlSecrets::AUTH_ADMIN_PASSWORD;`
 1. Define `secrets.settings.php` in the directory `/mnt/files/$AH_SITE_GROUP.$AH_SITE_ENVIRONMENT`. (Note the use of environment variables in the directory name).
    ```
    <?php
