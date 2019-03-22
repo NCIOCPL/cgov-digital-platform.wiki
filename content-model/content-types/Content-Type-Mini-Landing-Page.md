@@ -174,6 +174,9 @@ List has:
 
 ## Form Display Order
 How the fields should display on the form
+* Language
+* Site Section
+* Pretty URL
 * Page Title
 * Short Title
 * Card Title
@@ -181,7 +184,6 @@ How the fields should display on the form
 * Meta Description
 * List Description
 * Feature Card Description
-* Pretty URL
 * Intro Text
 * Promotional Image
 * Banner Image
