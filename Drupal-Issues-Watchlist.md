@@ -24,6 +24,8 @@
   * Not an immediate issue, but if we want to translate our workflow states or anything else, this will bite us.
 * https://www.drupal.org/project/drupal/issues/3023076 - Installing language programmatically will not install local translations
   * This is affecting our install profiles. Adding a language through code does not install our translations.
+* https://www.drupal.org/project/drupal/issues/3006897 - Impossible to delete published translations on unpublished nodes
+  * Not directly affecting us 
 
 ## Workflow
 * https://www.drupal.org/project/drupal/issues/2953331 - Sort of the moderated content queue page by state is broken (we have turned off the sort until this bug is fixed)
