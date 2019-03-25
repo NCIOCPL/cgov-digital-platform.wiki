@@ -1,3 +1,20 @@
+## Background
+Cancer.gov has both English and Spanish language user interfaces and content. 
+
+## Required Core Modules
+There are multiple modules that provide the functionality to support this. Additionally, there are **many** issues that affect multi-lingual sites. 
+* Language (`language`) - While the core library provides much of the language system support, the language module allows for creation of multiple languages. (So `language.entity.es.yml` is a ConfigurableLanguage entity provided by the `language` module)
+* Interface Translation (`locale`) - This provides:
+  * The ability to manage the string translations used through the `t()` and `{% trans %}` functions.
+  * Importing of .po files
+  * "Interface Language" filtering for views, blocks and many other things.
+    * e.g. What is the language of the current URL, or Admin screen
+* Content Translation (`content_translation`) - This provides:
+  * users to translate content items.
+  * "Content Language" filtering for views, blocks and many other things.
+    * e.g. what is the language of the node/media I am viewing?
+* Configuration Translation (`config_translation`) - Provides translations for configurations such as date formats, views titles,
+  * 
 
 * Interface Translation (locale) needed to be enabled to install a site profile with more than 1 language, or a single non-English language.
   * https://www.drupal.org/project/drupal/issues/2770113
