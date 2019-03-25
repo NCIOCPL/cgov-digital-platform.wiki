@@ -28,7 +28,7 @@
   * [PDQ Content Design](PDQ-Content-Design)
   * [Workflow](Drupal-Design-Workflow)
   * [Navigation: Site Section, Breadcrumbs, URL](Drupal-Design-Site-Section,-Full-URL)
-  * [Restricting Text Formats ] (Restricting-Text-Formats)
+  * [Restricting Text Formats ](Restricting-Text-Formats)
   * [Workflow](Drupal-Design-Workflow)
 * [Development](Development)
   * [Coding Standards](Coding-Standards)
