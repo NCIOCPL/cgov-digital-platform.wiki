@@ -1,7 +1,7 @@
 
-The cgov_util module provides a service which sets the `#allowed_formats` and `#after_build` properties, allowing the restriction of text formats and the removal of the dropdown and help text.
+The cgov_util module provides a service which sets the `#allowed_formats` and `#after_build` properties on text widget items, allowing the restriction of text formats and removal of the the format dropdown and help text.
 
-Each module that has text formats should update and implement the following in their .module file:
+Each module that defines the field.storage item for a WYSIWYG field should implement and update the following in their .module file:
 
 ```
 function <module_name>_field_widget_form_alter(&$element, $form_state, $context) {
