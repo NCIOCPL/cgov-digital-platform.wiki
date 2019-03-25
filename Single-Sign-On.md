@@ -33,6 +33,9 @@ The CancerGov digital platform integrates with the NIH single sign on system by 
      }
    }
    ```
+1. Edit `blt.yml` and add `simplesamlphp_auth` to the enable list under `modules:` > **\[tier\]**
+   * Set for dev, test, and prod.
+   * Potentialy add an "ode" group which will *not* enable simplesamlphp_auth.
 1. ???
 1. Profit
 
