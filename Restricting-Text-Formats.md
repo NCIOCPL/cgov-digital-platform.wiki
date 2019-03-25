@@ -1,5 +1,5 @@
 
-The cgov_util module provides a service which sets the `#allowed_formats` and `#after_build` property, allowing the restriction of text formats and the removal of the dropdown and help text.
+The cgov_util module provides a service which sets the `#allowed_formats` and `#after_build` properties, allowing the restriction of text formats and the removal of the dropdown and help text.
 
 Each module that has text formats should implement the following in their .module file:
 
