@@ -1,14 +1,14 @@
 
 The cgov_util module provides a service which sets the `#allowed_formats` and `#after_build` properties, allowing the restriction of text formats and the removal of the dropdown and help text.
 
-Each module that has text formats should implement the following in their .module file:
+Each module that has text formats should update implement the following in their .module file:
 
 ```
-function cgov_MODULE_NAME_field_widget_form_alter(&$element, $form_state, $context) {
+function **MODULE_NAME**_field_widget_form_alter(&$element, $form_state, $context) {
   // Maps field names to an array containing a single format.
   $map = [
-    '<field_XXX>' => ['<text_format_machine_name>'],
-    '<field_YYY>' => ['<text_format_machine_name>'],
+    '**<field_XXX>**' => ['**<text_format_machine_name>**'],
+    '**<field_YYY>**' => ['**<text_format_machine_name>**'],
   ];
   $formHelper = \Drupal::service('cgov_util.form_tools');
   $formHelper->allowTextFormats($map, $element, $context);
