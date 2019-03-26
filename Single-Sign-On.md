@@ -36,6 +36,15 @@ The CancerGov digital platform integrates with the NIH single sign on system by 
 1. Edit `blt.yml` and add `simplesamlphp_auth` to the enable list under `modules:` > **\[tier\]**
    * Set for dev, test, and prod.
    * Potentialy add an "ode" group which will *not* enable simplesamlphp_auth.
+1. Configure IDP metadata
+   * Use the steps from https://blt.readthedocs.io/en/9.x/simplesamlphp-setup/
+   * For the local, you'll need to edit your `docker-compose.override.yml`
+     * Copy the `secrets.settings.php` to your repository root, being careful not to commit it.
+       * Sorry, it doesn't seem to get mapped if it's not under the project root.
+     * Add a volume mapping `- ./secrets.settings.php:/var/www/secrets.settings.php`.
+       * Yeah, you can't map it into `/mnt/files` either. Sorry.
+     * Edit the `acquia_config.php` in `vendor/simplesamlphp/simplesamlphp/config/` to load the secrets file
+       from `/var/www`.
 1. ???
 1. Profit
 
