@@ -100,4 +100,5 @@ Media type for visual representations of information and data. This content type
 * Search Engine Restrictions
 
 ## Page Display
+Please note that the infographic wireframe does not include dates, but the fields and date display mode option ARE included in the form fields above. 
 https://hzgfzw.axshare.com/#g=1&p=infographic
