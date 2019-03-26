@@ -49,13 +49,13 @@ We also have a number of more places where we display list items:
 * Cancer Research Pages - A collection of cgov_internal_link and cgov_external_link paragraphs. They are a component of cancer type homepages.
 * Links within Cancer Type Homepage Guide Cards
   * PDQ Links - Straight up entity reference to PDQ Cancer Information Summaries.
-  * View More Information - A collection of cgov_internal_link and cgov_external_link paragraphs. Related Resources are displayed at the bottom of content pages.
+  * View More Information - A collection of cgov_internal_link and cgov_external_link paragraphs. 
 
 # List Styles
 This is where the meat of the list story comes into play.
 
-## Title Only
-Displays the Page Title linked to the page. 
+## Title Only (aka Compact List)
+Displays the Short Title linked to the page. This should just be an anchor, **not** a heading.
 
 ### Managed Lists
 Displays the title.
@@ -65,7 +65,7 @@ Displays the title.
     * https://www.cancer.gov/types/brain/clinical-trials
   * Dev:
     * http://www.devbox/test/mini-landing/li-title
-*Note: this list style has a bullet (see example links). These should **not** be h3s, but just an anchor.*
+* Note: this list style has a bullet (see example links). These should **not** be h3s, but just an anchor.*
 
 ### Dynamic Lists
 Not Used
@@ -76,7 +76,7 @@ Not Used
 
 ## Title and Description
 * **Displays**
-  * Title
+  * Title 
   * `field_list_description`, or if that is empty, the `field_page_description`. 
 
 ### Managed List
