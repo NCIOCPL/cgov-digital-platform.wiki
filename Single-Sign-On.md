@@ -37,7 +37,8 @@ The CancerGov digital platform integrates with the NIH single sign on system by 
    * Set for dev, test, and prod.
    * Potentialy add an "ode" group which will *not* enable simplesamlphp_auth.
 1. Configure IDP metadata???
-   * Buggerall. The steps at https://blt.readthedocs.io/en/9.x/simplesamlphp-setup/ seem to be written for the Acquia professional services people....
+   * Bugger. The steps at https://blt.readthedocs.io/en/9.x/simplesamlphp-setup/ seem to be written for the Acquia professional services people....
+   * Metadata for the login team can be retrieved from `http://<<EnvironmentURL>>/simplesaml/module.php/saml/sp/metadata.php/default-sp?output=xhtml`
 1. ???
 1. Profit
 
