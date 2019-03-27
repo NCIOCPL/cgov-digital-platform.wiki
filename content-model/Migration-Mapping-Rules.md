@@ -65,6 +65,8 @@ The issue is that IAs are finding these may not be detailed enough for Section N
 #### Cgov_Card_Internal
   * Cgov_Primary_feature_row
     * field_row_cards
+  * Cgov_two_item_row
+    * field_two_item_row_cards
   * Cgov_Secondary_feature_row
     * field_row_cards
   * Cgov_Blog
