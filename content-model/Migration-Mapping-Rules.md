@@ -73,7 +73,7 @@ The issue is that IAs are finding these may not be detailed enough for Section N
 #### Cgov_Card_External
   * Cgov_list
     * Cgov_list_items
-  * Cgov_*
+  * Cgov_* (article, blog post, press release...)
     * field_related_resources
   * Cgov_cthp_guide_card
     * field_view_more_information
