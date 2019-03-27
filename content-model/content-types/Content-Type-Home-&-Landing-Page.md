@@ -295,7 +295,7 @@ This is used for the multimedia card.
     * **Cardinality:** 1
     * **Translatable:** No
   * **Featured Item**
-    * **Field Name:** field_row_cards
+    * **Field Name:** field_one_card
     * **Label:** Featured Item
     * **Type:** Paragraphs
       * Using Asymmetrical Translation Widget
