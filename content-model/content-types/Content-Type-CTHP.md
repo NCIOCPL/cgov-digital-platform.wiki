@@ -52,6 +52,15 @@ Pathway to specific cancer type information for patients and health professional
 * **Cardinality:** 1
 * **Translatable:** Yes
 
+#### CTHP Cards 
+paragraph field that holds CTHP Cards
+* **Field Name:** field_cthp_cards
+* **Label:** 
+* **Required:**
+* **Type:** 
+* **Cardinality:** 1
+* **Translatable:** Yes
+
 ### Paragraph Types:
 #### CTHP Overview Card
 * **Machine Name:** cgov_cthp_overview_card
