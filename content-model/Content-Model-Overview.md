@@ -23,7 +23,7 @@
 | [Cancer Center](Content-Type-Cancer-Center) | Content Type | www (?)|
 | [Biography](Content-Type-Biography) | Content Type | All |
 | [Event](Content-Type-Event) (new!) | Content Type | All |
-| [PDQ Cancer Info Summary](Content-Type-PDQ-Cancer-Information-Summary) (also determine what to do with summaries that had the general/treatment split) | Content Type | www |
+| [PDQ Cancer Info Summary](Content-Type-PDQ-Cancer-Information-Summary) (we will not be migrating the piloted split on PDQ Summaries - general/treatment split) | Content Type | www |
 | [PDQ Drug Info Summary](Content-Type-PDQ-Drug-Info-Summary) | Content Type | www |
 | [General](Content-Type-General) (mix of navigational and content pages - moving to Article) | Special Content Type | All |
 | [Mini Landing Page](Content-Type-Mini-Landing-Page) | Special Content Type | All |
