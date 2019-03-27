@@ -60,5 +60,15 @@ The issue is that IAs are finding these may not be detailed enough for Section N
   * Anything in the intro text field should be mapped to a content block at the top of the page.
   * Anything in the body field should be mapped to a content block at the top of the page.
 
+## Internal Links (Home/Landing, Mini-Landing) - Cgov_Card_Internal & Cgov_Card_External
+  * Cgov_Primary_feature_row
+    * field_row_cards
+  * Cgov_Secondary_feature_row
+    * field_row_cards
+  * Cgov_Blog
+    * field_recommended_content
+  * Cgov_multimedia_row
+    * field_one_card
+
 ## DCEG Content Block on Biography
   * The Information for Journalists content block (content ID: 303494) should migrate to field_bio_press_info on the Biography content type only. Any Biography that this content block is used on should have field_bio_press_info selected as Display.
