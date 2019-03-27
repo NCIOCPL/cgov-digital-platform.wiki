@@ -55,10 +55,11 @@ The issue is that IAs are finding these may not be detailed enough for Section N
     * Override card desc > listing description > nothing 
 
 ## Topic to Mini Landing Rules
-  * Items slotted into Primary Feature Card Slot should be mapped to the two item feature card row.
-  * Items slotted into Thumbnail Slot should be mapped to thumbnail card row (in the same order).
   * Anything in the intro text field should be mapped to a content block at the top of the page.
   * Anything in the body field should be mapped to a content block at the top of the page.
+  * Any items slotted into Primary Feature Card Slot should be mapped to the two item feature card row.
+  * Items slotted into Thumbnail Slot should be mapped to thumbnail card row (in the same order).
+
 
 ## Links (Home/Landing, Mini-Landing)
 #### Cgov_Card_Internal
