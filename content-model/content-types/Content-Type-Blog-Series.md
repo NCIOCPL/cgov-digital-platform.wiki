@@ -71,7 +71,7 @@ If Allow Comments is selected, display comment policy text (appears directly bel
   * **Translatable:** 
 
 #### Featured Posts
-Featured Posts appear as a list in the top right rail of the blog series and all posts associated with the series. [See wireframe](#Page-Display). 
+Featured Posts appear as a list in the top right rail of the blog series and all posts associated with the series. Allows up to 3 posts associated with the series. [See wireframe](#Page-Display). 
   * **Field Name:** field_featured_posts
   * **Label:** Featured Posts
   * **Type:** Entity Reference
