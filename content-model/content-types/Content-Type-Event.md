@@ -78,9 +78,9 @@ This should be an h4. If nothing is in this field, do not display (and adjust sp
 * **Cardinality:** 1
 * **Translatable:** Yes
 
-#### Room Number
-* **Field Name:** field_room_number
-* **Label:** Room Number
+#### Room 
+* **Field Name:** field_room
+* **Label:** Room
 * **Type:** Text (plain)
 * **Required:** No
 * **Max Characters:** 
@@ -117,7 +117,7 @@ This should be an h4. If nothing is in this field, do not display (and adjust sp
 * Event End Date & Time
 * All Day Event
 * Venue
-* Room Number
+* Room
 * City/State/Country
 * Body
 * Lead Image
