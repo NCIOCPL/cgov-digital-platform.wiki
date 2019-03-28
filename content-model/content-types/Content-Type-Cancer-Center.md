@@ -93,39 +93,6 @@ A page to display cancer center information.
 * **Cardinality:** 1
 * **Translatable:** No
 
-#### City
-
-* **Field Name:** field_city
-* **Label:** City
-* **Type:** Text (plain)
-* **Required:** No
-* **Max characters:** 50
-* **Tooltip Text:** [n/a - tool tip text is not needed here]
-* **Cardinality:** 1
-* **Translatable:** No
-
-#### State
-
-* **Field Name:** field_state
-* **Label:** State 
-* **Type:** Dropdown
-* **Required:** No
-* **Max characters:** 50
-* **Tooltip Text:** [n/a - tool tip text is not needed here]
-* **Cardinality:** 1
-* **Translatable:** No
-
-#### Zip code
-
-* **Field Name:** field_zip_code
-* **Label:** Zip Code
-* **Type:** Text (plain)
-* **Required:** No
-* **Max characters:** 50
-* **Tooltip Text:** [n/a - tool tip text is not needed here]
-* **Cardinality:** 1
-* **Translatable:** No
-
 #### Region
 This is a sort option on the [Find a Cancer Center page](https://www.cancer.gov/research/nci-role/cancer-centers/find). 
 
@@ -244,12 +211,7 @@ Displays below title of page (institution name). See wireframe link at the botto
 * Institution Type 
 * Organization Head Name
 * Organization Head Title
-* Address Line 1
-* Address Line 2
-* City
-* State
-* Zip code
-* Region
+* Address 
 * Phone 1 Label
 * Phone 1 Number
 * Phone 2 Label
