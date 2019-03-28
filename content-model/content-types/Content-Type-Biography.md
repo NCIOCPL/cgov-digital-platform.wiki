@@ -10,6 +10,7 @@ A page to provide a staff member's basic information (such as title, organizatio
 
 ## Fields
 ### Common Fields
+* [Site Sections](Vocabularies-Site-Sections)
 * [Short Title](Common-Fields#Short-Title)
 * [Card Title](Common-Fields#Card-Title)
 * [Browser Title](Common-Fields#Browser-Title)
