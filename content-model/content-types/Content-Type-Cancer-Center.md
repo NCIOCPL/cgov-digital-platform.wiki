@@ -82,23 +82,13 @@ A page to display cancer center information.
 * **Cardinality:** 1
 * **Translatable:** No
 
-#### Address Line 1
+#### Address
+** Note this field was implemented via an address module that has multiple subfields: Country, Street Address, City, State, Zipcode.**
 
-* **Field Name:** field_address_1
-* **Label:** Address Line 1
+* **Field Name:** field_address
+* **Label:** Address
 * **Type:** Text (plain)
 * **Required:** No
-* **Max characters:** 50
-* **Tooltip Text:** [n/a - tool tip text is not needed here]
-* **Cardinality:** 1
-* **Translatable:** No
-
-#### Address Line 2
-* **Field Name:** field_address_2
-* **Label:** Address Line 2
-* **Type:** Text (plain)
-* **Required:** No
-* **Max characters:** 50
 * **Tooltip Text:** [n/a - tool tip text is not needed here]
 * **Cardinality:** 1
 * **Translatable:** No
