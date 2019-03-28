@@ -99,6 +99,7 @@ How the fields should display on the form
 * Syndicate
 * Syndication Keywords
 * Search Engine Restrictions
+* Posted Date
 
 ## Page Display
 https://hzgfzw.axshare.com/#g=1&p=blog_post
