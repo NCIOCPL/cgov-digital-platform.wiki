@@ -219,7 +219,6 @@ Displays below title of page (institution name). See wireframe link at the botto
 * Website Title 
 * Website URL
 * Body
-* Lead Image
 * Promotional Image
 * Posted Date
 * Updated Date
