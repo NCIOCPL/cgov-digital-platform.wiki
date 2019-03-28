@@ -20,8 +20,6 @@ Landing page for lower-level content, which helps users navigate to child sectio
 * [List Description](Common-Fields#List-Description)
 * [Feature Card Description](Common-Fields#Feature-Card-Description)
 * [Pretty URL](Common-Fields#Pretty-URL)
-* [Intro Text](Common-Fields#intro-text) 
-  * displays as regular text (no special styling on front-end).  
 * [Body](Common-Fields#Body) --> remove???
 * [Promotional Image](Common-Fields#Promotional-Image)
 * [Search Engine Restrictions](Common-Fields#Search-Engine-Restrictions)
@@ -184,7 +182,6 @@ How the fields should display on the form
 * Meta Description
 * List Description
 * Feature Card Description
-* Intro Text
 * Promotional Image
 * Banner Image
 * Primary Feature Cards
