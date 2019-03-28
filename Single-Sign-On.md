@@ -150,3 +150,14 @@ if(!class_exists('SamlSecrets')) {
 }
 ```
 
+## Crap for later
+
+Secrets in Acquia cloud vs ACSF (important for acquia_config.php)
+From https://docs.acquia.com/resource/secrets/#secrets-settings-php-file
+```
+To make the secrets file available to your application, add the lines in the following example to the appropriate location based on your installed product:
+
+Acquia Cloud – To your website’s settings.php file
+
+Acquia Cloud Site Factory – To a post-settings-php hook named secrets.php
+```
