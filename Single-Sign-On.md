@@ -16,6 +16,10 @@ The CancerGov digital platform integrates with the NIH single sign on system by 
       * `$config['technicalcontact_email'] = SamlSecrets::TECH_CONTACT_EMAIL`
       * `$config['secretsalt'] = SamlSecrets::SECRET_SALT;`
       * `$config['auth.adminpassword'] = SamlSecrets::AUTH_ADMIN_PASSWORD;`
+   * In the path where `AH_SITE_ENVIRONMENT` **does** exist, set
+     ```
+     $config['certdir'] = "/mnt/files/{$_ENV['AH_SITE_GROUP']}.{$_ENV['AH_SITE_ENVIRONMENT']}/saml-certificate/";
+     ```
 1. Define `secrets.settings.php` in the directory `/mnt/files/$AH_SITE_GROUP.$AH_SITE_ENVIRONMENT`. (Note the use of environment variables in the directory name).
    ```
    <?php
