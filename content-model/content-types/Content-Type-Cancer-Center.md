@@ -212,6 +212,7 @@ Displays below title of page (institution name). See wireframe link at the botto
 * Organization Head Name
 * Organization Head Title
 * Address 
+* Region
 * Phone 1 Label
 * Phone 1 Number
 * Phone 2 Label
