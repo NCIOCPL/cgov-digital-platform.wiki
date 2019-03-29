@@ -39,6 +39,11 @@ drush mim article_en_migration
 drush mim article_es_migration
 drush mim pressrelease_en_migration
 drush mim pressrelease_es_migration
+
+drush mim region_migration
+drush mim cancercentertype_migration
+drush mim cancercenter_migration
+
 drush mim blogseries_en_migration
 drush mim blogseries_es_migration
 drush mim blogtopics_migration
