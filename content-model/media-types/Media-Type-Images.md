@@ -382,9 +382,9 @@ Image name in system
 * Photo Credit
 * Accessible Text Version
 * Display Enlarge
-* Thumbnail Override
-* Social Media Override
 * Feature Card Override
+* Social Media Override
+* Thumbnail Override
 * Panoramic Override 
 
 `<table>
