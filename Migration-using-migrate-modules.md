@@ -34,10 +34,15 @@ drush mim paragraph_en_migration
 drush mim paragraph_es_migration
 drush mim internallinksql_migration
 drush mim externallinksql_migration
+drush mim citation_migration
 drush mim article_en_migration
 drush mim article_es_migration
 drush mim pressrelease_en_migration
 drush mim pressrelease_es_migration
+drush mim blogseries_en_migration
+drush mim blogseries_es_migration
+drush mim blogtopics_migration
+drush mim blogtopics_es_migration
 drush mim blogpost_en_migration
 drush mim blogpost_es_migration
 ```
