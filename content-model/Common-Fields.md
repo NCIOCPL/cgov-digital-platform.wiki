@@ -20,9 +20,9 @@ Used in many lists, and on CTHP Research pages. Used for social media promotion.
 * **Field Name:** field_short_title
 * **Label:** Short Title
 * **Type:** Text (plain)
-* Required: Yes
-* Max characters: 100
-* Tooltip Text: Short title for the page. [Displays on: CTHP Research Cards, Social Media Sharing, Compact Lists, and when Browser Title or Card Title is blank. SEO best practice – 45 characters including spaces]
+* **Required:** Yes
+* **Max characters:** 100
+* **Tooltip Text:** Short title for the page. [Displays on: CTHP Research Cards, Social Media Sharing, Compact Lists, and when Browser Title or Card Title is blank. SEO best practice – 45 characters including spaces]
 * **Cardinality:** 1
 * **Translatable:** Yes
 
@@ -33,8 +33,8 @@ Used in feature and thumbnail cards
 * **Type:** Text (plain)
 * Not required
   * If this field is empty, on display, we should show the short title
-* Max Characters: 100
-* Tooltip Text: Leave blank for feature card team to fill in as needed. [Displays on: Home or Landing page Feature Card. SEO best practice – 45 characters including spaces]
+* **Max Characters:** 100
+* **Tooltip Text:** Leave blank for feature card team to fill in as needed. [Displays on: Home or Landing page Feature Card. SEO best practice – 45 characters including spaces]
 * **Cardinality:** 1
 * **Translatable:** Yes
 
@@ -45,8 +45,8 @@ Used as a part of the <title>
 * **Type:** Text (plain)
 * Not required
   * If this field is empty, on display, we should show the short title
-* Max Characters: 100
-* Tooltip Text: Abbreviated version of page title that will appear on browser tabs and in search engine results. Browser titles are appended with National Cancer Institute automatically. [Displays in: Site-wide and external search results. SEO best practice – 42 characters including spaces and excluding NCI]
+* **Max Characters:** 100
+* **Tooltip Text:** Abbreviated version of page title that will appear on browser tabs and in search engine results. Browser titles are appended with National Cancer Institute automatically. [Displays in: Site-wide and external search results. SEO best practice – 42 characters including spaces and excluding NCI]
 * **Cardinality:** 1
 * **Translatable:** Yes
 
@@ -57,8 +57,8 @@ Used for SEO (this would be different from description, since it's for advertisi
 * **Label:** Meta Description
 * **Type:** Text (plain)
 * **Required**: Yes
-* Max Characters: 320
-* Tooltip Text: Succinct description of the page content. Most important information should be in the first 150 characters. [Displays in: Site-wide and external search results and when List Description is blank. SEO best practice – do not exceed 320 characters]
+* **Max Characters:** 320
+* **Tooltip Text:** Succinct description of the page content. Most important information should be in the first 150 characters. [Displays in: Site-wide and external search results and when List Description is blank. SEO best practice – do not exceed 320 characters]
 * Validation Rules:
   * No HTML allowed in this field
 * **Cardinality:** 1
@@ -71,8 +71,8 @@ Used for all manual and dynamic lists (except compact list) , and thumbnail card
 * **Label:** List Description
 * **Type:** Text (plain)
 * **Required**: No
-* Max Characters: unlimited
-* Tool Tip Text: 2-3 sentence description of the page content. Can be left blank if list description will be the same as the meta description. [Displays on: Home/Landing, Mini Landing, and Cancer Research page lists]
+* **Max Characters:** unlimited
+* **Tool Tip Text:** 2-3 sentence description of the page content. Can be left blank if list description will be the same as the meta description. [Displays on: Home/Landing, Mini Landing, and Cancer Research page lists]
 * Validation Rules:
   * No HTML allowed in this field
   * If this field is empty, on display, we would use meta-description
@@ -87,10 +87,10 @@ Used for feature cards, and compact lists
 * **Type:** Text (plain)
 * **Required**: No
   * If this field is empty, nothing displays
-* Max Characters: 255
+* **Max Characters:** 255
 * Validation Rules:
   * No HTML allowed in this field
-* Tooltip Text: Concise description for the page. [Displays on: Home/Landing page feature cards. SEO best practice – 75 characters including spaces]
+* **Tooltip Text:** Concise description for the page. [Displays on: Home/Landing page feature cards. SEO best practice – 75 characters including spaces]
 * **Cardinality:** 1
 * **Translatable:** Yes
 
@@ -104,7 +104,7 @@ Content dates are the dates which are displayed on the front-end. These differ f
 * **Widget:** 
 * **Required**: Yes
   * Defaults to current date
-* Tooltip Text: Date the content was posted. Defaults to today's date but can be overridden. [Display, Date]
+* **Tooltip Text:** Date the content was posted. Defaults to today's date but can be overridden. [Display, Date]
 * **Cardinality:** 1
 * **Translatable:** Yes
 
@@ -115,7 +115,7 @@ Content dates are the dates which are displayed on the front-end. These differ f
 * **Widget:** 
 * **Required**: Yes
   * Defaults to current date
-* Tooltip Text: Date that the content was last reviewed by subject matter expert. Defaults to today's date but can be overridden. 
+* **Tooltip Text:** Date that the content was last reviewed by subject matter expert. Defaults to today's date but can be overridden. 
 * **Cardinality:** 1
 * **Translatable:** Yes
 
@@ -126,7 +126,7 @@ Content dates are the dates which are displayed on the front-end. These differ f
 * **Widget:** 
 * **Required**: Yes
   * Defaults to current date
-* Tooltip Text: Date that changes were published to body text of page.
+* **Tooltip Text:** Date that changes were published to body text of page.
 * **Cardinality:** 1
 * **Translatable:** Yes
 
@@ -139,7 +139,7 @@ Content dates are the dates which are displayed on the front-end. These differ f
   * Updated Date
 * **Widget:** 
 * **Required**: No
-* Tooltip Text: Select which date to display. [Displays on page, beneath the body text.]
+* **Tooltip Text:** Select which date to display. [Displays on page, beneath the body text.]
 * **Cardinality:** 1
 * **Translatable:** Yes
 
@@ -177,7 +177,7 @@ Used as the "tail" of the URL. When building URL aliases for the page, the paren
 * **Field Name:** field_pretty_url
 * **Label:** Pretty URL
 * **Required**: No
-* Max Characters: 100
+* **Max Characters:** 100
 * Validation Rules:
   * No capital letters
   * Only allows 0-9, a-z, and - (dash)
@@ -198,7 +198,7 @@ Used to indicate how this page should be handled by both internal (sitewide sear
 * **Required**: Yes
 * Validations:
   * Include in search would be selected by default, with the option to switch to exclude
-* Tooltip Text: Used to indicate how a page should be handled by both internal (sitewide search) and external (Google) search engines.
+* **Tooltip Text:** Used to indicate how a page should be handled by both internal (sitewide search) and external (Google) search engines.
 * App Modules should not show up in the sitemap. Its the job of the app module to "deal" with its own sitemap. See [NCISEO-151](https://tracker.nci.nih.gov/browse/NCISEO-151))
 * **Cardinality:** 1
 * **Translatable:** Yes
@@ -222,7 +222,7 @@ Keywords that are used for HHS Syndication
 * **Type:** Text Field
 * Validations:
    * This would only be available on content types that are syndicated
-* Tooltip Text: Keywords used for HHS Syndication. Use a comma, followed by a space, to separate keywords. 
+* **Tooltip Text:** Keywords used for HHS Syndication. Use a comma, followed by a space, to separate keywords. 
 * **Cardinality:** 1
 * *Translatable:* Yes
 * Future requirement/possibility of becoming a taxonomy
