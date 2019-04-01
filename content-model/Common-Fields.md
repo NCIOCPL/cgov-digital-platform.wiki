@@ -58,6 +58,7 @@ Used for SEO (this would be different from description, since it's for advertisi
 * **Type:** Text (plain)
 * **Required**: Yes
 * Max Characters: 320
+* Tooltip Text: Succinct description of the page content. Most important information should be in the first 150 characters. [Displays in: Site-wide and external search results and when List Description is blank. SEO best practice – do not exceed 320 characters]
 * Validation Rules:
   * No HTML allowed in this field
 * **Cardinality:** 1
@@ -71,6 +72,7 @@ Used for all manual and dynamic lists (except compact list) , and thumbnail card
 * **Type:** Text (plain)
 * **Required**: No
 * Max Characters: unlimited
+* Tool Tip Text: 2-3 sentence description of the page content. Can be left blank if list description will be the same as the meta description. [Displays on: Home/Landing, Mini Landing, and Cancer Research page lists]
 * Validation Rules:
   * No HTML allowed in this field
   * If this field is empty, on display, we would use meta-description
@@ -137,7 +139,7 @@ Content dates are the dates which are displayed on the front-end. These differ f
   * Updated Date
 * **Widget:** 
 * **Required**: No
-* Tooltip Text: Select which date to display. [Displays on page, beneath the body text. On lists, most recent date is displayed.]
+* Tooltip Text: Select which date to display. [Displays on page, beneath the body text.]
 * **Cardinality:** 1
 * **Translatable:** Yes
 
