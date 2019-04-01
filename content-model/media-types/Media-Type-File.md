@@ -106,4 +106,8 @@ Once a user uploads/saves a file into the system, this field should populate wit
 * List Description
 * Feature Card Description
 * Promotional Image
+* Posted Date
+* Updated Date
+* Reviewed Date
+* Date Display Mode
 * Search Engine Restrictions
