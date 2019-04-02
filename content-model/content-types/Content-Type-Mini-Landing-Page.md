@@ -184,8 +184,11 @@ How the fields should display on the form
 * Feature Card Description
 * Promotional Image
 * Banner Image
-* Primary Feature Cards
-* List
+* Contents
+* Posted Date
+* Updated Date
+* Reviewed Date
+* Date Display Mode
 * Search Engine Restrictions
 
 ## Page Display
