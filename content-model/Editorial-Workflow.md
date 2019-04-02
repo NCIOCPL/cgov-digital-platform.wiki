@@ -8,6 +8,11 @@
   * Edit image
   * Publish image
   * Archive (or delete) image?
+* Blog Manager
+  * Create series
+  * Edit series
+  * Publish Series
+  * Archive Series
 
 * Content Author:
   * create content 
