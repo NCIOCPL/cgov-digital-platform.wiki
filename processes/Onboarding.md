@@ -28,7 +28,7 @@ Here's where to start when you get your Mac.
   1. `brew install dnsmasq`
   1. `sudo echo 'address=/devbox/127.0.0.1' >> /usr/local/etc/dnsmasq.conf`
   1. `sudo mkdir -p /etc/resolver`
-  1. `echo 'nameserver 127.0.0.1' | sudo tee /etc/resolver/devbox to setup DNS for the sites`
+  1. `echo 'nameserver 127.0.0.1' | sudo tee /etc/resolver/devbox` to setup DNS for the sites
   1. `sudo brew services restart dnsmasq`
 
 * Install Docker: https://docs.docker.com/docker-for-mac/install/
