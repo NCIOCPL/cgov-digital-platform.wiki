@@ -86,23 +86,17 @@ How the fields should display on the form
 * Short Title
 * Browser Title
 * Card Title
-
 * Meta Description
 * List Description
 * Feature Card Description
-
 * Intro Text 
 * Body
-
 * Lead Image
 * Promotional Image
-
 * Dates (Posted, Updated, Reviewed)
 * Date Display Mode
-
 * Related Resources
 * Citations
-
 * Public Use Text
 * Syndicate
 * Syndication Keywords
