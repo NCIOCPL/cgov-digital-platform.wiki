@@ -55,7 +55,7 @@ How the fields should display on the form
 * Meta Description
 * List Description
 * Feature Card Description
-* YouTube Video ID
+* YouTube Video URL
 * Body
 * Caption
 * Posted Date
