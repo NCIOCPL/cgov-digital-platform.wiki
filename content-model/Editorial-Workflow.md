@@ -13,6 +13,7 @@
   * Edit series
   * Publish Series
   * Archive Series
+  * Translate Series
 
 * Content Author:
   * create content 
