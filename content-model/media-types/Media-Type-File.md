@@ -16,7 +16,7 @@ Used to upload all downloadable file types, such as PDFs, Excel spreadsheets, an
 
 ### Common Fields
 * [Site Section](Vocabularies-Site-Sections)
-* [Name](Common-Fields#Page-Title) - in the common fields listing, this is referred to as Page Title (the H1). For media entities, Drupal calls this the 'Name' field and does not allow you to override the label unlike node.
+* [Name](Common-Fields#Page-Title) - Tooltip for this field should be: This is the name of the file, to be displayed in the system.
 * [Short Title](Common-Fields#Short-Title)
 * [Card Title](Common-Fields#Card-Title)
 * [List Description](Common-Fields#List-Description)
