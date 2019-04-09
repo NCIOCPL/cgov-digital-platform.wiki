@@ -65,3 +65,9 @@
             1. Wait for an updated patch
 1. Update the [core upgrade log](Drupal-Core-Update-Log).
 
+## Composer failure - memory exhausted
+Composer may sometimes fail on some commands with this message:
+`PHP Fatal error: Allowed memory size of XXXXXX bytes exhausted <...>`
+In this case, the PHP memory_limit should be increased:
+1. Find `php.ini`. It _should_ be in `/usr/local/etc/php/7.2/php.ini`, but to be sure, run `php -i | grep php.ini` to find the path. 
+1. Open php.ini and find the line that says `memory_limit = <some_number>`. Change the number to the desired value or `-1` for unlimited.
