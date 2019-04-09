@@ -15,6 +15,7 @@
   * [Migration Mapping Rules](Migration-Mapping-Rules)
   * [Editorial Workflow](Editorial-Workflow)
 * [Vocabularies: Site Sections](Vocabularies-Site-Sections)
+* [Glossifier](Populating-the-glossifier-information)
 * [UX Features](UX-Overview)
   * [Navigation UX](UX-Navigation)
   * [Lists](UX-Lists)
