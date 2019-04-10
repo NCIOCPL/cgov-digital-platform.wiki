@@ -456,6 +456,17 @@ Image name in system
 <td>78x59</td>
 </tr>
 
+<tr>
+<td>feature card (multimedia)</td>
+<td>400x300</td>
+<td>333x250</td>
+<td>330x248</td>
+<td>245x184</td>
+<td>202x152</td>
+<td>96x72</td>
+</tr>
+
+
 
 <tr>
 <td>feature card (inline)</td>
@@ -517,4 +528,4 @@ Image name in system
 <td>no display</td>
 <td>no display</td>
 </tr>
-</table>`
+</table>
