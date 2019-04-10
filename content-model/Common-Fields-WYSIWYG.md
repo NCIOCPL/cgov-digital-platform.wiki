@@ -8,7 +8,7 @@
   * \<strong>
   * \<em>
 
-### Streamlined (Used for intro text on blog posts, About Blog field on blog series, and articles)
+### Streamlined (Used for intro text on blog posts, About Blog field on blog series, articles, and citations)
 * WYSIWYG Features
   * Bold
   * Italicize
