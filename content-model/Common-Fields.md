@@ -11,7 +11,7 @@ Used as the H1 on the page, and used in some lists
 * **Type:** *This should be the Entity(node, media) Title*
 * **Required:** Yes
 * **Max characters:** 255
-* **Tooltip Text:** Unique and descriptive Title (H1 heading) for the page. [Displays on: Lists, SEO best practice – 75 characters including spaces]
+* **Tooltip Text:** Unique and descriptive Title (H1 heading) for the page. [SEO best practice: 75 characters including spaces]
 * **Cardinality:** 1
 * **Translatable:** Yes
 
@@ -22,7 +22,7 @@ Used in many lists, and on CTHP Research pages. Used for social media promotion.
 * **Type:** Text (plain)
 * **Required:** Yes
 * **Max characters:** 100
-* **Tooltip Text:** Short title for the page. [Displays on: CTHP Research Cards, Social Media Sharing, Compact Lists, and when Browser Title or Card Title is blank. SEO best practice – 45 characters including spaces]
+* **Tooltip Text:** A short version of the title. Suggest max 45 characters including spaces. [Displays in: Lists, CTHP Research Cards, social media sharing]
 * **Cardinality:** 1
 * **Translatable:** Yes
 
@@ -34,7 +34,7 @@ Used in feature and thumbnail cards
 * Not required
   * If this field is empty, on display, we should show the short title
 * **Max Characters:** 100
-* **Tooltip Text:** Leave blank for feature card team to fill in as needed. [Displays on: Home or Landing page Feature Card. SEO best practice – 45 characters including spaces]
+* **Tooltip Text:** A shortened version of the title, for use in cards and lists. If left blank, short title will display instead.
 * **Cardinality:** 1
 * **Translatable:** Yes
 
@@ -46,7 +46,7 @@ Used as a part of the <title>
 * Not required
   * If this field is empty, on display, we should show the short title
 * **Max Characters:** 100
-* **Tooltip Text:** Abbreviated version of page title that will appear on browser tabs and in search engine results. Browser titles are appended with National Cancer Institute automatically. [Displays in: Site-wide and external search results. SEO best practice – 42 characters including spaces and excluding NCI]
+* **Tooltip Text:** A shortened version of the title. Site name is automatically appended (Browser Title - National Cancer Institute). [Displays in: internal and external search results, browser tabs. SEO best practice: max 42 characters including spaces]
 * **Cardinality:** 1
 * **Translatable:** Yes
 
@@ -58,7 +58,7 @@ Used for SEO (this would be different from description, since it's for advertisi
 * **Type:** Text (plain)
 * **Required**: Yes
 * **Max Characters:** 320
-* **Tooltip Text:** Succinct description of the page content. Most important information should be in the first 150 characters. [Displays in: Site-wide and external search results and when List Description is blank. SEO best practice – do not exceed 320 characters]
+* **Tooltip Text:** Succinct description of the page content. [Displays in: internal and external search results. SEO best practice: Max 320 characters, most important information should be in the first 150 characters] 
 * Validation Rules:
   * No HTML allowed in this field
 * **Cardinality:** 1
@@ -72,7 +72,7 @@ Used for all manual and dynamic lists (except compact list) , and thumbnail card
 * **Type:** Text (plain)
 * **Required**: No
 * **Max Characters:** unlimited
-* **Tool Tip Text:** 2-3 sentence description of the page content. Can be left blank if list description will be the same as the meta description. [Displays on: Home/Landing, Mini Landing, and Cancer Research page lists]
+* **Tool Tip Text:** 2-3 sentence description of the page content. [Displays in: Lists on Home/Landing, Mini Landing, and Cancer Research pages. If left blank, meta description will display instead]
 * Validation Rules:
   * No HTML allowed in this field
   * If this field is empty, on display, we would use meta-description
@@ -90,7 +90,7 @@ Used for feature cards, and compact lists
 * **Max Characters:** 255
 * Validation Rules:
   * No HTML allowed in this field
-* **Tooltip Text:** Concise description for the page. [Displays on: Home/Landing page feature cards. SEO best practice – 75 characters including spaces]
+* **Tooltip Text:** Concise description for the page. Suggest max 75 characters. [Displays in: feature cards]
 * **Cardinality:** 1
 * **Translatable:** Yes
 
@@ -104,7 +104,7 @@ Content dates are the dates which are displayed on the front-end. These differ f
 * **Widget:** 
 * **Required**: Yes
   * Defaults to current date
-* **Tooltip Text:** Date the content was posted. Defaults to today's date but can be overridden. [Display, Date]
+* **Tooltip Text:** Date the content was posted. 
 * **Cardinality:** 1
 * **Translatable:** Yes
 
@@ -115,7 +115,7 @@ Content dates are the dates which are displayed on the front-end. These differ f
 * **Widget:** 
 * **Required**: Yes
   * Defaults to current date
-* **Tooltip Text:** Date that the content was last reviewed by subject matter expert. Defaults to today's date but can be overridden. 
+* **Tooltip Text:** Date that the content was last reviewed by subject matter expert. 
 * **Cardinality:** 1
 * **Translatable:** Yes
 
@@ -139,7 +139,7 @@ Content dates are the dates which are displayed on the front-end. These differ f
   * Updated Date
 * **Widget:** 
 * **Required**: No
-* **Tooltip Text:** Select which date to display. [Displays on page, beneath the body text.]
+* **Tooltip Text:** Select which date to display. [Displays on page, beneath the body text]
 * **Cardinality:** 1
 * **Translatable:** Yes
 
@@ -153,7 +153,7 @@ This is used for the main image on an article content type (top right image), an
   * Allows media:image
 * **Required**: No
 * Rules: This pulls the "article" crop from the referenced image for display
-* Tooltip Text: 
+* Tooltip Text: Displays in top right position on the page. Used for lists, cards, and social media sharing, unless Promotional Image is selected. 
 * **Cardinality:** 1
 * **Translatable:** Yes
 
@@ -165,9 +165,9 @@ This is used for promotional images
 * **Type:** Entity Reference
   * Allows media:image
 * **Required**: No
-  ** If provided, and the content type has a lead image, this will override the lead image's crops for the different areas promotional images (feature cards, panoramic, thumbnail as specified) appear.
-  ** If not provided, and the content type that has a lead image, the lead image's crops will be used for the different areas promotional images appear. 
-* Tooltip Text: 
+    * If provided, and the content type has a lead image, this will override the lead image's crops for the different areas promotional images (feature cards, panoramic, thumbnail as specified) appear.
+    * If not provided, and the content type that has a lead image, the lead image's crops will be used for the different areas promotional images appear. 
+* Tooltip Text: Overrides Lead Image for promotional use cases (lists, cards, social media sharing)
 * **Cardinality:** 1
 * **Translatable:** Yes
 
@@ -183,7 +183,8 @@ Used as the "tail" of the URL. When building URL aliases for the page, the paren
   * Only allows 0-9, a-z, and - (dash)
   * When preceded by the parent section's pretty URL path, the full alias must be unique within the site
     * This includes validating against any microsite (future requirement)
-* **Tooltip Text:** Used as the last segment of the URL. Do not include slash. Leave blank if page is the designated landing page in the site section. Must be lowercase, with no space. Use hyphens to separate words. [See SEO Guidelines PDF for more details.]
+* **Tooltip Text:** Used as the last segment of the URL. Leave blank if page is the designated landing page in the site section. Do not include slash (/). All lowercase, with no spaces; use hyphens to separate words.
+* **Tooltip Text on the FILE media type ONLY:** Used as the last segment of the URL. Do not include slash (/). All lowercase, with no spaces; use hyphens to separate words. Append with file extension (pretty-url.pdf)
 * **Cardinality:** 1
 * **Translatable:** Yes
 
@@ -199,7 +200,7 @@ Used to indicate how this page should be handled by both internal (sitewide sear
 * **Required**: Yes
 * Validations:
   * Include in search would be selected by default, with the option to switch to exclude
-* **Tooltip Text:** Used to indicate how a page should be handled by both internal (sitewide search) and external (Google) search engines.
+* **Tooltip Text:** Indicate how a page should be handled by both internal (sitewide search) and external (Google) search engines.
 * App Modules should not show up in the sitemap. Its the job of the app module to "deal" with its own sitemap. See [NCISEO-151](https://tracker.nci.nih.gov/browse/NCISEO-151))
 * **Cardinality:** 1
 * **Translatable:** Yes
