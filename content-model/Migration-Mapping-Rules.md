@@ -33,8 +33,26 @@ The issue is that IAs are finding these may not be detailed enough for Section N
 
 ## Images
   * If a glo image that has been slotted into image slot has an article image in that field, then the glo image is migrated to the Lead Image field.
-  * If a glo image that has been slotted into image slot does not have an article image in that field, then the glo image is migrated to the Promotional Image field.
+  * If a glo image that has been slotted into image slot does not have an article image in that field, or the content type does not have a lead image field, then the glo image is migrated to the Promotional Image field.
   * When migrating the glo image into Drupal, if there is no article crop, use the feature card crop to populate this required field. This rule has no impact on the first two bullets above — this glo image should still be migrated to the Promotional Image field.
+
+**cgov_image**
+
+| Percussion        | Drupal                   |
+|-------------------|--------------------------|
+| img1 (if no img3) | field_media_image        |
+| img2              | field_override_thumbnail |
+| img3              | field_media_image        |
+| img4              | field_override_feature   |
+| img5              | field_override_panoramic |
+| img6              | field_override_social    |
+
+**cgov_contextual_image**
+
+| Percussion        | Drupal                   |
+|-------------------|--------------------------|
+| img1 (if no img3) | field_media_image        |
+| img3              | field_media_image        |
 
 ## Videos
   * For all video pages, we will need to append the youtube URL to the YouTube ID that has been provided in percussion when we migrate the youtube ID field to youtube URL field
