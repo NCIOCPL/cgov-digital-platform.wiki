@@ -27,7 +27,7 @@
   * **Type:** Paragraphs
     * Using Asymmetrical Translation Widget
     * **Allowed Types:**
-      * cgov_hero_banner
+      * [cgov_hero_banner](Paragraph-Type-Hero-Banner)
   * **Required:** No
   * **Max characters:** N/A
   * **Tooltip Text:** The Hero Banner for the Landing Page.
