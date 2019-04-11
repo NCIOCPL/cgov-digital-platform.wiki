@@ -52,7 +52,7 @@
 ### Paragraphs
 |    Bundle       | Uses       | Profile   |
 | --------------- | ---------- | --------- |
-| [Hero Banner(Paragraph-Type-Hero-Banner| Home & Landing | All |
+| [Hero Banner](Paragraph-Type-Hero-Banner| Home & Landing | All |
 
 ### Vocabularies - belongs to All sites
 * [Site Sections](Vocabularies-Site-Sections)
