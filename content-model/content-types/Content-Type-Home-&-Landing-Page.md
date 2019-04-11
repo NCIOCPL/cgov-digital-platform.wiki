@@ -21,6 +21,18 @@
 * [Search Engine Restrictions](Common-Fields#Search-Engine-Restrictions)
 
 ## Local Fields
+### Hero Image
+  * **Field Name:** field_hero_banner
+  * **Label:** Contents
+  * **Type:** Paragraphs
+    * Using Asymmetrical Translation Widget
+    * **Allowed Types:**
+      * cgov_hero_banner
+  * **Required:** No
+  * **Max characters:** N/A
+  * **Tooltip Text:** The Hero Banner for the Landing Page.
+  * **Cardinality:** 1
+  * **Translatable:** Yes
 
 ### Landing Page Contents
   * **Field Name:** field_landing_contents
