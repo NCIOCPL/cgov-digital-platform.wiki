@@ -11,10 +11,42 @@ At a high-level, the steps are:
 1. Exchange SAML metadata with the [NIH Login team](https://auth.nih.gov/docs/).
 1. Activate SAML authentication.
 
-## Pre-requisites
+## Set up Hostname 
 
-* Set up a hostname in the `cancer.gov` domain (e.g. `www-dev-ac`).
-* Configure HTTPS.
+1. Determine what the new hostname should be (e.g. `www-dev-ac`)
+1. Login to Acquia dashboard, go to the server's Overview page, and obtain the server's URL (e.g. `ncigovcdode61.prod.acquia-sites.com`)
+1. Enter a [ServiceNow ticket for the CBIIT Hosting team](https://service.cancer.gov/ncisp?id=nci_sc_cat_item&sys_id=572ff79b6fca1200e04fd15eae3ee426), requesting a new hostname in the `cancer.gov` domain.
+  * Request that the new hostname be set up as a CNAME alias for the server's Acquia URL.
+
+## Configuring HTTPS
+This is a three step process:
+1. Generate a Certificate Signing Request.
+2. Request an SSL certificate.
+3. Install the certificate.
+
+### Generate the Certificate Signing Request
+1. Login to the Acquia dashboard and go to the server's Overview page.
+1. Click the "SSL" link in the left-side navigation.
+1. In the upper right corner of the page, click the "Generate CSR" link.
+1. Fill out the CSR using:
+   1. Country: `US`
+   1. State: `Maryland`
+   1. Locality: `Rockville`
+   1. Organization: `National Cancer Institute`
+   1. Department: `OCPL`
+   1. Common name: `*.cancer.gov`
+   1. Subject alternative name: The server's hostname (e.g. `www.cancer.gov`)
+1. Click the Generate CSR button.
+
+### Request Certificate creation
+
+### Upload the certificate
+
+1. Determine which _cancer.gov_ hostname is being set up. (e.g. `www-dev-ac`)
+1. Enter a [ServiceNow ticket for the CBIIT Hosting team](https://service.cancer.gov/ncisp?id=nci_sc_cat_item&sys_id=572ff79b6fca1200e04fd15eae3ee426), requesting a new SSL certificate to be used with the new host.
+1. After receiving the SSL certificate, login to the Acquia dashboard and go to the server's Overview page.
+1. Click the "SSL" link in the left-side navigation.
+1. 
 
 ## Create SAML secrets file.
 
