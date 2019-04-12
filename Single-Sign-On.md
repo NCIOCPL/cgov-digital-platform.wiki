@@ -2,6 +2,15 @@ The CancerGov digital platform integrates with the NIH single sign on system by 
 
 # Deploying SAML Login to a new environment.
 
+At a high-level, the steps are:
+1. Set up the hostname.
+1. Configure HTTPS.
+1. Create the secrets file.
+1. Generate a self-signed certificate.
+1. Deploy the code.
+1. Exchange SAML metadata with the [NIH Login team](https://auth.nih.gov/docs/).
+1. Activate SAML authentication.
+
 ## Pre-requisites
 
 * Set up a hostname in the `cancer.gov` domain (e.g. `www-dev-ac`).
