@@ -1,6 +1,6 @@
 The CancerGov digital platform integrates with the NIH single sign on system by using [Security Assertion Markup Language (SAML)](https://en.wikipedia.org/wiki/Security_Assertion_Markup_Language).
 
-# Deploying SAML Login to a new environment.
+# Deploying SAML authentication to a new environment.
 
 At a high-level, the steps are:
 1. Set up the hostname.
@@ -37,14 +37,28 @@ This is a three step process:
    1. Common name: `*.cancer.gov`
    1. Subject alternative name: The server's hostname (e.g. `www.cancer.gov`)
 1. Click the Generate CSR button.
+The CSR generation process takes several minutes.
 
 ### Request Certificate creation
+After the CSR generation process has completed:
+1. Login to the Acquia dashboard and go to the server's Overview page.
+1. Click the "SSL" link in the left-side navigation.
+1. Find the CSR in the list on the center of the page and click the "View" link.
+1. At the bottom of the summary, on the "Certificate request" line, click the "Show" link. Copy this text to a text file. It should start similar to the following, but much longer:
+   ```
+   -----BEGIN CERTIFICATE REQUEST-----
+   MIIDBTCCAe0CAQAwfjELMAkGA1UEBhMCVVMxETAPBgNVBAgMCE1hcnlsYW5kMRIw
+   EAYDVQQHDAlSb2NrdmlsbGUxIjAgBgNVBAoMGU5hdGlvbmFsIENhbmNlciBJbnN0
+   aXR1dGUxDTALBgNVBAsMBE9DUEwxFTATBgNVBAMMDCouY2FuY2VyLmdvdjCCASIw
+   DQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBAME07Zq+R1IVwstRMVbOZnS9uCJt
+   ```
+1. Enter a [ServiceNow ticket for the CBIIT Hosting team](https://service.cancer.gov/ncisp?id=nci_sc_cat_item&sys_id=572ff79b6fca1200e04fd15eae3ee426)
+   * Request a new SSL certificate to be used with the new host.
+   * Attach the CSR text file from the previous step.
 
 ### Upload the certificate
 
 1. Determine which _cancer.gov_ hostname is being set up. (e.g. `www-dev-ac`)
-1. Enter a [ServiceNow ticket for the CBIIT Hosting team](https://service.cancer.gov/ncisp?id=nci_sc_cat_item&sys_id=572ff79b6fca1200e04fd15eae3ee426), requesting a new SSL certificate to be used with the new host.
-1. After receiving the SSL certificate, login to the Acquia dashboard and go to the server's Overview page.
 1. Click the "SSL" link in the left-side navigation.
 1. 
 
