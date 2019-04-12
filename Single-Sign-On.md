@@ -58,9 +58,14 @@ After the CSR generation process has completed:
 
 ### Upload the certificate
 
-1. Determine which _cancer.gov_ hostname is being set up. (e.g. `www-dev-ac`)
+1. Login to the Acquia dashboard and go to the server's Overview page.
 1. Click the "SSL" link in the left-side navigation.
-1. 
+1. On the CSR's line in the summary, click the "Install" link.
+1. Provide the SSL certifcate's details
+   1. **Label:** A meaningful label, such as the server's hostname.
+   1. **SSL Certificate:** copy the text of the certificate file into this field (include the `BEGIN` and `END` markers).
+   1. **SSL private key:** this field should already be populated. If it isn't, you probably clicked the wrong installation link. Do not modify this field.
+   1. **CA intermediate certificates:** Copy the contents of the Digicert certificate file.
 
 ## Create SAML secrets file.
 
