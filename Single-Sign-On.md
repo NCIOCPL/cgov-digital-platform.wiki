@@ -68,7 +68,7 @@ After the CSR generation process has completed:
 
 ## Create SAML configuration files
 
-### Create SAML secrets file.
+### Create secrets file.
 
 In `/mnt/files/$AH_SITE_GROUP.$AH_SITE_ENVIRONMENT`, create the file `secrets.settings.php`.
 
@@ -97,7 +97,7 @@ if(!class_exists('SamlSecrets')) {
 * `AUTH_ADMIN_PASSWORD` should be a **strong** password and shared with the appropriate team members.
 
 
-### Create the SAML signing certificate
+### Create the signing certificate
 
 This is a self-signed SSL certificate, used for signing SAML login requests. (This is separate from the certificate for HTTPS.)
 
@@ -107,7 +107,14 @@ In `/mnt/files/$AH_SITE_GROUP.$AH_SITE_ENVIRONMENT/saml-certificate`, execute th
 openssl req -x509 -sha256 -nodes -days 3652 -newkey rsa:2048 -keyout saml.pem -out saml.crt
 ```
 
+## Exchange SAML metadata
 
+After a code deployment which includes SAML configuration, the metadata can be obtained by going to the server's `/simplesaml/module.php/core/frontpage_federation.php` path and clicking on the "Show metadata" link.
+
+The location for obtaining metadata for the NIH IDP varies according to the deployment tier:
+* **Dev:** https://auth.nih.gov/saml2/idp/saml2-nih-wamdev-idp.xml
+* **Stage:** https://auth.nih.gov/saml2/idp/saml2-nih-wamstage-idp.xml (not verified)
+* **Prod:** https://auth.nih.gov/saml2/idp/saml2-nih-wamprod-idp.xml (not verified)
 
 ***
 
