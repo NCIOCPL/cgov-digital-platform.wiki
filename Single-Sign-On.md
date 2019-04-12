@@ -13,7 +13,7 @@ This page covers how to add users, here's some other related pages:
 1. **Password:** Enter a *strong* password.
    * Enter the same value in the "Confirm password" field.
    * The user will not need this password, but it **must** be a strong password.
-   * Yes, this is annoying. Hopefully it will go away when we disable Drupal login.
+   * Yes, having to setup a password is annoying. Hopefully it will go away when we disable Drupal login.
 1. **Status:** set to "Active" (default).
 1. **Roles:** select the user's roles.
    * Generally, this will be "Content Author" and "Content Editor"
