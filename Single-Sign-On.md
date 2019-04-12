@@ -1,6 +1,49 @@
 The CancerGov digital platform integrates with the NIH single sign on system by using [Security Assertion Markup Language (SAML)](https://en.wikipedia.org/wiki/Security_Assertion_Markup_Language).
 
-# Steps
+# Deploying SAML Login to a new environment.
+
+## Pre-requisites
+
+* Set up a hostname in the `cancer.gov` domain (e.g. `www-dev-ac`).
+* Configure HTTPS.
+
+## Create SAML secrets file.
+
+In `/mnt/files/$AH_SITE_GROUP.$AH_SITE_ENVIRONMENT`, create the file `secrets.settings.php`.
+
+This file follows the form of:
+```
+<?php
+
+if(!class_exists('SamlSecrets')) {
+  class SamlSecrets {
+
+    public const SECRET_SALT = 'some 32 alpha-numeric string';
+
+    public const TECH_CONTACT_NAME = 'a name';
+    public const TECH_CONTACT_EMAIL = 'an email address';
+
+    public const AUTH_ADMIN_PASSWORD = 'a strong password.';
+
+  }
+}
+```
+
+## Create the SAML signing certificate
+
+This is a self-signed SSL certificate, used for signing SAML login requests. (This is separate from the certificate for HTTPS.)
+
+In `/mnt/files/$AH_SITE_GROUP.$AH_SITE_ENVIRONMENT/saml-certificate`, execute the command:
+
+```
+openssl req -x509 -sha256 -nodes -days 3652 -newkey rsa:2048 -keyout saml.pem -out saml.crt
+```
+
+
+
+***
+
+# Implementation Steps
 
 1. Run `blt recipes:simplesamlphp:init`.
 1. Edit `acquia_config.php` as follows:
