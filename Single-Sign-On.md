@@ -5,8 +5,7 @@ The CancerGov digital platform integrates with the NIH single sign on system by 
 At a high-level, the steps are:
 1. Set up the hostname.
 1. Configure HTTPS.
-1. Create the secrets file.
-1. Generate a self-signed certificate.
+1. Create SAML configuration files
 1. Deploy the code.
 1. Exchange SAML metadata with the [NIH Login team](https://auth.nih.gov/docs/).
 1. Activate SAML authentication.
@@ -67,7 +66,9 @@ After the CSR generation process has completed:
    1. **SSL private key:** this field should already be populated. If it isn't, you probably clicked the wrong installation link. Do not modify this field.
    1. **CA intermediate certificates:** Copy the contents of the Digicert certificate file.
 
-## Create SAML secrets file.
+## Create SAML configuration files
+
+### Create SAML secrets file.
 
 In `/mnt/files/$AH_SITE_GROUP.$AH_SITE_ENVIRONMENT`, create the file `secrets.settings.php`.
 
@@ -96,7 +97,7 @@ if(!class_exists('SamlSecrets')) {
 * `AUTH_ADMIN_PASSWORD` should be a **strong** password and shared with the appropriate team members.
 
 
-## Create the SAML signing certificate
+### Create the SAML signing certificate
 
 This is a self-signed SSL certificate, used for signing SAML login requests. (This is separate from the certificate for HTTPS.)
 
