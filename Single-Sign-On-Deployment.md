@@ -91,7 +91,7 @@ if(!class_exists('SamlSecrets')) {
   ```
   LC_CTYPE=C tr -c -d '0123456789abcdefghijklmnopqrstuvwxyz' </dev/urandom | dd bs=32 count=1 2>/dev/null;echo
   ```
-* `TECH_CONTACT_NAME` and `TECH_CONTACT_EMAIL` should be the _OCPL application alerts group???_
+* `TECH_CONTACT_NAME` and `TECH_CONTACT_EMAIL` should be the OCPL application alerts distribution list.
 * `AUTH_ADMIN_PASSWORD` should be a **strong** password and shared with the appropriate team members.
 
 
@@ -113,3 +113,16 @@ The location for obtaining metadata for the NIH IDP varies according to the depl
 * **Dev:** https://auth.nih.gov/saml2/idp/saml2-nih-wamdev-idp.xml
 * **Stage:** https://auth.nih.gov/saml2/idp/saml2-nih-wamstage-idp.xml (not verified)
 * **Prod:** https://auth.nih.gov/saml2/idp/saml2-nih-wamprod-idp.xml (not verified)
+
+## Activating SAML authentication
+
+_This step will go away soon._
+
+Activating SAML will disable non-SSO login for users who don't have the `Administrator` role (and that should be disabled too).
+
+To activate SAML authentication:
+
+1. Login to the server as a user with the `Administrator` role.
+1. In the Admin UI, navigate to `Configuration` > `People` > `SimpleSAMLphp Auth Settings`.
+1. Under "Basic Settings", check the box for "Activate authentication via SimpleSAMLphp"
+1. Scroll to the bottom of the page and click the "Save configuration" button.
