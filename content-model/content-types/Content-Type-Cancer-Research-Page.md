@@ -46,8 +46,8 @@ Serves as a listing page for research articles on a specific type of cancer, whi
 How the fields should display on the form (note: placement of Site Section and Pretty URL within the form fields is intentional. With these site sections, the Page Title will provide users with better context of where this page lives) 
 * Language Dropdown
 * Page Title
-* Browser Title
 * Short Title
+* Browser Title
 * Card Title
 * Meta Description
 * List Description
