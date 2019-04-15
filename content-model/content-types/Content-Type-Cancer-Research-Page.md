@@ -56,12 +56,12 @@ How the fields should display on the form (note: placement of Site Section and P
 * Pretty URL
 * Body
 * Selected Research Pages
+* Lead Image
+* Promotional Image
 * Posted Date
 * Updated Date
 * Reviewed Date
 * Date Display Mode
-* Lead Image
-* Promotional Image
 * Search Engine Restrictions
 
 
