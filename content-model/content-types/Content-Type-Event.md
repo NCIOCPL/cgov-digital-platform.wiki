@@ -33,7 +33,7 @@ This should be an h4. If nothing is in this field, do not display (and adjust sp
 * **Type:** Free Form Taxonomy by Microsite, autosuggest drop down (this is not an "official" taxonomy, but stores terms that are added; when a user begins typing letters of a stored term, autosuggest will kick in)
 * **Required:** No
 * **Max Characters:** 
-* **Tooltip Text:** 
+* **Tooltip Text:** Begin typing event series and if applicable, select series from autosuggest dropdown.
 * **Cardinality:** 1
 * **Translatable:** Yes
 
