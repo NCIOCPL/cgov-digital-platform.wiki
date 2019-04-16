@@ -24,6 +24,8 @@
     * **Translatable:** No
 
 ## Title Display Rules
+Media items display mostly the same ways as the internal and external links, the difference is that the title contains information about the media type or file information.
+
 ### Infographic
 * Title for the link displays as `<Infographic Title> (Infographic)` for english or `<Infographic Title> (Infografía)` for spanish
   * Infographic title is either the override title or the Infographic's name
