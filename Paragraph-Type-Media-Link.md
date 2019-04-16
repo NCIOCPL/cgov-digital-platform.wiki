@@ -2,7 +2,14 @@
 * **Display Name:** Media Link
 * **Machine-readable Name:** cgov_media_link
 * **Description:** Link to media content.
-* **Fields**
+* **Translatable:** No
+
+### Common Fields
+* [Override Title](Paragraph-Type-List#override-title)
+* [Override Description](Paragraph-Type-List#override-description)
+* [Override Promo Image](Paragraph-Type-List#override-promotional-image)
+
+### Local Fields
   * **Media Link**
     * **Field Name:** field_media_link
     * **Label:** Link
