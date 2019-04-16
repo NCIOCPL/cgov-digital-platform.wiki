@@ -6,7 +6,9 @@
 
 ## Fields
 * **Fields**
-  * 
+  * **List Title**
+  * **List Style**
+  * **List Items**
 
 ## Form Display
 
@@ -28,3 +30,15 @@
 * **Tooltip Text:** **LINDSAY**
 * **Cardinality:** 1
 * **Translatable:** No
+
+## **Override Promotional Image**
+* **Field Name:** field_override_image_promotional
+* **Label:** 'Promotional Image'
+* **Type:** Entity Reference
+  * Image Browser 
+  * Display mode: Thumbnail
+* **Required:** no
+* **Tooltip Text:** **LINDSAY**
+* **Cardinality:** 1
+* **Translatable:** No
+
