@@ -54,6 +54,10 @@ The issue is that IAs are finding these may not be detailed enough for Section N
 | img1 (if no img3) | field_media_image        |
 | img3              | field_media_image        |
 
+### Banner Images - Mini Landing & Blog Series
+* In Percussion, Topic Page and Blog Series banners are added to a content block, and the content block is added to the Cancergov Body Header slot. This should map to field_banner_image in Drupal on Mini Landing Page and Blog Series.
+* Note: home/landing page banners + taglines will be added manually during the content freeze [CGOV-9272](https://tracker.nci.nih.gov/browse/CGOV-9272)
+
 ## Videos
   * For all video pages, we will need to append the youtube URL to the YouTube ID that has been provided in percussion when we migrate the youtube ID field to youtube URL field
     * This should be appended before the YouTube ID: https://www.youtube.com/watch?v=
