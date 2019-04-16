@@ -18,10 +18,14 @@
 
 ## Title Display Rules
 ### Infographic
-* Title for the link displays as `<Infographic Title> (Infographic)` or `(Infografía)`
+* Title for the link displays as `<Infographic Title> (Infographic)` for english or `<Infographic Title> (Infografía)` for spanish
+  * Infographic title is either the override title or the Infographic's name
+* Only the title is clickable
 
 ### Video
-* Displays `(Video)` or `(Video)`
+* Title for the link displays as  `<Video Title> (Video)` for english or `<Video Title> (Video)` for spanish
+  * Video title is either the override title or the Video's name
+* Only the title is clickable
 
 ### Files should display as
 * Title for the link displays as `<File Title> (<icon or filetype>) (<Size> <unit>)`
