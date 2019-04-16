@@ -54,6 +54,13 @@ The issue is that IAs are finding these may not be detailed enough for Section N
 | img1 (if no img3) | field_media_image        |
 | img3              | field_media_image        |
 
+### Translation Images
+* English image and Translated Spanish image migrate into Drupal with a single image file, with the separate caption/alt text/credit, according to language.
+* If the image in percussion is in gloImage only Spanish, check file name to see if it's the same as English.
+* If the file name is different,
+  * English Images --> EN
+  * Spanish Images --> ES
+
 ### Banner Images - Mini Landing & Blog Series
 * In Percussion, Topic Page and Blog Series banners are added to a content block, and the content block is added to the Cancergov Body Header slot. This should map to field_banner_image in Drupal on Mini Landing Page and Blog Series.
 * Note: home/landing page banners + taglines will be added manually during the content freeze [CGOV-9272](https://tracker.nci.nih.gov/browse/CGOV-9272)
