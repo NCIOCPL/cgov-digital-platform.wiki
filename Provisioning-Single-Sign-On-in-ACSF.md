@@ -12,4 +12,4 @@ _This needs to be fleshed out._
 
 ## Related
 
-* [Need a way to dynamically load authsources.php](#1495)
+* [Need a way to dynamically load authsources.php](https://github.com/NCIOCPL/cgov-digital-platform/issues/1495)
