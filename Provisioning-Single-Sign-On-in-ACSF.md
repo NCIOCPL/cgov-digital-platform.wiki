@@ -9,3 +9,7 @@ _This needs to be fleshed out._
 1. Add the new entry to `authsources.php`.
    * New entity ID, etc.
 1. Provision new site.
+
+## Related
+
+* [Need a way to dynamically load authsources.php](#1495)
