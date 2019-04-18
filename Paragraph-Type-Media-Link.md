@@ -1,7 +1,7 @@
 ## Paragraph Type
 * **Display Name:** Media Link
 * **Machine-readable Name:** cgov_media_link
-* **Description:** Link to media content.
+* **Description:** Link to media content for Lists.
 * **Translatable:** No
 
 ### Common Fields
