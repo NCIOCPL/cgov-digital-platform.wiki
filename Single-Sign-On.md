@@ -2,6 +2,7 @@ This page covers how to add users, here's some other related pages:
 
 * [Single Sign On Deployment](Single-Sign-On-Deployment) 
 * [Development Notes](Single-Sign-On-Development-Notes)
+* [Provisioning new sites](Provisioning-Single-Sign-On-in-ACSF)
 
 # Adding Users
 
