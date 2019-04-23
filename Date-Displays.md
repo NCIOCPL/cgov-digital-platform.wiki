@@ -1,4 +1,4 @@
-Date display rules for:
+### Date display rules for:
 - Articles
 - Cancer Centers
 - Biography
@@ -6,7 +6,7 @@ Date display rules for:
 - Infographic
 - Video
 
-- when more than one date is selected in Date Display Mode - use the most recent of the dates selected. Display the label of that date, and that date. If only one is selected, show the label and the date. If nothing is selected, no date displays.
+When more than one date is selected in Date Display Mode - use the most recent of the dates selected. Display the label of that date, and that date. If only one is selected, show the label and the date. If nothing is selected, no date displays.
 
 The following content types do not display dates, and do not have a date display mode option:
 - Home and Landing Page
