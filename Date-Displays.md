@@ -1,4 +1,10 @@
-Date display rules for Articles, Cancer Centers, Biography, Cancer Research List, INfographic, Video
+Date display rules for:
+- Articles
+- Cancer Centers
+- Biography
+- Cancer Research List
+- Infographic
+- Video
 
 - when more than one date is selected in Date Display Mode - use the most recent of the dates selected. Display the label of that date, and that date. If only one is selected, show the label and the date. If nothing is selected, no date displays.
 
