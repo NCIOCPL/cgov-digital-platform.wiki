@@ -19,6 +19,7 @@
 * [UX Features](UX-Overview)
   * [Navigation UX](UX-Navigation)
   * [Lists](UX-Lists)
+  * [Page Options](Page-Options)
 * Drupal Implementation Design
   * [Overview](Drupal-Design-Overview)
   * [Installation Profiles](Drupal-Design-Installation-Profiles)
