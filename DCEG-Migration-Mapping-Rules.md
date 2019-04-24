@@ -1,9 +1,14 @@
 ## DCEG Content Block on Biography
   * The Information for Journalists content block (content ID: 303494) should migrate to field_bio_press_info on the Biography content type only. Any Biography that this content block is used on should have field_bio_press_info selected as Display.
 
+
+***
+
+
 * For content items with one or more genList slotted in to the body that are migrating to Mini Landing Page, the lists should become lists on the new mini landing page.
-** Depending on the template the list is using, the "title" field of the content item should or shouldn't import, and the list style should change. 
-*** genSnList_NoTitle_Wide_Desc( 1608) - Title and description, do not import Title field
-*** genSnList_NoTitle_Wide_NoDesc( 1610) - Compact list, do not import Title field
-*** genSnList_Wide_Desc( 1506) - Title and description, import title
-*** genSnList_Wide_NoDesc( 1508) -  Compact list, import title
+  * Depending on the template the list is using, the "title" field of the content item should or shouldn't import, and the list style should change. 
+    * genSnList_NoTitle_Wide_Desc( 1608) - Title and description, do not import Title field
+    * genSnList_NoTitle_Wide_NoDesc( 1610) - Compact list, do not import Title field
+    * genSnList_Wide_Desc( 1506) - Title and description, import title
+    * genSnList_Wide_NoDesc( 1508) -  Compact list, import title
+
