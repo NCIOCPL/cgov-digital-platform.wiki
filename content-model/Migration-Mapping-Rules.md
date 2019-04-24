@@ -1,3 +1,5 @@
+For DCEG, see [DCEG Migration Rules](#DCEG-Migration-Mapping-Rules)
+
 ## Things to Discuss:
 * How will inline templates get migrated/mapped? For example, how will an inline image (right/left, small/medium etc.) get properly migrated onto the page in Drupal? 
 
@@ -112,9 +114,6 @@ The issue is that IAs are finding these may not be detailed enough for Section N
     * field_view_more_information
   * Cgov_research_page
     * field_list_items
-
-## DCEG Content Block on Biography
-  * The Information for Journalists content block (content ID: 303494) should migrate to field_bio_press_info on the Biography content type only. Any Biography that this content block is used on should have field_bio_press_info selected as Display.
 
 ## Search Restrictions
   * If the "exclude from search" is selected in Percussion, then the dropdown value in field_search_engine_restrictions in Drupal should be set to "exclude from search".
