@@ -12,3 +12,7 @@
     * genSnList_Wide_Desc( 1506) - Title and description, import title
     * genSnList_Wide_NoDesc( 1508) -  Compact list, import title
 
+
+***
+
+* For content that has a genContentBlock slotted into genSlotBody and is becoming a Mini Landing Page, the content of the genContentBlock should become a content block on the new page, in the first position. 
