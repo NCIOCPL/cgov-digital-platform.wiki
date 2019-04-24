@@ -3,6 +3,7 @@ The following content types should have the font resizer:
 * Biography
 * Blog Post
 * Cancer Research List Page
+* Cancer Center
 * Event
 * Press Release
 * PDQ CIS
@@ -13,3 +14,5 @@ The following content types do not have the font resizer:
 * Cancer Type Homepage
 * Home and Landing
 * Mini Landing Page
+* Infographic
+* Video
