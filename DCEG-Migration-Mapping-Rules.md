@@ -3,7 +3,7 @@
 
 * For content items with one or more genList slotted in to the body that are migrating to Mini Landing Page, the lists should become lists on the new mini landing page.
 ** Depending on the template the list is using, the "title" field of the content item should or shouldn't import, and the list style should change. 
-* * * genSnList_NoTitle_Wide_Desc( 1608) - Title and description, do not import Title field
-* * * genSnList_NoTitle_Wide_NoDesc( 1610) - Compact list, do not import Title field
-* * * genSnList_Wide_Desc( 1506) - Title and description, import title
-* * * genSnList_Wide_NoDesc( 1508) -  Compact list, import title
+*** genSnList_NoTitle_Wide_Desc( 1608) - Title and description, do not import Title field
+*** genSnList_NoTitle_Wide_NoDesc( 1610) - Compact list, do not import Title field
+*** genSnList_Wide_Desc( 1506) - Title and description, import title
+*** genSnList_Wide_NoDesc( 1508) -  Compact list, import title
