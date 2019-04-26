@@ -88,9 +88,14 @@ The issue is that IAs are finding these may not be detailed enough for Section N
 ## Topic to Mini Landing Rules
   * Anything in the intro text field should be mapped to a content block at the top of the page.
   * Any items slotted into Primary Feature Card Slot should be mapped to the two item feature card row (field_two_item_row_cards)
-  * Anything in the body field should be mapped to a content block at the top of the page.
-  * Items slotted into Thumbnail Slot should be mapped to list
-  * Items slotted into the Body Slot should be mapped to list
+  * Anything in the body field should be mapped to a content block. This content block appears below field_two_item_row_cards. 
+  * Items slotted into Thumbnail Slot should be mapped to list with images
+  * Items slotted into the Body Slot should be mapped to list in Drupal:
+    * (No List Title) LI Desc Img --> list with images, do not display list title
+    * (No List Title) LI Desc No Img --> list without images, do not display list title
+    * LI Desc Img --> list with images, display list title
+    * LI Desc No Img --> list without images, display list title
+    * Compact List --> compact list
 
 
 ## Links (Home/Landing, Mini-Landing)
