@@ -147,7 +147,7 @@ Content dates are the dates which are displayed on the front-end. These differ f
 ### Lead Image
 This is used for the main image on an article content type (top right image), and will be used for promotional information unless the alternate promotional image is provided.  
 
-* **Field Name:** field_image_lead
+* **Field Name:** field_image_article <!-- Yeah, you'd think it would be field_image_lead. Ask Lindsay about that. -->
 * **Label:** Lead Image
 * **Type:** Entity Reference
   * Allows media:image
