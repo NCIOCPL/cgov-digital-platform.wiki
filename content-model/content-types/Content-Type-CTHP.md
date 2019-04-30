@@ -216,6 +216,55 @@ paragraph field that holds CTHP Cards
     * **Cardinality:** 1
     * **Translatable:** Yes
 
+#### CTHP External Feature Card
+* **Machine Readable Name:** cgov_cthp_feature_card_external
+* **Label:** CTHP External Feature Card
+* **Description**
+* **Fields**
+  * CTHP Card Title*
+    * **Field Name:** field_cthp_card_title 
+    * **Label:** CTHP Card Title 
+    * **Required:** Yes
+    * **Type:** Text Field
+    * **Tooltip Text:**
+    * **Cardinality:** 1
+    * **Translatable:** Yes
+  * CTHP Card Theme*
+    * **Field Name:** field_cthp_card_theme
+    * **Label:** CTHP Feature Card Theme
+    * **Required:** Yes
+    * **Type:** Dropdown
+      * Values:
+        * Treatment (CSS Class: cthp-treatment)
+        * Research  (CSS Class: cthp-research)
+        * Causes & Prevention (CSS Class: cthp-causes)
+        * Screening (CSS Class: cthp-screening)
+        * Genetics (CSS Class: cthp-genetics)
+        * Survival Rates & Prognosis (CSS Class: cthp-survival)
+        * General Resources on Coping (CSS Class: cthp-general)
+        * Overview 
+        * Pink Feature 
+        * Yellow Feature 
+    * **Tooltip Text:**
+    * **Cardinality:** 1
+    * **Translatable:** Yes
+  * Featured Content:
+     * This will allow the external link
+    * **Field Name:** field_featured_url
+    * **Label:** External Link
+    * **Type:** Link 
+    * **Cardinality:** 1
+    * **Translatable:** No
+  * Promotional Image
+    * **Field Name:** field_image_promotional
+    * **Label:** Promotional Image
+    * **Type:** Entity Reference 
+      * **Allowed Content**
+        * cgov_image
+    * **Required:** Yes
+    * **Cardinality:** 1
+    * **Translatable:** No
+
 #### CTHP Raw HTML Card
 * **Field Name:** cgov_cthp_raw_html_card
 * **Label:** CTHP Raw HTML Card
