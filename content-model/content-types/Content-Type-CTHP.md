@@ -255,8 +255,16 @@ paragraph field that holds CTHP Cards
     * **Type:** Link 
     * **Cardinality:** 1
     * **Translatable:** No
+  * Card Description
+    * **Field Name:** field_override_card_description
+    * **Label:** Card Description
+    * **Type:** Text (plain)
+    * **Max Characters:** 255
+    * **Required:** No
+    * **Cardinality:** 1
+    * **Translatable:** No
   * Promotional Image
-    * **Field Name:** field_image_promotional
+    * **Field Name:** field_override_image_promotional
     * **Label:** Promotional Image
     * **Type:** Entity Reference 
       * **Allowed Content**
