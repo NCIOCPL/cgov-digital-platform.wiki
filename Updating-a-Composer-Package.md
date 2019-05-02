@@ -27,11 +27,11 @@
 
 ## Steps to Update Drupal Core (*for dev branch*)
 1. Checkout your develop branch
-2. Make sure your develop branch is up to date (`fetch upstream && merge upstream/develop`)
+2. Make sure your develop branch is up to date (`git fetch upstream && git merge upstream/develop`)
 3. `composer cgov-clean` to remove current packages
 4. `composer install` to install a fresh set
 5. Checkout a new branch e.g `git checkout -b ticket/123-update-core`
-1. `composer require drupal/core:^8.7.0 --update-with-dependencies`
+6. `composer require drupal/core:^8.7.0 --update-with-dependencies`
    * if you see `The package has modified files:` answer *y* to discard the changes. These were most likely files that patched after the last update. (I assume you did not edit your core by hand...)
    * IF A PATCH CANNOT BE APPLIED:
      1. Find the issue for the patch
@@ -63,7 +63,10 @@
           * if it still does not work. Stop.
             1. [log the outcome with details](Drupal-Core-Update-Log)
             1. Wait for an updated patch
-1. Update the [core upgrade log](Drupal-Core-Update-Log).
+7. Run `git status` to find out what files were changed other than `composer.lock`. Determine what should be done (keep, discard, some other action) for each of those changes. For example, there are two lines which we have added to .htaccess for allowing access to `apc_rebuild.php`, and those lines will need to be restored.
+8. Run the test suite (if any tests fail, figure out why and fix the problems).
+9. Create a commit and a PR.
+10. Update the [core upgrade log](Drupal-Core-Update-Log).
 
 ## Composer failure - memory exhausted
 Composer may sometimes fail on some commands with this message:
