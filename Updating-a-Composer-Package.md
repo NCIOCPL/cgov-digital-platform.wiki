@@ -32,7 +32,7 @@
 4. `composer install` to install a fresh set
 5. Checkout a new branch e.g `git checkout -b ticket/123-update-core`
 1. `composer require drupal/core:^8.7.0 --update-with-dependencies`
-   * if you see `The package has modified files:` answer *yes* to discarding the changes. These were most likely files that patched after the last update. (I assume you did not edit your core by hand...)
+   * if you see `The package has modified files:` answer *y* to discard the changes. These were most likely files that patched after the last update. (I assume you did not edit your core by hand...)
    * IF A PATCH CANNOT BE APPLIED:
      1. Find the issue for the patch
      2. See if there is an updated patch on the issue
