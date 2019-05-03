@@ -44,7 +44,8 @@ The normal steps from 2/11 kept saying the patch could not be applied. Additiona
 ## 2019-05-03
 
 Updated to [5da135a](https://github.com/drupal/core/commit/5da135abcf5dbc0204e9a75c87381c7553a74d5e)
-Steps:
+
+### Steps:
 1. `composer cgov-clean`
 1. Edited `composer.json`, removing the requirement line for `drupal/core` and adding `"webflo/drupal-core-require-dev": "^8.7.0"`
 1. `composer install`
