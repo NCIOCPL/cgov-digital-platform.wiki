@@ -31,7 +31,7 @@
 3. `composer cgov-clean` to remove current packages
 4. `composer install` to install a fresh set
 5. Checkout a new branch e.g `git checkout -b ticket/123-update-core`
-6. `composer require drupal/core:^8.7.0 --update-with-dependencies`
+6. `composer update drupal/core webflo/drupal-core-require-dev --with-dependencies`
    * if you see `The package has modified files:` answer *y* to discard the changes. These were most likely files that patched after the last update. (I assume you did not edit your core by hand...)
    * IF A PATCH CANNOT BE APPLIED:
      1. Find the issue for the patch
@@ -40,7 +40,7 @@
           1. Rollback any changes so far in your branch. We will need to start fresh.
           1. `composer cgov-clean` && `composer install`
           1. Update the URL of the patch file in composer.json
-          2. Now try `composer require drupal/core:^8.7.0 --update-with-dependencies`
+          2. Now try `composer update drupal/core webflo/drupal-core-require-dev --with-dependencies`
         * If there is no updated patch:
           1. [log the outcome with details](Drupal-Core-Update-Log)
           1. Wait for an updated patch
