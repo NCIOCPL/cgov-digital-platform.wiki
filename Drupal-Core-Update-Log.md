@@ -41,4 +41,11 @@ Steps:
 
 The normal steps from 2/11 kept saying the patch could not be applied. Additionally, due to an issue in Twig, the core update bumped up the version (v1.38.0), but that had an issue. So we had to downgrade to 1.37.1.
 
+## 2019-05-03
 
+Updated to [5da135a](https://github.com/drupal/core/commit/5da135abcf5dbc0204e9a75c87381c7553a74d5e)
+Steps:
+1. `composer cgov-clean`
+1. Edited `composer.json`, removing the requirement line for `drupal/core` and adding `"webflo/drupal-core-require-dev": "^8.7.0"`
+1. `composer install`
+1. `composer update drupal/core webflo/drupal-core-require-dev --with-dependencies`
