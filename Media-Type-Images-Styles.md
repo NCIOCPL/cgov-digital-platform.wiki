@@ -6,41 +6,42 @@ Because the current Cancer.gov images are set to widths that are not exactly the
 * **Name:** Article
 * **Machine Name:** cgov_article
 * **Effects:**
-  * Manual Crop using *Freeform* crop
+  * Manual Crop using *[Freeform](Media-Type-Images-Crops#freeform)* crop
   * Scale width 970
 
 ## Display Enlarge
 * **Name:** Display Enlarge
 * **Machine Name:** cgov_display_enlarge
 * **Effects:**
-  * Manual Crop using *Freeform* crop
+  * Manual Crop using *[Freeform](Media-Type-Images-Crops#freeform)* crop
 
 ## Thumbnail
 *Unfortunately Drupal ships with its own thumbnail generator for every image. We want to use it in the editing interfaces, so we can't remove it. Its name is "Crop thumbnail" and has an additional "Thumbnail (100x100)" -- please do not confuse them with our thumbnail image.*
 * **Name:** Thumbnail
 * **Machine Name:** cgov_thumbnail
 * **Effects:**
-  * Manual Crop using *Thumbnail* crop
+  * Manual Crop using *[Thumbnail](Media-Type-Images-Crops#thumbnail)* crop
   * Scale width 228
 
 ## Featured
 * **Name:** Featured
 * **Machine Name:** cgov_featured
 * **Effects:**
-  * Manual Crop using *4x3* crop
+  * Manual Crop using *[4x3](Media-Type-Images-Crops#4x3)* crop
   * Scale width 425
 
 ## Social Media
 * **Name:** Social Media
 * **Machine Name:** cgov_social_media
 * **Effects:**
-  * Manual Crop using *4x3* crop
+  * Manual Crop using *[4x3](Media-Type-Images-Crops#4x3)* crop
+    * This is not scaled, but may produce large images, so this needs to be reviewed
 
 ## Panoramic
 * **Name:** Panoramic
 * **Machine Name:** cgov_panoramic
 * **Effects:**
-  * Manual Crop using *16x9* crop
+  * Manual Crop using *[16x9](Media-Type-Images-Crops#16x9)* crop
   * Scale width 785
 
 ## Placeholders
@@ -48,15 +49,15 @@ In order for a crop to be added to the image upload, it must be used in a style.
 * **Name:** 1x1_placeholder
   * **Machine Name:** cgov_1x1_placeholder
   * **Effects:**
-    * Manual Crop using *1x1* crop
+    * Manual Crop using *[1x1](Media-Type-Images-Crops#1x1)* crop
 * **Name:** 3x4_placeholder
   * **Machine Name:** cgov_3x4_placeholder
   * **Effects:**
-    * Manual Crop using *3x4* crop
+    * Manual Crop using *[3x4](Media-Type-Images-Crops#3x4)* crop
 * **Name:** 9x16_placeholder
   * **Machine Name:** cgov_9x16_placeholder
   * **Effects:**
-    * Manual Crop using *9x16* crop
+    * Manual Crop using *[9x16](Media-Type-Images-Crops#9x16)* crop
 
 
 
