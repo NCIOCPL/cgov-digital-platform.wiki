@@ -26,4 +26,67 @@ function my_module_install() {
 }
 ```
 
+If you have a Kernel test that uses permissions, then you will need to install your module and its dependencies. Normally we just install configs and schemas, but that does not execute the install hook. Below is a simple example:
+```php
+<?php
+namespace Drupal\Tests\my_module\Kernel;
+use Drupal\KernelTests\KernelTestBase;
+use Drupal\Tests\node\Traits\NodeCreationTrait;
+use Drupal\Tests\user\Traits\UserCreationTrait;
+/**
+ * Test my module.
+ *
+ * @group cgov
+ * @group cgov_site
+ */
+class MyModuleTest extends KernelTestBase {
+  use NodeCreationTrait;
+  use UserCreationTrait;
+  /**
+   * {@inheritdoc}
+   */
+  public static $modules = [
+    'system',
+    'user',
+  ];
+  /**
+   * Use our own profile instead of one from the standard distribution.
+   *
+   * @var string
+   */
+  protected $profile = 'cgov_site';
+
+  /**
+   * Users with role permissions to be tested.
+   *
+   * @var array
+   */
+  protected $users = [];
+
+  /**
+   * {@inheritdoc}
+   */
+  protected function setUp() {
+    static::$configSchemaCheckerExclusions = CgovSchemaExclusions::$configSchemaCheckerExclusions;
+    parent::setUp();
+    // These are special and cannot be installed as a dependency
+    // for this module. So we have to install their bits separately.
+    $this->installEntitySchema('user');
+    $this->installSchema('system', ['sequences']);
+    $this->installConfig(['system', 'user']);
+    // Install core and its dependencies.
+    // This ensures that the install hook will fire, which sets up
+    // the permissions for the roles we are testing below.
+    \Drupal::service('module_installer')->install(['my_module']);
+  }
+
+  /**
+   * Tests the module.
+   */
+  public function testMyModule() {
+    $this->assertEquals(TRUE, TRUE);
+  }
+}
+```
+
 ### Workflow
