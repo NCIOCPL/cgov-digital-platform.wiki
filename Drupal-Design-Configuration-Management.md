@@ -6,7 +6,7 @@ There are a number of cases where we cannot, or should not, set options in the c
 ### Entity Reference Fields
 
 ### Role Permissions
-Role permissions should be attached to roles in the module.install file with `hook_install`. The Cgov tools has a helper function that can help with this.
+Role permissions should be attached to roles in the module.install file with `hook_install`. The Cgov tools has a helper function that can help with this. An example of what to do in the hook is below.
 
 ```php
 function my_module_install() {
