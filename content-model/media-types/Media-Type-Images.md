@@ -19,70 +19,11 @@ What should the pathing be?  year/month seems to be fine since this will not be 
 
 Also to note: In Drupal the image field contains the alt text too. It is set to required on the file.
 
-#[Image Crops](Media-Type-Images-Crops)
+# [Image Crops](Media-Type-Images-Crops)
+Information about the system wide crops used by the image cropping tool. 
 
-# Image Styles
-These are the definitions of the various image "uses" throughout the site. You can produce multiple images from a single crop and use them in different ways across the site. These styles should match to their usage throughout the site. For example, in the migration, we will have only one Featured Card image style, using the 4:3 crop, which will be used for all feature cards. However we could have 1 for the inline feature card, the widest of the feature cards; then the primary/secondary could have their own style with a smaller image, both using the 4:3 crop. This will result in better Page Speed scores as we are reducing image sizes and therefore reduce download times.
-
-Because the current Cancer.gov images are set to widths that are not exactly the crops (e.g. 425x319 vs a true 4:3 which would be 424x318) we are only scaling to the width of the current site and not forcing the width and height.
-
-## Article
-* **Name:** Article
-* **Machine Name:** cgov_article
-* **Effects:**
-  * Manual Crop using *Freeform* crop
-  * Scale width 970
-
-## Display Enlarge
-* **Name:** Display Enlarge
-* **Machine Name:** cgov_display_enlarge
-* **Effects:**
-  * Manual Crop using *Freeform* crop
-
-## Thumbnail
-*Unfortunately Drupal ships with its own thumbnail generator for every image. We want to use it in the editing interfaces, so we can't remove it. Its name is "Crop thumbnail" and has an additional "Thumbnail (100x100)" -- please do not confuse them with our thumbnail image.*
-* **Name:** Thumbnail
-* **Machine Name:** cgov_thumbnail
-* **Effects:**
-  * Manual Crop using *Thumbnail* crop
-  * Scale width 228
-
-## Featured
-* **Name:** Featured
-* **Machine Name:** cgov_featured
-* **Effects:**
-  * Manual Crop using *4x3* crop
-  * Scale width 425
-
-## Social Media
-* **Name:** Social Media
-* **Machine Name:** cgov_social_media
-* **Effects:**
-  * Manual Crop using *4x3* crop
-
-## Panoramic
-* **Name:** Panoramic
-* **Machine Name:** cgov_panoramic
-* **Effects:**
-  * Manual Crop using *16x9* crop
-  * Scale width 785
-
-## Placeholders
-In order for a crop to be added to the image upload, it must be used in a style. So these are placeholders for the future images.
-* **Name:** 1x1_placeholder
-  * **Machine Name:** cgov_1x1_placeholder
-  * **Effects:**
-    * Manual Crop using *1x1* crop
-* **Name:** 3x4_placeholder
-  * **Machine Name:** cgov_3x4_placeholder
-  * **Effects:**
-    * Manual Crop using *3x4* crop
-* **Name:** 9x16_placeholder
-  * **Machine Name:** cgov_9x16_placeholder
-  * **Effects:**
-    * Manual Crop using *9x16* crop
-
-
+# [Image Styles](Media-Type-Images-Styles)
+Information about the configuation that takes the crops and generate images.
 
 # cgov_image
 
