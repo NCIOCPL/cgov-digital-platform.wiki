@@ -79,8 +79,19 @@ The following are all of the crops that are available to be configured within th
   * **Width:** 324
   * **Height:** 577
 
+Notes:
+* Freeform - (not required) crop for article style if the editor does not want to crop the source image outside of the CMS
+* Thumbnail (required) - 4x3 aspect ratio, but needs a tighter crop  
+* 4x3 (required) - maps to Featured and Social Media
+* 3x4 (required)
+* 1x1 (required)
+* 16x9 (not required) - Maps to Pano
+* 9x16 (not required)
+
 # Image Styles
-These are the definitions of the various image "uses" throughout the site. You can produce multiple images from a single crop and use them in different ways across the site. Currently our crops match pretty closely to not only the aspect ratio but size. However, for example if we want the 4x3 crop that is used for social media to be 800x600, and the feature card image to be 324x243, we could configure that in the styles. 
+These are the definitions of the various image "uses" throughout the site. You can produce multiple images from a single crop and use them in different ways across the site. These styles should match to their usage throughout the site. For example, in the migration, we will have only one Featured Card image style, using the 4:3 crop, which will be used for all feature cards. However we could have 1 for the inline feature card, the widest of the feature cards; then the primary/secondary could have their own style with a smaller image, both using the 4:3 crop. This will result in better Page Speed scores as we are reducing image sizes and therefore reduce download times.
+
+Because the current Cancer.gov images are set to widths that are not exactly the crops (e.g. 425x319 vs a true 4:3 which would be 424x318) we are only scaling to the width of the current site and not forcing the width and height.
 
 ## Article
 * **Name:** Article
@@ -101,14 +112,14 @@ These are the definitions of the various image "uses" throughout the site. You c
 * **Machine Name:** cgov_thumbnail
 * **Effects:**
   * Manual Crop using *Thumbnail* crop
-  * Scale 194x146
+  * Scale width 228
 
 ## Featured
 * **Name:** Featured
 * **Machine Name:** cgov_featured
 * **Effects:**
   * Manual Crop using *4x3* crop
-  * Scale 324x243
+  * Scale width 425
 
 ## Social Media
 * **Name:** Social Media
@@ -121,7 +132,7 @@ These are the definitions of the various image "uses" throughout the site. You c
 * **Machine Name:** cgov_panoramic
 * **Effects:**
   * Manual Crop using *16x9* crop
-  * Scale 577x324
+  * Scale width 785
 
 ## Placeholders
 In order for a crop to be added to the image upload, it must be used in a style. So these are placeholders for the future images.
@@ -138,14 +149,6 @@ In order for a crop to be added to the image upload, it must be used in a style.
   * **Effects:**
     * Manual Crop using *9x16* crop
 
-
-Notes:
-* Thumbnail (required) - 4x3 aspect ratio, but needs a tighter crop  
-* 4x3 (required) - maps to Featured, Thumbnail and Social Media
-* 3x4 (required)
-* 1x1 (required)
-* 16x9 (not required) - Maps to Pano
-* 9x16 (not required)
 
 
 # cgov_image
