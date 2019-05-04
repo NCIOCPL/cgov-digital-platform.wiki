@@ -6,5 +6,24 @@ There are a number of cases where we cannot, or should not, set options in the c
 ### Entity Reference Fields
 
 ### Role Permissions
+Role permissions should be attached to roles in the module.install file with `hook_install`. The Cgov tools has a helper function that can help with this.
+
+```php
+function my_module_install() {
+  $siteHelper = \Drupal::service('cgov_core.tools');
+
+  $perms = [
+    'role1' => [
+      'permission 1',
+      'permission 2',
+    ],
+    'role2' => [
+      'permission 3',
+    ],
+  ];
+
+  $siteHelper->addRolePermissions($perms);
+}
+```
 
 ### Workflow
