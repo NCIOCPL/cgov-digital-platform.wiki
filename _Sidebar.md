@@ -37,6 +37,7 @@
   * [Restricting Text Formats ](Restricting-Text-Formats)
   * [Workflow](Drupal-Design-Workflow)
 * [Development](Development)
+  * [Drupaly Things](Drupaly-Things)
   * [Coding Standards](Coding-Standards)
   * [Creating Shared Fields](Creating-Shared-Fields)
   * [Tools](Development-Tools)
