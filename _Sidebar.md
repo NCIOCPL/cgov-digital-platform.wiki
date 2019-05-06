@@ -20,8 +20,10 @@
 * [UX Features](UX-Overview)
   * [Navigation UX](UX-Navigation)
   * [Lists](UX-Lists)
+  * [Images](UX-Images)
   * [Page Options](Page-Options)
   * [Date Display Rules](Date-Displays)
+  * [Metadata](Metadata-Generation)
 * Drupal Implementation Design
   * [Overview](Drupal-Design-Overview)
   * [Installation Profiles](Drupal-Design-Installation-Profiles)
