@@ -15,14 +15,14 @@ Used as the H1 on the page, and used in some lists
 * **Cardinality:** 1
 * **Translatable:** Yes
 
-### Short Title* 
-Used in many lists, and on CTHP Research pages. Used for social media promotion. Fallback for other not-required title fields
-* **Field Name:** field_short_title
-* **Label:** Short Title
+### Browser Title *
+Used as a part of the <title>
+* **Field Name:** field_browser_title
+* **Label:** Browser Title
 * **Type:** Text (plain)
-* **Required:** Yes
-* **Max characters:** 100
-* **Tooltip Text:** A short version of the title. Suggest max 45 characters including spaces. [Displays in: Lists, CTHP Research Cards, social media sharing]
+* Required
+* **Max Characters:** 100
+* **Tooltip Text:** A shortened version of the title. Site name is automatically appended (Browser Title - National Cancer Institute). [Displays in: internal and external search results, browser tabs. SEO best practice: max 42 characters including spaces]
 * **Cardinality:** 1
 * **Translatable:** Yes
 
@@ -32,21 +32,9 @@ Used in feature and thumbnail cards
 * **Label:** Card Title
 * **Type:** Text (plain)
 * Not required
-  * If this field is empty, on display, we should show the short title
+  * If this field is empty, on display, we should show the browser title
 * **Max Characters:** 100
 * **Tooltip Text:** A shortened version of the title, for use in cards and lists. If left blank, short title will display instead.
-* **Cardinality:** 1
-* **Translatable:** Yes
-
-### Browser Title 
-Used as a part of the <title>
-* **Field Name:** field_browser_title
-* **Label:** Browser Title
-* **Type:** Text (plain)
-* Not required
-  * If this field is empty, on display, we should show the short title
-* **Max Characters:** 100
-* **Tooltip Text:** A shortened version of the title. Site name is automatically appended (Browser Title - National Cancer Institute). [Displays in: internal and external search results, browser tabs. SEO best practice: max 42 characters including spaces]
 * **Cardinality:** 1
 * **Translatable:** Yes
 
@@ -57,7 +45,7 @@ Used for SEO (this would be different from description, since it's for advertisi
 * **Label:** Meta Description
 * **Type:** Text (plain)
 * **Required**: Yes
-* **Max Characters:** 320
+* **Max Characters:** 600
 * **Tooltip Text:** Succinct description of the page content. [Displays in: internal and external search results. SEO best practice: Max 320 characters, most important information should be in the first 150 characters] 
 * Validation Rules:
   * No HTML allowed in this field
