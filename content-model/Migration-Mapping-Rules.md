@@ -30,6 +30,21 @@ The issue is that IAs are finding these may not be detailed enough for Section N
 * Exclude from Search goes to [Search-Engine-Restrictions](Common-Fields#Search-Engine-Restrictions)
 * Keywords goes to Syndication Keywords
 
+## Titles
+* Browser Title should be required
+Display Rules:
+* Card Title - display card title. If no card title, display browser title.
+* Browser Title - display browser title (this is now required)
+* OG: Title - display Browser Title
+
+| Percussion                               | Migration Rule                       |
+|------------------------------------------|--------------------------------------|
+| Short Title                              | Short --> Browser                    |
+| Short Title & Browser Title              | Short --> Card & Browser --> Browser |
+| Short Title & Card Title                 | Short --> Browser & Card --> Card    |
+| Short Title, Browser Title, & Card Title | Browser --> Browser & Card --> Card  |
+
+
 ## Infographic
   * For infographics - there are currently glo images slotted to the infographics for the different crops.  These will migrate to promotional image field on the infographic.
 
