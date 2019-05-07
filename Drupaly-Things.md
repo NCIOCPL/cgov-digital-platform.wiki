@@ -24,7 +24,7 @@ ASIDE: This interface has a close friend, [OutboundPathProcessorInterface](https
 
 A route primarily has 2 things:
 1. A pattern to match against a requested URL, e.g. /node/<NODE_ID_HERE> (or more correctly /node/{node})
-2. A controller to handle the requested URL if the pattern matches.
+2. A controller (and its method) to handle the requested URL if the pattern matches.
 
 Additionally it also defines things like what roles can access the route, what parameters are expected, etc.
 
@@ -36,4 +36,9 @@ Routes can be defined and manipulated by:
     |
     V
 
+**[Controllers](https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Controller%21ControllerBase.php/class/ControllerBase/8.7.x)**
+
+(NOTE: I linked to ControllerBase, but you probably can find a better base.)
+
+In a route definition, a controller class is defined with the method that will be used to handle the request. These methods usually return a render array that is passed to the drupal renderer to handle the rendering of the page and response. A Controller can also return a [Symfony Response](https://api.drupal.org/api/drupal/vendor%21symfony%21http-foundation%21Response.php/class/Response/8.7.x) if your controller is going to handle a raw response.
 
