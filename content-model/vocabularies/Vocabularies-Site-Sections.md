@@ -26,7 +26,7 @@ This is the name field
 * Migration Rule: This is the unique name within the system TBD
 
 ### Navigation Label Override 
-Used as an override to the Navigation Name, to be displayed in the left navigation
+Used as an override to the Navigation Name, to be displayed in the left navigation and breadcrumb
 * **Field Name:** navigation_label
 * **Label:** Navigation Label
 * **Type:** Text (plain)
