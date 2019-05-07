@@ -17,8 +17,8 @@ Examples of InboundPathProcessors are:
 
 ASIDE: This interface has a close friend, [OutboundPathProcessorInterface](https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21PathProcessor%21OutboundPathProcessorInterface.php/interface/uses/OutboundPathProcessorInterface/8.7.x). OutboundPathProcessorInterface manipulates URLs when the URL Generator is used in methods like `$entity->toUrl()`. If you look at the InboundPathProcessors listed above, you will see they also implement the OutboundPathProcessorInterface as well. This makes sense as the PathProcessorAlias has a job to ensure any request to generate a URL that has an alias should use the alias instead of the raw URL (e.g. /node/123).
 
-   |
-   V
+    |
+    V
 
 **[Route](https://api.drupal.org/api/drupal/vendor!symfony!routing!Route.php/class/Route/8.2.x)**
 
@@ -33,7 +33,7 @@ Routes can be defined and manipulated by:
 2. Implementing a [RouteSubscriber](https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Routing%21RouteSubscriberBase.php/class/RouteSubscriberBase/8.7.x) (Definition & Alteration)
 3. *...others?*
 
-   |
-   V
+    |
+    V
 
 
