@@ -34,7 +34,7 @@ Used in feature and thumbnail cards
 * Not required
   * If this field is empty, on display, we should show the browser title
 * **Max Characters:** 100
-* **Tooltip Text:** A shortened version of the title, for use in cards and lists. If left blank, short title will display instead.
+* **Tooltip Text:** A shortened version of the title, for use in cards and lists. If left blank, browser title will display instead.
 * **Cardinality:** 1
 * **Translatable:** Yes
 
