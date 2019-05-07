@@ -8,6 +8,7 @@ The exact order of things below is a little fuzzy, but this is in general what h
     V
 
 **[Inbound Path Processors](https://api.drupal.org/api/drupal/core!lib!Drupal!Core!PathProcessor!InboundPathProcessorInterface.php/interface/implements/InboundPathProcessorInterface/8.7.x)**
+
 This manipulates the Requested URL into a URL that matches a Route. The main method is the processInbound that takes the requested path and request object, and returns the path that should be used. These classes are services and are identified as InboundPathProcessors by a `path_processor_inbound` tag. The priority can be set allowing you to process a URL earlier in the process, or after something.
 
 Examples of InboundPathProcessors are:
@@ -20,6 +21,7 @@ ASIDE: This interface has a close friend, [OutboundPathProcessorInterface](https
    V
 
 **[Route](https://api.drupal.org/api/drupal/vendor!symfony!routing!Route.php/class/Route/8.2.x)**
+
 A route primarily has 2 things:
 1. A pattern to match against a requested URL, e.g. /node/<NODE_ID_HERE> (or more correctly /node/{node})
 2. A controller to handle the requested URL if the pattern matches.
