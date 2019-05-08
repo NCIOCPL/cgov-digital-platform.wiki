@@ -22,7 +22,7 @@ Used as a part of the <title>
 * **Type:** Text (plain)
 * Required
 * **Max Characters:** 100
-* **Tooltip Text:** A shortened version of the title. Site name is automatically appended (Browser Title - National Cancer Institute). [Displays in: internal and external search results, browser tabs. SEO best practice: max 42 characters including spaces]
+* **Tooltip Text:** Browser title for the page. Site name is automatically appended (Browser Title - National Cancer Institute) [Displays in: internal and external search results, browser tabs, social media sharing, and when card title is blank. SEO best practice - 42 characters including spaces]
 * **Cardinality:** 1
 * **Translatable:** Yes
 
