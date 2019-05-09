@@ -46,25 +46,7 @@ The profile will be based on minimal, pulling in things from standard and lightn
 | admin_toolbar_tools | contrib | - | add more toolbar functionality |
 
 
-### Custom Modules
-A modules should follow the Drupal standards for a folder structure. When Parent Module is listed in the table below, then that child module will be placed in the parent module's `<parent>/modules` directory. **Content types should be broken out into their own modules to allow for easier configuration management.** If a content type will be used on every site, then its parent should be cgov_core.
 
-| Module      | Parent Module | Description  |
-| ----------- | ------------- | ------------ |
-| cgov_core | | Core module containing shared configuration (fields, workflow, display modes, etc) |
-| cgov_article | cgov_core | Article Content Type |
-| cgov_home_landing | cgov_core | Home and Landing Page Content Types |
-| cgov_blogs | TBD | This contains blog posts & series and all the functionality around them |
-| cgov_factsheet | TBD | This contains the factsheet, it is also TBD depending on requirements and if it can merge with article. **NOTE:** This may be cgov only, or it may go into core. |
-| cgov_infographic | TBD | Infographic |
-| cgov_events | TBD | event content types, and whatever they may need |
-| cgov_biography | TBD | biography content type |
-| cgov_supporting_media | TBD | The platform's supporting items like Video Playlists & Image Carousels |
-| cgov_application_module | TBD | Base constructs for building App modules. |
-| cgov_form | TBD | Content forms for building contact us pages |
-| pdq_core | cgov_core | Provides shared configuration (fields, workflow, etc) for PDQ Content types |
-| pdq_cancer_information_summary | | [PDQ Cancer Information Summary](Content-Type-PDQ-Cancer-Information-Summary) content type |
-| pdq_drug_information_summary | | [PDQ Drug Information Summary](Content-Type-PDQ-Drug-Info-Summary) content type |
 
 ### Required Themes
 * seven (admin)
