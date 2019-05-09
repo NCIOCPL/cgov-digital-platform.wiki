@@ -20,7 +20,6 @@ Pathway to specific cancer type information for patients and health professional
 ### Common Fields
 * [Site Section](Vocabularies-Site-Sections)
 * [Page Title](Common-Fields#Page-Title)
-* [Short Title](Common-Fields#Short-Title)
 * [Card Title](Common-Fields#Card-Title)
 * [Browser Title](Common-Fields#Browser-Title)
 * [Meta Description](Common-Fields#Meta-Description)
@@ -435,7 +434,6 @@ How the fields should display on the form
 * Language Dropdown
 * Page Title
 * Browser Title
-* Short Title
 * Card Title
 * Meta Description
 * List Description
