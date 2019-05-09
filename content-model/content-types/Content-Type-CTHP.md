@@ -325,7 +325,7 @@ paragraph field that holds CTHP Cards
     * Display the title as "Investigación" for a spanish CTHP
   * Display the top 4 items that have been added to the selected Cancer Research Page
     * Display as many as are available (either 1, 2, or 3) if 4 items have not been added
-    * Display the Short Title for each item from the Cancer Research content type on the Research Card
+    * Display the Page Title for each item from the Cancer Research content type on the Research Card
     * Display a hardcoded "View more research" link below the items on the Research card that links to the Cancer Research Page
       * Display the link as "Ver más investigaciones" when viewing a spanish CTHP
     * Display the card as blank if no items have been added to the Cancer Research content type
