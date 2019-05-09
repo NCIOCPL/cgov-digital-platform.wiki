@@ -13,7 +13,6 @@ Landing page for lower-level content, which helps users navigate to child sectio
 ## Fields
 ### Common Fields
 * [Page Title](Common-Fields#Page-Title)
-* [Short Title](Common-Fields#Short-Title)
 * [Card Title](Common-Fields#Card-Title)
 * [Browser Title](Common-Fields#Browser-Title)
 * [Meta Description](Common-Fields#Meta-Description)
@@ -176,9 +175,8 @@ How the fields should display on the form
 * Site Section
 * Pretty URL
 * Page Title
-* Short Title
-* Card Title
 * Browser Title
+* Card Title
 * Meta Description
 * List Description
 * Feature Card Description
