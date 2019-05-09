@@ -1,6 +1,6 @@
 Each module should contain only the functionality necessary for providing a feature to the site. A feature could be a content type, or a shared element such as site hierarchy. It is important that we keep these components separated as some sites may not need all the functionality and we need to be able to enable or disable those modules without causing other modules to fail.
 
-# Custom Modules
+# Platform Modules
 A modules should follow the Drupal standards for a folder structure. 
 
 | Module      | Description  |
