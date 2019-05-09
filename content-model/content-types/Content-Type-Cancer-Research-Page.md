@@ -15,7 +15,6 @@ Serves as a listing page for research articles on a specific type of cancer, whi
 ### Common Fields
 * [Site Sections](Vocabularies-Site-Sections)
 * [Page Title](Common-Fields#Page-Title)
-* [Short Title](Common-Fields#Short-Title)
 * [Card Title](Common-Fields#Card-Title)
 * [Browser Title](Common-Fields#Browser-Title)
 * [Meta Description](Common-Fields#Meta-Description)
@@ -46,7 +45,6 @@ Serves as a listing page for research articles on a specific type of cancer, whi
 How the fields should display on the form (note: placement of Site Section and Pretty URL within the form fields is intentional. With these site sections, the Page Title will provide users with better context of where this page lives) 
 * Language Dropdown
 * Page Title
-* Short Title
 * Browser Title
 * Card Title
 * Meta Description
