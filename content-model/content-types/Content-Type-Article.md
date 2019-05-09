@@ -20,9 +20,8 @@ An information-rich content page that supports some structured information, like
 ### Common Fields
 * [Site Section](Vocabularies-Site-Sections)
 * [Page Title](Common-Fields#Page-Title)
-* [Short Title](Common-Fields#Short-Title)
-* [Card Title](Common-Fields#Card-Title)
 * [Browser Title](Common-Fields#Browser-Title)
+* [Card Title](Common-Fields#Card-Title)
 * [Meta Description](Common-Fields#Meta-Description)
 * [List Description](Common-Fields#List-Description)
 * [Feature Card Description](Common-Fields#Feature-Card-Description)
@@ -82,7 +81,6 @@ How the fields should display on the form
 * Site Section
 * Pretty URL
 * Page Title
-* Short Title
 * Browser Title
 * Card Title
 * Meta Description
