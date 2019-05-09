@@ -13,7 +13,6 @@ An entry posted to a specific blog series. Typically, blogs are updated regularl
 ## Fields
 ### Common Fields
 * [Page Title](Common-Fields#Page-Title)
-* [Short Title](Common-Fields#Short-Title)
 * [Card Title](Common-Fields#Card-Title)
 * [Browser Title](Common-Fields#Browser-Title)
 * [Meta Description](Common-Fields#Meta-Description)
@@ -78,7 +77,6 @@ How the fields should display on the form
 * Language
 * Pretty URL
 * Page Title
-* Short Title
 * Browser Title
 * Card Title
 * Meta Description
