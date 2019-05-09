@@ -10,7 +10,6 @@ A page to provide specific information about an event, including date(s), time, 
 ### Common Fields
 Common Fields:
 * [Event Title](Common-Fields#Page-Title)
-* [Short Title](Common-Fields#Short-Title)
 * [Card Title](Common-Fields#Card-Title)
 * [Browser Title](Common-Fields#Browser-Title)
 * [Meta Description](Common-Fields#Meta-Description)
@@ -106,9 +105,8 @@ This should be an h4. If nothing is in this field, do not display (and adjust sp
 * Site Section
 * Pretty URL
 * Event Title
-* Short Title
-* Card Title
 * Browser Title
+* Card Title
 * Meta Description
 * List Description
 * Feature Card Description
