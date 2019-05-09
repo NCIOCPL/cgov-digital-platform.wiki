@@ -13,7 +13,6 @@ Media type for visual representations of information and data. This content type
 ## Fields
 ### Common Fields
 * [Page Title](Common-Fields#page-title)
-* [Short Title](Common-Fields#short-title)
 * [Card Title](Common-Fields#card-title)
 * [Browser Title](Common-Fields#browser-title)
 * [Meta Description](Common-Fields#Meta-Description)
@@ -80,7 +79,6 @@ Media type for visual representations of information and data. This content type
 * Site Section
 * Pretty URL
 * Name/Title
-* Short Title
 * Browser Title
 * Card Title
 * Meta Description
