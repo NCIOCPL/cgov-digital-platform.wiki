@@ -6,7 +6,7 @@ A modules should follow the Drupal standards for a folder structure.
 | Module      | Description  |
 | ----------- | ------------ |
 | cgov_core | Key module containing global shared configuration (e.g. workflow) and node specific configuration (shared field storage, display modes, etc) |
-| cgov_core | Key module containing media specific configuration (shared field storage, display modes, etc)  |
+| cgov_media | Key module containing media specific configuration (shared field storage, display modes, etc)  |
 | cgov_article | Article Content Type |
 | cgov_home_landing | Home and Landing Page Content Types |
 | cgov_blogs | This contains blog posts & series and all the functionality around them |
