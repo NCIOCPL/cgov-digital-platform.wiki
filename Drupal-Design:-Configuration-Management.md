@@ -1,9 +1,10 @@
-The profile's initial configuration will be managed in modules. This configuration is used only one time - when a site is installed. Additional changes after that point are not reflected in the configuration. When modifying the configuration, the module's config/install files must be updated to reflect the change for new sites, AS WELL AS modify the module's install file's update hook to modify existing sites.
+As noted in [Module Design](Drupal-Design-Module-Design), a module should only contain the code and configuration required by that feature.
 
 ## Exceptions to Configuration Files
-There are a number of cases where we cannot, or should not, set options in the configuration files directly.
+There are a number of cases where we cannot, or should not, set options in the configuration files directly. This is because circular dependencies will be introduced, OR the config that is being updated no longer allows us to separate functional pieces.
 
-### Entity Reference Fields
+### Entity Reference (ER) Fields
+When attaching an ER field to an entity (`field.field...yml`) the UI forces you to select the bundle types that are allowed. Doing so makes the ER field dependent on those bundles, and that is problematic as it can lead to circular dependencies.
 
 ### Role Permissions
 Role permissions should be attached to roles in the module.install file with `hook_install`. The Cgov tools has a helper function that can help with this. An example of what to do in the hook is below.
