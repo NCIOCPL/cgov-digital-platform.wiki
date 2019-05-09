@@ -11,7 +11,6 @@ A page to display cancer center information.
 ## Fields
 ### Common Fields
 * [Site Section](Vocabularies-Site-Sections)
-* [Short Title](Common-Fields#Short-Title)
 * [Card Title](Common-Fields#Card-Title)
 * [Browser Title](Common-Fields#Browser-Title)
 * [Meta Description](Common-Fields#Meta-Description)
@@ -201,9 +200,8 @@ Displays below title of page (institution name). See wireframe link at the botto
 * Site Section
 * Institution Name
 * Sort Title
-* Short Title
-* Card Title
 * Browser Title
+* Card Title
 * Meta Description
 * List Description
 * Feature Card Description
