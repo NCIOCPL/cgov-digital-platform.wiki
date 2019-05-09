@@ -8,7 +8,6 @@ Official newsworthy statement issued from the National Cancer Institute.
 ## Fields
 ### Common Fields
 * [Page Title](Common-Fields#Page-Title)
-* [Short Title](Common-Fields#Short-Title)
 * [Card Title](Common-Fields#Card-Title)
 * [Browser Title](Common-Fields#Browser-Title)
 * [Meta Description](Common-Fields#Meta-Description)
@@ -76,7 +75,6 @@ How the fields should display on the form
 * Page Title
 * Subtitle
 * Press Release Type
-* Short Title
 * Browser Title
 * Card Title
 * Meta Description
@@ -96,6 +94,7 @@ How the fields should display on the form
 Press Release listing page: https://hzgfzw.axshare.com/#g=1&p=press_release_listing_page 
 
 ## Deprecated Fields
+* Short Title
 * Sort Date
 * Tag Cloud
 * Search Filter Tag
