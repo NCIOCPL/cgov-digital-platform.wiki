@@ -99,7 +99,7 @@ if(!class_exists('SamlSecrets')) {
 
 This is a self-signed SSL certificate, used for signing SAML login requests. (This is separate from the certificate for HTTPS.)
 
-In `/mnt/files/$AH_SITE_GROUP.$AH_SITE_ENVIRONMENT/saml-certificate`, execute the command:
+In `/mnt/files/$AH_SITE_GROUP.$AH_SITE_ENVIRONMENT/saml/certificate`, execute the command:
 
 ```
 openssl req -x509 -sha256 -nodes -days 3652 -newkey rsa:2048 -keyout saml.pem -out saml.crt
