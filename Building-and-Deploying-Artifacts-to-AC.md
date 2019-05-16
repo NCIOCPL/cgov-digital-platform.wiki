@@ -20,6 +20,7 @@ High-level Process
    * You should see a new environment card appear on the list of environments. It will have a spinning arrow and be mostly white. It is provisioning and you can see the "status" in the Task Log under the Environment cards.
 6. Wait for the environment to finish spinning up.
 7. Click on the environment card.
+1. Click on Variables > Add Environment Variable, and add the `PDQ_IMPORTER_PASS` variable if you need the CDR to connect to your ODE.
 8. Scroll down to the SSH URL and copy it out.
 9. Open a command prompt and ssh into the server.
    1. `cd ~`
