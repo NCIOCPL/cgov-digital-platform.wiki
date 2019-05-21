@@ -20,3 +20,19 @@
 ## Biography Images to Media Library
 
 * For biographies, the image in img1 need to be imported into the media library, and mapped to the new biography field_image_promotional field. 
+
+
+## Create new taxonomies for Biographies and Events
+* The biography Campus is a drop down and the event Venue is an autocomplete. Please set up taxonomies for both: 
+
+Event Venues
+	- NCI Shady Grove
+	- NIH Bethesda
+	- NCI Frederick 
+	- NCI Advanced Technology Research Facility
+
+Biography Campus
+	- NCI Shady Grove Campus
+	- NIH Bethesda Campus
+	- NCI Frederick Campus
+NCI Advanced Technology Research Facility
