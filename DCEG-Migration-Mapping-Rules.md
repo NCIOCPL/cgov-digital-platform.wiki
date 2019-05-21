@@ -26,13 +26,13 @@
 * The biography Campus is a drop down and the event Venue is an autocomplete. Please set up taxonomies for both: 
 
 Event Venues
-	- NCI Shady Grove
-	- NIH Bethesda
-	- NCI Frederick 
-	- NCI Advanced Technology Research Facility
+* NCI Shady Grove
+* NIH Bethesda
+* NCI Frederick 
+* NCI Advanced Technology Research Facility
 
 Biography Campus
-	- NCI Shady Grove Campus
-	- NIH Bethesda Campus
-	- NCI Frederick Campus
-NCI Advanced Technology Research Facility
+* NCI Shady Grove Campus
+* NIH Bethesda Campus
+* NCI Frederick Campus
+* NCI Advanced Technology Research Facility
