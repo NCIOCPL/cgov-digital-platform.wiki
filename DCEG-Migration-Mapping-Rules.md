@@ -4,6 +4,7 @@
 
 ***
 
+## Lists migrating to mini Landing
 
 * For content items with one or more genList slotted in to the body that are migrating to Mini Landing Page, the lists should become lists on the new mini landing page.
   * Depending on the template the list is using, the "title" field of the content item should or shouldn't import, and the list style should change. 
@@ -14,9 +15,12 @@
 
 
 ***
+## GenContent Slotted to Content Block
 
 * For content that has a genContentBlock slotted into genSlotBody and is becoming a Mini Landing Page, the content of the genContentBlock should become a content block on the new page, in the first position. 
 
 ***
+
+## Biography Images to Media Library
 
 * For biographies, the image in img1 need to be imported into the media library, and mapped to the new biography field_image_promotional field. 
