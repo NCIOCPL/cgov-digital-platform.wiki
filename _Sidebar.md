@@ -13,7 +13,7 @@
   * [WYSIWYG Fields](Common-Fields-WYSIWYG)
   * [PDQ Common Fields](PDQ-Common-Fields)
   * [Migration Mapping Rules](Migration-Mapping-Rules)
-  * [DCEG Migration Mapping Ruless](DCEG-Migration-Mapping-Rules)
+  * [DCEG Migration Mapping Rules](DCEG-Migration-Mapping-Rules)
   * [Editorial Workflow](Editorial-Workflow)
 * [Vocabularies: Site Sections](Vocabularies-Site-Sections)
 * [Glossifier](Populating-the-glossifier-information)
