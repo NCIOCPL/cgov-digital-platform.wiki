@@ -16,3 +16,7 @@
 ***
 
 * For content that has a genContentBlock slotted into genSlotBody and is becoming a Mini Landing Page, the content of the genContentBlock should become a content block on the new page, in the first position. 
+
+***
+
+* For biographies, the image in img1 need to be imported into the media library, and mapped to the new biography field_image_promotional field. 
