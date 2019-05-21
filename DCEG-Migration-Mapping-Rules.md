@@ -2,8 +2,6 @@
   * The Information for Journalists content block (content ID: 303494) should migrate to field_bio_press_info on the Biography content type only. Any Biography that this content block is used on should have field_bio_press_info selected as Display.
 
 
-***
-
 ## Lists migrating to mini Landing
 
 * For content items with one or more genList slotted in to the body that are migrating to Mini Landing Page, the lists should become lists on the new mini landing page.
@@ -14,12 +12,10 @@
     * genSnList_Wide_NoDesc( 1508) -  Compact list, import title
 
 
-***
 ## GenContent Slotted to Content Block
 
 * For content that has a genContentBlock slotted into genSlotBody and is becoming a Mini Landing Page, the content of the genContentBlock should become a content block on the new page, in the first position. 
 
-***
 
 ## Biography Images to Media Library
 
