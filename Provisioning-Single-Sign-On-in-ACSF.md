@@ -21,5 +21,33 @@
 ## Creating the metadata file
 
 ```
-
+<?xml version="1.0"?>
+<md:EntityDescriptor xmlns:md="urn:oasis:names:tc:SAML:2.0:metadata" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" entityID="https://www-test-ac.cancer.gov/simplesaml/module.php/saml/sp/metadata.php/cancergov-sp">
+  <md:SPSSODescriptor protocolSupportEnumeration="urn:oasis:names:tc:SAML:2.0:protocol urn:oasis:names:tc:SAML:1.1:protocol">
+    <md:KeyDescriptor use="signing">
+      <ds:KeyInfo xmlns:ds="http://www.w3.org/2000/09/xmldsig#">
+        <ds:X509Data>
+          <ds:X509Certificate><<CERT>></ds:X509Certificate>
+        </ds:X509Data>
+      </ds:KeyInfo>
+    </md:KeyDescriptor>
+    <md:KeyDescriptor use="encryption">
+      <ds:KeyInfo xmlns:ds="http://www.w3.org/2000/09/xmldsig#">
+        <ds:X509Data>
+          <ds:X509Certificate><<CERT>></ds:X509Certificate>
+        </ds:X509Data>
+      </ds:KeyInfo>
+    </md:KeyDescriptor>
+    <md:SingleLogoutService Binding="urn:oasis:names:tc:SAML:2.0:bindings:HTTP-Redirect" Location="https://<<HOST>>.cancer.gov/simplesaml/module.php/saml/sp/saml2-logout.php/cancergov-sp"/>
+    <md:SingleLogoutService Binding="urn:oasis:names:tc:SAML:2.0:bindings:SOAP" Location="https://<<HOST>>.cancer.gov/simplesaml/module.php/saml/sp/saml2-logout.php/cancergov-sp"/>
+    <md:AssertionConsumerService Binding="urn:oasis:names:tc:SAML:2.0:bindings:HTTP-POST" Location="https://<<HOST>>.cancer.gov/simplesaml/module.php/saml/sp/saml2-acs.php/cancergov-sp" index="0"/>
+    <md:AssertionConsumerService Binding="urn:oasis:names:tc:SAML:1.0:profiles:browser-post" Location="https://<<HOST>>.cancer.gov/simplesaml/module.php/saml/sp/saml1-acs.php/cancergov-sp" index="1"/>
+    <md:AssertionConsumerService Binding="urn:oasis:names:tc:SAML:2.0:bindings:HTTP-Artifact" Location="https://<<HOST>>.cancer.gov/simplesaml/module.php/saml/sp/saml2-acs.php/cancergov-sp" index="2"/>
+    <md:AssertionConsumerService Binding="urn:oasis:names:tc:SAML:1.0:profiles:artifact-01" Location="https://<<HOST>>.cancer.gov/simplesaml/module.php/saml/sp/saml1-acs.php/cancergov-sp/artifact" index="3"/>
+  </md:SPSSODescriptor>
+  <md:ContactPerson contactType="technical">
+    <md:GivenName>OCPL App Alerts</md:GivenName>
+    <md:EmailAddress><<EMAIL>></md:EmailAddress>
+  </md:ContactPerson>
+</md:EntityDescriptor>
 ```
