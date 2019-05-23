@@ -421,6 +421,26 @@ paragraph field that holds CTHP Cards
     * **Tooltip Text:**
     * **Cardinality:** 1
     * **Translatable:** Yes
+* **Display Rules:**
+  * If video is added only (no target URL s provided, 
+    * display the video (plays inline)
+    * link with arrow to cgov video page
+    * displays feature card description of video page, unless an override description is provided (in which case the override desc displays instead)
+  * Video is added with an override description. The target URL is an external link without a description. The card should
+    * display the video (plays inline)
+    * display the override video description provided 
+    * link with arrow to the external URL
+    * display the blue exit disclaimer icon (within the card description)
+  * Video is added with an override description. The target URL is an external link with a description. The card should 
+    * display the video (plays inline)
+    * display the override video description provided
+    * link with arrow to the external URL
+    * display the blue exit disclaimer icon (within the card description)
+  * Video is added without an override description (note: the video page has a feature card description). The target URL is an external link without a description. The card should
+    * display the video (plays inline)
+    * display no description (there's no entity to pull)
+    * link with arrow to the external URL
+    * display the blue exit disclaimer icon (within the empty card description)
 
 #### CTHP Block Card
 * **Field Name:** cgov_cthp_block_card
