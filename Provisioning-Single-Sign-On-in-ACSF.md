@@ -23,9 +23,9 @@
 The metadata file is an ordinary XML file.
 
 Using the template below.
-* Replace `<<CERT>>` (it appears twice) with the contents of the signing certifcate's `saml.crt` file.
-* Replace `<<HOST>>` (it appears six times) with the new systems's hostname (e.g. `www-test-ac`).
-* Replace `<<EMAIL>>` (it appears once) with the SMTP address (name@domain.gov) for the OCPL Application Alerts distribution.
+* Replace `<<CERT>>` (two instances) with the contents of the signing certifcate's `saml.crt` file.
+* Replace `<<HOST>>` (six instances) with the new systems's hostname (e.g. `www-test-ac`).
+* Replace `<<EMAIL>>` (one instance) with the SMTP address (name@domain.gov) for the OCPL Application Alerts distribution.
 
 ```xml
 <?xml version="1.0"?>
