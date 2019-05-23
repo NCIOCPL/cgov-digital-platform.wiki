@@ -1,5 +1,3 @@
-_This needs to be fleshed out._
-
 1. Create metadata
    * [Create a signing certificate](Single-Sign-On-Deployment#create-the-signing-certificate)
    * [Create a file containing the metadata](#creating-the-metadata-file).
@@ -12,6 +10,8 @@ _This needs to be fleshed out._
    * **FUTURE** Is there a way for us to verify configuration before the site is provisioned?
 1. Provision new site.
 
+## Related
+* [Detailed SSO setup/deployment steps](Single Sign On Deployment)
 
 ## Why does the "Recommended SP Session Duration" need to be set to omit the “use assertion validity”?
 * By default, NIH Login sends a `SessionNotOnOrAfter` value as part of the SAML response.
