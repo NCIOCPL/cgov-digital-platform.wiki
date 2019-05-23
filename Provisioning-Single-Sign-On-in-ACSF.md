@@ -11,7 +11,7 @@
 1. Provision new site.
 
 ## Related
-* [Detailed SSO setup/deployment steps](Single Sign On Deployment)
+* [Detailed SSO setup/deployment steps](Single-Sign-On-Deployment#create-the-signing-certificate)
 
 ## Why does the "Recommended SP Session Duration" need to be set to omit the “use assertion validity”?
 * By default, NIH Login sends a `SessionNotOnOrAfter` value as part of the SAML response.
