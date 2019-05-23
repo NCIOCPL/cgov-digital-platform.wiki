@@ -24,6 +24,7 @@
   * [Page Options](Page-Options)
   * [Date Display Rules](Date-Displays)
   * [Metadata](Metadata-Generation)
+  * [404 Pages](404-Pages)
 * Drupal Implementation Design
   * [Overview](Drupal-Design-Overview)
   * [Installation Profiles](Drupal-Design-Installation-Profiles)
