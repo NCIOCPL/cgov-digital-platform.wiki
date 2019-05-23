@@ -431,6 +431,11 @@ paragraph field that holds CTHP Cards
     * display the override video description provided 
     * link with arrow to the external URL
     * display the blue exit disclaimer icon (within the card description)
+  * Video is added without an override description. The target URL is an external link with a description. The card should
+    * display the video (plays inline)
+    * display the external link description provided
+    * link with arrow to the external URL
+    * display the blue exit disclaimer icon (within the card description)
   * Video is added with an override description. The target URL is an external link with a description. The card should 
     * display the video (plays inline)
     * display the override video description provided
