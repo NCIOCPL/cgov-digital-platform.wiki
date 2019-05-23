@@ -1,6 +1,6 @@
 1. Create metadata
    * [Create a signing certificate](Single-Sign-On-Deployment#create-the-signing-certificate)
-   * [Create a file containing the metadata](#creating-the-metadata-file).
+   * [Create a file containing the metadata](#creating-the-metadata-file) (see below).
 1. Submit a Login Service Request to the [NIH Login Team](https://auth.nih.gov/docs/)
    * [Instructions](https://auth.nih.gov/docs/lsrhelp.pdf)
    * Submit the ticket via [https://myitsm.nih.gov/](https://myitsm.nih.gov/)
@@ -20,7 +20,14 @@
 
 ## Creating the metadata file
 
-```
+The metadata file is an ordinary XML file.
+
+Using the template below.
+* Replace `<<CERT>>` (it appears twice) with the contents of the signing certifcate's `saml.crt` file.
+* Replace `<<HOST>>` (it appears six times) with the new systems's hostname (e.g. `www-test-ac`).
+* Replace `<<EMAIL>>` (it appears once) with the SMTP address (name@domain.gov) for the OCPL Application Alerts distribution.
+
+```xml
 <?xml version="1.0"?>
 <md:EntityDescriptor xmlns:md="urn:oasis:names:tc:SAML:2.0:metadata" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" entityID="https://www-test-ac.cancer.gov/simplesaml/module.php/saml/sp/metadata.php/cancergov-sp">
   <md:SPSSODescriptor protocolSupportEnumeration="urn:oasis:names:tc:SAML:2.0:protocol urn:oasis:names:tc:SAML:1.1:protocol">
