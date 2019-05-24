@@ -1,4 +1,6 @@
-## Features Module
+# Overview
+
+# Features Module
 The features module enables the capture and management of features in Drupal. A feature is a collection of Drupal entities which taken together satisfy a certain use-case.
 
 Features provides a UI and API for taking different site building components from modules with exportables and bundling them together in a single feature module. A feature module is like any other Drupal module except that it contains additional information in its info file so that configuration can be checked, updated, or reverted programmatically.
@@ -8,10 +10,12 @@ Features will be used to manage configuration for "features" for the profile. Th
 **Module Link:**
  https://www.drupal.org/project/features
 
-### General configuration information
+## General configuration information
 
 
-### Steps to Enable Features for a Module
+## Steps to Enable Features for a Module
+As noted in [Module Design](Drupal-Design-Module-Design), a module should only contain the code and configuration required by that feature.
+
 1. Add a new file to the module called \<modulename\>.features.yml
     1. This file should contain 1 line: `bundle: cgov`
 2. Update <modulename>.info.yml and remove “CGov” from name
@@ -21,19 +25,19 @@ Features will be used to manage configuration for "features" for the profile. Th
 6. Review configuration changes and dependency updates. Resolve conflicts if circular dependencies are introduced. 
 7. 
 
-### How to re-export a module
+## How to re-export a module
 
 
 
-As noted in [Module Design](Drupal-Design-Module-Design), a module should only contain the code and configuration required by that feature.
 
-## Exceptions to Configuration Files
+
+# Exceptions to Configuration Files
 There are a number of cases where we cannot, or should not, set options in the configuration files directly. This is because circular dependencies will be introduced, OR the config that is being updated no longer allows us to separate functional pieces.
 
-### Entity Reference (ER) Fields
+## Entity Reference (ER) Fields
 When attaching an ER field to an entity (`field.field...yml`) the UI forces you to select the bundle types that are allowed. Doing so makes the ER field dependent on those bundles, and that is problematic as it can lead to circular dependencies.
 
-### Role Permissions
+## Role Permissions
 Role permissions should be attached to roles in the module.install file with `hook_install`. The Cgov tools has a helper function that can help with this. An example of what to do in the hook is below.
 
 ```php
@@ -117,4 +121,16 @@ class MyModuleTest extends KernelTestBase {
 }
 ```
 
-### Workflow
+## Workflow
+The workflow configuration (`workflow.workflow.*.yml`) contain the list of entities that participate in that workflow. This introduces circular dependencies into our configurations when creating modular features. So workflow configurations should never contain the list of entities, and instead, content types should attach themselves to the workflow on module installation.
+
+```php
+function my_module_install() {
+  $siteHelper = \Drupal::service('cgov_core.tools');
+    // editorial_workflow is our "normal" workflow. There are more specialized workflows,
+    // if your module uses a specialized workflow, then enter its machine name as the
+    // second argument.
+    $siteHelper->attachContentTypeToWorkflow('my_content_type', 'editorial_workflow'); 
+}
+```
+ 
