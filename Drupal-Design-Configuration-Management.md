@@ -16,12 +16,11 @@ Features will be used to manage configuration for "features" for the profile. Th
 ## Steps to Enable Features for a Module
 As noted in [Module Design](Drupal-Design-Module-Design), a module should only contain the code and configuration required by that feature.
 
-1. Add a new file to the module called \<modulename\>.features.yml
+1. Add a new file to the module called \<modulename\>.features.yml  (NOTE: This is not in config install!)
     1. This file should contain 1 line: `bundle: cgov`
 4. Clear Caches
 5. Export new feature to sync config: `drush features:export <modulename>`
 6. Review configuration changes and dependency updates. Resolve conflicts if circular dependencies are introduced. 
-7. 
 
 ## How to re-export a module
 
