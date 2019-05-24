@@ -6,7 +6,7 @@ Additionally, Acquia Cloud Site Factory uses installation profiles when creating
 ## Approach
 We will build our own profile based on vanilla Drupal core distribution, using Lightning as a reference. The reason is that while Lightning is very attractive, the update cycle does not align with this project and our proposed approach. We should use it as a reference in how it has built out a good editorial experience, but align to the Drupal core modules instead of deprecated third-party modules. (e.g. Panels) It should also be noted that the example, Panels, also does not support our requirements for workflow and translatability of content.
 
-## [Configuration Management](Drupal-Design-Configuration-Management)
+## [Configuration Management](Drupal-Design:-Configuration-Management)
 The profile's initial configuration will be managed in modules. This configuration is used only one time - when a site is installed. Additional changes after that point are not reflected in the configuration. When modifying the configuration, the module's config/install files must be updated to reflect the change *for new sites*, AS WELL AS modify the module's install file's update hook to modify *existing sites*.
 
 ## Profile Heirarchy
