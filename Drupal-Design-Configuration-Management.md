@@ -38,7 +38,15 @@ excluded:
 5. Export feature to sync config: `drush features:export <modulename>`
    * When it prompts you, "The extension <modulename> already exists at <path>", answer yes
 6. Review configuration changes and dependency updates. Resolve conflicts if circular dependencies are introduced. 
-   * This should have just re-exported the existing configs from `config/install`
+   * Things to look for:
+     * Did it remove the enforced dependency from a field.storage. config?
+       * It will do this if your module was missing a dependency
+     * 
+7. Final Test
+   1. Commit your changes
+   2. `blt cgov:reinstall`
+   3. Export feature to sync config: `drush features:export <modulename>`
+   4. `git status` -- There should be **NO** pending changes.
 
 ## How to re-export a module
 
