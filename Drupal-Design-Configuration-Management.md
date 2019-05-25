@@ -15,7 +15,12 @@ Features will be used to manage configuration for "features" for the profile. Th
 ## Steps to Enable a brand new module
 1. Create your module
 1. Add a new file to the module called \<modulename\>.features.yml  (NOTE: This is not in config install!)
-    1. This file should contain 1 line: `bundle: cgov`
+    1. This file just contain:
+```
+excluded:
+  - user.role.authenticated
+
+```
 1. Clear Caches
 1. Make all your config changes through the UI
 
@@ -23,9 +28,14 @@ Features will be used to manage configuration for "features" for the profile. Th
 As noted in [Module Design](Drupal-Design-Module-Design), a module should only contain the code and configuration required by that feature.
 
 1. Add a new file to the module called \<modulename\>.features.yml  (NOTE: This is not in config install!)
-    1. This file should contain 1 line: `bundle: cgov`
+    1. This file should contain
+```
+excluded:
+  - user.role.authenticated
+
+```
 4. Clear Caches
-5. Export new feature to sync config: `drush features:export <modulename>`
+5. Export feature to sync config: `drush features:export <modulename>`
    * When it prompts you, "The extension <modulename> already exists at <path>", answer yes
 6. Review configuration changes and dependency updates. Resolve conflicts if circular dependencies are introduced. 
    * This should have just re-exported the existing configs from `config/install`
