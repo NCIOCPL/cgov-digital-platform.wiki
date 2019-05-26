@@ -37,11 +37,12 @@ excluded:
 4. Clear Caches
 5. Export feature to sync config: `drush features:export <modulename>`
    * When it prompts you, "The extension <modulename> already exists at <path>", answer yes
-6. Review configuration changes and dependency updates. Resolve conflicts if circular dependencies are introduced. 
+6. Review configuration changes and dependency updates. Resolve conflicts if circular dependencies are introduced. Most configs it will just order things correctly, quote strings that need to be quoted, remove quotes from things that are not to be quoted. Displays are the things that will change the most.
    * Things to look for:
      * Did it remove the enforced dependency from a field.storage. config?
        * It will do this if your module was missing a dependency
-     * 
+     * Did it remove an entire config? 
+       * there was probably a missing dependency from the info.yml
 7. Final Test
    1. Commit your changes
    2. `blt cgov:reinstall`
