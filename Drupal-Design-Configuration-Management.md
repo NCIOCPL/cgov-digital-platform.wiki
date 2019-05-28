@@ -49,8 +49,18 @@ excluded:
    4. `git status` -- There should be **NO** pending changes.
 
 ## How to re-export a module
+It depends on if you are modifying existing configs, or new ones...
 
+### Modifying existing configs
+1. Modify your configs through the UI.
+2. Run `drush features:export <module>` - you should see changes to your configs in your `git status`
 
+### Modifying new configs
+1. Modify your configs through the UI.
+Two Options
+* Option 1.
+  2. Run `drush features:add <module> <config>` -- so this is a rough approximation of how it should work derived by reading the docs, which poorly document this. YMMV.
+* Option 2. Use the features UI. I tried this once, it changed 200+ configs, I did not try it again. We need to refine what our exclusions are for the project to exclude items shipped with core and third parties that we do not override. 
 
 
 
