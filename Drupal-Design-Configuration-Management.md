@@ -1,16 +1,15 @@
 # Overview
-
-# Features Module
-The features module enables the capture and management of features in Drupal. A feature is a collection of Drupal entities which taken together satisfy a certain use-case.
-
-Features provides a UI and API for taking different site building components from modules with exportables and bundling them together in a single feature module. A feature module is like any other Drupal module except that it contains additional information in its info file so that configuration can be checked, updated, or reverted programmatically.
+We will manage our configuration with the [features module](https://www.drupal.org/project/features). Features provides a UI and API for taking different site building components from modules with exportables and bundling them together in a single feature module. A feature module is like any other Drupal module except that it contains additional information in its info file so that configuration can be checked, updated, or reverted programmatically.
 
 Features will be used to manage configuration for "features" for the profile. This will provide a more streamlined way to export changes to configuration managed my your modules. The other benefit of features is that it will allow configuration updates to be imported once the repository moves from install to update.
 
-**Module Link:**
- https://www.drupal.org/project/features
+**As noted in [Module Design](Drupal-Design-Module-Design), a module should only contain the code and configuration required by that feature.**
 
-## General configuration information
+## Features Gotchas
+* No configuration translation support. We don't enable config_translate anyway.
+* If a module is not installed and you try and export, it will remove your configs. Don't do it.
+* We do not have it configured yet to completely handle additions of things like display views for a bundle. It will work in some cases, and not in others.
+* Dependency analysis and guessing through the UI can go horribly wrong.
 
 ## Steps to Enable a brand new module
 1. Create your module
@@ -23,9 +22,9 @@ excluded:
 ```
 1. Clear Caches
 1. Make all your config changes through the UI
+1. Use the features UI to add your configs.
 
 ## Steps to Enable Features for a legacy Module
-As noted in [Module Design](Drupal-Design-Module-Design), a module should only contain the code and configuration required by that feature.
 
 1. Add a new file to the module called \<modulename\>.features.yml  (NOTE: This is not in config install!)
     1. This file should contain
