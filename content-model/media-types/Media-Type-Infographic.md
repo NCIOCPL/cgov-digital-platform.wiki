@@ -26,6 +26,7 @@ Media type for visual representations of information and data. This content type
 * [Body](Common-Fields#body)
 * [Promotional Image](Common-Fields#promotional-image)
 * [Public Use Text](Common-Fields#Public-Use) - Defaults to checked
+* [Related Resources](Common-Fields#Related-Resources)
 * [Syndicate](Common-Fields#Syndicate) - Defaults to unchecked 
 * [Syndication Keywords](Common-Fields#Syndication-Keywords)
 * [Search Engine Restrictions](Common-Fields#Search-Engine-Restrictions)
@@ -92,6 +93,7 @@ Media type for visual representations of information and data. This content type
 * Updated Date
 * Reviewed Date
 * Date Display Mode
+* Related Resources
 * Public Use
 * Syndicate
 * Syndication Keywords
