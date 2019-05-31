@@ -24,12 +24,12 @@ The metadata file is an ordinary XML file.
 
 Using the template below.
 * Replace `<<CERT>>` (two instances) with the contents of the signing certifcate's `saml.crt` file.
-* Replace `<<HOST>>` (six instances) with the new systems's hostname (e.g. `www-test-ac`).
+* Replace `<<HOST>>` (seven instances) with the new systems's hostname (e.g. `www-test-ac`).
 * Replace `<<EMAIL>>` (one instance) with the SMTP address (name@domain.gov) for the OCPL Application Alerts distribution.
 
 ```xml
 <?xml version="1.0"?>
-<md:EntityDescriptor xmlns:md="urn:oasis:names:tc:SAML:2.0:metadata" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" entityID="https://www-test-ac.cancer.gov/simplesaml/module.php/saml/sp/metadata.php/cancergov-sp">
+<md:EntityDescriptor xmlns:md="urn:oasis:names:tc:SAML:2.0:metadata" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" entityID="https://<<HOST>>.cancer.gov/simplesaml/module.php/saml/sp/metadata.php/cancergov-sp">
   <md:SPSSODescriptor protocolSupportEnumeration="urn:oasis:names:tc:SAML:2.0:protocol urn:oasis:names:tc:SAML:1.1:protocol">
     <md:KeyDescriptor use="signing">
       <ds:KeyInfo xmlns:ds="http://www.w3.org/2000/09/xmldsig#">
