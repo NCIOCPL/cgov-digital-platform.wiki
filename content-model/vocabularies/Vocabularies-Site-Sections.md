@@ -31,7 +31,7 @@ Used as an override to the Navigation Name, to be displayed in the left navigati
 * **Label:** Navigation Label
 * **Type:** Text (plain)
 * **Required:** No
-* **Max characters:** 75
+* **Max characters:** 100
 * **Tooltip Text:** Left navigation label to override the Navigation Name. 
 * **Cardinality:** 1
 * **Translatable:** No
