@@ -33,6 +33,14 @@ DRUSH_ALLOW_XDEBUG=1 drush [command]
 1. click the green arrow to start listening for debugging information
 1. load the page being debugged in your browser, adding `XDEBUG_SESSION_START=VSCODE` as a URL parameter
 
+# Debugging Drush on the Command Line
+
+1. Configure VSCode, then open go to /var/www in the container.
+1. Run `phpenmod -s cli xdebug` to enable the xdebug module for the command line.
+1. Set breakpoint and start listening for debugging.
+1. Run `DRUSH_ALLOW_XDEBUG=1 drush [command]` to start debugging.
+1. Run `phpdismod -s cli xdebug` to stop xdebug when done.
+
 # Configure PHPStorm
 
 See here: https://thecodingmachine.io/configuring-xdebug-phpstorm-docker
