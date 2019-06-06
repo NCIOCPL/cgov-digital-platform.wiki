@@ -68,3 +68,14 @@
 |~~PageNotFound.aspx~~|GET|√|
 |CTS.Print/GenCache|GET|√|
 |CTS.Print/Display|GET|√|
+
+# DCEG
+
+
+## Handlers
+
+| Path | Verb | Any path |
+|------|------|-----|
+|FormEmailerWithCaptcha.aspx|*|√|
+| SubscribeToListServ.aspx | POST |√|
+|/PublishedContent/List| GET | |
