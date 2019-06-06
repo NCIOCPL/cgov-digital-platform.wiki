@@ -54,7 +54,10 @@
 * /DrugDictionary.svc (questionable)
 * /DictionaryService.svc
 
-## Handlers
+## HTTP Modules
+* /clinicaltrials/NCT{\d+}
+
+## HTTP Handlers
 
 | Path | Verb | Any path |
 |------|------|-----|
@@ -71,8 +74,8 @@
 
 # DCEG
 
-* /search/
-* 
+* ~~/search/~~  (Sitewide search, ignore)
+* /news-events/linkage-newsletter/search-archive/results (Is this used? The search interface isn't used in the current revision of anything.)
 
 ## Handlers
 
