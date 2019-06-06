@@ -21,12 +21,13 @@ The issue is that IAs are finding these may not be detailed enough for Section N
 * These should all migrate in as lower case pretty URL name
  
 ## Descriptions
-* Meta-description goes to Meta-description
+* Meta-description goes to field_page_description (meta description)
   * If meta-description is empty, push long description to meta-description
-* Short description goes to Feature Card description
-* Long description goes to List description if:
-  * Long description was not used for the meta-description 
-  * **AND **the long description is not the exact same text as the meta-description
+* Short description goes to field_feature_card_description
+* Long description goes to field_list_description 
+  <!--- if:
+  * Long description was not used for the meta-description
+  * **AND **the long description is not the exact same text as the meta-description--->
 * Exclude from Search goes to [Search-Engine-Restrictions](Common-Fields#Search-Engine-Restrictions)
 * Keywords goes to Syndication Keywords
 
