@@ -22,7 +22,7 @@ The issue is that IAs are finding these may not be detailed enough for Section N
  
 ## Descriptions
 * Meta-description goes to field_page_description (meta description)
-  * If meta-description is empty, push long description to meta-description
+  * If meta-description is empty, push long description to field_page_description
 * Short description goes to field_feature_card_description
 * Long description goes to field_list_description 
   <!--- if:
