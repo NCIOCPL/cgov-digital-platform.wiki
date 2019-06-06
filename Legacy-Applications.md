@@ -1,6 +1,7 @@
 # CancerGov
 
 ## App Modules
+
 * /publications/dictionaries/cancer-terms
 * /espanol/publicaciones/diccionario
 * /publications/dictionaries/cancer-drug
@@ -26,11 +27,14 @@
 * /about-cancer/causes-prevention/genetics/directory
 * /about-cancer/causes-prevention/genetics/directory/results
 * /about-cancer/causes-prevention/genetics/directory/view
+* /espanol/instituto/organizacion/salud-mundial/blog (Blog CGH Analytics Module)
+
 
 
 * ~~/search/results~~
 * ~~/nci/rare-brain-spine-tumor/nci-connect-search-results~~
 * ~~/nci/pediatric-adult-rare-tumor/mypart-search-results~~
+* ~~/sites/nano/nano-search-results~~
 * ~~/espanol/buscar/resultados~~
 
 ## WCF services
