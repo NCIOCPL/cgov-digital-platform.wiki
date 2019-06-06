@@ -27,14 +27,21 @@
 * /about-cancer/causes-prevention/genetics/directory
 * /about-cancer/causes-prevention/genetics/directory/results
 * /about-cancer/causes-prevention/genetics/directory/view
+
+### Blogs
+* /news-events/cancer-currents-blog
+* /espanol/noticias/temas-y-relatos-blog
 * /espanol/instituto/organizacion/salud-mundial/blog (Blog CGH Analytics Module)
 * /research/key-initiatives/ras/ras-central/blog
 * /espanol/noticias/temas-y-relatos-blog (Blog temas y relateos Blog Viewer Analytics)
 * /nci/rare-brain-spine-tumor/blog (RBST Analytics)
 * /about-nci/organization/crchd/blog
 * /nci/rare-brain-spine-tumor/blog
+* /about-nci/organization/ccg/blog
+* /about-nci/organization/cgh/blog
 
 
+### Micro-site searches (ignore?)
 * ~~/search/results~~
 * ~~/nci/rare-brain-spine-tumor/nci-connect-search-results~~
 * ~~/nci/pediatric-adult-rare-tumor/mypart-search-results~~
