@@ -5,19 +5,32 @@
 * /espanol/publicaciones/diccionario
 * /publications/dictionaries/cancer-drug
 * /publications/dictionaries/genetics-dictionary
-* /about-cancer/treatment/clinical-trials/advanced-search
-* /about-cancer/treatment/clinical-trials/search/r
+* /about-cancer/treatment/clinical-trials/adult-brain-tumors
+* /about-cancer/treatment/clinical-trials/adult-glioblastoma
+* /about-cancer/treatment/clinical-trials/adult-metastatic-brain-tumors
+* /about-cancer/treatment/clinical-trials/childhood-astrocytoma
 * /about-cancer/treatment/clinical-trials/childhood-brainstem-glioma
 * /about-cancer/treatment/clinical-trials/childhood-embryonal-tumors
 * /about-cancer/treatment/clinical-trials/disease
+* /about-cancer/treatment/clinical-trials/intervention (404 -- No results?)
+* /about-cancer/treatment/clinical-trials/kidney-cancer
+* /about-cancer/treatment/clinical-trials/pituitary-tumors
 * /about-cancer/treatment/clinical-trials/testicular-cancer
+* /about-cancer/treatment/clinical-trials/thymoma-thymic-carcinoma
 * /about-cancer/treatment/clinical-trials/transitional-cell-cancer-renal-pelvis-ureter
+* /about-cancer/treatment/clinical-trials/advanced-search
+* /about-cancer/treatment/clinical-trials/search
+* /about-cancer/treatment/clinical-trials/search/r
+* /about-cancer/treatment/clinical-trials/search/v
 * /research/resources
+* /about-cancer/causes-prevention/genetics/directory
+* /about-cancer/causes-prevention/genetics/directory/results
 * /about-cancer/causes-prevention/genetics/directory/view
 
 
 * ~~/search/results~~
 * ~~/nci/rare-brain-spine-tumor/nci-connect-search-results~~
+* ~~/nci/pediatric-adult-rare-tumor/mypart-search-results~~
 * ~~/espanol/buscar/resultados~~
 
 ## WCF services
