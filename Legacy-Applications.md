@@ -28,7 +28,11 @@
 * /about-cancer/causes-prevention/genetics/directory/results
 * /about-cancer/causes-prevention/genetics/directory/view
 * /espanol/instituto/organizacion/salud-mundial/blog (Blog CGH Analytics Module)
-
+* /research/key-initiatives/ras/ras-central/blog
+* /espanol/noticias/temas-y-relatos-blog (Blog temas y relateos Blog Viewer Analytics)
+* /nci/rare-brain-spine-tumor/blog (RBST Analytics)
+* /about-nci/organization/crchd/blog
+* /nci/rare-brain-spine-tumor/blog
 
 
 * ~~/search/results~~
