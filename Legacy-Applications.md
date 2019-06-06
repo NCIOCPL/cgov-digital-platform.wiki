@@ -15,6 +15,6 @@ Handlers
 | ~~/sitemaps/*.xml~~|*| |
 |/PublishedContent/List| GET | |
 | Dictionary.Service|GET|√|
-|PageNotFound.aspx|GET|√|
+|~~PageNotFound.aspx~~|GET|√|
 |CTS.Print/GenCache|GET|√|
 |CTS.Print/Display|GET|√|
