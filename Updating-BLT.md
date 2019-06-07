@@ -4,7 +4,13 @@ Upgrading BLT is the most complicated of the composer package updates. BLT will 
 1. Create a new branch for the update.
 1. `composer cgov-clean && composer install` to install a fresh set of composer packages.
 1. `composer update acquia/blt --with-all-dependencies` to update BLT.
-1. ...
+1. Review the modified files
+   * You will be interested in modifications and deletions. (You should know what new files do as well)
+     * Examples:
+       * Our acquia-pipelines.yml - did they replace the paths to scripts with the vendor versions?
+   * You need to determine if any of the following files in our folders have changed in the BLT Vendor folders:
+     * scripts/pipelines
+     * hooks
 1. Identify Changes for ACSF
    1. Clone the ACSF artifact repository (ncigov) into a folder. (You can find this path in the cloud.acquia.com dashboard)
    2. Checkout the latest tag that was deployed to prod.
