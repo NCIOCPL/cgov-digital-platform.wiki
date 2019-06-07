@@ -4,6 +4,10 @@
 - ¡¡¡¡¡NEVER try to update a composer package without having done an install first!!!!!
 ```
 
+# For Specialized Packages
+* ### [Updating Drupal Core](Updating-Drupal-Core)
+* ### [Updating BLT](Updating-BLT)
+
 ***
 
 ## Steps to Update a Composer Package
