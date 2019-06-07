@@ -3,6 +3,8 @@
 * Our SOPs
   * [Building and Deploying Artifacts to AC](Building-and-Deploying-Artifacts-to-AC)
   * [Updating a Composer Package](Updating-a-Composer-Package)
+    * [Updating Drupal Core](Updating-Drupal-Core)
+    * [Updating BLT](Updating-BLT)
   * [Source Control](Project-Git-Process)
   * [Module Development](Drupal-Design-Module-Development)
   * [Pipelines](Pipelines-Configuration)
