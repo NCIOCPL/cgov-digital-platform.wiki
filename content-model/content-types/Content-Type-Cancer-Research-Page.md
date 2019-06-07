@@ -64,4 +64,4 @@ How the fields should display on the form (note: placement of Site Section and P
 
 
 ## Page Display
-* Date display rules - when more than one date is selected in Date Display Mode - use the most recent of the dates selected.  Display the label of that date, and that date.  If only one is selected, show the label and the date.  If nothing is selected, no date displays.
+* Date display rules - no date displays on this page, as it is a listing page.
