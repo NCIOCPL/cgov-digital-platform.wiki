@@ -12,10 +12,10 @@ Upgrading BLT is the most complicated of the composer package updates. BLT will 
         * You need to determine if any of the following files in our folders have changed in the BLT Vendor folders:
       * hooks
    2. Accept the changes, discard the changes, or pick and choose the changes based on the type of change. (This is where you should either A) understand the changes, OR B) open up the blt source and see what the command does and how that is different from before.)
-1. Update our 
-1. Use a folder diffing tool and compare scripts/pipelines to vendor/acquia/blt/scripts/pipelines
-   1. Adjust our versions as make sense.
-      * This is where you should either A) understand the changes, OR B) open up the blt source and see what the command does and how that is different from before.
+1. Update our replacements of blt scripts - these are places where a file, e.g. acquia-pipelines.yml would have referenced the blt vendor version of scripts, but we needed a different flavor.
+   1. Use a folder diffing tool and compare scripts/pipelines to vendor/acquia/blt/scripts/pipelines
+      1. Adjust our versions as make sense.
+         * This is where you should either A) understand the changes, OR B) open up the blt source and see what the command does and how that is different from before.
 1. Identify Changes for ACSF
    1. Clone the ACSF artifact repository (ncigov) into a folder. (You can find this path in the cloud.acquia.com dashboard)
    2. Checkout the latest tag that was deployed to prod.
