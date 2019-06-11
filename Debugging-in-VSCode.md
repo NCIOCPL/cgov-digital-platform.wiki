@@ -1,15 +1,5 @@
 **NOTE: PHP Debugging add an overhead to requests that we do not want under every day development activities. So we have disabled it in the normal config, but you can temporarily enable it with a couple of small changes.**
 
-# Configure Docker Stack
- 
-1. Shutdown your docker stack
-1. Modify `XDEBUG_SAPI=none` in `<project_root>/docker/docker.env` to be `XDEBUG_SAPI=apache2` to add debugging to apache only
-   * WARNING: You can set it to cli as well to test PHP on the command line, but things like drush and composer get VERY slow. In fact, it will cause our cgov_site profile test to segfault! (Debugging individual tests work ok.)
-
-```
-NOTE: If you are trying to debug drush you need to configure the cli SAPI and run the following command:
-DRUSH_ALLOW_XDEBUG=1 drush [command]
-```
 
 # Configure VSCode
 
