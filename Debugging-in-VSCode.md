@@ -1,8 +1,24 @@
 **NOTE: PHP Debugging add an overhead to requests that we do not want under every day development activities. So we have disabled it in the normal config, but you can temporarily enable it with a couple of small changes.**
 
+# Debugging Apache
+1. Configure VSCode
+1. Enter into a shell in your container
+1. Run `phpenmod -s apache2 xdebug` to enable the xdebug module for the command line.
+1. Run `service apache2 reload`
+1. Set breakpoint and start `Listen for XDebug` debug configuration.
+1. Load the web page you are debugging
+1. Run `phpdismod -s apache2 xdebug` to stop xdebug when done.
+1. Run `service apache2 reload`
+
+# Debugging Drush on the Command Line
+1. Configure VSCode
+1. Enter into a shell in your container
+1. Run `phpenmod -s cli xdebug` to enable the xdebug module for the command line.
+1. Set breakpoint and start `Listen for XDebug` debug configuration.
+1. Run `DRUSH_ALLOW_XDEBUG=1 drush [command]` to start debugging.
+1. Run `phpdismod -s cli xdebug` to stop xdebug when done.
 
 # Configure VSCode
-
 1. open Visual Studio Code and install PHP Debug (press `F1` and type `ext install php-debug`)
 1. click on the debug symbol in the left sidebar (⇧⌘D)
 1. click on the dropdown in the "Debug" panel in the upper left portion of the application window
@@ -19,17 +35,6 @@
               "/var/www/vendor": "${workspaceRoot}/vendor"
             }
 ```
-1. bring up a PHP source code file and set a breakpoint by left-clicking to the left of the line number (a red dot will appear to indicate that the breakpoint is enabled)
-1. click the green arrow to start listening for debugging information
-1. load the page being debugged in your browser, adding `XDEBUG_SESSION_START=VSCODE` as a URL parameter
-
-# Debugging Drush on the Command Line
-
-1. Configure VSCode, then open go to /var/www in the container.
-1. Run `phpenmod -s cli xdebug` to enable the xdebug module for the command line.
-1. Set breakpoint and start listening for debugging.
-1. Run `DRUSH_ALLOW_XDEBUG=1 drush [command]` to start debugging.
-1. Run `phpdismod -s cli xdebug` to stop xdebug when done.
 
 # Configure PHPStorm
 
