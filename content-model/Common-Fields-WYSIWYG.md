@@ -7,6 +7,7 @@
 * Allowed elements:
   * \<strong>
   * \<em>
+  * \<p>
 
 ### Streamlined (Used for intro text on blog posts, About Blog field on blog series, articles, and citations)
 * WYSIWYG Features
