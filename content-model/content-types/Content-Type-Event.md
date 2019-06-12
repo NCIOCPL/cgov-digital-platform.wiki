@@ -83,7 +83,7 @@ This should be an h4. If nothing is in this field, do not display (and adjust sp
 * **Type:** Text (plain)
 * **Required:** No
 * **Max Characters:** 
-* **Tooltip Text:** 
+* **Tooltip Text:** Displays only what is entered in this field. Include the word "Room" if you would like that to display (e.g., "Room 7E032")
 * **Cardinality:** 1
 * **Translatable:** Yes
 
