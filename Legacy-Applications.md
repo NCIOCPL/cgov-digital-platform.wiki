@@ -33,7 +33,7 @@
 * /sites/nano/nano-search-results
 * /espanol/buscar/resultados
 
-### Blogs
+### Blogs - these are being migrated as part of phase 1.
 * /news-events/cancer-currents-blog
 * /espanol/noticias/temas-y-relatos-blog
 * /espanol/instituto/organizacion/salud-mundial/blog (Blog CGH Analytics Module)
