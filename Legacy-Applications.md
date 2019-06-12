@@ -27,6 +27,11 @@
 * /about-cancer/causes-prevention/genetics/directory
 * /about-cancer/causes-prevention/genetics/directory/results
 * /about-cancer/causes-prevention/genetics/directory/view
+* /search/results
+* /nci/rare-brain-spine-tumor/nci-connect-search-results
+* /nci/pediatric-adult-rare-tumor/mypart-search-results
+* /sites/nano/nano-search-results
+* /espanol/buscar/resultados
 
 ### Blogs
 * /news-events/cancer-currents-blog
@@ -41,12 +46,6 @@
 * /about-nci/organization/cgh/blog
 
 
-### Micro-site searches (ignore?)
-* ~~/search/results~~
-* ~~/nci/rare-brain-spine-tumor/nci-connect-search-results~~
-* ~~/nci/pediatric-adult-rare-tumor/mypart-search-results~~
-* ~~/sites/nano/nano-search-results~~
-* ~~/espanol/buscar/resultados~~
 
 ## WCF services
 * /AutoSuggestSearch.svc
