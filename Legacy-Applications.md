@@ -41,7 +41,6 @@
 * /espanol/noticias/temas-y-relatos-blog (Blog temas y relateos Blog Viewer Analytics)
 * /nci/rare-brain-spine-tumor/blog (RBST Analytics)
 * /about-nci/organization/crchd/blog
-* /nci/rare-brain-spine-tumor/blog
 * /about-nci/organization/ccg/blog
 * /about-nci/organization/cgh/blog
 
