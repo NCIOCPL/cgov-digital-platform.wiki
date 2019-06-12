@@ -63,7 +63,7 @@ This should be an h4. If nothing is in this field, do not display (and adjust sp
 * **Type:** Checkbox
 * **Required:** No
   * Defaults to unchecked
-* **Tooltip Text:** If checked, times will be hidden
+* **Tooltip Text:** If checked, times will be hidden. Only applies to single-day events. Multi-day events have times hidden by default.
 * **Cardinality:** 1
 * **Translatable:** No
 
