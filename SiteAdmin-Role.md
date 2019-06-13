@@ -5,24 +5,24 @@ The SiteAdmin role has access to these admin UI items
   * [ ] Files
 * Structure
   * Block Layout
-    * [ ] Add Custom Block
-    * [ ] Custom Block Library
-    * [ ] Add Blocks to regions
+    * [x] Add Custom Block
+    * [x] Custom Block Library
+    * [x] Add Blocks to regions
 * Appearance
-  * [ ] Settings
+  * [x] Settings
 * Configuration
   * System
     * [ ] Basic Site Settings
-    * [ ] Adobe DTM
-    * [ ] Frontend Globals Config Editor
+    * [x] Adobe DTM
+    * [x] Frontend Globals Config Editor
 * People
-  * [ ] Add/edit/delete users
+  * [x] Add/edit/delete users
 * Reports
-  * [ ] Recent log messages
-  * [ ] Field list
-  * [ ] Top 'access denied' errors
-  * [ ] Top 'page not found' errors
-  * [ ] Views plugins
+  * [x] Recent log messages
+  * [x] Field list
+  * [x] Top 'access denied' errors
+  * [x] Top 'page not found' errors
+  * [x] Views plugins
 * Configuration
   * Akamai
     * [ ] Akamai Cache Clear
