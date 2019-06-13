@@ -22,7 +22,7 @@ The SiteAdmin role has access to these admin UI items
   * [x] Field list
   * [x] Top 'access denied' errors
   * [x] Top 'page not found' errors
-  * [x] Views plugins
+  * [ ] ~~Views plugins~~  (requires configuration permission)
 * Configuration
   * Akamai
     * [ ] Akamai Cache Clear
