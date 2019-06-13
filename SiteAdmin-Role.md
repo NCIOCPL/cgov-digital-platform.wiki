@@ -2,7 +2,7 @@
 The SiteAdmin role has access to these admin UI items
 
 * Content
-  * [ ] Files
+  * [x] Files
 * Structure
   * Block Layout
     * [x] Add Custom Block
