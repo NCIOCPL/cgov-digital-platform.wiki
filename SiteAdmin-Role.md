@@ -12,9 +12,15 @@ The SiteAdmin role has access to these admin UI items
   * [x] Settings
 * Configuration
   * System
-    * [ ] Basic Site Settings
+    * [x] Basic Site Settings
     * [x] Adobe DTM
     * [x] Frontend Globals Config Editor
+  * [x] Development
+    * [x] Logging and errors
+  * [x] Media
+    * [x] File system
+  * [x] Web services
+    * [x] RSS publishing
 * People
   * [x] Add/edit/delete users
 * Reports
@@ -22,8 +28,8 @@ The SiteAdmin role has access to these admin UI items
   * [x] Field list
   * [x] Top 'access denied' errors
   * [x] Top 'page not found' errors
-  * [ ] ~~Views plugins~~  (requires configuration permission)
+  * [x] Views plugins
 * Configuration
   * Akamai
     * [ ] Akamai Cache Clear
-    * [ ] ~~Akamai Purge Status~~ (requires configuration permission)
+    * [ ] Akamai Purge Status
