@@ -42,7 +42,7 @@ Official newsworthy statement issued from the National Cancer Institute.
 * **Cardinality:** 1 
 * **Translatable:** Yes
 
-#### Subtitle
+#### Subtitle - note this field will not display right now, it is here for future use
 * **Field Name:** field_press_subtitle
 * **Label:** Subtitle 
 * **Type:** Text (plain)
