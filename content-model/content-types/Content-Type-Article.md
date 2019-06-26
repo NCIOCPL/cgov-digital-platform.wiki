@@ -34,8 +34,8 @@ An information-rich content page that supports some structured information, like
 * [Intro Text](Common-Fields#Intro-Text)
 * [Lead Image](Common-Fields#Lead-Image)
 * [Promotional Image](Common-Fields#Promotional-Image)
-* [Citations](Common-Fields#Citations)
 * [Related Resources](Common-Fields#Related-Resources)
+* [Citations](Common-Fields#Citations)
 * [Public Use Text](Common-Fields#Public-Use) - Defaults to checked
 * [Syndicate](Common-Fields#Syndicate) - Defaults to unchecked 
 * [Syndication Keywords](Common-Fields#Syndication-Keywords)
