@@ -26,8 +26,7 @@ An entry posted to a specific blog series. Typically, blogs are updated regularl
 * [Lead Image](Common-Fields#Lead-Image)
 * [Promotional Image](Common-Fields#Promotional-Image)
 * [Public Use Text](Common-Fields#Public-Use) - Defaults to Checked
-* [Syndicate](Common-Fields#Syndicate) - Defaults to Unchecked
-* [Syndication Keywords](Common-Fields#Syndication-Keywords)
+
 * [Search Engine Restrictions](Common-Fields#Search-Engine-Restrictions)
 * [Citations](Common-Fields#Citations)
 * [Related Resources](Common-Fields#Related-Resources)
@@ -93,8 +92,7 @@ How the fields should display on the form
 * Recommended Content 
 * Citations
 * Public Use Text
-* Syndicate
-* Syndication Keywords
+
 * Search Engine Restrictions
 * Posted Date
 
