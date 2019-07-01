@@ -125,3 +125,4 @@ This should be an h4. If nothing is in this field, do not display (and adjust sp
 
 ## Page Display
 Event page: https://lm1a12.axshare.com/#g=1&p=event_page
+We will set the limit to 10 events per page on the current and past events pages.
