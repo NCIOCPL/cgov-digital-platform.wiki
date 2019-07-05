@@ -70,6 +70,9 @@ There are a number of cases where we cannot, or should not, set options in the c
 ## Entity Reference (ER) Fields
 When attaching an ER field to an entity (`field.field...yml`) the UI forces you to select the bundle types that are allowed. Doing so makes the ER field dependent on those bundles, and that is problematic as it can lead to circular dependencies.
 
+## Purge Configurations
+Features cannot handle multiple modules with the same configuration. We have two different `cgov_caching` modules one for when there is Akamai, one when there is not. These need the same config files, but with different contents. As such we cannot manage these configs with features. A helper has been created, `\Drupal\CgovPlatform\Cache\CgovPurgeConfigInstaller`, to support configuration changes from the `hook_install` and any `hook_update_N` functions.
+
 ## Role Permissions
 Role permissions should be attached to roles in the module.install file with `hook_install`. The Cgov tools has a helper function that can help with this. An example of what to do in the hook is below.
 
