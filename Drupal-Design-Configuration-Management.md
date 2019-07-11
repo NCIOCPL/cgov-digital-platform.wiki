@@ -18,6 +18,16 @@ Features will be used to manage configuration for "features" for the profile. Th
 ```
 excluded:
   - user.role.authenticated
+  - user.role.content_author
+  - user.role.content_editor
+  - user.role.advanced_editor
+  - user.role.layout_manager
+  - user.role.site_admin
+  - user.role.admin_ui
+  - user.role.content_previewer
+  - user.role.blog_manager
+  - user.role.image_manager
+  - user.role.pdq_importer
 
 ```
 1. Clear Caches
@@ -72,6 +82,9 @@ When attaching an ER field to an entity (`field.field...yml`) the UI forces you 
 
 ## Purge Configurations
 Features cannot handle multiple modules with the same configuration. We have two different `cgov_caching` modules one for when there is Akamai, one when there is not. These need the same config files, but with different contents. As such we cannot manage these configs with features. A helper has been created, `\Drupal\CgovPlatform\Cache\CgovPurgeConfigInstaller`, to support configuration changes from the `hook_install` and any `hook_update_N` functions.
+
+## Roles
+Roles have permissions, which will be wiped out by features if the config is imported. Always create roles in hook_install.
 
 ## Role Permissions
 Role permissions should be attached to roles in the module.install file with `hook_install`. The Cgov tools has a helper function that can help with this. An example of what to do in the hook is below.
