@@ -25,6 +25,7 @@ The metadata file is an ordinary XML file.
 Using the template below.
 * Replace `<<CERT>>` (two instances) with the contents of the signing certifcate's `saml.crt` file.
 * Replace `<<HOST>>` (seven instances) with the new systems's hostname (e.g. `www-test-ac`).
+  * For a micro-site using a path-based domain, you also need to include the path. So on the ACSF test tier, the entityID for `nano` is actually `https://nano-cms-test.cancer.gov/nano/simplesaml/module.php/saml/sp/metadata.php/cancergov-sp`. The path has to be added in each of the locations where the `<<HOST>>` substitution is done.
 * Replace `<<EMAIL>>` (one instance) with the SMTP address (name@domain.gov) for the OCPL Application Alerts distribution.
 
 ```xml
