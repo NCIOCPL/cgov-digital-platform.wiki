@@ -29,6 +29,7 @@
   * [404 Pages](404-Pages)
 * Drupal Implementation Design
   * [Overview](Drupal-Design-Overview)
+  * [Configuration Management](Drupal-Design-Configuration-Management)
   * [Installation Profiles](Drupal-Design-Installation-Profiles)
   * [Themes Design](Drupal-Design-Themes)
   * [Layout Builder Approach](Drupal-Design-Layout-Builder)
