@@ -1,3 +1,7 @@
+```diff
+- This page is out of date. We did not use layout builder as it was not ready.
+```
+
 # CGOV Layout Objectives and Criteria
 * The system shall provide a mechanism for creating flexible layouts for pages
 * Content creators should be able to choose from a curated set of content types and blocks
