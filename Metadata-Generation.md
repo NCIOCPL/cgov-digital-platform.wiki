@@ -5,7 +5,8 @@ og:title
 og:description 
 * maps to Meta-Description
 
-og:type should have a default value of "website" 
+og:type 
+* Default value set to "website" 
 
 og:url
 * Based on meta property=og:url
@@ -27,7 +28,8 @@ og:title
 og:description 
 * maps to Meta-Description
 
-og:type should have a default value of "website" 
+og:type 
+* Default value set to "website" 
 
 og:url
 * Based on meta property=og:url
