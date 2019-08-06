@@ -23,7 +23,7 @@ twitter:card
 ## PDQ Mappings (CIS and DIS)
 
 og:title 
-* maps to Page title field
+* maps to Page title (node title) field
 
 og:description 
 * maps to Meta-Description
