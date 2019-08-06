@@ -45,11 +45,11 @@ CDRID of the pronunciation audio file for a term, in the language of the node it
 
 ### Display Elements and their front end mappings for PDQ CIS/DIS:
 
-H1 Page Title: node title
-Browser Metatitle: node title
-Card Title: browser title
-cgov_list Title: node title
-Related Pages List Title (Related Resources): node title
-CTHP Guide Card PDQ Link: browser title
-CTHP Guide Card More Info: node title (though in practice, usually has an override title)
-Research Card (?): should be list title
+* H1 Page Title: node title
+* Browser Metatitle: node title
+* Card Title: browser title
+* cgov_list Title: node title
+* Related Pages List Title (Related Resources): node title
+* CTHP Guide Card PDQ Link: browser title
+* CTHP Guide Card More Info: node title (though in practice, usually has an override title)
+* Research Card (?): should be list title
