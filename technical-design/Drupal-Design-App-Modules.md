@@ -27,3 +27,22 @@ For react only apps this is simple as the app handles everything client side.
 
 #### Server Side & Hybrid Apps
 For these apps the server 
+
+
+
+# Server Side Rendering
+* Each App Module could be created as a Configuration Entity
+  * This allows for some configuration settings for the specific module, but nothing in the UI - you are just referencing a block of code.
+* The entity gets its own ViewBuilder class for the rendering.
+* How do we load data though?
+
+
+* We have the Preprocessor that sets up the App Module Context.
+* We could subscribe to some event if we are a module, which could
+  handle the loading of the requested object. We would have to know
+  the app module on a page to load that.
+
+  I am thinking this thing could work like a block.
+  But how do we sneak in page attachment events and such? It really is like we need to load the data and whatnot before we get to the build - of course when does that happen?
+  
+  I guess we know the node that we are on in the event handlers. So we could lookup the reference field, load the module, initialize it, and then hold the reference for the build.
