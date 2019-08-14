@@ -1,6 +1,14 @@
 ## Overview
 Application Modules allow us to embed applications within a section of the web site. Additionally, content owners should be able to manage the contents above and below the modules as well.
 
+### Key Requirements
+There are key requirements which apply to most of the application modules which will drive the design. Any approach that does not take these requirements into account will not be able to support our needs.
+
+1. Applications must live within the navigation structure of the web site
+   * Many of these are highlighted in the navigation, which only allow nodes as a landing page
+2. Some components of the modules must be indexable by search engines, and those must be rendered server side.
+3. Those components that must be indexable also need metadata based on the applications state, not the data within the CMS
+
 ## Routing
 An application module should own all the routes it needs under a certain URL. For example the dictionary module owns:
 * /publications/dictionaries/cancer-terms
