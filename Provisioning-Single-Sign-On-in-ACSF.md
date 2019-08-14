@@ -4,7 +4,15 @@
 1. Submit a Login Service Request to the [NIH Login Team](https://auth.nih.gov/docs/)
    * [Instructions](https://auth.nih.gov/docs/lsrhelp.pdf)
    * Submit the ticket via [https://myitsm.nih.gov/](https://myitsm.nih.gov/)
-   * **IMPORTANT:** Request the "Recommended SP Session Duration” be set to omit the "use assertion validity" flag.
+   * **IMPORTANT ITEMS TO INCLUDE:**
+     * Request the "Recommended SP Session Duration” be set to omit the "use assertion validity" flag.
+     * Request the "Name ID Format" be set to "Transient".
+     * Specify that we require these SAML attributes:
+       * https://federation.nih.gov/person/UserPrincipalName
+       * https://federation.nih.gov/person/Mail
+       * https://federation.nih.gov/person/FirstName
+       * https://federation.nih.gov/person/LastName
+       * https://federation.nih.gov/person/SamAccountName
    * Attach the metadata file.
 1. Login team does their configuration.
    * **FUTURE** Is there a way for us to verify configuration before the site is provisioned?
