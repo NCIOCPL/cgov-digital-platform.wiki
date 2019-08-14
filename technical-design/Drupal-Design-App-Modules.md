@@ -41,8 +41,14 @@ For these apps the server
 # Server Side Rendering
 * Each App Module could be created as a Configuration Entity
   * This allows for some configuration settings for the specific module, but nothing in the UI - you are just referencing a block of code.
-* The entity gets its own ViewBuilder class for the rendering.
-* How do we load data though?
+* OR, the appmodule could be a plugin type, and developers implement plugins
+
+* How do we associate the node with a module?
+  * We can create an appmodule field that allows a user to:
+    * Select an app module -> this is via discovery
+    * Enter an instance configuration -> this could be built via a method on the plugin. Stored as serialized data.
+  * This would give us a hook to render the contents as the DisplayWidget needs to build a view.
+    * Hrmm... when loading the data could we fetch any data??
 
 
 * We have the Preprocessor that sets up the App Module Context.
