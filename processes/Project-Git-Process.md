@@ -45,6 +45,9 @@ We will follow the [git-flow](https://nvie.com/posts/a-successful-git-branching-
 # Working with your Fork
 ## Setting it up
 1. Fork through the GitHub interface
+   1. Go to the repository's home page.
+   2. Click the "Fork" button in the upper right corner.
+   3. If prompted, choose your user account as the fork's destination.
 2. Clone your fork locally
 3. Set the upstream remote:
    * Run `git remote add upstream https://github.com/nciocpl/cgov-digital-platform.git` to let the local repo know about the original source. (This will allow you to refresh your local develop from the original source)
