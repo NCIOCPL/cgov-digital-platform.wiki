@@ -13,16 +13,16 @@
   * Feature branches come off develop and are merged to develop upon completion/approval
 
 # Process
-
-1. **All development should be done against a fork of the repo** See [Working with your Fork](Working-with-your-Fork) below. 
-1. We will follow the [git-flow](https://nvie.com/posts/a-successful-git-branching-model/) pattern. Branches within this repository can be:
+We will follow the [git-flow](https://nvie.com/posts/a-successful-git-branching-model/) pattern. Branches within this repository can be:
    * `master` is only used to hold released software (*there can be only one*)
    * Story development is done against the `develop` branch (*there can be only one*)
-   * A `release/vX.Y.Z` branch will be created from develop it is time for a release, i.e. enough functionality has been completed to warrent the overhead of doing a release 
+   * A `release/vX.Y.Z` branch will be created from develop it is time for a release, i.e. enough functionality has been completed to warrant the overhead of doing a release 
       * Bug fixes found in the release code and approved new story develop will be applied to that release branch
       * Stories for the next releases can be targeted against the `develop` branch during this phase
    * `feature/short-name` branches can be created for more complex work that may encompass multiple tickets, and be worked on by multiple developers. For example implementing a new complex modules (e.g. an app module like Clinical Trials Search) can be done here and merged into develop when complete.     
    * `hotfix/vX.Y.Z` branches are created from master and are for pressing hot fixes.
+
+1. **All development should be done against a fork of the repo** See [Working with your Fork](Working-with-your-Fork) below. 
 1. Developers will create `ticket/num-short-name` branches (**in their fork**) to implement their tickets
       * This branch should created off of a **upstream** `develop`, `release/vX.Y.Z`, `hotfix/vX.Y.Z` or `feature/short-name` branch in their fork
       * **One GitHub Issue (ticket), per branch please**
