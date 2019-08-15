@@ -35,7 +35,11 @@ This entity will allow developers to create a configuration which will represent
   * This was a request so that Drupal could handle 404s outside of the application frame work instead of the application modules. This is less of a concern for server-side apps that can throw NotFoundExceptions, but for client-side apps that would have to implement wild card routes in order to handle 404s.
 * the specific classes used to handle the requests to the app. (e.g. how would CTS specifically handle  fetching results from the API and drawing those results?)
 
-#### 
+#### Entity Plugins
+TBD
+
+#### Metadata Handling
+TBD
 
 #### Routing
 The App Module entity would also define the paths which that app module supports. If a user requests a url that would be a candidate for being an app module, but is not found in the known paths, then the app module should not handle the request. (Which should most likely result in a 404) Take the following for example:
@@ -48,6 +52,9 @@ The App Module entity would also define the paths which that app module supports
   * This is not a valid route for the app module, so the application page is not loaded.
 
 
+
+
+---
 ## Scratchpad / Notes / Random Thoughts
 
 
@@ -92,3 +99,7 @@ For these apps the server
   But how do we sneak in page attachment events and such? It really is like we need to load the data and whatnot before we get to the build - of course when does that happen?
   
   I guess we know the node that we are on in the event handlers. So we could lookup the reference field, load the module, initialize it, and then hold the reference for the build.
+
+* For metadata handling we *should* probably use tokens.
+  * This may require the app module to have fetched its data and everything, but before the node, and thus the field, is rendered.
+  * This will also require a framework for plugging in a AppModule handler class for handling the metadata. The token would be called and then the handler would be called to fetch the metadata for that module.
