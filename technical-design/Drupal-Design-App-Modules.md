@@ -35,12 +35,6 @@ This entity will allow developers to create a configuration which will represent
   * This was a request so that Drupal could handle 404s outside of the application frame work instead of the application modules. This is less of a concern for server-side apps that can throw NotFoundExceptions, but for client-side apps that would have to implement wild card routes in order to handle 404s.
 * the specific classes used to handle the requests to the app. (e.g. how would CTS specifically handle  fetching results from the API and drawing those results?)
 
-#### Entity Plugins
-TBD
-
-#### Metadata Handling
-TBD
-
 #### Routing
 The App Module entity would also define the paths which that app module supports. If a user requests a url that would be a candidate for being an app module, but is not found in the known paths, then the app module should not handle the request. (Which should most likely result in a 404) Take the following for example:
 * A cgov_application_page node type is created at `/about-cancer/treatment/clinical-trials/search`.
@@ -50,6 +44,33 @@ The App Module entity would also define the paths which that app module supports
   * The application page is loaded and the results display is rendered to the user.
 * A user visits the url `/about-cancer/treatment/clinical-trials/search/asdf` 
   * This is not a valid route for the app module, so the application page is not loaded.
+
+Each Node on our site is required to have an alias, as such, the system "knows" the base url of any application. When a url is requested, Drupal manipulates the incoming path in order to determine which route should be used. This is done through a class implementing the InboundPathProcessorInterface. See [Drupaly Things](Drupaly-Things) for more information on this interaction.
+
+It will not be good enough to have a class implementing InboundPathProcessorInterface since it will need to be quick as every request will go through the interface. This method will need to:
+1. Load all the aliases that are nodes "hosting" an app module. (Let's not limit it to cgov_application_page please) 
+2. Then it will ensure the requested url begins with one of those aliases.
+3. Then it will load the app module for that node.
+4. It ensures the the url matches on of the module routes
+5. It stores off the app module portion of the route and then sets the path to be that of the "hosting node's" alias.
+   * Drupal does the rest to load the node and render it.
+
+As many of these steps will be slow to fetch the data needed, we will need to cache:
+* The alias name
+* The app module id
+* The app module instance configuration (?)
+NOTE: This is pretty much a good portion of what the AliasManager does, FYI, so that pattern should be copied as well. (It is already built for speed)
+
+In order to store that information we will need to implement a method for updating that data when a node is stored.
+
+#### Associating an App Module with its Cgov Application Page (or any type of routable entity really)
+
+
+#### App Module Processing (e.g. plugins)
+TBD
+
+#### Metadata Handling
+TBD
 
 
 
