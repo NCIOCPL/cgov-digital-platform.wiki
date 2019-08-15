@@ -64,7 +64,7 @@ NOTE: This is pretty much a good portion of what the AliasManager does, FYI, so 
 In order to store that information we will need to implement a method for updating that data when a node is stored.
 
 #### Associating an App Module with its Cgov Application Page (or any type of routable entity really)
-
+This will be done through a custom Field we create.
 
 #### App Module Processing (e.g. plugins)
 TBD
