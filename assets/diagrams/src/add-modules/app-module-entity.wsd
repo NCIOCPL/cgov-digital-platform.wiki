@@ -1,0 +1,21 @@
+@startuml
+
+class ConfigEntityBase << abstract >> {
+}
+
+class ConfigEntityInterface << interface >> {
+}
+
+class AppModuleInterface << interface >> {
+}
+
+class AppModule {
+    id : string
+    label : string
+}
+
+ConfigEntityInterface <|.. AppModuleInterface
+AppModuleInterface <|.. AppModule
+ConfigEntityBase <|-- AppModule
+
+@enduml

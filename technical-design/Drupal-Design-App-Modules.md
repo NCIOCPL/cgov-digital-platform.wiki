@@ -30,6 +30,7 @@ This design is borrowing concepts from Views and the Views Reference modules.
 The `cgov_application_page` is a node type that "hosts" application modules. Since the site navigation only allows nodes to be landing pages, and many of the applications on the site are highlighted in the site navigation.
 
 #### App Module Entity
+[[/images/diagrams/add-modules/app-module-entity/app-module-entity.png|App Module Entity Class Diagram]]
 This entity will allow developers to create a configuration which will represent their application module. This would be defined in a `app_modules.app_module.<id>.yml` config file. This file will identify 
 * what "sub-routes" are supported. If the CTS results URL is `/about-cancer/treatment/clinical-trials/search/r` AND the node that references the module is `/about-cancer/treatment/clinical-trials/search` then the sub-route will be `/r`.
   * This was a request so that Drupal could handle 404s outside of the application frame work instead of the application modules. This is less of a concern for server-side apps that can throw NotFoundExceptions, but for client-side apps that would have to implement wild card routes in order to handle 404s.
