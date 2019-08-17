@@ -1,9 +1,29 @@
 @startuml
 
-class ConfigEntityBase << abstract >> {
+skinparam class {
+    BackgroundColor<< Drupal >> #0678BE
+    BorderColor<< Drupal >> #FFFFFF
+    FontColor<< Drupal >> #FFFFFF
+    ClassStereotypeFontColor<< Drupal >> #FFFFFF
 }
 
-class ConfigEntityInterface << interface >> {
+
+' ***** Drupal Core Classes ******
+abstract class ConfigEntityBase << Drupal >> {
+}
+
+interface ConfigEntityInterface << Drupal >> {
+}
+
+abstract class ConfigEntityListBuilder << Drupal >> {
+}
+
+abstract class EntityConfirmFormBase << Drupal >> {
+
+}
+
+abstract class EntityForm << Drupal >> {
+
 }
 
 class AppModuleInterface << interface >> {
@@ -14,8 +34,35 @@ class AppModule {
     label : string
 }
 
+class AppModuleListBuilder {
+    buildHeader()
+    buildRow(EntityInterface $entity)
+}
+
+class AppModuleDeleteForm {
+    getQuestion()
+    getCancelUrl()
+    getConfirmText()
+    submitForm($form, $form_state)
+}
+
+class AppModuleForm {
+    create(ContainerInterface $container)
+    form($form, $form_state)
+    save($form, $form_state)
+    exist($id)
+}
+
+
 ConfigEntityInterface <|.. AppModuleInterface
 AppModuleInterface <|.. AppModule
 ConfigEntityBase <|-- AppModule
+ConfigEntityListBuilder <|-- AppModuleListBuilder
+EntityConfirmFormBase <|-- AppModuleDeleteForm
+EntityForm <|-- AppModuleForm
+
+AppModule ..> AppModuleListBuilder : handler
+AppModule ..> AppModuleForm : handler
+AppModule ..> AppModuleDeleteForm : handler
 
 @enduml
