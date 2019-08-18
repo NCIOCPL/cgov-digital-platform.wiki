@@ -1,0 +1,70 @@
+@startuml
+
+skinparam class {
+    BackgroundColor<< Drupal >> #0678BE
+    BorderColor<< Drupal >> #FFFFFF
+    FontColor<< Drupal >> #FFFFFF
+    ClassStereotypeFontColor<< Drupal >> #FFFFFF
+}
+hide << Drupal >> members
+
+' ***** Drupal Classes *****
+abstract class FormatterBase << Drupal >> {
+}
+abstract class FieldItemBase << Drupal >> {
+}
+abstract class EntityReferenceItem << Drupal >> {
+}
+abstract class WidgetBase << Drupal >> {
+}
+class OptionsSelectWidget << Drupal >> {
+}
+abstract class OptionsWidgetBase << Drupal >> {
+}
+
+FieldItemBase <|-- EntityReferenceItem
+WidgetBase <|-- OptionsWidgetBase
+OptionsWidgetBase <|-- OptionsSelectWidget
+
+' ***** Implementation Classes *****
+class AppModule {
+}
+hide AppModule members
+
+class AppModuleReferenceItem {
+    defaultStorageSettings()
+    defaultFieldSettings()
+    propertyDefinitions()
+    schema()
+    setValue()
+    fieldSettingsForm()
+    getPreconfiguredOptions()
+    getAllAppModuleNames()
+    isEmpty()
+}
+class AppModuleReferenceFieldFormatter {
+    defaultSettings()
+    settingsForm()
+    settingsSummary()
+    viewElements()
+}
+class AppModuleReferenceSelectWidget {
+    formElement()
+    fieldElement()
+    itemCurrentValues()
+    itemResetValues()
+    itemAjaxRefresh()
+    getAppModuleNames()
+    massageFormValues()
+    serializeSettingsValues()
+}
+
+
+FormatterBase <|-- AppModuleReferenceFieldFormatter
+EntityReferenceItem <|-- AppModuleReferenceItem
+OptionsSelectWidget <|-- AppModuleReferenceSelectWidget
+
+AppModuleReferenceItem ..> AppModule : Stores the reference to
+AppModuleReferenceFieldFormatter ..> AppModule : Displays a
+AppModuleReferenceSelectWidget ..> AppModule : Edits the reference to
+@enduml

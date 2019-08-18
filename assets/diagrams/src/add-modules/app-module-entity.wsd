@@ -19,12 +19,14 @@ abstract class ConfigEntityListBuilder << Drupal >> {
 }
 
 abstract class EntityConfirmFormBase << Drupal >> {
-
 }
 
 abstract class EntityForm << Drupal >> {
-
 }
+
+hide << Drupal >> members
+
+' ***** Classes to implement *****
 
 class AppModuleInterface << interface >> {
 }
