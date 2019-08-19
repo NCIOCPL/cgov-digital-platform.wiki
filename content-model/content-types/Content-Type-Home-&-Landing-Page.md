@@ -22,6 +22,14 @@
 
 ## Local Fields
 ### Hero Image
+#### Image
+* Desktop image (1025 breakpoint and above)
+* Tablet image (displays once user hits 1024 breakpoint)
+* Does not display an image on mobile
+#### Text Overlay
+* On desktop, overlays the image as white text
+* On tablet, displays at the bottom of the image as white text in a dark gray box overlay
+#### Hero Image Field Requirements: 
   * **Field Name:** field_hero_banner
   * **Label:** Contents
   * **Type:** Paragraphs
