@@ -9,7 +9,7 @@ A collection of graphics (images) that can be added to a page for users to rotat
 
 ### Additional Behaviors
 * Example: https://www.cancer.gov/types/skin/moles-fact-sheet
-* Displays article crop of the image 
+* Displays freeform crop of the image 
 * Display caption associated with the image. If no caption, leave blank.
 * Display photo credit associated with image. If no credit, leave blank.
 
@@ -40,6 +40,7 @@ A collection of graphics (images) that can be added to a page for users to rotat
 # Example URLs:
 * https://www.cancer.gov/types/skin/moles-fact-sheet
 * https://www.cancer.gov/espanol/tipos/piel/hoja-informativa-lunares
+* https://www.cancer.gov/about-cancer/understanding/what-is-cancer (Fundamentals of Cancer)
 
 # Front-End Display Requirements
 * Image carousel will be centered and fill the columns at various breakpoints:
