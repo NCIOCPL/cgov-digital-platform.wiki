@@ -36,6 +36,11 @@ class AppModule {
     label : string
 }
 
+class AppModules {
+    {static} AppModule[] getAllAppModules()
+    {static} AppModule[] getEnabledAppModules()
+}
+
 class AppModuleListBuilder {
     buildHeader()
     buildRow(EntityInterface $entity)

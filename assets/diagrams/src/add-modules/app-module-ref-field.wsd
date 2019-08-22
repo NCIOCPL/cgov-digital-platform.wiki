@@ -33,19 +33,13 @@ hide AppModule members
 
 class AppModuleReferenceItem {
     defaultStorageSettings()
-    defaultFieldSettings()
     propertyDefinitions()
     schema()
     setValue()
-    fieldSettingsForm()
     getPreconfiguredOptions()
     getAllAppModuleNames()
-    isEmpty()
 }
 class AppModuleReferenceFieldFormatter {
-    defaultSettings()
-    settingsForm()
-    settingsSummary()
     viewElements()
 }
 class AppModuleReferenceSelectWidget {

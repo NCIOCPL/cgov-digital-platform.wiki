@@ -23,6 +23,7 @@ This design is borrowing concepts from Views and the Views Reference modules.
 * A view is a configuration entity that defines the plugins that will handle the query, manipulation and rendering of data. You can have many View configurations in the system each with its own set of settings. There are common configuration items to all views and handlers, but through the plugins you can radically change how the view is handled. The View module is really just the framework to support all those configurable plugins.
 * The views reference module provides a field that allows a content editor to choose which view and display they would like to add to their page, as well as instance specific settings.
   * An example of this is the Press Release View, which has an Archive display that takes in a year parameter. We have 5 pages on the site referencing this view, but they each define a different year to display.
+  * NOTE: The Views Reference module does not change the settings based on the type of view, but instead allows a developer to create new settings for all views references in a plugin format.
 
 ### Major Components
 
