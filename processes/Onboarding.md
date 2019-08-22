@@ -30,7 +30,8 @@ Here's where to start when you get your Mac.
   1. `sudo mkdir -p /etc/resolver`
   1. `echo 'nameserver 127.0.0.1' | sudo tee /etc/resolver/devbox` to setup DNS for the sites
   1. `brew services restart dnsmasq`
-
+     * This may not work anymore. If it does not work, `grep dnsmasq /var/log/syslog.log` and look for `Service exited with abnormal code: 2`. This means you need to follow alternative measures:
+       * Alternative way to run: https://medium.com/@narakuw/brew-install-dnsmasq-in-macos-sierra-26021c824be8
 * Install Docker: https://docs.docker.com/docker-for-mac/install/
 
 * Install Composer: https://getcomposer.org/download/
