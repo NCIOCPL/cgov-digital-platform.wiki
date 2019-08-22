@@ -249,6 +249,12 @@ When the biography content type is installed, the content block for the journali
       * Add the block to the bio_press_info region
     * In the template for displaying Biography, if Show Press Information for Journalists is selected, then draw the bio_press_info region.  If not, don't draw it.
 
+## Meta Data
+### Common Metadata
+TBD
+### Local Metadata
+TBD
+
 ## Form Display Order
 How the fields should display on the form
 

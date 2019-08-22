@@ -82,3 +82,9 @@ The markup for the section
 * **Tooltip Text:** HTML markup
 * **Cardinality:** 1
 * **Translatable:** Yes
+
+## Meta Data
+### Common Metadata
+TBD
+### Local Metadata
+TBD

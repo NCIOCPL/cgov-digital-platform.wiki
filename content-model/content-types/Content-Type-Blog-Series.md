@@ -124,6 +124,12 @@ This is the text that appears on blog posts in the blog series, above Recommende
   * **Cardinality:** 
   * **Translatable:** 
 
+## Meta Data
+### Common Metadata
+TBD
+### Local Metadata
+TBD
+
 ## Form Display Order
 How the fields should display on the form
 * Language Dropdown

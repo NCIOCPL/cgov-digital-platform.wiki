@@ -453,6 +453,12 @@ paragraph field that holds CTHP Cards
 * **Description:** Used for content which is the same across cancer types (Ex. Coping with Cancer)
 * **Fields**
 
+## Meta Data
+### Common Metadata
+TBD
+### Local Metadata
+TBD
+
 ## Form Display Order
 How the fields should display on the form
 (note: placement of Site Section and Pretty URL within the form fields is intentional. With these site sections, the Page Title will provide users with better context of where this page lives)

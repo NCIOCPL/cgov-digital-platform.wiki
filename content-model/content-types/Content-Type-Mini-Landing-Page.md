@@ -163,11 +163,11 @@ List has:
   * **Cardinality:** 
   * **Translatable:** 
 
-# Example URLs
-* Mini Landing Page with Banner, Call Out Box, Thumbnails: https://www.cancer.gov/about-nci/organization/dcb
-* Mini Landing Page with Banner, Call Out Box, 2 Feature Cards, Thumbnails: https://www.cancer.gov/about-nci/organization/crchd
-* Mini Landing Page with Banner and Thumbnails: https://www.cancer.gov/about-cancer/treatment/clinical-trials
-
+## Meta Data
+### Common Metadata
+TBD
+### Local Metadata
+TBD
 
 ## Form Display Order
 How the fields should display on the form
@@ -193,3 +193,8 @@ How the fields should display on the form
 https://hzgfzw.axshare.com/#g=1&p=mini_landing_page_v1
 https://hzgfzw.axshare.com/#g=1&p=mini_landing_page_v2
 https://hzgfzw.axshare.com/#g=1&p=mini_landing_page_v3
+
+# Example URLs
+* Mini Landing Page with Banner, Call Out Box, Thumbnails: https://www.cancer.gov/about-nci/organization/dcb
+* Mini Landing Page with Banner, Call Out Box, 2 Feature Cards, Thumbnails: https://www.cancer.gov/about-nci/organization/crchd
+* Mini Landing Page with Banner and Thumbnails: https://www.cancer.gov/about-cancer/treatment/clinical-trials

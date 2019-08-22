@@ -74,6 +74,11 @@ An information-rich content page that supports some structured information, like
 * **Translatable:** Yes
 * **Should use basic HTML format, when it becomes selectable**
 
+## Meta Data
+### Common Metadata
+TBD
+### Local Metadata
+TBD
 
 ## Form Display Order
 How the fields should display on the form

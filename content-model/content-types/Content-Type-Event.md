@@ -101,6 +101,12 @@ This should be an h4. If nothing is in this field, do not display (and adjust sp
 #### Generate Outlook Event
 #### Add to Outlook Button
 
+## Meta Data
+### Common Metadata
+TBD
+### Local Metadata
+TBD
+
 ## Form Display Order
 * Site Section
 * Pretty URL
