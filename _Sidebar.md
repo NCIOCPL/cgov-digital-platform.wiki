@@ -11,10 +11,12 @@
   * [Drupal Coding Standards](Drupal-Coding-Standards)
   * [Drupal Naming Conventions](Drupal-Naming-Conventions)
 * [Content Model](Content-Model-Overview)
-  * Types
+  * _Types_
     * [Content Types (Node)](Content-Types)
     * [Media Types](Media-Types)
     * [Paragraph Types](Paragraph-Types)
+    * [Block Types](Block-Types)
+    * [Vocabularies](Vocabularies)
   * [Common Fields](Common-Fields)
   * [WYSIWYG Fields](Common-Fields-WYSIWYG)
   * [PDQ Common Fields](PDQ-Common-Fields)
