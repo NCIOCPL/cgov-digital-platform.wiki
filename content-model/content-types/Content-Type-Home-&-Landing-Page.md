@@ -1,6 +1,3 @@
-# Outstanding questions
-   * Do we need a "layout type" dropdown to signify the difference between home and landing pages?  Otherwise, how will we know whether or not to display the H1 on the page.  Right now, on landing pages, we display the H1 on desktop, tablet and mobile, but not on the homepage.  **No, we will put in rules in the code that if the page is the root, it is a homepage and will get homepage display rules.  Otherwise, if the page is not the root, it is assumed to be a landing page**
-
 # Naming
 * **Display Name:** Home and Landing
 * **Machine-readable Name:** cgov_home_landing
@@ -22,6 +19,14 @@
 
 ## Local Fields
 ### Hero Image
+#### Image
+* Desktop image (1025 breakpoint and above)
+* Tablet image (displays once user hits 1024 breakpoint)
+* Does not display an image on mobile
+#### Text Overlay
+* On desktop, overlays the image as white text
+* On tablet, displays at the bottom of the image as white text in a dark gray box overlay
+#### Hero Image Field Requirements: 
   * **Field Name:** field_hero_banner
   * **Label:** Contents
   * **Type:** Paragraphs
@@ -454,6 +459,8 @@ Layout builder will not be used as the large number of pending issues.
 * Landing Page with Raw HTML: https://www.cancer.gov/types
 * Landing Page with Raw HTML in Primary Card Row, Secondary Feature Cards, Guide Cards and Thumbnail Cards: https://www.cancer.gov/grants-training
 * Landing page with Content and Multimedia row: https://www.cancer.gov/espanol/subvenciones-capacitacion
+
+## Metdata
 
 ## Form Field Display
 * Language
