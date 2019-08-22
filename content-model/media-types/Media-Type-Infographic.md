@@ -56,24 +56,11 @@ Media type for visual representations of information and data. This content type
 * If there's no accessible text provided, display a 404 error.
 * On the infographic page, the infographic is always scaled to fit into the page, with an option to "enlarge" to see the full scale infographic.
 
-# Example URLs:
-## Infographic Pages: 
-* With body text: 
-  * https://www.cancer.gov/about-nci/overview/nci-at-a-glance
-  * https://www.cancer.gov/research/areas/biology/human-tumor-atlas-network-infographic
-* Without body text: 
-  * https://www.cancer.gov/about-cancer/treatment/clinical-trials/nci-supported/pediatric-match/pediatric-match-infographic
-  * https://www.cancer.gov/about-nci/organization/crchd/inp/screen-to-save/connect/screen-to-save-infographic
-
-## Embedded Infographic:
-* On a landing page: https://www.cancer.gov/research
-* Media Highlight Right Small: https://www.cancer.gov/grants-training/apply-grant
-* Media Highlight Right Medium: 
-  * https://www.cancer.gov/grants-training/policies-process/overview
-  * https://www.cancer.gov/grants-training/training/about
-* Media Highlight Center: 
-  * https://www.cancer.gov/research/areas/clinical-trials/nctn 
-  * https://www.cancer.gov/about-nci/organization/ccg/research/genomic-pipeline
+## Meta Data
+### Common Metadata
+TBD
+### Local Metadata
+TBD
 
 ## Form Display Order
 * Language Dropdown
@@ -102,3 +89,22 @@ Media type for visual representations of information and data. This content type
 ## Page Display
 Please note that the infographic wireframe does not include dates, but the fields and date display mode option ARE included in the form fields above. 
 https://hzgfzw.axshare.com/#g=1&p=infographic
+
+# Example URLs:
+## Infographic Pages: 
+* With body text: 
+  * https://www.cancer.gov/about-nci/overview/nci-at-a-glance
+  * https://www.cancer.gov/research/areas/biology/human-tumor-atlas-network-infographic
+* Without body text: 
+  * https://www.cancer.gov/about-cancer/treatment/clinical-trials/nci-supported/pediatric-match/pediatric-match-infographic
+  * https://www.cancer.gov/about-nci/organization/crchd/inp/screen-to-save/connect/screen-to-save-infographic
+
+## Embedded Infographic:
+* On a landing page: https://www.cancer.gov/research
+* Media Highlight Right Small: https://www.cancer.gov/grants-training/apply-grant
+* Media Highlight Right Medium: 
+  * https://www.cancer.gov/grants-training/policies-process/overview
+  * https://www.cancer.gov/grants-training/training/about
+* Media Highlight Center: 
+  * https://www.cancer.gov/research/areas/clinical-trials/nctn 
+  * https://www.cancer.gov/about-nci/organization/ccg/research/genomic-pipeline

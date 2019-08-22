@@ -38,7 +38,11 @@ See [Media Type Images](Media-Type-Images#Common-Media-Fields)
   * **Tooltip Text:** The full URL to the Youtube video.
   * **Translatable:** yes
 
-
+## Meta Data
+### Common Metadata
+TBD
+### Local Metadata
+TBD
 
 
 
