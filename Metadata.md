@@ -1,3 +1,4 @@
+Metadata Element | Field Mapping
 -- | --
 Title | Browser Title
 twitter:card | Summary
