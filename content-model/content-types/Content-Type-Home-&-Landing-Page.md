@@ -458,7 +458,7 @@ Layout builder will not be used as the large number of pending issues.
 ## Meta Data
 ### Common Metadata
 
-Metadata Element   (meta name =) | Field Mapping
+Metadata Element | Field Mapping
 -- | --
 Title | Browser Title
 twitter:card | Summary
