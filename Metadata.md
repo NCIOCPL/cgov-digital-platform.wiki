@@ -1,26 +1,10 @@
-Add Metadata rules for how it flows (take from existing Metadata tickets)
-
-
-
-| Meta Tag |      Example      |  Data Source | 
-|----------|:-------------:|------:|
-| title    |   | Browser Title or Short Title if not set  |
-| col 2 is |       |    |
-| col 3 is |  |     |
-
-
-
-## Open Graph Tags
-
-| Meta Tag |      Example      |  Data Source |
-|----------|:-------------:|------:|
-|     og:title   |   |   Map to Browser Title field |
-|     og:description|       |   Map to Meta-Description|
-|     og:type |  |   Set to a default value of "website" to og:type|
-|     og:image|       |   Map to Promotional Image - If no promotional Image has been provided, the system will add og:image tag to Lead Image|
-|     og:url|       |   Based on meta property=og:url  | Use the Canonical URL (link rel="canonical") when the OpenGraph URL does not exist|
-|     og:sitename|       |   Cancer.gov: National Cancer Institute, DCEG: Division of Cancer Epidemiology & Genetics - National Cancer Institute|
-|     twitter:card|       |   default value of "summary" |
-
-
-
+-- | --
+Title | Browser Title
+twitter:card | Summary
+Description |  Meta-description
+og:type | Website
+og:url |  URL of page (includes pretty URL)
+og:title |  Browser Title
+og:desc |  Meta-description
+og:image |  Map to Promotional Image - If no promotional Image has been provided, the system will add og:image tag to Lead Image
+og:sitename | Cancer.gov (en): National Cancer Institute, Cancer.gov (es):Instituto Nacional del Cáncer, DCEG: Division of Cancer Epidemiology & Genetics - National Cancer Institute
