@@ -17,7 +17,7 @@ Add Metadata rules for how it flows (take from existing Metadata tickets)
 |     og:title   |   |   Map to Browser Title field |
 |     og:description|       |   Map to Meta-Description|
 |     og:type |  |   Set to a default value of "website" to og:type|
-|     og:image|       |   Map to Promotional Image| If no promotional Image has been provided, the system will add og:image tag to Lead Image|
+|     og:image|       |   Map to Promotional Image - If no promotional Image has been provided, the system will add og:image tag to Lead Image|
 |     og:url|       |   Based on meta property=og:url  | Use the Canonical URL (link rel="canonical") when the OpenGraph URL does not exist|
 |     og:sitename|       |   Cancer.gov: National Cancer Institute, DCEG: Division of Cancer Epidemiology & Genetics - National Cancer Institute|
 |     twitter:card|       |   default value of "summary" |
