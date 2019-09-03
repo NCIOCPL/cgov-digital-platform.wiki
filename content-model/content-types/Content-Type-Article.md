@@ -76,7 +76,16 @@ An information-rich content page that supports some structured information, like
 
 ## Meta Data
 ### Common Metadata
-TBD
+* [Title](Common-Metadata-Mapping)
+* [Twitter card type](Common-Metadata-Mapping)
+* [Description](Common-Metadata-Mapping)
+* [og:type](Common-Metadata-Mapping)
+* [og:url](Common-Metadata-Mapping)
+* [og:title](Common-Metadata-Mapping)
+* [og:desc](Common-Metadata-Mapping)
+* [og:image](Common-Metadata-Mapping)
+* [og:sitename](Common-Metadata-Mapping)
+
 ### Local Metadata
 TBD
 
