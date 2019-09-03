@@ -66,16 +66,29 @@ NOTE: This is pretty much a good portion of what the AliasManager does, FYI, so 
 In order to store that information we will need to implement a method for updating that data when a node is stored.
 
 ### Associating an App Module with its Cgov Application Page (or any type of routable entity really)
+This design borrows from the [Views Reference module](https://git.drupalcode.org/project/viewsreference/tree/8.x-2.x) as that module references a configuration much the way we do. We do have additional needs such as dynamically loading a settings form when the module is selected, that the views reference does not have. However, our display formatter will have similar logic in fetching results and then building the resulting view.
+
 [[/images/diagrams/app-modules/app-module-ref-field/app-module-ref-field.png|App Module Reference Field]]
-This design borrows heavily from the [Views Reference module](https://git.drupalcode.org/project/viewsreference/tree/8.x-2.x) as that module does pretty much what we need. The 2.x series provides plugins for handling the settings for the various views display modes. App modules will not have display modes, but will require custom instance settings, whose schema is defined by the specific app module type.
 
-### App Module Processing (e.g. plugins)
-TBD
+**Classes:**
+* AppModuleReferenceFieldFormatter - The field formatter that knows how to get the App Module Plugin to render the contents.
+* AppModuleReferenceItem - A field type to store an instance of an App Module and the individual instance settings
+  * Think about the dictionary here where there is one code base, in which each dictionary is just a setting. So 1 app module, 4 instances. (Dictionary of Cancer Terms, Español Dictionary of Cancer Terms, Drug Dictionary, Genetics Dictionary)
+* AppModuleReferenceSelectWidget - This is the editing form with how the editor can select which app module to reference, as well as uses the App Module Plugin to draw the instance settings and save the results.
 
-### Metadata Handling
-TBD
 
+### App Module Plugin
+The application module plugin defines the actual implementation of the application module.
 
+NOTES:
+**This will need handlers kind of like entity. Done through annotations on the AppModule.**
+Handlers:
+* Instance Settings Form Handling (used by AppModuleReferenceSelectWidget)
+* Metadata Handler - Used for setting metadata
+* Controller Handler - Used for loading the various models?
+  * As a module may have different screens to display based on the path, how can we make a mini-mvc?
+* Display Handler - Used for displaying the results
+  * How does this interact with the Controller Handler? Maybe there is no difference between this and the controller. Maybe we need a routing handler - this loads the data and passes it to the correct controller method. Can we leverage the symfony routing crap and loaders?
 
 
 ---
