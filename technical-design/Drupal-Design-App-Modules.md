@@ -1,7 +1,7 @@
-## Overview
+# Overview
 Application Modules allow us to embed applications within a section of the web site. Additionally, content owners should be able to manage the contents above and below the modules as well.
 
-### Key Requirements
+## Key Requirements
 There are key requirements which apply to most of the application modules which will drive the design. Any approach that does not take these requirements into account will not be able to support our needs.
 
 1. Applications must live within the navigation structure of the web site
@@ -9,35 +9,35 @@ There are key requirements which apply to most of the application modules which 
 2. Some components of the modules must be indexable by search engines, and those must be rendered server side.
 3. Those components that must be indexable also need metadata based on the applications state, not the data within the CMS
 
-#### Routing Requirements
+### Routing Requirements
 An application module should own all the routes it needs under a certain URL. For example the dictionary module owns:
 * /publications/dictionaries/cancer-terms
 * /publications/dictionaries/cancer-terms/def/*
 
 Within Drupal a single web page exists with a route /node/123 and can have an alias, /foo/bar. So we must make Drupal listen for more than just the alias for our application pages.
 
-## Design
+# Design
 
-### Background
+## Background
 This design is borrowing concepts from Views and the Views Reference modules. 
 * A view is a configuration entity that defines the plugins that will handle the query, manipulation and rendering of data. You can have many View configurations in the system each with its own set of settings. There are common configuration items to all views and handlers, but through the plugins you can radically change how the view is handled. The View module is really just the framework to support all those configurable plugins.
 * The views reference module provides a field that allows a content editor to choose which view and display they would like to add to their page, as well as instance specific settings.
   * An example of this is the Press Release View, which has an Archive display that takes in a year parameter. We have 5 pages on the site referencing this view, but they each define a different year to display.
   * NOTE: The Views Reference module does not change the settings based on the type of view, but instead allows a developer to create new settings for all views references in a plugin format.
 
-### Major Components
+## Major Components
 
-#### Cgov Application Page
+### Cgov Application Page
 The `cgov_application_page` is a node type that "hosts" application modules. Since the site navigation only allows nodes to be landing pages, and many of the applications on the site are highlighted in the site navigation.
 
-#### App Module Entity
+### App Module Entity
 [[/images/diagrams/app-modules/app-module-entity/app-module-entity.png|App Module Entity Class Diagram]]
 This entity will allow developers to create a configuration which will represent their application module. This would be defined in a `app_modules.app_module.<id>.yml` config file. This file will identify 
 * what "sub-routes" are supported. If the CTS results URL is `/about-cancer/treatment/clinical-trials/search/r` AND the node that references the module is `/about-cancer/treatment/clinical-trials/search` then the sub-route will be `/r`.
   * This was a request so that Drupal could handle 404s outside of the application frame work instead of the application modules. This is less of a concern for server-side apps that can throw NotFoundExceptions, but for client-side apps that would have to implement wild card routes in order to handle 404s.
 * the specific classes used to handle the requests to the app. (e.g. how would CTS specifically handle  fetching results from the API and drawing those results?)
 
-#### Routing
+### Routing
 The App Module entity would also define the paths which that app module supports. If a user requests a url that would be a candidate for being an app module, but is not found in the known paths, then the app module should not handle the request. (Which should most likely result in a 404) Take the following for example:
 * A cgov_application_page node type is created at `/about-cancer/treatment/clinical-trials/search`.
 * That page is configured to point to the CTS app module
@@ -65,21 +65,21 @@ NOTE: This is pretty much a good portion of what the AliasManager does, FYI, so 
 
 In order to store that information we will need to implement a method for updating that data when a node is stored.
 
-#### Associating an App Module with its Cgov Application Page (or any type of routable entity really)
+### Associating an App Module with its Cgov Application Page (or any type of routable entity really)
 [[/images/diagrams/app-modules/app-module-ref-field/app-module-ref-field.png|App Module Reference Field]]
 This design borrows heavily from the [Views Reference module](https://git.drupalcode.org/project/viewsreference/tree/8.x-2.x) as that module does pretty much what we need. The 2.x series provides plugins for handling the settings for the various views display modes. App modules will not have display modes, but will require custom instance settings, whose schema is defined by the specific app module type.
 
-#### App Module Processing (e.g. plugins)
+### App Module Processing (e.g. plugins)
 TBD
 
-#### Metadata Handling
+### Metadata Handling
 TBD
 
 
 
 
 ---
-## Scratchpad / Notes / Random Thoughts
+# Scratchpad / Notes / Random Thoughts
 
 
 
