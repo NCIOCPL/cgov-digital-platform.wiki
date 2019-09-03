@@ -28,8 +28,11 @@ OptionsWidgetBase <|-- OptionsSelectWidget
 
 ' ***** Implementation Classes *****
 class AppModule {
+    id : string
+    label : string
+    path_validator: string
+    app_plugin_id: string
 }
-hide AppModule members
 
 class AppModuleReferenceItem {
     defaultStorageSettings()

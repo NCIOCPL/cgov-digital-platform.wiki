@@ -34,6 +34,8 @@ class AppModuleInterface << interface >> {
 class AppModule {
     id : string
     label : string
+    path_validator: string
+    app_plugin_id: string
 }
 
 class AppModules {
