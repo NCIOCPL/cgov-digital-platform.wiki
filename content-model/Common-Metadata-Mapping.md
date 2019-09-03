@@ -1,6 +1,11 @@
-Metadata Element | Field Mapping
--- | --
-Title | Browser Title
+### Metadata Fields
+### Title
+The title that appears for content in search engines
+* Maps to [Browser Title](common-fields#browser-title))
+
+### Twitter:Card
+
+
 twitter:card | Summary
 Description |  Meta-description
 og:type | Website
