@@ -18,6 +18,7 @@
     * [Block Types](Block-Types)
     * [Vocabularies](Vocabularies)
   * [Common Fields](Common-Fields)
+  * [Common Metadata Mapping](Common-Metadata-Mapping)
   * [WYSIWYG Fields](Common-Fields-WYSIWYG)
   * [PDQ Common Fields](PDQ-Common-Fields)
   * [Migration Mapping Rules](Migration-Mapping-Rules)
