@@ -1,0 +1,137 @@
+@startuml
+
+class Link {
+  Title: string
+  Href: URL
+}
+
+package "Clinical Trials Search App" #DDDDDD {
+  class App <<React>> {
+
+  }
+
+  class BasicSearchPage <<ReactComponent>> {
+    CancerType: id
+    Keyword: string
+    Age: int
+    ZipCode: zipcode
+  }
+
+  class AdvancedSearchPage <<ReactComponent>> {
+
+  }
+
+  class SearchResult <<ReactComponent>> {
+    Title: Link
+    ViewTrial()
+  }
+
+  class ResultsPage <<ReactComponent>> {
+    Result: SearchResult[]
+  }
+
+  
+
+  '' This should probably live on its own "npm package."
+  '' This is the CTS Client.
+  class CTSAPIClient {
+    constructor(HttpAgent?)
+
+    searchTrialsByPost(query) : object[]
+    getTermByTermKey(key) : object[]
+    searchTermsByGet(query) : object[]
+    searchInterventionsByGet(query)
+    searchDiseasesByGet(query)
+  }
+}
+
+package "Drupal" {
+
+  package "CTModule" {
+    class ClinicalTrialsRedirector <<Controller>> {
+
+    }
+
+    class PrintResultsService <<Controller>> {
+
+    }
+
+    class CTSSearchApp <<AppModule>> {
+
+    }
+
+    class SearchApp <<AppModuleThing>> {
+
+    }
+
+    ViewTrialDetails <-- CTSSearchApp : Route
+    SearchApp <-- CTSSearchApp : Route
+
+    SearchApp +-- "Clinical Trials Search App"
+
+    class ViewTrialDetails <<AppModuleThing>> {
+      Print()
+      Email()
+    }
+
+    class PrintResult {
+      Title : Link
+      Stuff
+      ViewOnCTGov()
+    }
+
+    class PrintResultsPage <<Controller>> {
+      PrintResult: PrintResult[]
+      Print()
+      Email()
+      NewSearch()
+      CheckForUpdates()
+    }
+  }
+
+  package "Trial Listings" {
+    class TrialListingItem {
+      Title : Link
+      BriefSummary: string
+      StudySites: int
+    }
+
+    class StaticTrialListing <<AppModuleThing>> {
+      Trials: TrialListingTrial[]
+    }
+
+    class DiseaseTrialListing <<AppModuleThing>> {
+      Trials: TrialListingTrial[]
+    }
+
+    class InterventionTrialListing <<AppModuleThing>> {
+      Trials: TrialListingTrial[]
+    }
+  }
+}
+
+ResultsPage <.. BasicSearchPage : Search()
+ResultsPage <.. AdvancedSearchPage : Search()
+SearchResult <-- ResultsPage
+
+BasicSearchPage <.. ResultsPage : Back() (If from BasicForm)
+AdvancedSearchPage <.. ResultsPage : Back() (If from AdvancedForm)
+AdvancedSearchPage <.. ResultsPage : Refine()
+AdvancedSearchPage <.. BasicSearchPage: Advanced()
+ViewTrialDetails <.. SearchResult : ViewTrialDetails()
+ViewTrialDetails <.. PrintResult : ViewTrialDetails()
+ViewTrialDetails <.. TrialListingItem : ViewTrialDetails() 
+
+PrintResultsService <.. ResultsPage : async PrintSelected(trialids) : GUID
+PrintResultsPage <.. ResultsPage : PrintSelected(GUID)
+
+PrintResult <-- PrintResultsPage
+
+
+
+TrialListingItem <-- StaticTrialListing
+TrialListingItem <-- DiseaseTrialListing
+TrialListingItem <-- InterventionTrialListing
+
+
+@enduml

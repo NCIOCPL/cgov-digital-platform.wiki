@@ -1,0 +1,33 @@
+@startuml
+
+skinparam class {
+    BackgroundColor<< Drupal >> #0678BE
+    BorderColor<< Drupal >> #FFFFFF
+    FontColor<< Drupal >> #FFFFFF
+    ClassStereotypeFontColor<< Drupal >> #FFFFFF
+}
+
+
+' ***** Drupal Core Classes ******
+interface AnnotationInterface << Drupal >> {
+
+}
+class Plugin << Drupal >> {
+    
+}
+
+' ***** Classes to implement *****
+
+class AppModuleInterface << interface >> {
+}
+
+class AppModule {
+    id : string
+    label : string
+    path_validator: string
+    app_plugin_id: string
+}
+
+
+
+@enduml
