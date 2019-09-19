@@ -7,27 +7,81 @@ skinparam class {
     ClassStereotypeFontColor<< Drupal >> #FFFFFF
 }
 
+package "App Module Plugin" {
+    interface AnnotationInterface << Drupal >> {
 
-' ***** Drupal Core Classes ******
-interface AnnotationInterface << Drupal >> {
+    }
+    class PluginBase << Drupal >> {
+        
+    }
+    class Plugin << Drupal >> {
+        
+    }
+    interface PluginInspectionInterface << Drupal >> {
+
+    }
+    class DefaultPluginManager << Drupal >> {
+
+    }
+
+    class AppModulePlugin {
+        id : string
+        label : string
+    }
+    class AppModulePluginManager {
+
+    }
+
+    interface AppModulePluginInterface {
+        pluginTitle() : string
+        create(ContainerInterface, array, string, array): AppModulePluginInterface
+    }
+
+    class AppModulePluginBase {
+      definition: array
+      create(ContainerInterface, array, string, array): AppModulePluginBase
+      pluginTitle(): string
+    }
+
+    Plugin <|-- AppModulePlugin
+    AnnotationInterface <|-- AppModulePlugin
+
+    AppModulePluginBase <.left. AppModulePlugin : Decorates
+    AppModulePluginInterface <|-- AppModulePluginBase
+    PluginInspectionInterface <|-- AppModulePluginInterface
+
+    PluginBase <|-- AppModulePluginBase
+    DefaultPluginManager <|-- AppModulePluginManager
+
+    AppModulePluginBase <.right. AppModulePluginManager : Discovers
 
 }
-class Plugin << Drupal >> {
-    
+
+package "App Module Entity Config" {
+    interface EntityWithPluginCollectionInterface << Drupal >> {
+
+    }
+
+    interface AppModuleInterface {
+        getAppModulePlugin(): AppModulePluginInterface
+    }
+
+    class AppModule {
+        id : string
+        label : string
+        path_validator: string
+        app_plugin_id: string
+
+        appModulePluginId(): string
+        getAppModulePlugin(): AppModulePluginInterface
+        getPluginCollections(): array
+    }
+
+    EntityWithPluginCollectionInterface <|-- AppModuleInterface
+    AppModuleInterface <|-- AppModule
+
+    AppModulePluginInterface <.left. AppModule : Represents
 }
-
-' ***** Classes to implement *****
-
-class AppModuleInterface << interface >> {
-}
-
-class AppModule {
-    id : string
-    label : string
-    path_validator: string
-    app_plugin_id: string
-}
-
 
 
 @enduml

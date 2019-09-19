@@ -80,6 +80,30 @@ This design borrows from the [Views Reference module](https://git.drupalcode.org
 ### App Module Plugin
 The application module plugin defines the actual implementation of the application module.
 
+#### Discovery
+Drupal provides a plugin system that provides a mechanism to create implementions that are ["late binding."](https://en.wikipedia.org/wiki/Late_binding) Although since PHP is interpreted and not compiled, the concept does not really exist in this way. They key thing is that actual PHP code does reference concrete implementations but instead refers to interfaces, the Drupal plugin system provides mechanisms to discover available plugins and provides ways to instantiate the implementations. More can be found at [Plugin API](https://www.drupal.org/docs/8/api/plugin-api/plugin-api-overview) if you really don't like my 10,000 overview.
+
+[[/images/diagrams/app-modules/app-module-plugin/app-module-plugin.png|App Module Plugin Class Diagram]]
+
+**Classes:**
+* AppModulePluginBase - This is the base class for all app module implementations. You need to create a Dictionary app? Then you create a class that inherits from AppModulePluginBase.
+* AppModulePluginInterface - This is an interface which is used when referring to the app module plugins.
+  * Technically you don't _have_ to inherit from AppModulePluginBase, but you still need to **correctly** implement all the methods in this interface.
+* AppModulePlugin - This is the class that represents the annotation that decorates the implementations of AppModulePluginInterface.
+* AppModulePluginManager - The class that is used to discover all concrete implementations of app modules. (What implements AppModulePluginInterface and has an AppModulePlugin annotation)
+
+#### JS & CSS Management
+The best approach for managing JS & CSS is to just use the built-in system that already exists. A developer would just create a .library.yml file and reference the JS & CSS needed within the template files for the app.
+
+#### Routing and "Rendering"
+I put rendering in quotes as what we really mean is creating a render array that will go through the Drupal rendering system and produce HTML. This is done at a page level by creating a .routing.yml file that defines the [route and the controller](https://www.drupal.org/docs/8/api/routing-system/structure-of-routes) which will generate the render array. The controller is of course a method of a class, or other magic sometimes (e.g. form) that takes inputs and returns a render array or a response.
+
+We need to reproduce this on a smaller scale. We need some way to identify the routes of the app module, and what "controller" to call for those routes. Ideally we have a way to handle the parameter loading, but that may be overkill. (Although that might not be as it would be a more modular approach.)
+
+Our controller will really only deal with rendering the AppModule onto a page and should not be anywhere as complicated as a real controller.
+
+
+
 NOTES:
 **This will need handlers kind of like entity. Done through annotations on the AppModule.**
 Handlers:
