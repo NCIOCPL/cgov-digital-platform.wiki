@@ -7,7 +7,7 @@
   * Create image
   * Edit image
   * Publish image
-  * Archive (or delete) image?
+  * Archive (or delete) image
 * Blog Manager
   * Create series
   * Edit series
