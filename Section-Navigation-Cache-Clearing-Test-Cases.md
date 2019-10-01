@@ -25,6 +25,8 @@ User modifies the pretty url field of a Site Section's landing page
 
 >_**NOTE:**_ Due to not having a good reference manager, if this node is the landing page for any sections outside of the parent section's tree, the requirement cannot be fulfilled.
 
+***
+
 ## Scenario 2
 User modifies the site section field of a Site Section's landing page
 
@@ -34,11 +36,15 @@ User modifies the site section field of a Site Section's landing page
 
 >_**NOTE:**_ Due to not having a good reference manager, if this node is the landing page for any sections outside of the parent section's tree, the requirement cannot be fulfilled.
 
+***
+
 ## Scenario 3
 User modifies the name of a Site Section with no navigation label set
 
 ### Acceptance Criteria:
 * The section navigation (on all pages of that section) display the correct name in the navigation.
+
+***
 
 ## Scenario 4
 User modifies the name of a Site Section with a navigation label set
@@ -46,17 +52,23 @@ User modifies the name of a Site Section with a navigation label set
 ### Acceptance Criteria:
 * The section navigation (on all pages of that section) display the correct name in the navigation.
 
+***
+
 ## Scenario 5
 User adds a navigation label to a Site Section
 
 ### Acceptance Criteria:
 * The section navigation (on all pages of that section) display the correct name in the navigation.
 
+***
+
 ## Scenario 6
 User modifies a navigation label of a Site Section
 
 ### Acceptance Criteria:
 * The section navigation (on all pages of that section) display the correct name in the navigation.
+
+***
 
 ## Scenario 7
 User chooses a new landing page for a Site Section where it currently has one
@@ -65,7 +77,7 @@ User chooses a new landing page for a Site Section where it currently has one
 * The section navigation (on all pages of that section) display the correct url in the navigation and that link does not result in a 404.
 * NOTE: The displayed text for that navigation item should not change.
 
-
+***
 
 ## Scenario 8
 User sets a landing page of a Site Section where it did not have one before
@@ -74,7 +86,7 @@ User sets a landing page of a Site Section where it did not have one before
 * The section navigation (on all pages of that section) should now display the navigation item with the correct url.
 * The link does not result in a 404.
 
-
+***
 
 ## Scenario 9
 User removes a landing page of a Site Section
@@ -82,13 +94,15 @@ User removes a landing page of a Site Section
 ### Acceptance Criteria:
 * The section navigation (on all pages of that section) should no longer display the navigation item.
 
-
+***
 
 ## Scenario 10
 User changes the weight (reorders) of a site section through dragging and dropping.
 
 ### Acceptance Criteria:
 * The section navigation (on all pages of that section) should reflect the new order.
+
+***
 
 ## Scenario 10B
 User changes the weight (reorders) of a site section through the weight field.
@@ -97,6 +111,8 @@ User changes the weight (reorders) of a site section through the weight field.
 * The section navigation (on all pages of that section) should reflect the new order.
 >_**NOTE:**_ This really depends on what the weight is set to. If two items share the same weight the order may not change at all.
 
+***
+
 ## Scenario 11
 User sets the Site Section to be a Section nav root
 
@@ -104,11 +120,15 @@ User sets the Site Section to be a Section nav root
 * The section navigation that displays on all children of this site section will display the new section navigation.
 * NOTE: The previous parent section navigation will not change at all.
 
+***
+
 ## Scenario 11
 User sets the Site Section to no longer be a Section nav root
 
 ### Acceptance Criteria:
 * The section navigation that displays on all children of this site section will now display the parent section's section navigation.
+
+***
 
 ## Scenario 12
 User changes the parent of a Site Section, in which the Site Section is not marked Section nav root.
@@ -119,6 +139,8 @@ User changes the parent of a Site Section, in which the Site Section is not mark
 * The navigation items that now appear on the new parent's section navigation will have updated URLs that fall under new parent's URL structure.
 
 >_**NOTE:**_ Due to a bug in updating site sections, this scenario will not work correctly. (All of the URLs in the menu will be incorrect)
+
+***
 
 ## Scenario 12B
 User changes the parent of a Site Section, in which the Site Section is marked Section nav root.
@@ -131,6 +153,8 @@ User changes the parent of a Site Section, in which the Site Section is marked S
 
 >_**NOTE:**_ Due to a bug in updating site sections, this scenario will not work correctly. (All of the URLs in the menu will be incorrect)
 
+***
+
 ## Scenario 13
 User changes the Site Section's pretty url
 
@@ -142,21 +166,30 @@ User changes the Site Section's pretty url
 
 >_**NOTE:**_ Due to not having a good reference manager, the second requirement where a page lives in a another section navigation, cannot be fulfilled.
 
+***
+
 ## Scenario 14
 User unselects "Hide in section nav" on a Site Section (where the site section *could* appear in nav)
 
 ### Acceptance Criteria:
 * The section, and its applicable children, now will appear in the section nav on all pages of that section)
 
+***
+
 ## Scenario 15
 User marks a Site Section, that is marked as Section nav root, to "Hide in section nav"
+
+***
 
 ## Scenario 16
 User changes the number of levels to display
 
+***
+
 ## Scenario 17
 User marks a Site Section, that is displaying in a site section, to "Hide in section nav"
 
+***
 
 ## Bad Scenarios
 * User unselects "Hide in section nav" on a Site Section (where the site section could NOT appear in nav)
