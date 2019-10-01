@@ -1,12 +1,19 @@
 # Background
 The section navigation display rules are complex. They are further complicated by our multiple levels of caching. At a high level, the important things to understand are:
-* Caching layers
-  * ODEs have 1 level of caching (Varnish)
+* There are different layers of per environment
+  * ACE & ODEs have 1 level of caching (Varnish)
+    * Technically www-dev-ac has akamai but it is probably misconfigured by now.
   * ACSF has 2 levels, Varnish & Akamai
 * Akamai has approximately 253,000 servers in 137 countries. So just because you hit a server that is showing the correct page, does not mean someone else is seeing it. Heck - *you* might not even hit the same server the next time you request!
 * Web pages are cached, components on those pages are not. So when testing navigation changes you needs to keep in mind that each page within a section drew that section navigation, from scratch, reflecting the state of the content at that point in time when that **page** was requested.
   * So if the code is bad, then you see a proper section nav on one page, but a broken version of that same nav on another page.
+* When a web page is cached it stores what are called "cache tags" along with the page. These tags tell Varnish and Akamai what pieces of content the page uses/links to. When content is updated we tell the cache to go clear out anything referencing that piece of edited content.
+  * **NOTE:** AND THIS IS IMPORTANT! By default when you edit a page that page is removed from the cache. In fact when you edit a lot of types of content Drupal cleans the items out of the cache. What we have to worry about is cleaning out the right things when **WE** have implemented custom code that can be cached. (e.g. Site Navigation, Blog Sidebar Items, etc)
+    * **SO, sometimes things look like they worked because a someone edited a page displaying the shared content - However, other pages displaying that content do not update.**
 * The *-cms URLs in ACSF bypass the various caches. So if it works in *-cms and not on the web site, all that means is that there are issues with cache clearing.
+
+>**MAIN TAKEAWAY**
+> If you see it working on one page, but something does not work on another, something is probably wrong with the caching. Take detailed notes of the steps and which scenario below you were doing.
 
 # Scenarios
 
