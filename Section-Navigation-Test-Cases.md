@@ -1,3 +1,4 @@
+
 ## Scenario 1
 User modifies the pretty url field of a Site Section's landing page
 
@@ -38,11 +39,22 @@ User modifies a navigation label of a Site Section
 ## Scenario 7
 User chooses a new landing page for a Site Section where it currently has one
 
+### Acceptance Criteria:
+* The section navigation (on all pages of that section) display the correct url in the navigation and that link does not result in a 404.
+* NOTE: The displayed text for that navigation item should not change.
+
 ## Scenario 8
 User sets a landing page of a Site Section where it did not have one before
 
+### Acceptance Criteria:
+* The section navigation (on all pages of that section) should now display the navigation item with the correct url.
+* The link does not result in a 404.
+
 ## Scenario 9
 User removes a landing page of a Site Section
+
+### Acceptance Criteria:
+* The section navigation (on all pages of that section) should no longer display the navigation item.
 
 ## Scenario 10
 User changes the weight (reorders) of a site section
