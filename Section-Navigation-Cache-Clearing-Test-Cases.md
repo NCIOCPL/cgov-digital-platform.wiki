@@ -1,3 +1,14 @@
+# Background
+The section navigation display rules are complex. They are further complicated by our multiple levels of caching. At a high level, the important things to understand are:
+* Caching layers
+  * ODEs have 1 level of caching (Varnish)
+  * ACSF has 2 levels, Varnish & Akamai
+* Akamai has approximately 253,000 servers in 137 countries. So just because you hit a server that is showing the correct page, does not mean someone else is seeing it. Heck - *you* might not even hit the same server the next time you request!
+* Web pages are cached, components on those pages are not. So when testing navigation changes you needs to keep in mind that each page within a section drew that section navigation, from scratch, reflecting the state of the content at that point in time when that **page** was requested.
+  * So if the code is bad, then you see a proper section nav on one page, but a broken version of that same nav on another page.
+* The *-cms URLs in ACSF bypass the various caches. So if it works in *-cms and not on the web site, all that means is that there are issues with cache clearing.
+
+# Scenarios
 
 ## Scenario 1
 User modifies the pretty url field of a Site Section's landing page
@@ -126,6 +137,9 @@ User changes the Site Section's pretty url
 
 ## Scenario 14
 User unselects "Hide in section nav" on a Site Section (where the site section *could* appear in nav)
+
+### Acceptance Criteria:
+* The section, and its applicable children, now will appear in the section nav on all pages of that section)
 
 ## Scenario 15
 User marks a Site Section, that is marked as Section nav root, to "Hide in section nav"
