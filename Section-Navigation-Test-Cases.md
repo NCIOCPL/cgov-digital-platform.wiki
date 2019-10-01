@@ -14,14 +14,26 @@ User modifies the site section field of a Site Section's landing page
 ## Scenario 3
 User modifies the name of a Site Section with no navigation label set
 
+### Acceptance Criteria:
+* The section navigation (on all pages of that section) display the correct name in the navigation.
+
 ## Scenario 4
 User modifies the name of a Site Section with a navigation label set
+
+### Acceptance Criteria:
+* The section navigation (on all pages of that section) display the correct name in the navigation.
 
 ## Scenario 5
 User adds a navigation label to a Site Section
 
+### Acceptance Criteria:
+* The section navigation (on all pages of that section) display the correct name in the navigation.
+
 ## Scenario 6
 User modifies a navigation label of a Site Section
+
+### Acceptance Criteria:
+* The section navigation (on all pages of that section) display the correct name in the navigation.
 
 ## Scenario 7
 User chooses a new landing page for a Site Section where it currently has one
