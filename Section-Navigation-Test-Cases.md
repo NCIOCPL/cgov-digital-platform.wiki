@@ -1,8 +1,15 @@
 ## Scenario 1
 User modifies the pretty url field of a Site Section's landing page
 
+### Acceptance Criteria:
+* The section navigation (on all pages of that section) display the correct url in the navigation and that link does not result in a 404.
+
 ## Scenario 2
 User modifies the site section field of a Site Section's landing page
+
+### Acceptance Criteria:
+* The section navigation (on all pages of the *previous* parent section) will display the correct url in the navigation and that link does not result in a 404.
+* The new page will display the section navigation of the NEW parent
 
 ## Scenario 3
 User modifies the name of a Site Section with no navigation label set
@@ -52,6 +59,7 @@ User changes the number of levels to display
 ## Scenario 17
 User changes the Site Section's pretty url
 
+>_**NOTE:**_ Due to a bug in updating site sections, this scenario will not work correctly. (All of the URLs in the menu will be incorrect)
 
 
 ## Bad Scenarios
