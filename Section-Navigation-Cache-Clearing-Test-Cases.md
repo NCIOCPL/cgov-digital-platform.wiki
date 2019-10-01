@@ -179,15 +179,25 @@ User unselects "Hide in section nav" on a Site Section (where the site section *
 ## Scenario 15
 User marks a Site Section, that is marked as Section nav root, to "Hide in section nav"
 
+### Acceptance Criteria:
+* The section, and its applicable children, now will disappear from a parent section's section navigation (on all pages of that section.)
+* There will be no change to how the children of the modified section display, as they continue to display the same section navigation.
+
 ***
 
 ## Scenario 16
-User changes the number of levels to display
+User marks a Site Section, that is NOT marked as Section nav root, to "Hide in section nav"
+
+### Acceptance Criteria:
+* The section, and its children, now will disappear from a parent section's section navigation (on all pages of that section.)
 
 ***
 
 ## Scenario 17
-User marks a Site Section, that is displaying in a site section, to "Hide in section nav"
+User changes the number of levels to display of a Site Section that **IS** marked as Section nav root
+
+### Acceptance Criteria:
+* More child navigation elements will appear on that section navigation (on all pages of that section.)
 
 ***
 
