@@ -1,4 +1,5 @@
-**NOTE: PHP Debugging add an overhead to requests that we do not want under every day development activities. So we have disabled it in the normal config, but you can temporarily enable it with a couple of small changes.**
+
+>**_NOTE:_** PHP Debugging add an overhead to requests that we do not want under every day development activities. So we have disabled it in the normal config, but you can temporarily enable it with a couple of small changes.
 
 # Debugging Apache in VS Code
 1. [Configure VSCode](#Configure-VSCode)
