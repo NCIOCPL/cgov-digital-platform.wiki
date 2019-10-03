@@ -59,6 +59,7 @@ When the form is submitted, the form email handler loops through the submitted f
 * If the field name starts with `__linebreak`, a blank line is appended to the email body.
 * If the field name starts with two underscores (`__`) and is not a reserved field, the field is ignored.
 * If the field name is a reserved name (see above), the value is preserved for further processing.
+* If the field name is `submit.x` or `submit.y`, it is ignored. (These are mouse coordinates, sent when `<input type="image"` is used to submit the form.)
 * If the field name appears in the `__splitFields` list of fields:
   1. Any underscores (`_`) in the field name are replaced with spaces and the name is appended to the message body.
   2. A colon, a space, a newline and two tabs (": \n\t\t") are appended to the message body.
@@ -71,3 +72,36 @@ When the form is submitted, the form email handler loops through the submitted f
   2. A colon and a space (": ") are appended to the message body.
   3. The field value is appended to the message body.
   4. A final newline is appended to the message body.
+
+### Processing
+
+* `__from` If the value is a valid email address, it becomes the email from address.
+  * If the value is not a valid email address, the message
+    ```
+    Error: from email 'XXXX' is invalid. Please go back and enter a valid email address.
+    ```
+   is added to the list of errors (where `XXXX` is the `__from` value).
+* `__recipient` The configuration data is checked for an email address matching the field's value.
+   * If there is no matching email address, or the address is missing (e.g. "empty string"), the message
+   ```
+   Error: recipient 'XXXX' is not configured."
+   ```
+   is added to the list of errors (where `XXXX` is the `__recipient` value).
+* `__requiredfields` is a comma-separated list of fields. For each field on this list, if the field was not included in the list submitted, the message
+   ```
+   Required field missing: XXXX
+   ```
+   is added to the list of errors (where `XXXX` is the required field's name). 
+
+If the Captcha is not successfully validated:
+* If there are no error codes, the message "reCAPTCHA check not completed!" is appended to the error list.
+* If the captcha validator does return errors, they are appended to the error list.
+
+If the list of errors is not empty, they are displayed to the user on the returned page.
+
+If there are no errors:
+* An email is sent:
+  * `__recipient` is used to find the recipient address.
+  * The From address is the value of `__from`.
+  * The subject line (possibly empty) is the value of `__subject`.
+* The user is redirected to the path identified in `__redirectto`. 
