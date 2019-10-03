@@ -38,16 +38,16 @@ When a web site visitor submits the form, reCAPTCHA validates that the visitor i
 
 ## Reserved Field Names
 
-input name | description
- --- | ---
-__recipient | This should be the name of an appsetting key in the web.config file that contains the email address of the person that should recieve this filled in form
-__redirectto | The url of a page to redirect the user once they have filled in the form
-__subject | The subject of the email to be sent
-__from | The email address that the email should be from
-__splitFields | fields that should be split up...
-__requiredfields| a comma separated list of fields which are required
-__linebreak | Inserts a line break in the email that is sent.
-recaptcha_challenge_field | Used by [reCAPTCHA](https://developers.google.com/recaptcha/docs/display) to describe the CAPTCHA which the user is solving.
-recaptcha_response_field | Used by [reCAPTCHA](https://developers.google.com/recaptcha/docs/display) to return the solution entered by the user.
+input name | required | description
+ --- | --- | ---
+__recipient | **(required)** | This should be the name of an appsetting key in the web.config file that contains the email address of the person that should recieve this filled in form
+__from | **(required)** | The email address that the email should be from
+__redirectto | **(required)** | The url of a page to redirect the user once they have filled in the form
+__subject | | The subject of the email to be sent
+__splitFields | | fields that should be split up...
+__requiredfields | | a comma separated list of fields which are required
+__linebreak | | Inserts a line break in the email that is sent.
+recaptcha_challenge_field | | Used by [reCAPTCHA](https://developers.google.com/recaptcha/docs/display) to describe the CAPTCHA which the user is solving.
+recaptcha_response_field | | Used by [reCAPTCHA](https://developers.google.com/recaptcha/docs/display) to return the solution entered by the user.
 
 Any other input name will be treated as the contents of the email. Use the underscore(_) character in the field name to create a space in the email.
