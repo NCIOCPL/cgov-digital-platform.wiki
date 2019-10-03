@@ -51,3 +51,23 @@ recaptcha_challenge_field | | Used by [reCAPTCHA](https://developers.google.com/
 recaptcha_response_field | | Used by [reCAPTCHA](https://developers.google.com/recaptcha/docs/display) to return the solution entered by the user.
 
 Any other input name will be treated as the contents of the email. Use the underscore(_) character in the field name to create a space in the email.
+
+## Functionality
+
+When the form is submitted, the form email handler loops through the submitted form fields.
+
+* If the field name starts with `__linebreak`, a blank line is appended to the email body.
+* If the field name starts with two underscores (`__`) and is not a reserved field, the field is ignored.
+* If the field name is a reserved name (see above), the value is preserved for further processing.
+* If the field name appears in the `__splitFields` list of fields:
+  1. Any underscores (`_`) in the field name are replaced with spaces and the name is appended to the message body.
+  2. A colon, a space, a newline and two tabs (": \n\t\t") are appended to the message body.
+  3. Commas in the field value are replaced with a newline and two tabs (\n\t\t)
+  4. The resulting value is URL Decoded.
+  5. The value is appended to the message body.
+  6. A final newline and two tabs (\n\t\t) are appended to the message body.
+* For any other field name:
+  1. Any underscores (`_`) in the field name are replaced with spaces and the name is appended to the message body.
+  2. A colon and a space (": ") are appended to the message body.
+  3. The field value is appended to the message body.
+  4. A final newline is appended to the message body.
