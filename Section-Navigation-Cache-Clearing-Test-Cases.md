@@ -58,7 +58,7 @@ User modifies the name of a Site Section with a navigation label set
 User adds a navigation label to a Site Section
 
 ### Acceptance Criteria:
-* The section navigation (on all pages of that section) should now display the nav label (just added by the user) in the navigation.
+* The section navigation (on all pages of that section) should now display the nav label, just added by the user, in the navigation.
 
 ***
 
@@ -66,7 +66,7 @@ User adds a navigation label to a Site Section
 User modifies a navigation label of a Site Section
 
 ### Acceptance Criteria:
-* The section navigation (on all pages of that section) display the correct name in the navigation.
+* The section navigation (on all pages of that section) display the new navigation label, just modified by the user, in the navigation.
 
 ***
 
