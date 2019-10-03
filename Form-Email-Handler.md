@@ -1,9 +1,21 @@
 # Form Email Handler
-The Form Email Handler gathers an arbitrary set of form fields and sends them to a predefined email address.
+The Form Email Handler gathers an arbitrary set of form fields and sends them to a predefined email address. This allows contact forms (e.g. the [E-mail Us contact form](https://www.cancer.gov/contact/email-us)) to be created without exposing email addresses.
+
+## Usage
+
+An HTML form is created with `method="POST"`, `action="/FormEmailer"`, and an arbitrary list of form fields. The form must also contain the reserved fields:
+
+* `__recipient` - Identifier for looking up the email address the form will be sent to.
+* `__redirectto` - The relative path to the page to be displayed after the form is submitted (must be on the same server as the form).
+* `__subject` - The email subject.
+* `recaptcha_challenge_field ` (used by reCAPTCHA)
+* `recaptcha_response_field ` (used by reCAPTCHA)
+
+When a web site visitor submits the form, reCAPTCHA validates that the visitor is a human, the form fields are gathered in the same order as the form, and sent to the email address identified by the `__recipient` field.
 
 ## Sample HTML Form
 ```HTML
-  <form id="FORMIDHERE" method="post" action="forms/FormEmailerWithCaptcha.aspx">
+  <form id="FORMIDHERE" method="post" action="/FormEmailer">
     <input id="contactEmailRecipient" value="KEY_IN_WEB_CONFIG_WITH_EMAIL_ADDR" type="hidden" name="__recipient" />
     <input value="PAGE_TO_REDIRECT_AFTER_SUBMIT" name="__redirectto" />
 
@@ -32,8 +44,8 @@ __from | The email address that the email should be from
 __splitFields | fields that should be split up...
 __requiredfields| a comma separated list of fields which are required
 __linebreak | Inserts a line break in the email that is sent.
-recaptcha_challenge_field | Used by recaptcha to describe the CAPTCHA which the user is solving.
-recaptcha_response_field | Used by recaptcha to return the solution entered by the user.
+recaptcha_challenge_field | Used by [reCAPTCHA](https://developers.google.com/recaptcha/docs/display) to describe the CAPTCHA which the user is solving.
+recaptcha_response_field | Used by [reCAPTCHA](https://developers.google.com/recaptcha/docs/display) to return the solution entered by the user.
 
 Any other input name will be treated as the contents of the email. Use the underscore(_) character in the field name to create a space in the email.
 
