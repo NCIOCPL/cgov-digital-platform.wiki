@@ -16,7 +16,7 @@ When a web site visitor submits the form, reCAPTCHA validates that the visitor i
 ## Sample HTML Form
 ```HTML
   <form id="FORMIDHERE" method="post" action="/FormEmailer">
-    <input id="contactEmailRecipient" value="KEY_IN_WEB_CONFIG_WITH_EMAIL_ADDR" type="hidden" name="__recipient" />
+    <input id="contactEmailRecipient" value="EMAIL_IDENTIFICATION_KEY" type="hidden" name="__recipient" />
     <input value="PAGE_TO_REDIRECT_AFTER_SUBMIT" name="__redirectto" />
 
     <!-- Recaptcha set up -->
@@ -33,6 +33,9 @@ When a web site visitor submits the form, reCAPTCHA validates that the visitor i
   </form>
 ```
 
+* `EMAIL_IDENTIFICATION_KEY` = ContactEmailRecipient
+* `PAGE_TO_REDIRECT_AFTER_SUBMIT` = The (relative) Url to redirect to after the form is submitted.
+
 ## Reserved Field Names
 
 input name | description
@@ -48,7 +51,3 @@ recaptcha_challenge_field | Used by [reCAPTCHA](https://developers.google.com/re
 recaptcha_response_field | Used by [reCAPTCHA](https://developers.google.com/recaptcha/docs/display) to return the solution entered by the user.
 
 Any other input name will be treated as the contents of the email. Use the underscore(_) character in the field name to create a space in the email.
-
-KEY_IN_WEB_CONFIG_WITH_EMAIL_ADDR = ContactEmailRecipient
-
-PAGE_TO_REDIRECT_AFTER_SUBMIT = The (relative) Url to redirect to after the form is submitted.
