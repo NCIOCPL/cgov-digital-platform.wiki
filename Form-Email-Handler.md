@@ -1,0 +1,42 @@
+# Form Email Handler
+The Form Email Handler gathers an arbitrary set of form fields and sends them to a predefined email address.
+
+## Sample HTML Form
+```HTML
+  <form id="FORMIDHERE" method="post" action="forms/FormEmailerWithCaptcha.aspx">
+    <input id="contactEmailRecipient" value="KEY_IN_WEB_CONFIG_WITH_EMAIL_ADDR" type="hidden" name="__recipient" />
+    <input value="PAGE_TO_REDIRECT_AFTER_SUBMIT" name="__redirectto" />
+
+    <!-- Recaptcha set up -->
+    <script type="text/javascript"
+       src="http://www.google.com/recaptcha/api/challenge?k=6LcQe-MSAAAAAAG-lHJXWqCfOQQVVx9JMkv0rzDO">
+    </script>
+    <noscript>
+       <iframe src="http://www.google.com/recaptcha/api/noscript?k=6LcQe-MSAAAAAAG-lHJXWqCfOQQVVx9JMkv0rzDO"
+           height="300" width="500" frameborder="0"></iframe><br>
+       <textarea name="recaptcha_challenge_field" rows="3" cols="40">
+       </textarea>
+       <input type="hidden" name="recaptcha_response_field" value="manual_challenge">
+    </noscript>
+  </form>
+```
+
+## Reserved Field Names
+
+input name | description
+ --- | ---
+__recipient | This should be the name of an appsetting key in the web.config file that contains the email address of the person that should recieve this filled in form
+__redirectto | The url of a page to redirect the user once they have filled in the form
+__subject | The subject of the email to be sent
+__from | The email address that the email should be from
+__splitFields | fields that should be split up...
+__requiredfields| a comma separated list of fields which are required
+__linebreak | Inserts a line break in the email that is sent.
+recaptcha_challenge_field | Used by recaptcha to describe the CAPTCHA which the user is solving.
+recaptcha_response_field | Used by recaptcha to return the solution entered by the user.
+
+Any other input name will be treated as the contents of the email. Use the underscore(_) character in the field name to create a space in the email.
+
+KEY_IN_WEB_CONFIG_WITH_EMAIL_ADDR = ContactEmailRecipient
+
+PAGE_TO_REDIRECT_AFTER_SUBMIT = The (relative) Url to redirect to after the form is submitted.
