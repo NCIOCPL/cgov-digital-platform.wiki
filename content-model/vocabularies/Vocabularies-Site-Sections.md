@@ -1,3 +1,5 @@
+Related Resource: [Section Navigation Cache Clearing Tests Cases](Section-Navigation-Cache-Clearing-Test-Cases)
+
 ## Naming
 * **Display Name:** Site Sections
 * **Machine-readable Name:** cgov_site_sections
