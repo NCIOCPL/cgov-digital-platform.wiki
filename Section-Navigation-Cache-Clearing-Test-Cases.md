@@ -50,7 +50,7 @@ User modifies the name of a Site Section with no navigation label set
 User modifies the name of a Site Section with a navigation label set
 
 ### Acceptance Criteria:
-* The will be no change to the navigation as a navigation label takes precedence over the name of a site section.
+* There will be no change to the navigation as a navigation label takes precedence over the name of a site section.
 
 ***
 
