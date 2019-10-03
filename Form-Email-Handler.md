@@ -33,8 +33,8 @@ When a web site visitor submits the form, reCAPTCHA validates that the visitor i
   </form>
 ```
 
-* `EMAIL_IDENTIFICATION_KEY` = ContactEmailRecipient
-* `PAGE_TO_REDIRECT_AFTER_SUBMIT` = The (relative) Url to redirect to after the form is submitted.
+* `EMAIL_IDENTIFICATION_KEY` - This is the key for looking up an email address, it is not the actual address.
+* `PAGE_TO_REDIRECT_AFTER_SUBMIT` - The (relative) Url to redirect to after the form is submitted.
 
 ## Reserved Field Names
 
