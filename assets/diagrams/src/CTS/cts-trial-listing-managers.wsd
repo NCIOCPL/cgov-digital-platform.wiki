@@ -1,0 +1,107 @@
+@startuml
+
+package "Drupal" {
+
+    package "NCIOCPL\ClinicalTrialSearch" {
+        interface ClinicalTrialsApiInterface {
+            getTrialByID()
+            searchTrialsByGet()
+            searchTrialsByPost()
+        }
+
+        class ClinicalTrialsApi {
+        }
+
+        ClinicalTrialsApiInterface <|-- ClinicalTrialsApi
+    }
+
+    package "CTModule" {
+        package "Search" {
+            class ClinicalTrialsApiProxy <<Service>> {
+                $client: ClinicalTrialsApiInterface
+                configFactory
+                getTrialByID()
+                searchTrialsByGet()
+                searchTrialsByPost()
+            }
+            
+            ClinicalTrialsApi <-- ClinicalTrialsApiProxy
+
+            ClinicalTrialsApiInterface <|-- ClinicalTrialsApiProxy
+
+            interface CTSManagerInterface {
+                Get()
+                GetClinicalTrials()
+                GetMultipleTrials()
+            }
+
+            class CTSManager <<Service>> {
+                __constructor(ClinicalTrialsApiInterface)
+
+                Get(String): ClinicalTrial
+                GetClinicalTrials(): ClinicalTrialsCollection
+                GetMultipleTrials(String[]): ClinicalTrialsCollection
+            }
+
+            CTSManagerInterface <|-- CTSManager
+
+            ClinicalTrialsApiInterface <-- CTSManager
+            ClinicalTrialsApiProxy <.. CTSManager
+
+            class ViewTrialDetailsController <<Controller>> {
+                Print()
+                Email()
+            }
+
+            class ClinicalTrialsRedirectorController <<Controller>> {
+
+            }
+
+            CTSManager <-- ViewTrialDetailsController
+            CTSManager <-- ClinicalTrialsRedirectorController
+
+            class PrintResultsPageController <<Controller>> {
+                PrintResult: PrintResult[]
+                Print()
+                Email()
+                NewSearch()
+                CheckForUpdates()
+            }
+
+            interface CTSPrintManagerInterface {
+                StorePrintContent(): Guid
+                GetPrintContent(guid): String
+            }
+
+            class CTSPrintManager <<Service>> {
+                __constructor()
+                StorePrintContent(): Guid
+                GetPrintContent(guid): String
+            }
+
+            CTSPrintManagerInterface <|-- CTSPrintManager
+            CTSManager <-- CTSPrintManager
+            CTSPrintManager <-- PrintResultsPageController
+        }
+
+        package "Trial Listings" {
+            class DiseaseTrialListingController <<Controller>> {
+            }
+
+            class InterventionTrialListingController <<Controller>> { 
+            }
+
+            interface TrialListingManagerInterface {
+            }
+
+            class TrialListingManager <<Service>>{
+            }
+
+            TrialListingManagerInterface <|-- TrialListingManager
+            TrialListingManager <-- DiseaseTrialListingController
+            TrialListingManager <-- InterventionTrialListingController
+            CTSManager <-- TrialListingManager
+        }
+    }
+}
+@enduml
