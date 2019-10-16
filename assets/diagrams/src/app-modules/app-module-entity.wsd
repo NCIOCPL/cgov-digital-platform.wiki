@@ -7,6 +7,9 @@ skinparam class {
     ClassStereotypeFontColor<< Drupal >> #FFFFFF
 }
 
+title
+    App Module Entity
+end title
 
 ' ***** Drupal Core Classes ******
 abstract class ConfigEntityBase << Drupal >> {
@@ -15,20 +18,15 @@ abstract class ConfigEntityBase << Drupal >> {
 interface ConfigEntityInterface << Drupal >> {
 }
 
-abstract class ConfigEntityListBuilder << Drupal >> {
-}
-
-abstract class EntityConfirmFormBase << Drupal >> {
-}
-
-abstract class EntityForm << Drupal >> {
+interface EntityWithPluginCollectionInterface << Drupal >> {
 }
 
 hide << Drupal >> members
 
 ' ***** Classes to implement *****
 
-class AppModuleInterface << interface >> {
+interface AppModuleInterface {
+    getAppModulePlugin(): AppModulePluginInterface
 }
 
 class AppModule {
@@ -36,6 +34,10 @@ class AppModule {
     label : string
     path_validator: string
     app_plugin_id: string
+
+    appModulePluginId(): string
+    getAppModulePlugin(): AppModulePluginInterface
+    getPluginCollections(): array
 }
 
 class AppModules {
@@ -43,35 +45,9 @@ class AppModules {
     {static} AppModule[] getEnabledAppModules()
 }
 
-class AppModuleListBuilder {
-    buildHeader()
-    buildRow(EntityInterface $entity)
-}
-
-class AppModuleDeleteForm {
-    getQuestion()
-    getCancelUrl()
-    getConfirmText()
-    submitForm($form, $form_state)
-}
-
-class AppModuleForm {
-    create(ContainerInterface $container)
-    form($form, $form_state)
-    save($form, $form_state)
-    exist($id)
-}
-
-
-ConfigEntityInterface <|.. AppModuleInterface
-AppModuleInterface <|.. AppModule
+ConfigEntityInterface <|-- AppModuleInterface
+EntityWithPluginCollectionInterface <|-- AppModuleInterface
+AppModuleInterface <|-- AppModule
 ConfigEntityBase <|-- AppModule
-ConfigEntityListBuilder <|-- AppModuleListBuilder
-EntityConfirmFormBase <|-- AppModuleDeleteForm
-EntityForm <|-- AppModuleForm
-
-AppModule ..> AppModuleListBuilder : handler
-AppModule ..> AppModuleForm : handler
-AppModule ..> AppModuleDeleteForm : handler
 
 @enduml

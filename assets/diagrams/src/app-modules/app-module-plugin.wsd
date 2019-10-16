@@ -7,81 +7,87 @@ skinparam class {
     ClassStereotypeFontColor<< Drupal >> #FFFFFF
 }
 
-package "App Module Plugin" {
-    interface AnnotationInterface << Drupal >> {
+title
+  App Module Plugins
+end title
 
-    }
-    class PluginBase << Drupal >> {
-        
-    }
-    class Plugin << Drupal >> {
-        
-    }
-    interface PluginInspectionInterface << Drupal >> {
+'' Drupal Components
+interface AnnotationInterface << Drupal >> {
 
-    }
-    class DefaultPluginManager << Drupal >> {
+}
+class PluginBase << Drupal >> {
+    
+}
+class Plugin << Drupal >> {
+    
+}
+interface PluginInspectionInterface << Drupal >> {
 
-    }
-
-    class AppModulePlugin {
-        id : string
-        label : string
-    }
-    class AppModulePluginManager {
-
-    }
-
-    interface AppModulePluginInterface {
-        pluginTitle() : string
-        create(ContainerInterface, array, string, array): AppModulePluginInterface
-    }
-
-    class AppModulePluginBase {
-      definition: array
-      create(ContainerInterface, array, string, array): AppModulePluginBase
-      pluginTitle(): string
-    }
-
-    Plugin <|-- AppModulePlugin
-    AnnotationInterface <|-- AppModulePlugin
-
-    AppModulePluginBase <.left. AppModulePlugin : Decorates
-    AppModulePluginInterface <|-- AppModulePluginBase
-    PluginInspectionInterface <|-- AppModulePluginInterface
-
-    PluginBase <|-- AppModulePluginBase
-    DefaultPluginManager <|-- AppModulePluginManager
-
-    AppModulePluginBase <.right. AppModulePluginManager : Discovers
+}
+class DefaultPluginManager << Drupal >> {
 
 }
 
-package "App Module Entity Config" {
-    interface EntityWithPluginCollectionInterface << Drupal >> {
+hide << Drupal >> members
 
-    }
+'' END Drupal Components
 
-    interface AppModuleInterface {
-        getAppModulePlugin(): AppModulePluginInterface
-    }
+class AppModulePlugin {
+    id : string
+    label : string
+}
+Plugin <|-- AppModulePlugin
+AnnotationInterface <|-- AppModulePlugin
 
-    class AppModule {
-        id : string
-        label : string
-        path_validator: string
-        app_plugin_id: string
+class AppModulePluginManager {
 
-        appModulePluginId(): string
-        getAppModulePlugin(): AppModulePluginInterface
-        getPluginCollections(): array
-    }
-
-    EntityWithPluginCollectionInterface <|-- AppModuleInterface
-    AppModuleInterface <|-- AppModule
-
-    AppModulePluginInterface <.left. AppModule : Represents
 }
 
+interface AppModulePluginInterface {
+    pluginTitle() : string
+    {static} create(...): AppModulePluginInterface
+    matchRoute(...) : array
+    buildForRoute(...) : array
+    getAppRouteId(...) : string
+    getAppRouteId(...) : CacheableMetadata
+}
+PluginInspectionInterface <|-- AppModulePluginInterface
+
+class AppModulePluginBase {
+    {abstract} matchRouteInternal(..) : array
+}
+AppModulePluginInterface <|-- AppModulePluginBase
+
+class MultiRouteAppModulePluginBase {
+    final buildForRoute(...)
+    final getAppRouteId(...)
+    final getCacheInfoForRoute(...)
+    {abstract} #getBuilderForRoute(...) : MultiRouteAppModuleBuilderInterface
+}
+AppModulePluginBase <|-- MultiRouteAppModulePluginBase
+
+interface MultiRouteAppModuleBuilderInterface {
+    id() : string
+    build(...) : array
+    getCacheInfo(...) : CacheableMetadata
+}
+
+class MultiRouteAppModuleBuilderBase {
+    {abstract} build(...) : array
+    getCacheInfo(...) : CacheableMetadata
+}
+MultiRouteAppModuleBuilderInterface <|-- MultiRouteAppModuleBuilderBase
+MultiRouteAppModuleBuilderInterface <.. MultiRouteAppModulePluginBase : Uses
+
+class DummyAppModulePlugin {
+
+}
+AppModulePluginBase <|-- DummyAppModulePlugin
+
+PluginBase <|-- AppModulePluginBase
+DefaultPluginManager <|-- AppModulePluginManager
+
+AppModulePluginInterface <.right. AppModulePluginManager : Discovers
+AppModulePluginInterface <.left. AppModulePlugin : Decorates
 
 @enduml

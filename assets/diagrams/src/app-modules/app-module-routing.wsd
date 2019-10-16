@@ -1,0 +1,90 @@
+@startuml
+
+skinparam class {
+    BackgroundColor<< Drupal >> #0678BE
+    BorderColor<< Drupal >> #FFFFFF
+    FontColor<< Drupal >> #FFFFFF
+    ClassStereotypeFontColor<< Drupal >> #FFFFFF
+}
+hide << Drupal >> members
+
+title
+    App Module Routing
+end title
+
+
+'' Drupal
+class AliasStorage << Drupal >>{
+
+}
+
+class AliasManager << Drupal >>{
+
+}
+
+
+interface InboundPathProcessorInterface << Drupal >> {
+
+}
+
+interface CacheDecoratorInterface << Drupal >> {
+
+}
+
+'' END Drupal
+
+class AppPath {
+  pid : int
+  owner_pid : int
+  owner_source : string
+  owner_alias : string
+  app_module_id : string
+  app_module_data : string
+  langcode : string
+}
+hide AppPath methods
+
+
+'' Manager
+interface AppPathManagerInterface {
+  updateAppPath(...) : void
+  updateAliasFromPath(...) : void
+  deleteByPath(...) : void
+  getPathByRequest(...) : AppPath
+  cacheClear(...) : void
+}
+hide AppPathManagerInterface attributes
+
+class AppPathManager {
+}
+hide AppPathManager members
+AppPathManagerInterface <|-- AppPathManager
+CacheDecoratorInterface <|-- AppPathManager
+
+'' Storage
+interface AppPathStorageInterface {
+  save(...) : AppPath
+  load(...) : AppPath
+  loadAll() : AppPath[]
+  delete(...) : void
+}
+hide AppPathStorageInterface attributes
+
+class AppPathStorage {
+
+}
+hide AppPathStorage members
+AppPathStorageInterface <|-- AppPathStorage
+AppPath <.left. AppPathStorage : Stores
+AppPathManager .left.> AppPathStorage : Uses to CRUD
+AppPathManager .right..> AliasStorage : Uses to lookup aliases
+AppPathManager .right..> AliasManager : Uses to lookup aliases
+
+class PathProcessorAppModule {
+  processInbound(...) : string
+}
+hide PathProcessorAppModule attributes
+InboundPathProcessorInterface <|-- PathProcessorAppModule
+AppPathManager <.. PathProcessorAppModule : Looks up paths
+
+@enduml

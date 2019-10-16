@@ -6,62 +6,69 @@ skinparam class {
     FontColor<< Drupal >> #FFFFFF
     ClassStereotypeFontColor<< Drupal >> #FFFFFF
 }
-hide << Drupal >> members
+
+title
+  App Module Field Plugins
+end title
 
 ' ***** Drupal Classes *****
-abstract class FormatterBase << Drupal >> {
-}
-abstract class FieldItemBase << Drupal >> {
-}
-abstract class EntityReferenceItem << Drupal >> {
-}
-abstract class WidgetBase << Drupal >> {
-}
-class OptionsSelectWidget << Drupal >> {
-}
-abstract class OptionsWidgetBase << Drupal >> {
-}
 
-FieldItemBase <|-- EntityReferenceItem
-WidgetBase <|-- OptionsWidgetBase
-OptionsWidgetBase <|-- OptionsSelectWidget
+hide << Drupal >> members
 
 ' ***** Implementation Classes *****
 class AppModule {
-    id : string
-    label : string
-    path_validator: string
-    app_plugin_id: string
+}
+hide AppModule members
+
+rectangle "Field Storage" {
+    abstract class EntityReferenceItem << Drupal >> {
+    }
+
+    class AppModuleReferenceItem {
+        defaultStorageSettings()
+        propertyDefinitions()
+        schema()
+        setValue()
+        getPreconfiguredOptions()
+        getAllAppModuleNames()
+    }
+    hide AppModuleReferenceItem attributes
+    AppModuleReferenceItem ..> AppModule : Stores the reference to
+
+    EntityReferenceItem <|-- AppModuleReferenceItem
 }
 
-class AppModuleReferenceItem {
-    defaultStorageSettings()
-    propertyDefinitions()
-    schema()
-    setValue()
-    getPreconfiguredOptions()
-    getAllAppModuleNames()
-}
-class AppModuleReferenceFieldFormatter {
-    viewElements()
-}
-class AppModuleReferenceSelectWidget {
-    formElement()
-    fieldElement()
-    itemCurrentValues()
-    itemResetValues()
-    itemAjaxRefresh()
-    getAppModuleNames()
-    massageFormValues()
-    serializeSettingsValues()
+rectangle "Field Display" {
+    abstract class FormatterBase << Drupal >> {
+    }
+
+    class AppModuleReferenceFieldFormatter {
+        viewElements()
+    }
+    hide AppModuleReferenceFieldFormatter attributes
+    AppModuleReferenceFieldFormatter ..> AppModule : Displays a
+
+    FormatterBase <|-- AppModuleReferenceFieldFormatter
 }
 
+rectangle "Edit Field" {
+    class OptionsSelectWidget << Drupal >> {
+    }
 
-FormatterBase <|-- AppModuleReferenceFieldFormatter
-EntityReferenceItem <|-- AppModuleReferenceItem
-OptionsSelectWidget <|-- AppModuleReferenceSelectWidget
+    class AppModuleReferenceSelectWidget {
+        formElement()
+        fieldElement()
+        itemCurrentValues()
+        itemResetValues()
+        itemAjaxRefresh()
+        getAppModuleNames()
+        massageFormValues()
+        serializeSettingsValues()
+    }
+    hide AppModuleReferenceSelectWidget attributes
+    AppModuleReferenceSelectWidget ..> AppModule : Edits the reference to
 
-AppModuleReferenceItem ..> AppModule : Stores the reference to
-AppModuleReferenceFieldFormatter ..> AppModule : Displays a
-AppModuleReferenceSelectWidget ..> AppModule : Edits the reference to
+    OptionsSelectWidget <|-- AppModuleReferenceSelectWidget
+}
+
 @enduml

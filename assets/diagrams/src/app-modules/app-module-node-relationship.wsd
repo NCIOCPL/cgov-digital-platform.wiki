@@ -1,0 +1,39 @@
+@startuml
+
+title
+  Node - App Module Relationship
+end title
+
+class Node {
+  
+}
+hide Node members
+
+class Alias {
+  pid : int
+  source : string
+  alias : string
+  langcode : string
+}
+hide Alias methods
+Alias <-left- Node : Has a
+
+class AppModuleReferenceItem {
+  instance settings
+}
+hide AppModuleReferenceItem methods
+Node -right-> AppModuleReferenceItem : Contains Field
+AppModule <-right- AppModuleReferenceItem : Points To
+
+class AppModule {
+
+}
+hide AppModule members
+
+interface AppModulePluginInterface {
+
+}
+hide AppModulePluginInterface members
+AppModule -right-> AppModulePluginInterface : Represents
+
+@enduml

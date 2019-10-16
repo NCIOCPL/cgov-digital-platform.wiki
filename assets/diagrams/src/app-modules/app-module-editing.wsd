@@ -1,0 +1,68 @@
+@startuml
+
+skinparam class {
+    BackgroundColor<< Drupal >> #0678BE
+    BorderColor<< Drupal >> #FFFFFF
+    FontColor<< Drupal >> #FFFFFF
+    ClassStereotypeFontColor<< Drupal >> #FFFFFF
+}
+
+title
+    App Module Editing / Management
+end title
+
+' ***** Drupal Core Classes ******
+
+abstract class ConfigEntityListBuilder << Drupal >> {
+}
+
+abstract class EntityConfirmFormBase << Drupal >> {
+}
+
+abstract class EntityForm << Drupal >> {
+}
+
+hide << Drupal >> members
+
+' ***** Classes to implement *****
+
+class AppModule {
+    id : string
+    label : string
+    path_validator: string
+    app_plugin_id: string
+
+    appModulePluginId(): string
+    getAppModulePlugin(): AppModulePluginInterface
+    getPluginCollections(): array
+}
+
+class AppModuleListBuilder {
+    buildHeader()
+    buildRow(EntityInterface $entity)
+}
+
+class AppModuleDeleteForm {
+    getQuestion()
+    getCancelUrl()
+    getConfirmText()
+    submitForm($form, $form_state)
+}
+
+class AppModuleForm {
+    create(ContainerInterface $container)
+    form($form, $form_state)
+    save($form, $form_state)
+    exist($id)
+}
+
+
+ConfigEntityListBuilder <|-- AppModuleListBuilder
+EntityConfirmFormBase <|-- AppModuleDeleteForm
+EntityForm <|-- AppModuleForm
+
+AppModule ..> AppModuleListBuilder : handler
+AppModule ..> AppModuleForm : handler
+AppModule ..> AppModuleDeleteForm : handler
+
+@enduml

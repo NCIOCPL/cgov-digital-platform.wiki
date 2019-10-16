@@ -1,0 +1,48 @@
+@startuml
+
+skinparam class {
+    BackgroundColor<< Drupal >> #0678BE
+    BorderColor<< Drupal >> #FFFFFF
+    FontColor<< Drupal >> #FFFFFF
+    ClassStereotypeFontColor<< Drupal >> #FFFFFF
+}
+
+title
+  App Module Rendering
+end title
+
+' ***** Drupal Classes *****
+
+hide << Drupal >> members
+
+class AppModuleReferenceFieldFormatter {
+    viewElements()
+}
+hide AppModuleReferenceFieldFormatter attributes
+
+interface AppModuleRenderArrayBuilderInterface {
+  build(AppModuleInterface, options) : array
+}
+hide AppModuleRenderArrayBuilderInterface attributes
+
+class AppModule {
+
+}
+hide AppModule members
+AppModuleReferenceFieldFormatter ..> AppModule : Renders
+
+interface AppModulePluginInterface {
+  buildForRoute(...) : array
+}
+hide AppModulePluginInterface attributes
+AppModule .right.> AppModulePluginInterface : References
+AppModulePluginInterface <.left. AppModuleRenderArrayBuilder : Uses to generate\nbuild array
+AppModuleReferenceFieldFormatter ..> AppModuleRenderArrayBuilder : viewElements renders\nAppModule using
+
+class AppModuleRenderArrayBuilder {
+  build(AppModuleInterface, options) : array
+}
+AppModuleRenderArrayBuilderInterface <|-- AppModuleRenderArrayBuilder
+hide AppModuleRenderArrayBuilder attributes
+
+@enduml
