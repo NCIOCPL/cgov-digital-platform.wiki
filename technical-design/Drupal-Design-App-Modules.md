@@ -31,8 +31,40 @@ This design is borrowing concepts from Views and the Views Reference modules.
 The `cgov_application_page` is a node type that "hosts" application modules. Since the site navigation only allows nodes to be landing pages, and many of the applications on the site are highlighted in the site navigation.
 
 ### App Module Entity
+This entity will allow developers to create a configuration which will represent their application module. This is core to all of the other parts of the app_module module.
+
 [[/images/diagrams/app-modules/app-module-entity/app-module-entity.png|App Module Entity Class Diagram]]
-This entity will allow developers to create a configuration which will represent their application module. This would be defined in a `app_modules.app_module.<id>.yml` config file. This file will identify 
+
+#### Components
+* AppModuleInterface - the interface defining any app module instance.
+* AppModule - A loaded instance of an app_module configuration entity.
+  * This would be defined in a `app_modules.app_module.<id>.yml` config file.
+
+
+### Managing the App Module Entity
+This section describes the components in creating and managing the App Module Entities.
+
+[[/images/diagrams/app-modules/app-module-editing/app-module-editing.png|App Module Editing Class Diagram]]
+
+#### Components
+...
+
+
+### Associating an App Module with its Cgov Application Page (or any type of routable entity really)
+This design borrows from the [Views Reference module](https://git.drupalcode.org/project/viewsreference/tree/8.x-2.x) as that module references a configuration much the way we do. We do have additional needs such as dynamically loading a settings form when the module is selected, that the views reference does not have. However, our display formatter will have similar logic in fetching results and then building the resulting view.
+
+[[/images/diagrams/app-modules/app-module-ref-field/app-module-ref-field.png|App Module Reference Field]]
+
+**Classes:**
+* AppModuleReferenceFieldFormatter - The field formatter that knows how to get the App Module Plugin to render the contents.
+* AppModuleReferenceItem - A field type to store an instance of an App Module and the individual instance settings
+  * Think about the dictionary here where there is one code base, in which each dictionary is just a setting. So 1 app module, 4 instances. (Dictionary of Cancer Terms, Español Dictionary of Cancer Terms, Drug Dictionary, Genetics Dictionary)
+* AppModuleReferenceSelectWidget - This is the editing form with how the editor can select which app module to reference, as well as uses the App Module Plugin to draw the instance settings and save the results.
+
+
+***
+
+  This file will identify 
 * what "sub-routes" are supported. If the CTS results URL is `/about-cancer/treatment/clinical-trials/search/r` AND the node that references the module is `/about-cancer/treatment/clinical-trials/search` then the sub-route will be `/r`.
   * This was a request so that Drupal could handle 404s outside of the application frame work instead of the application modules. This is less of a concern for server-side apps that can throw NotFoundExceptions, but for client-side apps that would have to implement wild card routes in order to handle 404s.
 * the specific classes used to handle the requests to the app. (e.g. how would CTS specifically handle  fetching results from the API and drawing those results?)
@@ -65,16 +97,6 @@ NOTE: This is pretty much a good portion of what the AliasManager does, FYI, so 
 
 In order to store that information we will need to implement a method for updating that data when a node is stored.
 
-### Associating an App Module with its Cgov Application Page (or any type of routable entity really)
-This design borrows from the [Views Reference module](https://git.drupalcode.org/project/viewsreference/tree/8.x-2.x) as that module references a configuration much the way we do. We do have additional needs such as dynamically loading a settings form when the module is selected, that the views reference does not have. However, our display formatter will have similar logic in fetching results and then building the resulting view.
-
-[[/images/diagrams/app-modules/app-module-ref-field/app-module-ref-field.png|App Module Reference Field]]
-
-**Classes:**
-* AppModuleReferenceFieldFormatter - The field formatter that knows how to get the App Module Plugin to render the contents.
-* AppModuleReferenceItem - A field type to store an instance of an App Module and the individual instance settings
-  * Think about the dictionary here where there is one code base, in which each dictionary is just a setting. So 1 app module, 4 instances. (Dictionary of Cancer Terms, Español Dictionary of Cancer Terms, Drug Dictionary, Genetics Dictionary)
-* AppModuleReferenceSelectWidget - This is the editing form with how the editor can select which app module to reference, as well as uses the App Module Plugin to draw the instance settings and save the results.
 
 
 ### App Module Plugin
