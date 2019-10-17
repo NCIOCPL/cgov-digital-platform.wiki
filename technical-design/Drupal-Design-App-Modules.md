@@ -152,6 +152,9 @@ We need to reproduce this on a smaller scale through our AppModuleReferenceField
 #### Classes
 [[/images/diagrams/app-modules/app-module-rendering/app-module-rendering.png|App Module Routing Class Diagram]]
 
+* **AppModuleRenderArrayBuilder** - The guts behind the build array generation. This creates a wrapping `#theme => 'app_module'` build object that encapsulates the result of an AppModulePluginInterface::buildForRoute method.
+  * This uses the `app_module_route` request parameter set in the routing to create the correct build.
+
 ***
 
 ### JS & CSS Management
