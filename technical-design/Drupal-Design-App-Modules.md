@@ -35,9 +35,9 @@ The `cgov_application_page` is a node type that "hosts" application modules. Sin
 ### App Module Entity
 This entity will allow developers to create a configuration which will represent their application module. This is core to all of the other parts of the app_module module.
 
+#### Classes
 [[/images/diagrams/app-modules/app-module-entity/app-module-entity.png|App Module Entity Class Diagram]]
 
-#### Classes
 * **AppModuleInterface** - the interface defining any app module instance.
 * **AppModule** - A loaded instance of an app_module configuration entity.
   * This would be defined in a `app_modules.app_module.<id>.yml` config file.
@@ -48,9 +48,9 @@ This entity will allow developers to create a configuration which will represent
 ### Managing the App Module Entity
 This section describes the components in creating and managing the App Module Entities.
 
+#### Classes
 [[/images/diagrams/app-modules/app-module-editing/app-module-editing.png|App Module Editing Class Diagram]]
 
-#### Classes
 The ConfigEntity attribute that identifies a class as a ConfigEntity define the handlers for the listing, add, edit and delete admin interfaces. For the AppModule these are:
 * **AppModuleListBuilder** - UI for listing all the app modules within the admin interface
 * **AppModuleForm** - Form for adding and editing app module entities.
@@ -62,9 +62,9 @@ The ConfigEntity attribute that identifies a class as a ConfigEntity define the 
 
 Associating an App Module with an entity and managing that association are done through the Field Plugin system. This leverages the EntityReferenceItem Field Plugins.
 
+#### Classes
 [[/images/diagrams/app-modules/app-module-ref-field/app-module-ref-field.png|App Module Reference Field]]
 
-#### Classes
 * **AppModuleReferenceFieldFormatter** - The field formatter that knows how to get the App Module Plugin to "render" the contents. See section Rendering App Modules below for more details.
 * **AppModuleReferenceItem** - A field type to store an instance of an App Module and the individual instance settings
   * Think about the dictionary here where there is one code base, in which each dictionary is just a setting. So 1 app module, 4 instances. (Dictionary of Cancer Terms, Español Dictionary of Cancer Terms, Drug Dictionary, Genetics Dictionary)
@@ -78,9 +78,9 @@ The application module plugin defines the actual implementation of the applicati
 #### Discovery
 Drupal provides a plugin system that provides a mechanism to create implementions that are ["late binding."](https://en.wikipedia.org/wiki/Late_binding) Although since PHP is interpreted and not compiled, the concept does not really exist in this way. They key thing is that actual PHP code does reference concrete implementations but instead refers to interfaces, the Drupal plugin system provides mechanisms to discover available plugins and provides ways to instantiate the implementations. More can be found at [Plugin API](https://www.drupal.org/docs/8/api/plugin-api/plugin-api-overview) if you really don't like my 10,000 overview.
 
+#### Classes
 [[/images/diagrams/app-modules/app-module-plugin/app-module-plugin.png|App Module Plugin Class Diagram]]
 
-#### Classes
 * **_Discovery_** - Used to find the plugins
   * **AppModulePluginInterface** - This is an interface which is used when referring to the app module plugins.
   * **AppModulePlugin** - This is the class that represents the annotation that decorates the implementations of AppModulePluginInterface.
@@ -115,17 +115,7 @@ Before we delve into the topics of routing and rendering you need to understand 
 ### App Module Routing
 This is a giant PITA. Mainly because we need to be fast and lightweight when working with anything in the Drupal route processing. Why? Because all requests will flow through our code, not just the requests for app modules.
 
-[[/images/diagrams/app-modules/app-module-routing/app-module-routing.png|App Module Routing Class Diagram]]
-
-***
-
-  This file will identify 
-* what "sub-routes" are supported. If the CTS results URL is `/about-cancer/treatment/clinical-trials/search/r` AND the node that references the module is `/about-cancer/treatment/clinical-trials/search` then the sub-route will be `/r`.
-  * This was a request so that Drupal could handle 404s outside of the application frame work instead of the application modules. This is less of a concern for server-side apps that can throw NotFoundExceptions, but for client-side apps that would have to implement wild card routes in order to handle 404s.
-* the specific classes used to handle the requests to the app. (e.g. how would CTS specifically handle  fetching results from the API and drawing those results?)
-
-### Routing
-The App Module entity would also define the paths which that app module supports. If a user requests a url that would be a candidate for being an app module, but is not found in the known paths, then the app module should not handle the request. (Which should most likely result in a 404) Take the following for example:
+Our App Module plugin needs to define the paths which that app module supports. If a user requests a url that would be a candidate for being an app module, but is not found in the known paths, then the app module should not handle the request. (Which should most likely result in a 404) Take the following for examples:
 * A cgov_application_page node type is created at `/about-cancer/treatment/clinical-trials/search`.
 * That page is configured to point to the CTS app module
 * The CTS app module supports `/`, `/advanced-search`, `/r`, `/v`. 
@@ -134,7 +124,57 @@ The App Module entity would also define the paths which that app module supports
 * A user visits the url `/about-cancer/treatment/clinical-trials/search/asdf` 
   * This is not a valid route for the app module, so the application page is not loaded.
 
+Much of this design was due to a request so that Drupal could handle 404s outside of the application modules. This is less of a concern for server-side apps that can throw NotFoundExceptions, but for client-side apps that would have to implement wild card routes in order to handle 404s. So take care to only define the routes that your module should handle.
+
 Each Node on our site is required to have an alias, as such, the system "knows" the base url of any application. When a url is requested, Drupal manipulates the incoming path in order to determine which route should be used. This is done through a class implementing the InboundPathProcessorInterface. See [Drupaly Things](Drupaly-Things) for more information on this interaction.
+
+As discussed previously, all requests go through the path processor. So we must be quick. As such, we have to create a lookup of the Entity's (e.g. Node) alias, route, app_module_id and the instance data for the app module. Then we a request comes in, we see if the URL starts with on of our app module's alias, then we load the plugin and ask the plugin if the route is valid.
+
+Oh, and if it was a valid we add a query param to store the `app_module_route` to the request so that other "things" know what route to use. 
+
+**TODO:** Add a sequence diagram here.
+
+### Classes
+
+[[/images/diagrams/app-modules/app-module-routing/app-module-routing.png|App Module Routing Class Diagram]]
+
+
+
+***
+
+### App Module "Rendering"
+I put rendering in quotes as what we really mean is creating a render array that will go through the Drupal rendering system and produce HTML. 
+
+Normall, this is done at a page level by creating a .routing.yml file that defines the [route and the controller](https://www.drupal.org/docs/8/api/routing-system/structure-of-routes) which will generate the render array. The controller is of course a method of a class, or other magic sometimes (e.g. form) that takes inputs and returns a render array or a response.
+
+We need to reproduce this on a smaller scale through our AppModuleReferenceFieldFormatter. 
+
+#### Classes
+[[/images/diagrams/app-modules/app-module-rendering/app-module-rendering.png|App Module Routing Class Diagram]]
+
+***
+
+### JS & CSS Management
+The best approach for managing JS & CSS is to just use the built-in system that already exists. A developer would just create a .library.yml file and reference the JS & CSS needed within the template files for the app.
+
+***
+
+
+---
+# Scratchpad / Notes / Random Thoughts
+
+
+NOTES:
+**This will need handlers kind of like entity. Done through annotations on the AppModule.**
+Handlers:
+* Instance Settings Form Handling (used by AppModuleReferenceSelectWidget)
+* Metadata Handler - Used for setting metadata
+* Controller Handler - Used for loading the various models?
+  * As a module may have different screens to display based on the path, how can we make a mini-mvc?
+* Display Handler - Used for displaying the results
+  * How does this interact with the Controller Handler? Maybe there is no difference between this and the controller. Maybe we need a routing handler - this loads the data and passes it to the correct controller method. Can we leverage the symfony routing crap and loaders?
+
+### Routing
 
 It will not be good enough to have a class implementing InboundPathProcessorInterface since it will need to be quick as every request will go through the interface. This method will need to:
 1. Load all the aliases that are nodes "hosting" an app module. (Let's not limit it to cgov_application_page please) 
@@ -151,37 +191,6 @@ As many of these steps will be slow to fetch the data needed, we will need to ca
 NOTE: This is pretty much a good portion of what the AliasManager does, FYI, so that pattern should be copied as well. (It is already built for speed)
 
 In order to store that information we will need to implement a method for updating that data when a node is stored.
-
-
-
-
-
-#### JS & CSS Management
-The best approach for managing JS & CSS is to just use the built-in system that already exists. A developer would just create a .library.yml file and reference the JS & CSS needed within the template files for the app.
-
-#### Routing and "Rendering"
-I put rendering in quotes as what we really mean is creating a render array that will go through the Drupal rendering system and produce HTML. This is done at a page level by creating a .routing.yml file that defines the [route and the controller](https://www.drupal.org/docs/8/api/routing-system/structure-of-routes) which will generate the render array. The controller is of course a method of a class, or other magic sometimes (e.g. form) that takes inputs and returns a render array or a response.
-
-We need to reproduce this on a smaller scale. We need some way to identify the routes of the app module, and what "controller" to call for those routes. Ideally we have a way to handle the parameter loading, but that may be overkill. (Although that might not be as it would be a more modular approach.)
-
-Our controller will really only deal with rendering the AppModule onto a page and should not be anywhere as complicated as a real controller.
-
-
-
-NOTES:
-**This will need handlers kind of like entity. Done through annotations on the AppModule.**
-Handlers:
-* Instance Settings Form Handling (used by AppModuleReferenceSelectWidget)
-* Metadata Handler - Used for setting metadata
-* Controller Handler - Used for loading the various models?
-  * As a module may have different screens to display based on the path, how can we make a mini-mvc?
-* Display Handler - Used for displaying the results
-  * How does this interact with the Controller Handler? Maybe there is no difference between this and the controller. Maybe we need a routing handler - this loads the data and passes it to the correct controller method. Can we leverage the symfony routing crap and loaders?
-
-
----
-# Scratchpad / Notes / Random Thoughts
-
 
 
 1. Create a Class that implements the InboundPathProcessorInterface
