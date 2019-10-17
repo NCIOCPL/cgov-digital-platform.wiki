@@ -112,7 +112,12 @@ Before we delve into the topics of routing and rendering you need to understand 
 
 ***
 
+### App Module Routing
+This is a giant PITA. Mainly because we need to be fast and lightweight when working with anything in the Drupal route processing. Why? Because all requests will flow through our code, not just the requests for app modules.
 
+[[/images/diagrams/app-modules/app-module-routing/app-module-routing.png|App Module Routing Class Diagram]]
+
+***
 
   This file will identify 
 * what "sub-routes" are supported. If the CTS results URL is `/about-cancer/treatment/clinical-trials/search/r` AND the node that references the module is `/about-cancer/treatment/clinical-trials/search` then the sub-route will be `/r`.
