@@ -35,28 +35,34 @@ This entity will allow developers to create a configuration which will represent
 
 [[/images/diagrams/app-modules/app-module-entity/app-module-entity.png|App Module Entity Class Diagram]]
 
-#### Components
+#### Classes
 * AppModuleInterface - the interface defining any app module instance.
 * AppModule - A loaded instance of an app_module configuration entity.
   * This would be defined in a `app_modules.app_module.<id>.yml` config file.
-
+* AppModules - A static helper class to get information about App Modules
 
 ### Managing the App Module Entity
 This section describes the components in creating and managing the App Module Entities.
 
 [[/images/diagrams/app-modules/app-module-editing/app-module-editing.png|App Module Editing Class Diagram]]
 
-#### Components
-...
-
+#### Classes
+The ConfigEntity attribute that identifies a class as a ConfigEntity define the handlers for the listing, add, edit and delete admin interfaces. For the AppModule these are:
+* AppModuleListBuilder - UI for listing all the app modules within the admin interface
+* AppModuleForm - Form for adding and editing app module entities.
+* AppModuleDeleteForm - UI for deleting the app module
 
 ### Associating an App Module with its Cgov Application Page (or any type of routable entity really)
-This design borrows from the [Views Reference module](https://git.drupalcode.org/project/viewsreference/tree/8.x-2.x) as that module references a configuration much the way we do. We do have additional needs such as dynamically loading a settings form when the module is selected, that the views reference does not have. However, our display formatter will have similar logic in fetching results and then building the resulting view.
+
+Associating an App Module with an entity and managing that association are done through the Field Plugin system. This leverages the EntityReferenceItem HERE!!!
 
 [[/images/diagrams/app-modules/app-module-ref-field/app-module-ref-field.png|App Module Reference Field]]
 
+This design borrows from the [Views Reference module](https://git.drupalcode.org/project/viewsreference/tree/8.x-2.x) as that module references a configuration much the way we do. We do have additional needs such as dynamically loading a settings form when the module is selected, that the views reference does not have. However, our display formatter will have similar logic in fetching results and then building the resulting view.
+
+
 **Classes:**
-* AppModuleReferenceFieldFormatter - The field formatter that knows how to get the App Module Plugin to render the contents.
+* AppModuleReferenceFieldFormatter - The field formatter that knows how to get the App Module Plugin to "render" the contents. See section Rendering App Modules below for more details.
 * AppModuleReferenceItem - A field type to store an instance of an App Module and the individual instance settings
   * Think about the dictionary here where there is one code base, in which each dictionary is just a setting. So 1 app module, 4 instances. (Dictionary of Cancer Terms, Español Dictionary of Cancer Terms, Drug Dictionary, Genetics Dictionary)
 * AppModuleReferenceSelectWidget - This is the editing form with how the editor can select which app module to reference, as well as uses the App Module Plugin to draw the instance settings and save the results.
