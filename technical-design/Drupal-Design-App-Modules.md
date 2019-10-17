@@ -92,11 +92,23 @@ Drupal provides a plugin system that provides a mechanism to create implemention
     * **MultiRouteAppModuleBuilderInterface** - Interface for defining a single route of a MultiRouteAppModulePluginBase.
     * **MultiRouteAppModuleBuilderBase** - A base class for implementing MultiRouteAppModuleBuilderInterface.
 
-> An astute reader will notice that the AppModulePluginInterface has a getCacheInfo(...) method. This is used to add caching information to the render array that is returned by the AppModuleReferenceFieldFormatter. **Even IF** you don't implement any caching, please remember to add cache tags so that we may clear out the cache.
+> **_NOTE:_** An astute reader will notice that the AppModulePluginInterface has a getCacheInfo(...) method. This is used to add caching information to the render array that is returned by the AppModuleReferenceFieldFormatter.
+**SO, Even IF** you don't implement any caching, please remember to add cache tags so that we may clear out the cache.
 
 ***
 
+### A Quick Overview of Nodes and App Modules
+Before we delve into the topics of routing and rendering you need to understand the relationship of how you get from a node to a plugin. Some of this has been covered already, some has not.
+
 [[/images/diagrams/app-modules/app-module-node-relationship/app-module-node-relationship.png|App Module Node Relationship]]
+
+* A node has 1 alias.
+  * _Technically it can have more than one, but you will only ever be able to get to one when you do lookups, so assume it only has 1._
+* A node has a single AppModuleReferenceItem field that has a cardinality of 1.
+  * _Don't try to have multiple app module fields on a node. Will it break? It should not. However, you have not figured out how routing works yet, so you don't know how to do it correctly._
+  * In the case of cgov_application_page that field is `field_application_module`.
+* That AppModuleReferenceItem has a `target_id` property that holds the machine name of the AppModule config entity, which can be used to load that AppModule entity.
+* With a loaded AppModule entity you can load the AppModulePluginInterface which knows how to render the app module.
 
 ***
 
