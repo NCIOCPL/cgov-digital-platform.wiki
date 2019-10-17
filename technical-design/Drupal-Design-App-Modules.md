@@ -134,10 +134,12 @@ Oh, and if it was a valid we add a query param to store the `app_module_route` t
 
 **TODO:** Add a sequence diagram here.
 
-### Classes
+#### Classes
 
 [[/images/diagrams/app-modules/app-module-routing/app-module-routing.png|App Module Routing Class Diagram]]
 
+#### Other
+HOOOOOOOKS!
 
 
 ***
@@ -154,6 +156,10 @@ We need to reproduce this on a smaller scale through our AppModuleReferenceField
 
 * **AppModuleRenderArrayBuilder** - The guts behind the build array generation. This creates a wrapping `#theme => 'app_module'` build object that encapsulates the result of an AppModulePluginInterface::buildForRoute method.
   * This uses the `app_module_route` request parameter set in the routing to create the correct build.
+
+#### Other
+* Template
+* Theme & Suggestion Hooks
 
 ***
 
