@@ -30,16 +30,20 @@ This design is borrowing concepts from Views and the Views Reference modules.
 ### Cgov Application Page
 The `cgov_application_page` is a node type that "hosts" application modules. Since the site navigation only allows nodes to be landing pages, and many of the applications on the site are highlighted in the site navigation.
 
+***
+
 ### App Module Entity
 This entity will allow developers to create a configuration which will represent their application module. This is core to all of the other parts of the app_module module.
 
 [[/images/diagrams/app-modules/app-module-entity/app-module-entity.png|App Module Entity Class Diagram]]
 
 #### Classes
-* AppModuleInterface - the interface defining any app module instance.
-* AppModule - A loaded instance of an app_module configuration entity.
+* **AppModuleInterface** - the interface defining any app module instance.
+* **AppModule** - A loaded instance of an app_module configuration entity.
   * This would be defined in a `app_modules.app_module.<id>.yml` config file.
-* AppModules - A static helper class to get information about App Modules
+* **AppModules** - A static helper class to get information about App Modules
+
+***
 
 ### Managing the App Module Entity
 This section describes the components in creating and managing the App Module Entities.
@@ -48,27 +52,55 @@ This section describes the components in creating and managing the App Module En
 
 #### Classes
 The ConfigEntity attribute that identifies a class as a ConfigEntity define the handlers for the listing, add, edit and delete admin interfaces. For the AppModule these are:
-* AppModuleListBuilder - UI for listing all the app modules within the admin interface
-* AppModuleForm - Form for adding and editing app module entities.
-* AppModuleDeleteForm - UI for deleting the app module
+* **AppModuleListBuilder** - UI for listing all the app modules within the admin interface
+* **AppModuleForm** - Form for adding and editing app module entities.
+* **AppModuleDeleteForm** - UI for deleting the app module
+
+***
 
 ### Associating an App Module with its Cgov Application Page (or any type of routable entity really)
 
-Associating an App Module with an entity and managing that association are done through the Field Plugin system. This leverages the EntityReferenceItem HERE!!!
+Associating an App Module with an entity and managing that association are done through the Field Plugin system. This leverages the EntityReferenceItem Field Plugins.
 
 [[/images/diagrams/app-modules/app-module-ref-field/app-module-ref-field.png|App Module Reference Field]]
 
-This design borrows from the [Views Reference module](https://git.drupalcode.org/project/viewsreference/tree/8.x-2.x) as that module references a configuration much the way we do. We do have additional needs such as dynamically loading a settings form when the module is selected, that the views reference does not have. However, our display formatter will have similar logic in fetching results and then building the resulting view.
-
-
-**Classes:**
-* AppModuleReferenceFieldFormatter - The field formatter that knows how to get the App Module Plugin to "render" the contents. See section Rendering App Modules below for more details.
-* AppModuleReferenceItem - A field type to store an instance of an App Module and the individual instance settings
+#### Classes
+* **AppModuleReferenceFieldFormatter** - The field formatter that knows how to get the App Module Plugin to "render" the contents. See section Rendering App Modules below for more details.
+* **AppModuleReferenceItem** - A field type to store an instance of an App Module and the individual instance settings
   * Think about the dictionary here where there is one code base, in which each dictionary is just a setting. So 1 app module, 4 instances. (Dictionary of Cancer Terms, Español Dictionary of Cancer Terms, Drug Dictionary, Genetics Dictionary)
-* AppModuleReferenceSelectWidget - This is the editing form with how the editor can select which app module to reference, as well as uses the App Module Plugin to draw the instance settings and save the results.
-
+* **AppModuleReferenceSelectWidget** - This is the editing form with how the editor can select which app module to reference, as well as uses the App Module Plugin to draw the instance settings and save the results.
 
 ***
+
+### App Module Plugin
+The application module plugin defines the actual implementation of the application module.
+
+#### Discovery
+Drupal provides a plugin system that provides a mechanism to create implementions that are ["late binding."](https://en.wikipedia.org/wiki/Late_binding) Although since PHP is interpreted and not compiled, the concept does not really exist in this way. They key thing is that actual PHP code does reference concrete implementations but instead refers to interfaces, the Drupal plugin system provides mechanisms to discover available plugins and provides ways to instantiate the implementations. More can be found at [Plugin API](https://www.drupal.org/docs/8/api/plugin-api/plugin-api-overview) if you really don't like my 10,000 overview.
+
+[[/images/diagrams/app-modules/app-module-plugin/app-module-plugin.png|App Module Plugin Class Diagram]]
+
+#### Classes
+* **_Discovery_** - Used to find the plugins
+  * **AppModulePluginInterface** - This is an interface which is used when referring to the app module plugins.
+  * **AppModulePlugin** - This is the class that represents the annotation that decorates the implementations of AppModulePluginInterface.
+  * **AppModulePluginManager** - The class that is used to discover all concrete implementations of an app module plugin. (What implements AppModulePluginInterface and has an AppModulePlugin annotation)
+* **_Implementation_** - What *you* need to use to create an app module. You implementation needs to fetch data and then create a render array that will be used to render that data.
+  * **AppModulePluginBase** - This is the base base class for all app module implementations. This is only used by the most simple implementations, and then you do all the work. Use this for React apps that have no server side routes other than to serve up a React JS App.
+  * **DummyAppModulePlugin** - A concrete implementation that does nothing other than act as a placeholder.
+  * **MultiRouteAppModulePluginBase** - This is an app module that is built to support apps that have multiple routes, and therefore multiple user interfaces. Use this for Dictionary, CTS, anything with more than one server-side route.
+    * **MultiRouteAppModuleBuilderInterface** - Interface for defining a single route of a MultiRouteAppModulePluginBase.
+    * **MultiRouteAppModuleBuilderBase** - A base class for implementing MultiRouteAppModuleBuilderInterface.
+
+> An astute reader will notice that the AppModulePluginInterface has a getCacheInfo(...) method. This is used to add caching information to the render array that is returned by the AppModuleReferenceFieldFormatter. **Even IF** you don't implement any caching, please remember to add cache tags so that we may clear out the cache.
+
+***
+
+[[/images/diagrams/app-modules/app-module-node-relationship/app-module-node-relationship.png|App Module Node Relationship]]
+
+***
+
+
 
   This file will identify 
 * what "sub-routes" are supported. If the CTS results URL is `/about-cancer/treatment/clinical-trials/search/r` AND the node that references the module is `/about-cancer/treatment/clinical-trials/search` then the sub-route will be `/r`.
@@ -105,20 +137,7 @@ In order to store that information we will need to implement a method for updati
 
 
 
-### App Module Plugin
-The application module plugin defines the actual implementation of the application module.
 
-#### Discovery
-Drupal provides a plugin system that provides a mechanism to create implementions that are ["late binding."](https://en.wikipedia.org/wiki/Late_binding) Although since PHP is interpreted and not compiled, the concept does not really exist in this way. They key thing is that actual PHP code does reference concrete implementations but instead refers to interfaces, the Drupal plugin system provides mechanisms to discover available plugins and provides ways to instantiate the implementations. More can be found at [Plugin API](https://www.drupal.org/docs/8/api/plugin-api/plugin-api-overview) if you really don't like my 10,000 overview.
-
-[[/images/diagrams/app-modules/app-module-plugin/app-module-plugin.png|App Module Plugin Class Diagram]]
-
-**Classes:**
-* AppModulePluginBase - This is the base class for all app module implementations. You need to create a Dictionary app? Then you create a class that inherits from AppModulePluginBase.
-* AppModulePluginInterface - This is an interface which is used when referring to the app module plugins.
-  * Technically you don't _have_ to inherit from AppModulePluginBase, but you still need to **correctly** implement all the methods in this interface.
-* AppModulePlugin - This is the class that represents the annotation that decorates the implementations of AppModulePluginInterface.
-* AppModulePluginManager - The class that is used to discover all concrete implementations of app modules. (What implements AppModulePluginInterface and has an AppModulePlugin annotation)
 
 #### JS & CSS Management
 The best approach for managing JS & CSS is to just use the built-in system that already exists. A developer would just create a .library.yml file and reference the JS & CSS needed within the template files for the app.
