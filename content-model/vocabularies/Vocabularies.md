@@ -3,3 +3,4 @@ Vocabularies are taxonomies defined in the system. Almost all have a very specif
 
 * [Site Sections](Vocabularies-Site-Sections)
   * Breadcrumbs, Section Nav, Main Nav
+* [Blog Categories/Topics](Vocabularies-Blog-Categories)
