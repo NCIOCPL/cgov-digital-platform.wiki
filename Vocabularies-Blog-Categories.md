@@ -56,5 +56,5 @@ How the fields should display on the form
 ## Page Display
 For each blog post, once a user selects a blog series, only the categories/topics associated with that blog series should appear as options for the user to select the topics.
 
-If a blog post is than translated to Spanish, the corresponding Spanish topic(s) should be autoselected in the spanish translation.  
+If a blog post is then translated to Spanish, the corresponding Spanish topic(s) should be auto-selected (or pre-populated) in the spanish translation of that blog post.  
 * If for some reason, no spanish translation exists for that topic, nothing should be selected.
