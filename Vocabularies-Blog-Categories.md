@@ -58,3 +58,13 @@ For each blog post, once a user selects a blog series, only the categories/topic
 
 If a blog post is then translated to Spanish, the corresponding Spanish topic(s) should be auto-selected (or pre-populated) in the spanish translation of that blog post.  
 * If for some reason, no spanish translation exists for that topic, nothing should be selected.
+
+## Taxonomy Rules
+* Scenarios for allowing deletion of a blog topic:
+  * Blog topics can be deleted at any time -- if a topic is deleted, all blog posts tagged with that topic would be untagged (the warning message in Drupal is good as is), and:
+    * The topic no longer appears in the Blog Topics field as an option to select on the blog post content type 
+    * All blog posts that were tagged with the topic would be untagged
+    * The topic page would be removed from the system and the sitemap and no longer appear in the right nav on the blog series page
+    * If the blog topic had a spanish translation, the same rules as above would apply to the spanish content
+  * Only site admins should be allowed to delete blog topics (not blog managers)
+* If a user reverts a blog post node back to a previous version, and the associated blog topic has been deleted from the system, the topic should not be selected on the node, and users can optionally select a different topic or topics.
