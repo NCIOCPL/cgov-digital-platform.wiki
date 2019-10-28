@@ -161,6 +161,14 @@ How the fields should display on the form
 * If a Site Section does not have a "Landing Page" then the Site Section will not show in any navigation.
   * Additionally none of its children will not show in navigation as well.
 * Example: https://www.cancer.gov/research/key-initiatives/ras — If a Site Section should not display as a child in its parent section, it should be set to hide in section nav and show as nav root.
+* Scenarios for allowing deletion of a site section:
+  * If a site section does not have an associated landing page AND
+    * There are no nodes or media items (e.g. video, infographic) that are associated with that site section then the site section can be deleted.
+  * If a site section is a parent to other sections, and all of its children sections have no associated landing page AND associated nodes/media types, then the parent site section can be deleted, along with the sub sections.
+  * If a site section is a parent to other sections, but its children sections have associated nodes, then the parent cannot be deleted until all associations from its children have also been removed.
+  * Only site admins should be allowed to delete site sections
+* If a taxonomy is currently in usage on a node, users should be prevented from deleting, and a message should appear on the taxonomy term indicating that the term is in use, along with the node ID(s) of where its being used
+* If a user reverts a node back to a previous version, and the associated site section has been deleted from the system, the Site Section field on the node should be empty, and require user to enter a new site section
 
 ### Main Navigation Rules
 
