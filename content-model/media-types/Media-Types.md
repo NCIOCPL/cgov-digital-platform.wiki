@@ -7,3 +7,7 @@
 | [Image](Media-Type-Images) | Image | ??? |
 | [Contextual Image](Media-Type-Images) | Image | ??? |
 | [File](Media-Type-File) | File | ??? |
+
+
+File Size Limit : 250 MB
+File extension limit: None
