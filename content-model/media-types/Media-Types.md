@@ -9,5 +9,6 @@
 | [File](Media-Type-File) | File | ??? |
 
 
-File Size Limit : 250 MB
-File extension limit: None
+**File Size Limit **: 250 MB
+
+**File extension limit: **None
