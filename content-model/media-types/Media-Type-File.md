@@ -76,7 +76,7 @@ Once a user uploads/saves a file into the system, this field should populate wit
   * **Max Characters:** N/A
   * **Translatable:**
 
-# Display Rules:
+# Display Rules
 * For each file added to a list, the following should be displayed"
   * an icon based on the file type. Files that will have icons are:  
     * pdf
