@@ -12,3 +12,5 @@
 **File Size Limit:** 250 MB
 
 **File extension limit:** None
+
+**Filename limit:** 255 characters
