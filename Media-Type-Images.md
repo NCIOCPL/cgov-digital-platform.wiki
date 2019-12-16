@@ -264,7 +264,9 @@ Image name in system
 * Thumbnail Override
 * Panoramic Override 
 
-`<table>
+## Image Display Sizes
+
+<table>
 <th>image crops</th>
 <th>1441</th>
 <th>1440-->1025</th>
