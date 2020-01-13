@@ -7,6 +7,7 @@ The title that appears for content in search engines
 
 
 twitter:card | Summary
+
 Description |  Meta-description
 og:type | Website
 og:url |  URL of page (includes pretty URL)
