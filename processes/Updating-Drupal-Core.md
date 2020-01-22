@@ -39,6 +39,7 @@
             1. [log the outcome with details](Drupal-Core-Update-Log)
             1. Wait for an updated patch
 7. Run `git status` to find out what files were changed other than `composer.lock`. Determine what should be done (keep, discard, some other action) for each of those changes. For example, there are two lines which we have added to .htaccess for allowing access to `apc_rebuild.php`, and those lines will need to be restored.
+8. Check the commits between the old version and the patch just applied to determine if modifications have been made to configs we override. If configs have changed, then evaluate what changes need to be applied to our configs. Make new tickets for each config for traceability.
 8. Run the test suite (if any tests fail, figure out why and fix the problems).
 9. Create a commit and a PR.
 10. Update the [core upgrade log](Drupal-Core-Update-Log).
