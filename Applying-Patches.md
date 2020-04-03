@@ -19,9 +19,10 @@ To add a patch to drupal module foobar:
        }
    }
    ```
-3. composer cgov-clean && composer install
-4. composer update --lock
+3. `composer cgov-clean && composer install`
+4. `composer update --lock`
 5. Launch container
-6. cgov:rebuild-feq && blt cgov:reinstall --no-interaction
-7. blt test
-8. profit.
+6. `cgov:rebuild-feq && blt cgov:reinstall --no-interaction`
+7. `blt test`
+8. ???
+9. profit.
