@@ -25,7 +25,7 @@
    * `blt cgov:rebuild-feq && blt cgov:reinstall --no-interaction`
      * Did drupal install correctly, did the content load?
      * Does the site look like a web site?
-   * `blt test`
+   * `blt paratest`
      * Did the tests pass?
 8. If testing works, commit your code and submit a PR
 
