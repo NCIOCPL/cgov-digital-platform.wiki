@@ -3,3 +3,28 @@ What types of redirects do we need?
 * Promo URL is needed - Advanced Editors only have access to this
 
 Also the order of precedence (currently its page on site, file on site, redirect map and then promo URL).  
+
+### Adding a Redirect Directly in Drupal 
+* Manually create redirect(s) in the system. This is best for adding one up to to a few redirects. 
+* Once published, the redirect should work immediately (note there's an outstanding bug ([#2745](https://github.com/NCIOCPL/cgov-digital-platform/issues/2745)) for redirects not working because 404s are cached)
+* Under Configuration > Search and metadata > URL redirects > Add redirect
+* '**Path**' 
+  * Must be a node within the CMS
+  * Enter the path of the URL starting after `www.cancer.gov/` for English and after `www.cancer.gov/espanol/` for Spanish (i.e., do not include `espanol` in the path here for Spanish redirects)
+  * Do not include forward slash [ / ] when entering the path in this field
+* '**To**'
+  * If a page within the CMS is moved to another section of the site, begin typing the Page Title in this field and select it from the dropdown 
+  * If you need to redirect to a page not on Cancer.gov (i.e., an external URL), enter the full URL in this field, starting with _https://_
+* Keep as 301 permanent redirect
+* Select the language for your redirect from the dropdown
+
+### Redirect Import Manager
+* Use this when you have many redirects, too many to manually enter one by one. These redirects do not begin working right away; they take a bit of time to redirect (one-a few hours) 
+* Under Configuration > Search and metadata > URL redirects > CGov Redirect Manager
+* You will need to put all your redirects in a .csv file for this bulk upload. The file should be formatted as follows:
+  * Two columns: From URL, To URL
+  * From URLs should be relative
+  * To URLs can be relative or absolute
+* Relative URLs: enter the path starting after `www.cancer.gov`. In the CSV file, include the forward slash [ / ]. Spanish URLs should include `/espanol/`
+  * English: `/foo,/bar` (_cancer.gov/foo_ will redirect to _cancer.gov/bar_)
+  * Spanish: `/espanol/foo,/espanol/bar` (_cancer.gov/espanol/foo_ will redirect to _cancer.gov/espanol/bar_)
