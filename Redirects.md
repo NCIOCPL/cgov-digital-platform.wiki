@@ -14,7 +14,7 @@ Also the order of precedence (currently its page on site, file on site, redirect
   * Do not include forward slash [ / ] when entering the path in this field
 * '**To**'
   * If a page within the CMS is moved to another section of the site, begin typing the Page Title in this field and select it from the dropdown 
-    * If the content has a translation, either the English or the Spanish title may appear, depending on if you have come into the CMS from an English or Spanish page (and see www-cms.cancer.gov/espanol/admin...). You can select whichever appears - the language dropdown is what will determine the redirect. 
+    * If the content has a translation, either the English or the Spanish title may appear, depending on if you have come into the CMS from an English or Spanish page (and see `www-cms.cancer.gov/espanol/admin`...). You can select whichever appears - the language dropdown is what will determine the redirect. 
   * If you need to redirect to a page not on Cancer.gov (i.e., an external URL), enter the full URL in this field, starting with _https://_
 * Keep as 301 permanent redirect
 * Select the language for your redirect from the dropdown
