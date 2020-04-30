@@ -5,7 +5,7 @@ What types of redirects do we need?
 Also the order of precedence (currently its page on site, file on site, redirect map and then promo URL).  
 
 ### Adding a Redirect Directly in Drupal 
-* Manually create redirect(s) in the system. This is best for adding one up to to a few redirects. 
+* Manually create redirect(s) in the system. This is best for adding a small number of redirects. 
 * Once published, the redirect should work immediately (note there's an outstanding bug ([#2745](https://github.com/NCIOCPL/cgov-digital-platform/issues/2745)) for redirects not working because 404s are cached)
 * Under Configuration > Search and metadata > URL redirects > Add redirect
 * '**Path**' 
