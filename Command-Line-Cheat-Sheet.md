@@ -46,6 +46,12 @@ blt cgov:reinstall
 ```
 drush ycim cgov_yaml_content
 ```
+## Import a single piece of content
+```
+drush yci /var/www/docroot/profiles/custom/cgov_site/modules/custom/cgov_yaml_content <WORDS_LEFT_OF_.content.yaml>
+```
+e.g. `drush yci /var/www/docroot/profiles/custom/cgov_site/modules/custom/cgov_yaml_content 200_blog-series`
+
 _**Begin Pending Update**_
 ```
 blt cgov:install:site-sections
