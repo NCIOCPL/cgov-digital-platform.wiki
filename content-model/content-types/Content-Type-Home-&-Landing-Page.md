@@ -417,7 +417,7 @@ This is for use by the bottom part of the News & Events Landing Page.
 
 ## Containters - Special Report
 
-# Borderless Full-Width Card 
+### Borderless Full-Width Card 
 
 Used only on the Special Report template of a Home and Landing page, and used to promote primary content. Only internal content allowed.
 
@@ -501,7 +501,7 @@ Used only on the Special Report template of a Home and Landing page, and used to
 
 
 
-# Title-First Feature Card Row 
+### Title-First Feature Card Row 
 
 - **Display Name:** Title-First Feature Card Row
 - **Machine-readable Name:** cgov_titlefirst_row
@@ -536,40 +536,26 @@ Used only on the Special Report template of a Home and Landing page, and used to
 
 
 
-# Alternating Image List
+### Alternating Image List
 
 Container for list items
 
 - **Display Name:** Alternating Image List
-
 - **Machine-readable Name:** cgov_altlist_row
-
 - **Description:** Container for list items where the images switch sides 
-
 - Fields
-
   - Cards
-
     - **Field Name:** field_list_items
-
     - **Label:** Links
-
     - **Type**: Paragraphs
-
       - **Allowed Types**:
         - field_internal_link
         - field_external_link
-
     - **Required:** No
-
     - **Max characters:** N/A
-
     - **Tooltip Text:** The list items for this list
-
     - **Cardinality:** Unlimited
-
     - **Translatable:** No
-
       
 
 # Page Display
