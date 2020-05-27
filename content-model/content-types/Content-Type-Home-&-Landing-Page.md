@@ -1,8 +1,22 @@
+# Content Type Home & Landing Page
+
+
+
 # Naming
+
 * **Display Name:** Home and Landing
 * **Machine-readable Name:** cgov_home_landing
 * **Description:**
+  
   > The starting point of the website. Home and landing pages utilize card containers to create a visually engaging page that helps users navigate to content of interest and content that meets their needs.
+  >
+  >
+  > This content type has two templates:
+  >
+  > - Standard
+  > - Special Report 
+  >
+  > The Special Report template will be used starting with the FY 2022 Annual Plan
 
 # Fields
 ## Common Fields
@@ -216,7 +230,7 @@ This is used for the multimedia card.
     * **Translatable:** No
 
 
-## Containers
+## Containers - Standard Template
 
 ### Primary Feature Card Row
 * **Display Name:** Primary Feature Card Row
@@ -400,12 +414,173 @@ This is for use by the bottom part of the News & Events Landing Page.
     * **Translatable:** No
 
 
+
+## Containters - Special Report
+
+# Borderless Full-Width Card 
+
+Used only on the Special Report template of a Home and Landing page, and used to promote primary content. Only internal content allowed.
+
+* **Display Name:** Borderless Full-Width Card
+* **Machine-readable Name:** cgov_card_borderless
+* **Description:** Full width feature card with a button.
+* **Fields**
+  * **Featured Item**
+
+    * **Field Name:** field_featured_item
+    * **Label:** Featured Item
+    * **Type:**  Entity Reference
+      * Use Content Browser
+      * **Allowed Types:**
+        * Nodes - If we limit the types, then we will have issues with sub-profiles needing to control what is allowed. So we should NOT limit the Node type - then it will allow whatever types exist in the profile.
+    * **Required:** Yes
+    * **Max characters:** N/A
+    * **Tooltip Text:**
+    * **Cardinality:** 1
+    * **Translatable:** No
+
+  * **Override Card Title**
+
+    * **Field Name:** field_override_card_title
+    * **Label:** Override Card Title
+    * **Type:** Text (plain)
+    * **Required:** No
+    * **Max characters:** 100
+    * **Tooltip Text:** Used to override the page's card title. Leave blank if no need to override.
+    * **Cardinality:** 1
+    * **Translatable:** No
+
+  * **Override Card Description**
+    * **Field Name:** field_override_card_description
+    * **Label:** Override Card Description
+    * **Type:**  Text (plain)
+    * **Required:** No
+    * **Max characters:** 255
+    * **Tooltip Text:** Used to override the page's card description. Leave blank if no need to override.
+    * **Cardinality:** 1
+    * **Translatable:** No
+
+  * **Override Promotional Image**
+
+    * **Field Name:** field_override_image_promotional
+    * **Label:** Promotional Image
+    * **Type:** Entity Reference
+      * Image browser
+      * Display mode: 1:1 crop
+      * **Allowed Content**
+        * cgov_image
+    * **Required:** No
+    * **Max characters:** 
+    * **Tooltip Text:** 
+    * **Cardinality:** 1
+    * **Translatable:** No
+
+  * **Button Text**
+
+    * **Field Name:** field_button_text
+    * **Label:** Button Text
+    * **Type:**  Text (plain)
+    * **Required:** Yes
+    * **Max characters:** 50
+    * **Tooltip Text:** Text of the button pointing to the featured content.
+    * **Cardinality:** 1
+    * **Translatable:** No
+
+  * **Button Alt Text**
+    * **Field Name:** field_button_alt
+    * **Label:** Button Alt Text
+    * **Type:**  Text (plain)
+    * **Required:** No
+    * **Max characters:** 125
+    * **Tooltip Text:** A description of the link destination for use by screen readers. Suggest using the title of the destination page.
+    * **Cardinality:** 1
+    * **Translatable:** No
+    * Should output "" when no alt text is not entered
+
+
+
+
+
+# Title-First Feature Card Row 
+
+- **Display Name:** Title-First Feature Card Row
+- **Machine-readable Name:** cgov_titlefirst_row
+- **Description:** row with left two column card and right one column card
+- **Fields**
+  - **Two Column Feature Card**
+    - **Field Name:** field_twocolumn_card [NEW NAME _ REVIEW]
+    - **Label:** Featured Item
+    - **Type**:  Paragraphs
+      - Using Asymmetrical Translation Widget
+      - Allowed Types:
+        - cgov_card_internal
+        - cgov_card_external
+    - **Required:** No
+    - **Max characters:** N/A
+    - **Tooltip Text:** Appears aligned left on desktop
+    - **Cardinality:** 1
+    - **Translatable:** No
+  - **One Column Feature Card**
+    - **Field Name:** field_onecolumn_card [NEW NAME _ REVIEW]
+    - **Label:** Featured Item
+    - **Type**:  Paragraphs
+      - Using Asymmetrical Translation Widget
+      - Allowed Types:
+        - cgov_card_internal
+        - cgov_card_external
+    - **Required:** No
+    - **Max characters:** N/A
+    - **Tooltip Text:** Appears aligned right on desktop
+    - **Cardinality:** 1
+    - **Translatable:** No
+
+
+
+# Alternating Image List
+
+Container for list items
+
+- **Display Name:** Alternating Image List
+
+- **Machine-readable Name:** cgov_altlist_row
+
+- **Description:** Container for list items where the images switch sides 
+
+- Fields
+
+  - Cards
+
+    - **Field Name:** field_list_items
+
+    - **Label:** Links
+
+    - **Type**: Paragraphs
+
+      - **Allowed Types**:
+        - field_internal_link
+        - field_external_link
+
+    - **Required:** No
+
+    - **Max characters:** N/A
+
+    - **Tooltip Text:** The list items for this list
+
+    - **Cardinality:** Unlimited
+
+    - **Translatable:** No
+
+      
+
 # Page Display
+
 * News & Events Home/Landing Page: https://hzgfzw.axshare.com/#g=1&p=news___events_landing_homepage
 * On Tablet and Mobile, "Featured Content" appears as an H3 above the primary feature card zone (within the teal box), but this label does not appear on desktop.
 
 
+
 # Deprecated fields
+
 * Remove: 
   * Date Display - we will never display dates on a home or landing page
   * Search Filter - not used
@@ -458,17 +633,17 @@ Layout builder will not be used as the large number of pending issues.
 ## Meta Data
 ### Common Metadata
 
-Metadata Element | Field Mapping
--- | --
-Title | Browser Title
-twitter:card | Summary
-Description |  Meta-description
-og:type | Website
-og:url |  URL of page (includes pretty URL)
-og:title |  Browser Title
-og:desc |  Meta-description
-og:image |  Map to Promotional Image - If no promotional Image has been provided, the system will add og:image tag to Lead Image
-og:sitename | Cancer.gov (en): National Cancer Institute, Cancer.gov (es):Instituto Nacional del Cáncer, DCEG: Division of Cancer Epidemiology & Genetics - National Cancer Institute
+| Metadata Element | Field Mapping                                                |
+| ---------------- | ------------------------------------------------------------ |
+| Title            | Browser Title                                                |
+| twitter:card     | Summary                                                      |
+| Description      | Meta-description                                             |
+| og:type          | Website                                                      |
+| og:url           | URL of page (includes pretty URL)                            |
+| og:title         | Browser Title                                                |
+| og:desc          | Meta-description                                             |
+| og:image         | Map to Promotional Image - If no promotional Image has been provided, the system will add og:image tag to Lead Image |
+| og:sitename      | Cancer.gov (en): National Cancer Institute, Cancer.gov (es):Instituto Nacional del Cáncer, DCEG: Division of Cancer Epidemiology & Genetics - National Cancer Institute |
 
 ### Local Metadata
 dcterms.type | cgvHomeLanding
