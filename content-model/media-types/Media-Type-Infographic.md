@@ -1,7 +1,5 @@
 ## Things to Discuss
-* Alt text is not needed on an infographic - we are using the alt text from the associated promotional image.
-* If there is accessible text on the infographic, we would use this text.  if not, then use the text from the associated promotional image.
-* Are "Infographic Name" and "Page Title" the same thing? If so, we should just reuse the page title common field.
+* 
 
 ## Naming
 * **Display Name:** Infographic
@@ -10,7 +8,32 @@
 ## Description
 Media type for visual representations of information and data. This content type creates a page for the infographic.
 
+In June 2020, the content type and front end template were updated. Changes include: 
+
+- Add a mobile version
+- Pull infographic file for inline placement
+- Sttreamline metatda
+- Change click behavior from link to page to opening file
+
+
+
+## How This Content Type Works
+
+* Create an infographic, and upload the infographic to the infographic content type.
+* To display the full infographic on another content page, insert the infographic content type through the WYSIWYG. (see [NCI at a Glance Infographic](https://www.cancer.gov/about-nci/overview)).
+* If you would like to promote the infographic across the site (in a card, list, or for social media), the promotional image associated with the ifnographic will display.
+
+
+### Additional Behaviors
+* If accessible text is provided, the text needs to become a page.
+* If there's no accessible text provided, display a 404 error.
+* Both the alt text and the longdesc (if provided) will be visible - on both the infographic page and if the infographic is placed in-line
+* On the infographic page, the infographic is always scaled to fit into the page, with an option to "View and Print Infographic" to see the full scale infographic in a new tab.
+
+
+
 ## Fields
+
 ### Common Fields
 * [Page Title](Common-Fields#page-title)
 * [Card Title](Common-Fields#card-title)
@@ -33,28 +56,33 @@ Media type for visual representations of information and data. This content type
 
 ### Common Media Fields
 * [Accessible Text Version](Media-Type-Images#accessible-text-version)
+* [Alt Text](/Media-Type-Images#alt-text)
 
 ### Unique Fields to This Content Type
-#### Infographic *
+#### Infographic - Desktop
 * **Field Name:** field_infographic
-  * **Label:** Infographic
+  * **Label:** Infographic – Desktop Version
   * **Type:** Upload
   * **Required:** Yes
+  * **Tooltip Text:** Desktop version of the infographic. One file only. 256 MB limit. Allowed types: png gif jpg jpeg.
+  * **Cardinality:** 1
+  * **Translatable:** Yes 
+  * **NOTE**Generates Alt Text field 
+
+
+
+#### Infographic - Mobile
+
+* **Field Name:** field_infographic_mobile
+  * **Label:** Infographic – Mobile Version
+  * **Type:** Upload
+  * **Required:** No
   * **Tooltip Text:** 
   * **Cardinality:** 1
   * **Translatable:** Yes 
-### How This Content Type Works
-* Create an infographic, and upload the infographic to the infographic content type.
-* If you would like to promote the infographic across the site (featured as an image or for social media):
-  * Create an image in the system, upload the full infographic file as the original source/image and create your crops within the system.
-  * Associate the image you just created with the promotional image field on the infographic for sharing across the site.
-* To display the full infographic on another content page, insert the infographic content type through the WYSIWYG. On the front-end, the infographic will display with the "View Infographic" overlay (see [NCI at a Glance Infographic](https://www.cancer.gov/about-nci/overview)).
+  * **NOTE**: this field does not display an alt text field
 
 
-### Additional Behaviors
-* If accessible text is provided, the text needs to become a page.
-* If there's no accessible text provided, display a 404 error.
-* On the infographic page, the infographic is always scaled to fit into the page, with an option to "enlarge" to see the full scale infographic.
 
 ## Meta Data
 ### Common Metadata
@@ -87,8 +115,9 @@ TBD
 * Search Engine Restrictions
 
 ## Page Display
-Please note that the infographic wireframe does not include dates, but the fields and date display mode option ARE included in the form fields above. 
-https://hzgfzw.axshare.com/#g=1&p=infographic
+Invision: https://publicis.invisionapp.com/share/CJW8VVAV87U#/screens
+
+
 
 # Example URLs:
 ## Infographic Pages: 
