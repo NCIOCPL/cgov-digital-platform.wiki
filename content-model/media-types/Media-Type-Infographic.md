@@ -102,7 +102,8 @@ TBD
 * Feature Card Description
 * Body
 * Accessible Text Version
-* Infographic
+* Infographic - Desktop Version
+* Infographic - Mobile Version
 * Promotional Image
 * Posted Date
 * Updated Date
