@@ -60,6 +60,7 @@ Image media type that includes appropriate crops for use on the page, in feature
   * Max Characters: currently no limit
   * Tooltip Text: Details to supplement alt text. [Used when an alt tag alone is not sufficient to describe a complex chart, diagram, and/or infographic]
   * **Translatable:** Yes
+  * **Note:** Shows in code as longdesc
 
 ### Unique Fields to This Content Type
 #### Credit
