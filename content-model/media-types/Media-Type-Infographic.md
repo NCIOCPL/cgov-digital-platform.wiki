@@ -57,6 +57,7 @@ In June 2020, the content type and front end template were updated. Changes incl
 ### Common Media Fields
 * [Accessible Text Version](Media-Type-Images#accessible-text-version)
 * [Alt Text](/Media-Type-Images#alt-text)
+* [Caption](/Media-Type-Images#caption)
 
 ### Unique Fields to This Content Type
 #### Infographic - Desktop
@@ -94,13 +95,14 @@ TBD
 * Language Dropdown
 * Site Section
 * Pretty URL
-* Name/Title
+* Name (Title)
 * Browser Title
 * Card Title
 * Meta Description
 * List Description
 * Feature Card Description
 * Body
+* Caption
 * Accessible Text Version
 * Infographic - Desktop Version
 * Infographic - Mobile Version
@@ -109,7 +111,6 @@ TBD
 * Updated Date
 * Reviewed Date
 * Date Display Mode
-* Related Resources
 * Public Use
 * Syndicate
 * Syndication Keywords
