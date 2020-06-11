@@ -9,9 +9,7 @@ There are several areas of navigation that are driven by different systems.
 Cancer.gov and the microsites 
 
 - Desktop left navigation and breadcrumbs - Drupal site sections
-
 - Desktop mega menus - Drupal block library
-
 - Mobile menu - Drupal site sections
 
 ### App modules
@@ -27,14 +25,9 @@ App modules like search and resources for researchers are still pulling from Per
 
 #### DCEG and Percussion
 
-DCEG is an exception - all of DCEG app module naviation is run by a single block of HTML in a cancer.gov file
+DCEG is an exception - all of DCEG app module navigation is run by a single block of HTML in a cancer.gov file
 
 ​	CancerGov / dceg-search-results
-
-
-
-
-
 
 
 ## Scenario - Adding a Page
@@ -52,7 +45,6 @@ If adding a page that would appear in the left navigation, the megamenu, and the
   - [ ] Assign the new page as the landing page
   - [ ] Unhide the site section
 - [ ] Update the Raw HTML content block for the appropriate megamenu
-
 - [ ] Ask the dev team to clear the cache
 
 
@@ -77,7 +69,6 @@ If you are updating the navigation label - the text that appears in the breadcru
 
 - [ ] Update the site section navigation label
 - [ ] Update the Raw HTML content block for the appropriate megamenu
-
 - [ ] Ask the dev team to clear the cache
 
 ### Percussion 
