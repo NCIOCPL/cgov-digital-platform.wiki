@@ -450,15 +450,15 @@ Used only on the Special Report template of a Home and Landing page, and used to
     * **Cardinality:** 1
     * **Translatable:** No
 
-  * **Override Card Description**
-    * **Field Name:** field_override_card_description
-    * **Label:** Override Card Description
-    * **Type:**  Text (plain)
-    * **Required:** No
-    * **Max characters:** 255
-    * **Tooltip Text:** Used to override the page's card description. Leave blank if no need to override.
-    * **Cardinality:** 1
-    * **Translatable:** No
+  * **Longer Override Card Description**
+    - **Field Name:** field_override_card_longer_description
+    - **Label:** Longer Override Card Description
+    - **Type:** Text (plain)
+    - **Required:** No
+    - **Max characters:** 500
+    - **Tooltip Text:** Used to override the page’s card description. Leave blank if no need to override.
+    - **Cardinality:** 1
+    - **Translatable:** No
 
   * **Override Promotional Image**
 
