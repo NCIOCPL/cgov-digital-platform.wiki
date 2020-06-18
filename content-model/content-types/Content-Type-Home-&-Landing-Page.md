@@ -32,6 +32,19 @@
 * [Search Engine Restrictions](Common-Fields#Search-Engine-Restrictions)
 
 ## Local Fields
+
+### Page Style
+- **Field Name:** field_page_style
+- **Label:** Home and Landing Page Style
+- **Type**: Dropdown
+  - Standard (Default)
+  - Special Report
+- **Required:** Yes
+- **Max characters:** N/A
+- **Tooltip Text:** Select a template for the page
+- **Cardinality:** 1
+- **Translatable:** No
+
 ### Hero Image
 #### Image
 * Desktop image (1025 breakpoint and above)
