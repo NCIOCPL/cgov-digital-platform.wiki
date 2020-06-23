@@ -1,5 +1,3 @@
-# Paragraph - Links
-
 ## Paragraph Types
 
 * **Display Name:** varies
