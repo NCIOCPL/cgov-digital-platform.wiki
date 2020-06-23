@@ -10,13 +10,13 @@
 
 A managed list of link items, which can appear with different styles.
 
-List item types:
+List Items:
 
-- Internal link
-- External link
-- Media link
+- [Internal Link](/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-Links#internal-link)
+- [External Link](/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-Links#external-link)
+- [Media Link](/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-Links#media-link)
 
-Styles: 
+List Styles: 
 
 - Compact 
 - Title and Description
