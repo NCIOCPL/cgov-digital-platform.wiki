@@ -243,7 +243,7 @@ This is used for the multimedia card.
     * **Translatable:** No
 
 
-## Containers - Standard Template
+## Containers
 
 ### Primary Feature Card Row
 * **Display Name:** Primary Feature Card Row
@@ -427,12 +427,7 @@ This is for use by the bottom part of the News & Events Landing Page.
     * **Translatable:** No
 
 
-
-## Containters - Special Report
-
 ### Borderless Full-Width Card 
-
-Used only on the Special Report template of a Home and Landing page, and used to promote primary content. Only internal content allowed.
 
 * **Display Name:** Borderless Full-Width Card
 * **Machine-readable Name:** cgov_card_borderless
@@ -548,27 +543,6 @@ Used only on the Special Report template of a Home and Landing page, and used to
     - **Translatable:** No
 
 
-
-### Alternating Image List
-
-Container for list items
-
-- **Display Name:** Alternating Image List
-- **Machine-readable Name:** cgov_altlist_row
-- **Description:** Container for list items where the images switch sides 
-- Fields
-  - Cards
-    - **Field Name:** field_list_items
-    - **Label:** Links
-    - **Type**: Paragraphs
-      - **Allowed Types**:
-        - field_internal_link
-        - field_external_link
-    - **Required:** No
-    - **Max characters:** N/A
-    - **Tooltip Text:** The list items for this list
-    - **Cardinality:** Unlimited
-    - **Translatable:** No
       
 
 # Page Display
