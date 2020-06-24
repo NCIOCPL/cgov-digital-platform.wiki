@@ -4,5 +4,4 @@
 | --------------- | ---------- | --------- |
 | [Hero Banner](Paragraph-Type-Hero-Banner)| Home & Landing | All |
 | [List](Paragraph-Type-List)| Home & Landing, Mini Landing | All |
-| [Media Link](Paragraph-Type-Media-Link)| Lists, Related Resources Field, CTHP More Info Field, Cancer Research Pages | All |
 | [Links](Paragraph-Type-Links)| Lists, Related Resources Field, CTHP More Info Field, Cancer Research Pages | All |
