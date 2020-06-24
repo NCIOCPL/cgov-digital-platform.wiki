@@ -1,3 +1,10 @@
+- [Paragraph Types](#paragraph-types)
+- [Properties](#properties)
+- [Internal Link](#internal-link)
+- [External Link](#external-link)
+- [Media Link](#media-link)
+- [Common Link Fields - Overrides](#common-link-fields---overrides)
+
 ## Paragraph Types
 
 * **Display Name:** varies
