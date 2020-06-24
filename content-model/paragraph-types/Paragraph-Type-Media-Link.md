@@ -1,3 +1,10 @@
+- [Paragraph Types](#paragraph-types)
+- [Properties](#properties)
+- [Internal Link](#internal-link)
+- [External Link](#external-link)
+- [Media Link](#media-link)
+- [Common Link Fields - Overrides](#common-link-fields---overrides)
+
 ## Paragraph Type
 * **Display Name:** Media Link
 * **Machine-readable Name:** cgov_media_link
