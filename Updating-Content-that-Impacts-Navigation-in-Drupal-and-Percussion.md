@@ -17,9 +17,7 @@ There are several areas of navigation that are driven by different systems.
 Cancer.gov and the microsites web content get their navigation from within Drupal.
 
 - Desktop left navigation and breadcrumbs - Drupal site sections
-
 - Desktop mega menus - Drupal block library
-
 - Mobile menu - Drupal site sections
 
 ### App modules
@@ -38,7 +36,6 @@ Note that mobile navigation on microsites only shows the very top level.
 DCEG is an exception - all of DCEG app module navigation is run by a single block of HTML in a cancer.gov file
 
 ​	CancerGov / dceg-search-results
-
 
 
 
