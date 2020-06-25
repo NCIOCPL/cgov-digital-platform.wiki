@@ -22,18 +22,16 @@ Cancer.gov and the microsites web content get their navigation from within Drupa
 
 ### App modules
 
-App modules like Search and Resources for Researchers are still pulling from Percussion.
+App modules like Search and Resources for Researchers are still pulling from Percussion. 
 
 - Desktop left navigation and breadcrumbs - n/a
 - Desktop mega menus - Percussion HTML blocks
 - Mobile menu - Percussion folder structure/navons
   
-
 Note that mobile navigation on microsites only shows the very top level.
 
 #### DCEG and Percussion
-
-DCEG is an exception - all of DCEG app module navigation is run by a single block of HTML in a cancer.gov file
+In general, sites have maintained their original folder structure. DCEG is an exception. All of DCEG app module navigation - desktop and mobile - is run by a single block of HTML in a cancer.gov file.
 
 ​	CancerGov / dceg-search-results
 
