@@ -55,13 +55,12 @@ There are tools to test the validity of XML: https://www.freeformatter.com/xml-f
 
 ### Minimizing
 
-In Drupal, sometimes the column formatting of megamenus will not work if the HTML is not minimized. (We don't know why.)
+In Drupal, sometimes the column formatting of megamenus will not work if the HTML doesn't have all whitespace removed. (We don't know why.)
 
-When you minimize, be careful about how much your tool strips out - some minimizers will remove "" around classes and other things that the HTML still needs to work correctly. 
+When you minimize, be careful about how much your tool strips out - some minimizers will remove "" around classes and other things that the HTML still needs to work correctly. Many will also strip the closing tags needed for valid XML. 
 
-A customizable minimizer: http://kangax.github.io/html-minifier/
+A simple compressor: https://www.textfixer.com/html/compress-html-compression.php
 
-scroll to the bottom, uncheck all the options, and just re-check the option for "Collapse whitespace"
 
 ### Hiding the exit notification
 
