@@ -57,4 +57,6 @@
   * [Custom BLT & Drush Commands](Custom-BLT-and-Drush-Commands)
   * [Command Line Cheat Sheet](Command-Line-Cheat-Sheet)
 * Project Management
-  * [Sprint Planning](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Sprint-Planning)
+  * [Sprint Planning](Sprint-Planning)
+* IA Guidance
+  * [Updating Navigation](Updating-Content-that-Impacts-Navigation-in-Drupal-and-Percussion) 
