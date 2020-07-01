@@ -79,8 +79,8 @@ If you are editing the footer, the social media icons require different span cla
 
 ## Pro Tips
 
-Make sure you get a clean copy of the CURRENT code blocks before you start updating. Percussion and Drupal both are finicky about specifics in HTML formatting, and one error may cause the menu to become invisible. 
-
+* Make sure you get a clean copy of the CURRENT code blocks before you start updating. Percussion and Drupal both are finicky about specifics in HTML formatting, and one error may cause the menu to become invisible. 
+* For Drupal changes, test any changes on a dev site first. For Percussion, some sites don't have dev options, so check on `preview.cancer.gov` before publishing.
 
 
 
