@@ -51,7 +51,7 @@ Percussion megamenus need to be valid XML, while Drupal only requires valid HTML
 - Ampersands must be written as `&amp;` , less than (<) must be written as `&lt;`, and greater than (>) must be written as `&gt;`.
 - Use the unicode characters, not html. (e.g. ™ instead of `&trade;`)
 
-There are tools to test the validity of XML: https://www.freeformatter.com/xml-formatter.html#ad-output
+There are tools to test the validity of XML: https://www.xmlvalidation.com/
 
 ### Minimizing
 
