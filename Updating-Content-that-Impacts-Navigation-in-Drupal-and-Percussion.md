@@ -59,7 +59,13 @@ In Drupal, sometimes the column formatting of megamenus will not work if the HTM
 
 When you minimize, be careful about how much your tool strips out - some minimizers will remove "" around classes and other things that the HTML still needs to work correctly. Many will also strip the closing tags needed for valid XML. 
 
-A simple compressor: https://www.textfixer.com/html/compress-html-compression.php
+**A simple compressor:** https://www.textfixer.com/html/compress-html-compression.php
+
+If that doesn't work, try: 
+
+**A more complex minimizer:** https://kangax.github.io/html-minifier/ 
+
+Suggest unchecking all defaults and just using "Collapse whitespace". NOTE that this will strip out self-closing tags, meaning that it is NOT valid for Percussion. You will need to find/replace to put the `<br />` back in
 
 
 ### Hiding the exit notification
