@@ -300,6 +300,39 @@ There are currently 100,908 rows in this table for PDQ summary sections, whereas
 9 rows in set (0.00 sec)
 ```
 
+[Edit] Did some further digging, and found that other accounts than the PDQ account have been creating revisions for PDQ summaries.
+
+```sql
+  SELECT COUNT(*) AS count, 
+         langcode,
+         revision_uid AS "user",
+         from_unixtime(revision_timestamp) AS "revision timestamp",
+         revision_log,
+         revision_default AS "default"
+    FROM node_revision
+   WHERE nid = 2898
+GROUP BY langcode, revision_uid, revision_timestamp, revision_log, revision_default
+ORDER BY revision_timestamp;
+```
+```
++-------+----------+------+---------------------+-----------------------------------------------------------------+---------+
+| count | langcode | user | revision timestamp  | revision_log                                                    | default |
++-------+----------+------+---------------------+-----------------------------------------------------------------+---------+
+|     9 | en       |    0 | 2019-06-29 07:36:46 | NULL                                                            |       1 |
+|     3 | en       |    0 | 2019-06-29 07:36:46 | NULL                                                            |       0 |
+|    34 | en       |   76 | 2019-07-12 17:27:37 | NULL                                                            |       1 |
+|    35 | en       |   76 | 2019-07-12 17:27:37 | NULL                                                            |       0 |
+|     1 | en       |   71 | 2020-06-04 16:46:46 | Used the Moderation Sidebar to change the state to "Draft".     |       0 |
+|     1 | en       |   71 | 2020-06-04 16:46:58 | NULL                                                            |       1 |
+|     1 | en       |   71 | 2020-06-04 16:48:30 | Used the Moderation Sidebar to change the state to "Draft".     |       0 |
+|     1 | en       |   71 | 2020-06-04 16:48:36 | NULL                                                            |       0 |
+|     1 | en       |   71 | 2020-06-04 16:48:45 | Used the Moderation Sidebar to change the state to "Published". |       1 |
++-------+----------+------+---------------------+-----------------------------------------------------------------+---------+
+9 rows in set (0.00 sec)
+```
+
+As can be seen from the user IDs in the query result, user 76 (a PM) and user 71 (an IA) have created quite a few revisions for this summary. This would account for the extra revisions of the paragraph entities.
+
 #### Columns
 
 | Name | Description |
