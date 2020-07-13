@@ -202,7 +202,7 @@ One row for each of the summary's current top-level sections in each of the lang
 | `bundle` | "pdq_cancer_information_summary" |
 | `deleted` | 1\|0 (Boolean flag); part of composite primary key (always 0) |
 | `entity_id` | "foreign key" into `node` table; part of composite PK |
-| `revision_id` | "foreign key" into `node_revision table` ("current" revision) |
+| `revision_id` | "foreign key" into `node_revision` table ("current" revision) |
 | `langcode` | "en" or "es"; part of composite PK |
 | `delta` | integer for position of section in summary; part of composite PK |
 | `field_summary_sections_target_id` | "foreign key" into `paragraphs_item` table |
@@ -235,7 +235,7 @@ The actual HTML content for a PDQ summary section. This is one of the two tables
 | `bundle` | "pdq_summary_section" |
 | `deleted` | 0\|1 (Boolean flag); part of composite primary key (always 0) |
 | `entity_id` | "foreign key" into `paragraphs_item` table; part of composite PK |
-| `revision_id` | "foreign key" into `paragraphs_item_table` (current revision) |
+| `revision_id` | "foreign key" into `paragraphs_item_revision` table (current revision) |
 | `langcode` | "en" or "es"; part of composite PK |
 | `delta` | always 0; part of composite PK |
 | `field_pdq_section_html_value` | payload for the table |
@@ -306,7 +306,7 @@ There are currently 100,908 rows in this table for PDQ summary sections, whereas
 | `id` | "foreign key" into `paragraphs_item` table |
 | `revision_id` | primary key for this table |
 | `langcode` | mostly "en" for PDQ, but some (62) "es" |
-| `revision_uid` | "foreign key" into the users table |
+| `revision_uid` | "foreign key" into the `users` table |
 | `revision_default` | see notes above on this column in other tables |
 
 ### `paragraphs_item_field_data`
@@ -317,13 +317,13 @@ There are currently 100,908 rows in this table for PDQ summary sections, whereas
 | :-- | :-- |
 | `id` | "foreign key" into `paragraphs_item` table |
 | `revision_id` | "foreign key" into `paragraphs_item_revision` table |
-| `type` | "pdq_summary_section" for our documents (denormalized from the paragraphs_item table, it seems) |
+| `type` | "pdq_summary_section" for our documents (denormalized from the `paragraphs_item` table, it seems) |
 | `langcode` | "en" or "es" |
-| `uid` | "foreign key" into the users table |
+| `uid` | "foreign key" into the `users` table |
 | `status` | 1=published 0=draft |
 | `created` | seconds since Unix epoch |
-| `parent_id` | varchar(255) (_sic!_) node ID of summary; couple hundred are NULL |
-| `parent_type` | "node" (NULL for the ones with NULL parent_id) |
+| `parent_id` | VARCHAR(255) (_sic!_) node ID of summary; couple hundred are NULL |
+| `parent_type` | "node" (NULL for the ones with NULL `parent_id`) |
 | `parent_field_name` | "field_summary_sections" for PDQ documents |
 | `behavior_settings` | serialized array; always empty |
 | `default_langcode` | 1 for English, 0 for Spanish |
@@ -348,9 +348,9 @@ There are currently 100,908 rows in this table for PDQ summary sections, whereas
 ## Example Summary
 
 Node 1205 HP summary "Fatigue" (CDR62734); Spanish: "Fatiga" (CDR256627)
-29 rows in the node_revision table (... WHERE nid = 1205)
-424 rows in the node_revision__field_summary_sections table (... WHERE entity_id = 1205)
-16 rows in the node__field_summary_sections table (8 for each language)
+29 rows in the `node_revision` table (... WHERE nid = 1205)
+424 rows in the `node_revision__field_summary_sections` table (... WHERE entity_id = 1205)
+16 rows in the `node__field_summary_sections` table (8 for each language)
 
 ```sql
   SELECT SUBSTR(h.field_pdq_section_html_value, 1, 70) AS html
