@@ -60,3 +60,4 @@
   * [Sprint Planning](Sprint-Planning)
 * IA Guidance
   * [Updating Navigation](Updating-Content-that-Impacts-Navigation-in-Drupal-and-Percussion) 
+  * [Drupal HTML Crib Notes](Drupal-HTML-Crib-Notes)
