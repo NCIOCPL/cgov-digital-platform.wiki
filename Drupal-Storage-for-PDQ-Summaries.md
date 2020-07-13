@@ -264,7 +264,7 @@ Separate entity type used for the PDQ summary sections (among other uses). Curre
 | `id` | primary key for this table |
 | `revision_id` | current revision of this `paragraphs_item` entity |
 | `type` | for our documents, "pdq_summary_section" |
-| `uuid - unique universal ID string |
+| `uuid` | unique universal ID string |
 | `langcode` | mostly "en" for PDQ, but some (31) "es" (probably caused by load failures) |
 
 #### `paragraphs_item_revision`
