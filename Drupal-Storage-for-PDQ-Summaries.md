@@ -185,7 +185,7 @@ This is how we tie the CDR with the corresponding Drupal node ID.
 | Name | Description |
 | :-- | :-- |
 | `bundle` | _pdq_cancer_information_summary_ or _pdq_drug_information_summary_ |
-| `deleted` | 0|1 |
+| `deleted` | 0\|1 (always 0) |
 | `entity_id` | "foreign key" into the `node` table |
 | `revision_id` | "foreign key" into the `node_revision table` (current revision) |
 | `langcode` | "en" or "es" |
@@ -200,7 +200,7 @@ One row for each of the summary's current top-level sections in each of the lang
 | Name | Description |
 | :-- | :-- |
 | `bundle` | "pdq_cancer_information_summary" |
-| `deleted` | 1|0 (Boolean flag); part of composite primary key (always 0) |
+| `deleted` | 1\|0 (Boolean flag); part of composite primary key (always 0) |
 | `entity_id` | "foreign key" into `node` table; part of composite PK |
 | `revision_id` | "foreign key" into `node_revision table` ("current" revision) |
 | `langcode` | "en" or "es"; part of composite PK |
@@ -216,7 +216,7 @@ Same structure (and table-name oddity) as for the previous table. One row for ea
 | Name | Description |
 | :-- | :-- |
 | `bundle` | "pdq_cancer_information_summary" |
-| `deleted` | 1|0 (Boolean flag); part of composite primary key (always 0) |
+| `deleted` | 1\|0 (Boolean flag); part of composite primary key (always 0) |
 | `entity_id` | "foreign key" into `node` table; part of composite PK |
 | `revision_id` | "foreign key" into `node_revision` table |
 | `langcode` | "en" or "es"; part of composite PK |
@@ -233,7 +233,7 @@ The actual HTML content for a PDQ summary section. This is one of the two tables
 | Name | Description |
 | :-- | :-- |
 | `bundle` | "pdq_summary_section" |
-| `deleted` | 0|1 (Boolean flag); part of composite primary key (always 0) |
+| `deleted` | 0\|1 (Boolean flag); part of composite primary key (always 0) |
 | `entity_id` | "foreign key" into `paragraphs_item` table; part of composite PK |
 | `revision_id` | "foreign key" into `paragraphs_item_table` (current revision) |
 | `langcode` | "en" or "es"; part of composite PK |
