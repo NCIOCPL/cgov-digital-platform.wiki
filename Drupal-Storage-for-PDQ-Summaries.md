@@ -255,7 +255,7 @@ The actual HTML content for a PDQ summary section. This is one of the two tables
 
 ### `paragraphs_item`
 
-Separate entity type used for the PDQ summary sections (among other uses). Currently there are 100,160 rows for PDQ summary sections in this table.
+Separate entity type used for the PDQ summary sections (among other uses). Currently there are 100,160 rows for PDQ summary sections in this table. This table is to paragraph entities what the `node` table is to node entities.
 
 #### Columns
 
@@ -269,7 +269,8 @@ Separate entity type used for the PDQ summary sections (among other uses). Curre
 
 #### `paragraphs_item_revision`
 
-There are currently 100,908 rows in this table for PDQ summary sections, whereas there are only 100,160 rows in the `paragraphs_item` table for PDQ summary sections. Does that mean that some sections are being edited? When I examined the revisions for the paragraph whose entity ID is 7870721, and which has five different revisions, each of those revisions was linked to a different revision (sometimes more than one revision) of the node entity for the PDQ summary, and each of those paragraph revisions was created by the PDQ account. More to understand here, but no orphans.
+There are currently 100,908 rows in this table for PDQ summary sections, whereas there are only 100,160 rows in the `paragraphs_item` table for PDQ summary sections. Does that mean that some sections are being edited? When I examined the revisions for the paragraph whose entity ID is 7870721, and which has five different revisions, each of those revisions was linked to a different revision (sometimes more than one revision) of the node entity for the PDQ summary, and each of those paragraph revisions was created by the PDQ account. More to understand here, but no orphans. This table is to paragraph entities what the `node_revision` table is to node entities.
+
 
 ```sql
    SELECT entity_id AS "node ID",
@@ -311,6 +312,8 @@ There are currently 100,908 rows in this table for PDQ summary sections, whereas
 
 ### `paragraphs_item_field_data`
 
+This table is to paragraph entities what the `node_field_data` table is to node entities.
+
 #### Columns
 
 | Name | Description |
@@ -330,6 +333,8 @@ There are currently 100,908 rows in this table for PDQ summary sections, whereas
 | `revision_translation_affected` | see notes above on this column in other tables |
 
 ### `paragraphs_item_revision_field_data`
+
+This table is to paragraph entities what the `node_field_revision` table is to node entities.
 
 #### Columns
 
