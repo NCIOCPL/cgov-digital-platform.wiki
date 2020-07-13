@@ -1,6 +1,4 @@
-# DRUPAL STORAGE FOR PDQ SUMMARIES
-
-Everything you wanted to know about how the CMS stores PDQ summaries, but were afraid to ask.
+Everything you wanted to know about how the CMS stores PDQ summaries, but were afraid to ask. Probably includes information you didn't really want to know, but I need to have written down because I can't keep it all in my head.
 
 ## TL;DR
 
