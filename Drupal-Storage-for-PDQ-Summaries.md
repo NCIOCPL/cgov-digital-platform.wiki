@@ -189,7 +189,7 @@ This is how we tie the CDR with the corresponding Drupal node ID.
 | `entity_id` | "foreign key" into the `node` table |
 | `revision_id` | "foreign key" into the `node_revision table` (current revision) |
 | `langcode` | "en" or "es" |
-| `delta - 0` |
+| `delta` | 0 |
 | `field_pdq_cdr_id_value` | integer for the CDR ID for this language |
 
 ### `node__field_summary_sections`
