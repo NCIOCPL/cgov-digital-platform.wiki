@@ -61,9 +61,7 @@
 </div>
 ```
 
-![pc](/images/examples/pullquote/pc.png)
-
-
+[[/images/examples/pullquote/pc.png|Pull quote right example]]
 
 ### Pullquote, 40% width of content, floated to left of content
 
