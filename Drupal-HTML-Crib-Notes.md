@@ -105,7 +105,7 @@ Only should be used for content types that don't allow repeating blocks.
 
 
 
-### Shows TWO header levels on desktop; only <h2> accordions on mobile
+### Shows TWO header levels on desktop; only `<h2>` accordions on mobile
 
 ```html
 <div class="accordion" data-otp-selector="" data-otp-depth="2">
@@ -254,9 +254,9 @@ This table also includes styling in the markup to center-align the table headers
 [[/images/examples/tables/table-footer.png|Example table with footer]]
 
 
-### Merging Rows (ROW SPAN)
+### Merging Rows (row span)
 
-To merge rows, add "rowspan=#" on the appropriate <td>. You will only have one <td rowspan =#"> for all those merged. 
+To merge rows, add `rowspan=#` on the appropriate `<td>`. You will only have one `<td rowspan ="#">` for all those merged. 
 
 ```html
 <table class="table-default complex-table">
@@ -326,8 +326,6 @@ Note that sortable tables should follow the **table** guidelines listed above, a
 </table>
 ```
 
-![sortable-table](https://github.com/NCIOCPL/cgov-digital-platform/wiki/images/examples/tables/sortable-table.gif)
-
 [[https://github.com/NCIOCPL/cgov-digital-platform/wiki/images/examples/tables/sortable-table.gif |alt="Example sortable table"]]
 
 
@@ -367,7 +365,7 @@ If you want to prevent a **single** column in a sortable table from being sorted
 </table>
 ```
 
-![NoSortIcon](https://github.com/NCIOCPL/cgov-digital-platform/wiki/images/examples/tables/NoSortIcon.png)
+![Sortable table missing icon](https://github.com/NCIOCPL/cgov-digital-platform/wiki/images/examples/tables/NoSortIcon.png)
 
 #### Dates
 
@@ -410,13 +408,13 @@ If you want a column that has dates to be sortable,
 </table>
 ```
 
-![DateSortedAscending](https://github.com/NCIOCPL/cgov-digital-platform/wiki/images/examples/tables/DateSortedAscending.png)
+![Table sorted by date](https://github.com/NCIOCPL/cgov-digital-platform/wiki/images/examples/tables/DateSortedAscending.png)
 
 
 
 #### **Sort Order**
 
-Alphanumeric data will be sorted in the following order: special characters, numbers, lowercase letter, uppercase letters. Expected special character sorting order for alphnumeric data can be found here (there may be variation across locale): [Special-character-sort.rtf](https://collaborate.nci.nih.gov/download/attachments/145756162/Special-character-sort.rtf?version=1&modificationDate=1525135229000&api=v2).
+Alphanumeric data will be sorted in the following order: special characters, numbers, lowercase letter, uppercase letters. Expected special character sorting order for alpahnumeric data can be found here (there may be variation across locale): [Special-character-sort.rtf](https://collaborate.nci.nih.gov/download/attachments/145756162/Special-character-sort.rtf?version=1&modificationDate=1525135229000&api=v2).
 
 #### **Data Types**
 
