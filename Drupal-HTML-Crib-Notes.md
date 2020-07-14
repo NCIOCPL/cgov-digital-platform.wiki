@@ -61,7 +61,7 @@
 </div>
 ```
 
-![pc](/Users/blausteincm/Documents/GitHub/cgov-digital-platform.wiki/images/examples/pullquote/pc.png)
+![pc](/images/examples/pullquote/pc.png)
 
 
 
