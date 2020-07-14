@@ -165,11 +165,7 @@ Columns are built on a 12-column grid. These 12 can be split between any number 
 
 ```
 
-## 
-
-![agenda](/Users/blausteincm/Documents/GitHub/cgov-digital-platform.wiki/images/examples/columns/agenda.png)
-
-
+[[https://github.com/NCIOCPL/cgov-digital-platform/wiki/images/examples/columns/agenda.png| Columns example]]
 
 ## Tables
 
@@ -255,8 +251,7 @@ This table also includes styling in the markup to center-align the table headers
 </table>
 ```
 
-![table-footer](/Users/blausteincm/Documents/GitHub/cgov-digital-platform.wiki/images/examples/tables/table-footer.png)
-
+[[/images/examples/tables/table-footer.png|Example table with footer]]
 
 
 ### Merging Rows (ROW SPAN)
@@ -292,7 +287,7 @@ To merge rows, add "rowspan=#" on the appropriate <td>. You will only have one <
 </table>
 ```
 
-![mergerow](/Users/blausteincm/Documents/GitHub/cgov-digital-platform.wiki/images/examples/tables/mergerow.png)
+[[/images/examples/tables/mergerow.png|Example table with merged rows]]
 
 ### Sortable Tables
 
@@ -331,7 +326,9 @@ Note that sortable tables should follow the **table** guidelines listed above, a
 </table>
 ```
 
-![sortable-table](/Users/blausteincm/Documents/GitHub/cgov-digital-platform.wiki/images/examples/tables/sortable-table.gif)
+![sortable-table](https://github.com/NCIOCPL/cgov-digital-platform/wiki/images/examples/tables/sortable-table.gif)
+
+[[https://github.com/NCIOCPL/cgov-digital-platform/wiki/images/examples/tables/sortable-table.gif |alt="Example sortable table"]]
 
 
 
@@ -370,7 +367,7 @@ If you want to prevent a **single** column in a sortable table from being sorted
 </table>
 ```
 
-![NoSortIcon](/Users/blausteincm/Documents/GitHub/cgov-digital-platform.wiki/images/examples/tables/NoSortIcon.png)
+![NoSortIcon](https://github.com/NCIOCPL/cgov-digital-platform/wiki/images/examples/tables/NoSortIcon.png)
 
 #### Dates
 
@@ -413,7 +410,7 @@ If you want a column that has dates to be sortable,
 </table>
 ```
 
-![DateSortedAscending](/Users/blausteincm/Documents/GitHub/cgov-digital-platform.wiki/images/examples/tables/DateSortedAscending.png)
+![DateSortedAscending](https://github.com/NCIOCPL/cgov-digital-platform/wiki/images/examples/tables/DateSortedAscending.png)
 
 
 
