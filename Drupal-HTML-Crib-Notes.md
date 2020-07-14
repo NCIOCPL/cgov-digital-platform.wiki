@@ -45,6 +45,8 @@
 
 ### Pull quote, 100% width of content
 
+`pullquote`
+
 ```html
 <div class="pullquote">
    <p class="pullquote-text">QUOTE TEXT HERE</p>
@@ -54,6 +56,8 @@
 
 ### Pull quote, 40% width of content, floated to right of content 
 
+`pullquote pullquote-right`
+
 ```html
 <div class="pullquote pullquote-right">
    <p class="pullquote-text">QUOTE TEXT HERE</p>
@@ -61,9 +65,13 @@
 </div>
 ```
 
-[[/images/examples/pullquote/pc.png|Pull quote right example]]
+![Pull quote right example](https://github.com/NCIOCPL/cgov-digital-platform/wiki/images/examples/pullquote/pc.png)
+
+
 
 ### Pullquote, 40% width of content, floated to left of content
+
+`pullquote pullquote-left`
 
 ```html
 <div class="pullquote pullquote-left">
@@ -82,6 +90,8 @@
    <p class="pullquote-text">QUOTEHERE</p>
 </div>
 ```
+
+
 
 ## Manual On This Page
 
@@ -125,6 +135,8 @@ Only should be used for content types that don't allow repeating blocks.
 </div>
 ```
 
+
+
 ## Columns
 
 Columns are built on a 12-column grid. These 12 can be split between any number of columns - 6 and 6, for two even, 2 and 10 for one narrow and one wide, etc. Large means the columns will begin stacking on top of each other at the mobile breakpoint. If "large" is replaced in the code below with "medium" then the columns will start stacking on at the tablet landscape breakpoint and lower. If "small" is used in the code below, the columns will never stack on top of each other.
@@ -165,7 +177,7 @@ Columns are built on a 12-column grid. These 12 can be split between any number 
 
 ```
 
-[[https://github.com/NCIOCPL/cgov-digital-platform/wiki/images/examples/columns/agenda.png| Columns example]]
+![Columns example](https://github.com/NCIOCPL/cgov-digital-platform/wiki/images/examples/columns/agenda.png)
 
 ## Tables
 
@@ -251,7 +263,7 @@ This table also includes styling in the markup to center-align the table headers
 </table>
 ```
 
-[[/images/examples/tables/table-footer.png|Example table with footer]]
+![Example table with footer](https://github.com/NCIOCPL/cgov-digital-platform/wiki/images/examples/tables/table-footer.png)
 
 
 ### Merging Rows (row span)
@@ -287,7 +299,7 @@ To merge rows, add `rowspan=#` on the appropriate `<td>`. You will only have one
 </table>
 ```
 
-[[/images/examples/tables/mergerow.png|Example table with merged rows]]
+! [Example table with merged rows](https://github.com/NCIOCPL/cgov-digital-platform/wiki/images/examples/tables/mergerow.png)
 
 ### Sortable Tables
 
@@ -326,7 +338,7 @@ Note that sortable tables should follow the **table** guidelines listed above, a
 </table>
 ```
 
-[[https://github.com/NCIOCPL/cgov-digital-platform/wiki/images/examples/tables/sortable-table.gif |alt="Example sortable table"]]
+! [Example sortable table](https://github.com/NCIOCPL/cgov-digital-platform/wiki/images/examples/tables/sortable-table.gif )
 
 
 
