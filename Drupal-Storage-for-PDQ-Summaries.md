@@ -2,7 +2,7 @@ Everything you wanted to know about how the CMS stores PDQ summaries, but were a
 
 ## TL;DR
 
-The HTML for PDQ summary sections takes up the bulk of the space (about 5GiB mid-summer of 2020) in the Drupal database for cancer.gov, but there are no orphan rows for that data. The reason the HTML takes up so much space is that we preserve all revisions of the PDQ summaries.
+The HTML for PDQ summary sections takes up the bulk of the space (about 5GiB mid-summer of 2020) in the Drupal database for cancer.gov, but there are no orphan rows for that data. The reason the HTML takes up so much space is that we preserve all revisions of the PDQ summaries. See [the section near the bottom](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Drupal-Storage-for-PDQ-Summaries#possible-pruning-approach) describing a possible approach to pruning older revisions of PDQ summaries.
 
 ## Tables
 
