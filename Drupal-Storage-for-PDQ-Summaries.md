@@ -698,7 +698,7 @@ LEFT OUTER JOIN node n
 1 row in set (0.09 sec)
 ```
 
-## Some Statistics
+## Some Statistics (From July 2020)
 
 ```sql
 SELECT COUNT(*) AS count FROM paragraph__field_pdq_section_html;
