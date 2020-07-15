@@ -18,10 +18,16 @@ Here's where to start when you get your Mac.
     ```
     sudo xcodebuild -license
     ```
+  This will allow you to build MacOS apps
 
 * Install [Homebrew](https://brew.sh/) by running the command
   ```
   /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+  ```
+  The above command is depricated and has been rewritten for bash.  Run the following command
+  instead:
+  ```
+  /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install.sh)"
   ```
 
 * Install dnsmasq. This will allow http://*.devbox to resolve to your docker container.
