@@ -31,7 +31,7 @@ One row for each revision of each summary node. The revision number is stored in
 | `nid` | "foreign key" for `node` table |
 | `vid` | primary key (auto-incrementing integer) |
 | `langcode` | language code for the original language (en) |
-| `revision_uid` | "foreign key" into the `users` table (the comment for this column is strange: "The ID of the target entity" but it's really supposed to be the user who created the revision (though we've seen odd cases where the tables had the user ID for different accounts than the ones the users say were logged on |
+| `revision_uid` | "foreign key" into the `users` table; the comment for this column is strange: "The ID of the target entity" but it's really supposed to be the user who created the revision (though we've seen odd cases where the tables had the user ID for different accounts than the ones the users say were logged on) |
 | `revision_timestamp` | seconds since the Unix "era" (see note above, as well as https://www.drupal.org/project/drupal/issues/2869056) |
 | `revision_log` | longtext, NULL for PDQ nodes |
 | `revision_default` | 1\|0, added in Drupal 8.5 as a way to track whether a revision was default when originally created as part of [Drupal issue 2891215](https://www.drupal.org/project/drupal/issues/2891215); reading between the lines of the comments, it looks as if "revision_default" is an alias for "not a draft"; [Wim Leers](https://www.drupal.org/u/wim-leers) describes the column as ["mysterious"](https://www.drupal.org/project/drupal/issues/2933518#comment-12420746); of course, they didn't add a comment to the new column 😒 |
