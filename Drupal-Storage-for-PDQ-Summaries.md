@@ -56,7 +56,7 @@ One row for each of the node's languages, representing that language's current r
 | `promote` | 0 for PDQ |
 | `sticky` | 0 for PDQ |
 | `default_langcode` | 1 for the English, 0 for the Spanish |
-| `revision_translation_affected` | 1 or NULL; this column was snuck in by [Drupal issue 2542748](https://www.drupal.org/project/drupal/issues/2542748); it is unfortunately not obvious just from reading that convoluted issue what the purpose of the column is; a better starting point would be [issue 2933518](https://www.drupal.org/project/drupal/issues/2933518), and even then you may find you need to look at [the code](https://git.drupalcode.org/project/drupal/blob/HEAD/core/lib/Drupal/Core/Entity/entity.api.php) for insight; as far as I can tell, you need to look at this column (and its equivalent in the node_field_revision table) to find out what the latest active revision is for each of a node's languages |
+| `revision_translation_affected` | 1 or NULL; this column was introduced by [Drupal issue 2542748](https://www.drupal.org/project/drupal/issues/2542748); it is unfortunately not obvious just from reading that convoluted issue what the purpose of the column is; a better starting point would be [issue 2933518](https://www.drupal.org/project/drupal/issues/2933518), and even then you may find you need to look at [the code](https://git.drupalcode.org/project/drupal/blob/HEAD/core/lib/Drupal/Core/Entity/entity.api.php) for insight; as far as I can tell, you need to look at this column (and its equivalent in the node_field_revision table) to find out what the latest active revision is for each of a node's languages |
 | `content_translation_source` | "und" |
 | `content_translation_outdated` | 0 |
 
