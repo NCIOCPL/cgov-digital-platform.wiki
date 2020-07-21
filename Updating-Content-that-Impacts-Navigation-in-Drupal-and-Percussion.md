@@ -28,6 +28,7 @@ App modules like Search and Resources for Researchers are still pulling from Per
 - Desktop mega menus - Percussion HTML blocks
 - Mobile menu - Percussion folder structure/navons
   
+
 Note that mobile navigation on microsites only shows the very top level.
 
 #### DCEG and Percussion
@@ -40,7 +41,7 @@ In general, sites have maintained their original folder structure. DCEG is an ex
 
 ## Formatting Issues
 
-There are code differences between how Drupal and Percussion handle navigation. 
+Certain formatting issues can affect the appearance and. function of navigation. 
 
 ### HTML or XML
 
@@ -108,7 +109,9 @@ If adding a page that would appear in the left navigation, the megamenu, and the
 
 
 
-**If the page would also appear in mobile navigation**:
+**If the page would also appear in mobile navigation**
+
+*This is only applicable to cancer.gov pages and top-level navigation for the microsites*
 
 - [ ] Create a folder in Percussion for the required page, using the pretty URL of the page as the folder name
 - [ ] Create a piece of content in that folder with the correct page title, do not assign it a pretty URL
