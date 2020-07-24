@@ -2,7 +2,7 @@
 # Paragraphs
 Content paragraphs go inside container paragraphs.
 
-## Contenta
+## Contents
 
 | Bundle                                    | Variations                     | Uses                                                         |
 | ----------------------------------------- | ------------------------------ | ------------------------------------------------------------ |
