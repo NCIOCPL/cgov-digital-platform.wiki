@@ -25,6 +25,22 @@ Landing page for lower-level content, which helps users navigate to child sectio
 
 # Paragraph Types (reuse from home and landing pages?)
 
+#### Banner Image Size
+
+Recommended Size: 970x230px
+
+#### Banner Image (aka Body Header slot)
+
+  * **Field Name:** field_banner_image
+  * **Label:** Banner Image
+  * **Type:** Image Upload
+  * **Required**: no
+  * **Tooltip Text:** n/a
+  * **Cardinality:** 
+  * **Translatable:** 
+
+
+
 ## Contents
 
 ### Raw HTML Content Block
@@ -154,14 +170,7 @@ List has:
   * **Tooltip Text:**
   * **Cardinality:** 
   * **Translatable:** No
-#### Banner Image (aka Body Header slot)
-  * **Field Name:** field_banner_image
-  * **Label:** Banner Image
-  * **Type:** Image
-  * **Required**: no
-  * **Tooltip Text:** n/a
-  * **Cardinality:** 
-  * **Translatable:** 
+  * 
 
 ## Meta Data
 ### Common Metadata
