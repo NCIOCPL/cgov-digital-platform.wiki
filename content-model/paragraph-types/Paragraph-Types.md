@@ -2,12 +2,12 @@
 # Paragraphs
 Content paragraphs go inside container paragraphs.
 
-## Contenta
+## Contents
 
 | Bundle                                    | Variations                     | Uses                                                         |
-| ----------------------------------------- | ------------------------------ | ------------------------------------------------------------ |
+| ----------------------------------------- | ------------------------------ | :----------------------------------------------------------- |
 | [Hero Banner](Paragraph-Type-Hero-Banner) | Desktop, Tablet, Mobile,       | Home & Landing                                               |
-| [Links](Paragraph-Type-Links)             | Internal, External, Media      | Lists, Related Resources Field, CTHP More Info Field, Cancer Research Pages |
+| [Links](Paragraph-Type-Links)             | Internal, External, Media      | Lists, Related Resources Field, <br />CTHP More Info Field, Cancer Research Pages |
 | Cards                                     | Internal, External, Multimedia |                                                              |
 
 ## Containers
