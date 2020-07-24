@@ -45,15 +45,20 @@
 - **Cardinality:** 1
 - **Translatable:** No
 
-### Hero Image
-#### Image
-* Desktop image (1025 breakpoint and above)
-* Tablet image (displays once user hits 1024 breakpoint)
-* Does not display an image on mobile
-#### Text Overlay
+### Hero Banner
+#### Breakpoints
+- Desktop Hero (1025px and above)
+- Tablet Hero (< 1024px and smaller for Standard template, 1024 - 641px for Special Report template)
+- Mobile Hero (640 - 320px for Special Report template)
+
+#### Tagline Text Overlay
+
+Text from the [Tagline field in the Hero Banner Paragraph](Paragraph-Type-Hero-Banner)
+
 * On desktop, overlays the image as white text
 * On tablet, displays at the bottom of the image as white text in a dark gray box overlay
-#### Hero Image Field Requirements: 
+#### Hero Banner Field 
+
   * **Field Name:** field_hero_banner
   * **Label:** Contents
   * **Type:** Paragraphs
@@ -543,7 +548,7 @@ This is for use by the bottom part of the News & Events Landing Page.
     - **Translatable:** No
 
 
-      
+​      
 
 # Page Display
 
