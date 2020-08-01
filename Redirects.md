@@ -2,7 +2,8 @@ What types of redirects do we need?
 * Everything is a 301 redirect.
 * Promo URL is needed - Advanced Editors only have access to this
 
-Also the order of precedence (currently its page on site, file on site, redirect map and then promo URL).  
+Also the order of precedence (currently its page on site, file on site, redirect map and then promo URL).
+* This means that if you Archive a page, you need to change the URL (add -old to the pretty URL) first, archive the page, then create the new redirect.  
 
 ### Adding a Redirect Directly in Drupal 
 * Manually create redirect(s) in the system. This is best for adding a small number of redirects. 
