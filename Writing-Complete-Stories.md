@@ -1,15 +1,42 @@
-A story ticket is more than just the initial “As a __ , I want to __  , so I can __” statement. It encompasses the entirety of the ticket, detailing the acceptance criteria, approach, and tasks.
+A story ticket is more than just the initial “As a __ , I want to __  , so I can __” statement. It encompasses the details of the change, acceptance criteria, approach, and tasks.
 
-When writing stories, there are many elements that need to be considered. A complete story ticket should cover aspects of front end views across breakpoints, back end fields and properties, translations, and analytics. 
+A complete story ticket should cover aspects of front end views across breakpoints, back end fields and properties, translations, and analytics. 
 
-- [Front End](#front-end)
-- [Back End](#back-end)
-- [Analytics](#analytics)
-- [Translations](#translations)
-- [Structure of Git Ticket](#structure-of-git-ticket)
-- [Common Scenarios for Acceptance Criteria](#common-scenarios-for-acceptance-criteria)
 
-## Front End
+- [Process of Creating Stories](#process-of-creating-stories)
+- Elements to Consider
+  - [Front End](#front-end)
+  - [Back End](#back-end)
+  - [Analytics](#analytics)
+  - [Translations](#translations)
+- [Structure of the Story Git Ticket](#structure-of-the-story-git-ticket)
+	- [Change Details](#change-details)
+	- [Acceptance Criteria](#acceptance-criteria)
+
+
+
+## Process of Creating Stories
+
+The story ticket should come together over time, and be a collaboration between all team members.
+
+The first draft of the story itself (As a [role], I want [feature], so that [benefit]) is the starting place. 
+
+First discussions should determine:
+
+- If the story is accurate, and the right size/scope (Should several be combined? Should one be broken down into several smaller ones?)
+- A general idea as to how to approach achieving the goal of the story. 
+
+Based on the new stories and the approaches, then the change details can be spelled out. 
+
+Depending on how confident we are in how the story will be approached, the Acceptance Criteria may also be drafted. But since the implications of changes are easier to overlook in the ACs, and incorrect ACs can cause confusion later, it may be a good idea to wait to write them. 
+
+**The story ticket will also change over time.** The full ticket should be reviewed by all team members for accuracy and clarity before it goes in the backlog. It also should be reviewed and adapted when it's pulled into the current sprint. 
+
+
+
+## Elements to Consider
+
+### Front End
 
 The front end includes the overall page display at every breakpoint, as well as what content elements are being displayed. 
 
@@ -22,17 +49,15 @@ The front end includes the overall page display at every breakpoint, as well as 
 - Multiple templates for the same item (for example, images can be displayed inline at multiple sizes) 
 - Accessibility elements in the code (alt text, long descriptions)
 
+There will also be elements of [translations](#translations) to consider
 
+#### Documenting display properties
 
-### Documenting display properties
-
-The acceptance criteria can mention styles, but specific style elements like hex codes and pixel layouts should live in separate documentation to ensure consistency. 
+The details and acceptance criteria can mention styles, but specific style elements like hex codes and pixel layouts should live in separate documentation to ensure consistency. 
 
 If an InVision comp has styles defined, the inspector mode can be used to get display details. 
 
-
-
-## Back End
+### Back End
 
 Back end changes can be either new elements, or changes to existing ones. 
 
@@ -46,9 +71,9 @@ Back end changes can be either new elements, or changes to existing ones.
   - if it’s required 
   - Don’t forget tooltips! 
 
-**Drupal field properties should  be updated on the Wiki as well as the stories.**
+**Drupal field properties should be updated on the Wiki as well as the stories.**
 
- ### Example Drupal Field Properties
+ #### Example Drupal Field Properties
 
 - **Field Name:** actual name in Drupal (check with Dev)
 - **Label:** Title of field in CMS
@@ -62,14 +87,11 @@ Back end changes can be either new elements, or changes to existing ones.
 - **Translatable:** Yes/No - will a user be able to change this on a translation of the page?
 - **Note:** Any elements that change from standard presentation of the type (Upload field without alt text, for example)
 
-
-
-### A note about tooltips
+#### A note about tooltips
 
 Tooltips around upload fields are a mix of customizable text and automatically generated specs. Generally the part that specifies file quantity, size, and type are automatic. Because of differences between production and the various development environments, the max size of the upload may change. 
 
-
-## Analytics
+### Analytics
 
 Elements to consider:
 
@@ -77,32 +99,31 @@ Elements to consider:
 - Click events that are changing location
 - existing analytics that will apply to new elements 
 
-It’s helpful to note which analytics properties are new and which already exist. 
+Make sure to specify which analytics properties are new and which already exist but apply to the situation.  
 
-
-
-## Translations
+### Translations
 
 Translations may have front and back-end implications.
 
 Elements to consider:
 
-- Which fields will be displayed from the spanish version of the content type
+- Which fields are able to be translated
+- Which fields will be displayed from the Spanish version of the content type
 - What happens if a translation is not available (For example, if a translated page has a feature card to content that hasn’t been translated)
 - Any fallback fields that might be different than the English version
 
 
 
-## Structure of Git Ticket
+## Structure of the Story Git Ticket
 
-- Ticket title - summary of Issue
-- Story - As a [role], I want [feature], so that [benefit]
-- Details - bullets for major elements of story. Can be used as overview for devs and QAs.
+The ticket title should be a summary of the issue.
+
+- Story: As a [role], I want [feature], so that [benefit]
+- Change Details
 - Acceptance Criteria
 - Resources
 - Notes 
 - Solutions - Prerequisites, Tasks, Technical Notes
-
 
 
 ```
@@ -110,7 +131,19 @@ Elements to consider:
 
 > **ESTIMATE** 20
 
-### Details
+### Change Details
+
+#### Front End Changes
+1. 
+2.
+
+#### Back End Changes
+1.
+2.
+
+#### Other Changes
+1.
+2.
 
 ### Acceptance Criteria
 
@@ -156,9 +189,38 @@ Short Task Description - Issue #9999
 ```
 
 
-## Common Scenarios for Acceptance Criteria
 
-### Changes by breakpoint 
+### Change Details
+
+The change details section should spell out the changes that need to be made. This will help define the scope of the work to be done, and can be used as overview for development and testing. 
+
+Change details can be broken down into Front End, Back End, and Other (often analytics, but could also have content implications).
+
+Examples:
+
+**Back End**
+
+1. Adding a new paragraph type to the contents options for the Home and Landing page
+
+**Front End**
+
+*See comp for specific style details*
+
+1. Title of the new block is H3, light blue, and has no hove
+
+**Difference between change details and acceptance criteria: T**he acceptance criteria might include elements that are staying the same, but the details should focus on changes, and specs of new elements. 
+
+### Acceptance Criteria 
+
+Acceptance criteria writes out the nitty gritty details of how the changes will appear and function. It's written as a series of when-then statements in Gherkin, which allows our Quality Assessment (QA) team to check that things are working as expected. 
+
+Some of the testing will be done manually. Other elements of testing can be automated. 
+
+**A note about Gherkin:** The QA team will almost certainly modify the wording in the Gherkin definitions, since they are approaching every story from a perspective to make its steps reusable and optimized for automation purposes.  
+
+#### Common Scenarios for Acceptance Criteria
+
+##### Changes by breakpoint 
 
 - Specify the screen size as part of the “given”
 
@@ -167,7 +229,7 @@ Scenario: View infographic on a mobile device – no mobile optimized version
   Given The user is using a device with a screen at 768px or smaller
 ```
 
-### Checking for code
+##### Checking for code
 
 - Write from user perspective
 - can have “user views page source” as the “when”
@@ -187,7 +249,7 @@ Scenario: User wants to view accessible text -  has text (for testing)
   Then the “img longdesc” attribute points to a URL that contains the media ID (e.g. /media/923228/long-description) 
 ```
 
-### Looking at translation
+##### Looking at translation
 
 - Add a “background” before the scenario that states language setting
 
