@@ -20,7 +20,7 @@
 1. Run `phpdismod -s cli xdebug` to stop xdebug when done.
 
 # Configure VSCode
-1. open Visual Studio Code and install PHP Debug (press `F1` and type `ext install php-debug`)
+1. open Visual Studio Code and install PHP Debug (the one created by Felix Becker)
 1. click on the debug symbol in the left sidebar (⇧⌘D)
 1. click on the dropdown in the "Debug" panel in the upper left portion of the application window
    * If there is a `Listen for XDebug` option:
