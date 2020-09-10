@@ -1,14 +1,12 @@
-## Paragraph Type
+A managed list of link items, which can appear with different styles.
+
+There are also [Dynamic Lists](#paragraph-types-dynamic-lists).
+
+## Properties
 
 * **Display Name:** List
 * **Machine-readable Name:** cgov_list
 * **Description:** Managed list of links
-
-
-
-## Properties
-
-A managed list of link items, which can appear with different styles.
 
 ### List Styles
 
@@ -22,8 +20,7 @@ A managed list of link items, which can appear with different styles.
 - [Internal Link](/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-Links#internal-link)
 - [External Link](/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-Links#external-link)
 - [Media Link](/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-Links#media-link)
-- 
-*Note: As of July 2020, the Alternating Image list is not set up to accept media links. Backlog ticket #2705*
+- *Note: As of July 2020, the Alternating Image list is not set up to accept media links. Backlog ticket #2705*
 
 
 ## Fields

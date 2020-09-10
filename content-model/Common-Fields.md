@@ -298,3 +298,65 @@ The header that appears above recommended content is currently controlled by a f
 * Tooltip Text: 
 * **Cardinality:** 3
 * **Translatable:** Yes
+
+
+
+## Override Fields
+
+### Override Card Title
+
+* **Field Name:** field_override_card_title
+* **Label:** Override Card Title
+* **Type:** Text (plain)
+* **Required:** No
+* **Max characters:** 100
+* **Tooltip Text:** Used to override the page's card title. Leave blank if no need to override.
+* **Cardinality:** 1
+* **Translatable:** No
+
+### **Override Card Description**
+
+* **Field Name:** field_override_card_description
+* **Label:** Override Card Description
+* **Type:**  Text (plain)
+* **Required:** No
+* **Max characters:** 255
+* **Tooltip Text:** Used to override the page's card description. Leave blank if no need to override.
+* **Cardinality:** 1
+* **Translatable:** No
+
+### Override Title 
+
+Used with Links in Lists
+
+* **Field Name:** field_override_title
+* **Label:** Override Title
+* **Type:** text plain, string
+* **Required:** No
+* **Tooltip Text:** None
+* **Cardinality:** 1
+* **Translatable:** No
+
+### **Override Description**
+
+Used with Links in Lists
+
+* **Field Name:** field_override_description
+* **Label:** Override Description
+* **Type:** text plain, long
+* **Required:** no
+* **Tooltip Text:** Override description used in lists.
+* **Cardinality:** 1
+* **Translatable:** No
+
+### **Override Promotional Image**
+
+* **Field Name:** field_override_image_promotional
+* **Label:** Promotional Image
+* **Type:** Entity Reference
+  * Image Browser 
+  * Display mode: Thumbnail
+* **Required:** None
+* **Tooltip Text:** None
+* **Cardinality:** 1
+* **Translatable:** No

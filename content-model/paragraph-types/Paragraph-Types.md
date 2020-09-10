@@ -14,6 +14,7 @@ Content paragraphs go inside container paragraphs. [Blocks](Block-Types) can als
 | Bundle                      | Variations/Templates            | Uses                         |
 | --------------------------- | ------------------------------- | ---------------------------- |
 | [List](Paragraph-Type-List) |                                 | Home & Landing, Mini Landing |
+| Dynamic List                |                                 | Home & Landing, Mini Landing |
 | Feature Card Rows           | Primary, Secondary, Title-First |                              |
 | Guide Card Row              |                                 |                              |
 | Multimedia Row              |                                 |                              |
