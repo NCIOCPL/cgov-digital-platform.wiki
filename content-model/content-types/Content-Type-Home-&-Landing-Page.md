@@ -107,7 +107,7 @@ Text from the [Tagline field in the Hero Banner Paragraph](Paragraph-Type-Hero-B
 [[/images/diagrams/layout/home_and_landing/home_and_landing.png|Layout Builder Structure]]
 
 
-# Paragraph Types
+# Paragraphs
 
 ## Contents
 
