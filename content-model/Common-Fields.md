@@ -1,5 +1,16 @@
 When we define display fallback rules below, ensure that you review the specific display element requirements to determine rules.
 
+- [Title Fields](#title-fields)
+- [Descriptions](#descriptions)
+- [Content Dates](#content-dates)
+- [Images](#images)
+- [Other Common Fields](#other-common-fields)
+- [Content Fields](#content-fields)
+- [Citations](#citations)
+- [Containers](#containers)
+- [Override Fields](#override-fields)
+
+
 ## Title Fields
 
 ### Page Title* 
@@ -314,7 +325,7 @@ The header that appears above recommended content is currently controlled by a f
 * **Cardinality:** 1
 * **Translatable:** No
 
-### **Override Card Description**
+### Override Card Description
 
 * **Field Name:** field_override_card_description
 * **Label:** Override Card Description
@@ -337,7 +348,7 @@ Used with Links in Lists
 * **Cardinality:** 1
 * **Translatable:** No
 
-### **Override Description**
+### Override Description
 
 Used with Links in Lists
 
@@ -349,7 +360,7 @@ Used with Links in Lists
 * **Cardinality:** 1
 * **Translatable:** No
 
-### **Override Promotional Image**
+### Override Promotional Image
 
 * **Field Name:** field_override_image_promotional
 * **Label:** Promotional Image

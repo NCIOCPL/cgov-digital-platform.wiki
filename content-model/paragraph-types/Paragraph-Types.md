@@ -11,12 +11,12 @@ Content paragraphs go inside container paragraphs. [Blocks](Block-Types) can als
 
 ## Containers
 
-| Bundle                      | Variations/Templates            | Uses                         |
-| --------------------------- | ------------------------------- | ---------------------------- |
-| [List](Paragraph-Type-List) |                                 | Home & Landing, Mini Landing |
-| Dynamic List                |                                 | Home & Landing, Mini Landing |
-| Feature Card Rows           | Primary, Secondary, Title-First |                              |
-| Guide Card Row              |                                 |                              |
-| Multimedia Row              |                                 |                              |
-| Column Containers           | One, Two                        |                              |
-| Borderless  Full-Width Card |                                 |                              |
+| Bundle                                      | Variations/Templates            | Uses                         |
+| ------------------------------------------- | ------------------------------- | ---------------------------- |
+| [List](Paragraph-Type-List)                 |                                 | Home & Landing, Mini Landing |
+| [Dynamic List](paragraph-type-dynamic-list) |                                 | Home & Landing, Mini Landing |
+| Feature Card Rows                           | Primary, Secondary, Title-First |                              |
+| Guide Card Row                              |                                 |                              |
+| Multimedia Row                              |                                 |                              |
+| Column Containers                           | One, Two                        |                              |
+| Borderless  Full-Width Card                 |                                 |                              |

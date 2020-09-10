@@ -196,9 +196,11 @@ Only the title portion of the link is clickable and responds to hover - the medi
 
 
 
-## Common Card Fields - Overrides
+## Common Fields - Overrides
 
-### Override Card Title
+- [Override Card Title](Common-Fields#override-card-title)
+- [Override Card Description](Common-Fields#override-card-description)
+
 
 * **Field Name:** field_override_card_title
 * **Label:** Override Card Title
