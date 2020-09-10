@@ -7,7 +7,7 @@ Content paragraphs go inside container paragraphs. [Blocks](Block-Types) can als
 | ----------------------------------------- | ------------------------------ | :----------------------------------------------------------- |
 | [Hero Banner](Paragraph-Type-Hero-Banner) | Desktop, Tablet, Mobile,       | Home & Landing                                               |
 | [Links](Paragraph-Type-Links)             | Internal, External, Media      | Lists, Related Resources Field, <br />CTHP More Info Field, Cancer Research Pages |
-| Cards                                     | Internal, External, Multimedia |                                                              |
+| [Cards](paragraph-type-cards)             | Internal, External, Multimedia | Card Rows, Body                                              |
 
 ## Containers
 
