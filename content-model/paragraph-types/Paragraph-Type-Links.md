@@ -31,19 +31,13 @@ There are three types of links:
 **Internal Link**
 
 - **Field Name:** field_media_link [????]
-
 - **Label:** Link
-
 - **Type**: Entity Reference to Content [??????]
   - Field Widget: Entity Browser field
 - Selection Display: Rendered Entity using `Entity Browser Selected Entity`
-
 - **Required:** Yes
-
 - **Tooltip Text:** None
-
 - **Cardinality:** 1
-
 - **Translatable:** No
 
 #### Form Display
@@ -52,7 +46,6 @@ There are three types of links:
 - Override Title 
 - Override List Description 
 - Override Promotional Image
-
 
 
 ## External Link
@@ -71,17 +64,11 @@ There are three types of links:
 #### Link
 
 - **Field Name:** field_external_link [??????]
-
 - **Label:** Link
-
 - **Type**: URL field [??????]
-
 - **Required:** Yes
-
 - **Tooltip Text:** Start typing the title of a piece of content to select it. You can also enter an internal path such as */node/add* or an external URL such as *http://example.com*. Enter *<front>* to link to the front page.  [IS THIS RIGHT? WHY WOULD YOU TYPE AHEAD FOR THIS?]
-
-- **Cardinality:** 1
-
+-  **Cardinality:** 1
 - **Translatable:** ??
 
 #### Title
