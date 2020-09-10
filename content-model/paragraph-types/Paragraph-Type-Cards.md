@@ -1,6 +1,6 @@
 Cards can be used within paragraph containers, as well as inline in body copy. 
 
-## Types
+## Properties
 
 There are different types of cards:
 
@@ -9,6 +9,8 @@ There are different types of cards:
 [External Promotional Card](#external-promotional-card)
 
 [Multimedia Card](#multimedia-card)
+
+
 
 ## Internal Promotional Card
 This is used for both Primary feature, Secondary feature and thumbnail cards to promote content from within the site. 
@@ -34,9 +36,9 @@ This is used for both Primary feature, Secondary feature and thumbnail cards to 
 
 ### Common Fields
 
-- [Override Card Title](#override-card-title)
-- [Override Card Description](#override-card-description)
-- [Override Promotional Image](#override-promotional-image)
+- [Override Card Title](Common-Fields#override-card-title)
+- [Override Card Description](Common-Fields#override-card-description)
+- [Override Promotional Image](Common-Fields#override-promotional-image)
 
 ### Form Display
 
@@ -58,7 +60,7 @@ NOTE: This uses the same override fields as above to hopefully simplify template
 
 ### Common Fields
 
-- [Promotional Image](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Common-Fields#promotional-image) 
+- [Promotional Image](Common-Fields#promotional-image) 
 
 ### Local Fields
 
@@ -189,11 +191,3 @@ Only the title portion of the link is clickable and responds to hover - the medi
   - Display the file size in bytes if the file size is less than 1 KB.
   - Display the file size in KB if the file size is less than 1 MB.
   - Display the file size in MB if the file size is more than 1 MB.
-
-
-
-## Common Fields - Overrides
-
-- [Override Card Title](Common-Fields#override-card-title)
-- [Override Card Description](Common-Fields#override-card-description)
-- [Override Promotional Image](Common-Fields#override-promotional-image)

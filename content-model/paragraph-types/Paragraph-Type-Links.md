@@ -1,17 +1,4 @@
-- [Paragraph Types](#paragraph-types)
-- [Properties](#properties)
-- [Internal Link](#internal-link)
-- [External Link](#external-link)
-- [Media Link](#media-link)
-- [Common Link Fields - Overrides](#common-link-fields---overrides)
-
-## Paragraph Types
-
-* **Display Name:** varies
-* **Machine-readable Name:** varies
-* **Description:** Link items can be added to Lists, Related Resources Field, CTHP More Info Field, Cancer Research Pages
-
-
+Links are placed inside of [Lists](paragraph-type-lists), Related Resources Field, CTHP More Info Field, Cancer Research Pages.
 
 ## Properties
 
@@ -22,8 +9,6 @@ There are three types of links:
 [External Link](#external-link) - custom URL and display fields
 
 [Media link](#media-link) - pulls internal media content (infographics, videos, etc.)
-
-All of the links have the option to [override](#common-link-fields---overrides) the default properties, if they exist.
 
 
 
@@ -36,9 +21,9 @@ All of the links have the option to [override](#common-link-fields---overrides) 
 
 ### Common Fields
 
-- [Override Title](#override-title)
-- [Override Description](#override-description)
-- [Override Promotional Image](#override-promotional-image)
+- [Override Title](Common-Fields#override-title)
+- [Override Description](Common-Fields#override-description)
+- [Override Promotional Image](Common-Fields#override-promotional-image)
 
 
 ### Local Fields
@@ -79,7 +64,7 @@ All of the links have the option to [override](#common-link-fields---overrides) 
 
 ### Common Fields
 
-- [Promotional Image](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Common-Fields#promotional-image) 
+- [Promotional Image](Common-Fields#promotional-image) 
 
 ### Local Fields
 
@@ -121,9 +106,7 @@ All of the links have the option to [override](#common-link-fields---overrides) 
 - **Cardinality:** 1 
 - **Translatable:** ??
 
-
-
-#### Form Display
+### Form Display
 
 - Link
 - Title 
@@ -147,28 +130,19 @@ All of the links have the option to [override](#common-link-fields---overrides) 
 ### Local Fields
 
 #### Media Link
-
 - **Field Name:** field_media_link
-
 - **Label:** Link
-
 - **Type**: Entity Reference to Media
 - Field Widget: Entity Browser field
   - Use Media Browser (NOTE: Images show for now - just deal with it.)
-
   - Selection Display: Rendered Entity using `Entity Browser Selected Entity`
-
 - **Required:** yes
-
 - **Tooltip Text:** None
-
 - **Cardinality:** 1
-
 - **Translatable:** No
 
 
-
-#### Form Display
+### Form Display
 
 - Link
 - Override Title 
@@ -237,44 +211,3 @@ Only the title portion of the link is clickable and responds to hover - the medi
   - Display the file size in bytes if the file size is less than 1 KB.
   - Display the file size in KB if the file size is less than 1 MB.
   - Display the file size in MB if the file size is more than 1 MB.
-
-
-
-
-
-
-
-## Common Link Fields - Overrides
-
-### Override Title
-
-* **Field Name:** field_override_title
-* **Label:** Override Title
-* **Type:** text plain, string
-* **Required:** No
-* **Tooltip Text:** None
-* **Cardinality:** 1
-* **Translatable:** No
-
-### **Override Description**
-
-* **Field Name:** field_override_description
-* **Label:** Override Description
-* **Type:** text plain, long
-* **Required:** no
-* **Tooltip Text:** Override description used in lists.
-* **Cardinality:** 1
-* **Translatable:** No
-
-### **Override Promotional Image**
-
-* **Field Name:** field_override_image_promotional
-* **Label:** Promotional Image
-* **Type:** Entity Reference
-  * Image Browser 
-  * Display mode: Thumbnail
-* **Required:** None
-* **Tooltip Text:** None
-* **Cardinality:** 1
-* **Translatable:** No
-
