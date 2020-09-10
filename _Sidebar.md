@@ -59,7 +59,7 @@
 * Project Management
   * [Sprint Planning](Sprint-Planning)
 * IA Guidance
-  * [Updating Navigation](Updating-Content-that-Impacts-Navigation-in-Drupal-and-Percussion) 
+  * [Updating Navigation](Updating-Content-that-Impacts-Navigation) 
   * [Drupal HTML Crib Notes](Drupal-HTML-Crib-Notes)
   * [Redirects](Redirects)
 * Product
