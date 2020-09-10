@@ -1,12 +1,8 @@
-**Cards can be used within paragraph containers, as well as inline in body copy.** 
+Cards can be used within paragraph containers, as well as inline in body copy. 
 
-- [Paragraph Types](#paragraph-types)
-- [Card Types](#card-types)
-- [Common Card Fields - Overrides](#common-card-fields---overrides)
+## Types
 
-## Card Types
-
-There are four types of cards:
+There are different types of cards:
 
 [Internal Promotional Card](#internal-promotional-card)
 
@@ -47,7 +43,7 @@ This is used for both Primary feature, Secondary feature and thumbnail cards to 
 - Featured Item
 - Override Card Title 
 - Override Card Description 
-- Override Promotional Image. [[IS THIS THE SAME FROM CARDS TO LISTS?]]
+- Override Promotional Image
 
 
 
@@ -200,36 +196,4 @@ Only the title portion of the link is clickable and responds to hover - the medi
 
 - [Override Card Title](Common-Fields#override-card-title)
 - [Override Card Description](Common-Fields#override-card-description)
-
-
-* **Field Name:** field_override_card_title
-* **Label:** Override Card Title
-* **Type:** Text (plain)
-* **Required:** No
-* **Max characters:** 100
-* **Tooltip Text:** Used to override the page's card title. Leave blank if no need to override.
-* **Cardinality:** 1
-* **Translatable:** No
-
-### **Override Card Description**
-
-* **Field Name:** field_override_card_description
-* **Label:** Override Card Description
-* **Type:**  Text (plain)
-* **Required:** No
-* **Max characters:** 255
-* **Tooltip Text:** Used to override the page's card description. Leave blank if no need to override.
-* **Cardinality:** 1
-* **Translatable:** No
-
-### **Override Promotional Image**
-
-* **Field Name:** field_override_image_promotional
-* **Label:** Promotional Image
-* **Type:** Entity Reference
-  * Image Browser 
-  * Display mode: Thumbnail
-* **Required:** None
-* **Tooltip Text:** None
-* **Cardinality:** 1
-* **Translatable:** No
+- [Override Promotional Image](Common-Fields#override-promotional-image)
