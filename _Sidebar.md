@@ -57,8 +57,8 @@
   * [Custom BLT & Drush Commands](Custom-BLT-and-Drush-Commands)
   * [Command Line Cheat Sheet](Command-Line-Cheat-Sheet)
 * QA
-  * [Manual Test Scenarios] (Manual-Test-Scenarios)
-  * [Section Navigation Cache Clearing Test Cases] (Section-Navigation-Cache-Clearing-Test-Cases)
+  * [Manual Test Scenarios](Manual-Test-Scenarios)
+  * [Section Navigation Cache Clearing Test Cases](Section-Navigation-Cache-Clearing-Test-Cases)
 * Project Management
   * [Sprint Planning](Sprint-Planning)
 * IA Guidance
