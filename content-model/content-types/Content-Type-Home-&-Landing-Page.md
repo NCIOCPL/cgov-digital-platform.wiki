@@ -118,145 +118,11 @@ Text from the [Tagline field in the Hero Banner Paragraph](Paragraph-Type-Hero-B
 * [Secondary Feature Card Row](Paragraph-Type-Feaure-Card-Rows)
 * [Title-First Feature Card Row](Paragraph-Type-Feaure-Card-Rows) (only for Special Report Template)
 * [Guide Card Row](Paragraph-Type-Guide-Card-Row)
-* [Multimedia Card Row]
-
-
-
-
-
-### One Column Container
-This is for use by the Cancer Types Landing Page and the Spanish Grants and Training.
-* **Display Name:** One Column Container
-* **Machine-readable Name:** cgov_column_one
-* **Description:** Container for content blocks and views.
-* **Fields**
-  * **Main Contents**
-    * **Field Name:** field_main_contents
-    * **Label:** Main Contents
-    * **Type:** Paragraphs
-      * Using Asymmetrical Translation Widget
-      * **Allowed Types:**
-        * cgov_card_view
-        * cgov_card_raw_html
-    * **Required:** No
-    * **Max characters:** N/A
-    * **Tooltip Text:** The main contents of this container.
-    * **Cardinality:** Unlimited
-    * **Translatable:** No
-
-### Two Column Container
-This is for use by the bottom part of the News & Events Landing Page.
-* **Display Name:** Two Column Container
-* **Machine-readable Name:** cgov_column_two
-* **Description:** Container for two columns of content blocks and views.
-* **Fields**
-  * **Main Contents**
-    * **Field Name:** field_main_contents
-    * **Label:** Main Contents
-    * **Type:** Paragraphs
-      * Using Asymmetrical Translation Widget
-      * **Allowed Types:**
-        * cgov_card_view
-        * cgov_card_raw_html
-    * **Required:** No
-    * **Max characters:** N/A
-    * **Tooltip Text:** The main contents of this container.
-    * **Cardinality:** Unlimited
-    * **Translatable:** No
-  * **Secondary Contents**
-    * **Field Name:** field_secondary_contents
-    * **Label:** Secondary Contents
-    * **Type:** Paragraphs
-      * Using Asymmetrical Translation Widget
-      * **Allowed Types:**
-        * cgov_card_view
-        * cgov_card_raw_html
-    * **Required:** No
-    * **Max characters:** N/A
-    * **Tooltip Text:** The secondary contents of this container.
-    * **Cardinality:** Unlimited
-    * **Translatable:** No
-
-
-### Borderless Full-Width Card 
-
-* **Display Name:** Borderless Full-Width Card
-* **Machine-readable Name:** cgov_card_borderless
-* **Description:** Full width feature card with a button.
-* **Fields**
-  * **Featured Item**
-
-    * **Field Name:** field_featured_item
-    * **Label:** Featured Item
-    * **Type:**  Entity Reference
-      * Use Content Browser
-      * **Allowed Types:**
-        * Nodes - If we limit the types, then we will have issues with sub-profiles needing to control what is allowed. So we should NOT limit the Node type - then it will allow whatever types exist in the profile.
-    * **Required:** Yes
-    * **Max characters:** N/A
-    * **Tooltip Text:**
-    * **Cardinality:** 1
-    * **Translatable:** No
-
-  * **Override Card Title**
-
-    * **Field Name:** field_override_card_title
-    * **Label:** Override Card Title
-    * **Type:** Text (plain)
-    * **Required:** No
-    * **Max characters:** 100
-    * **Tooltip Text:** Used to override the page's card title. Leave blank if no need to override.
-    * **Cardinality:** 1
-    * **Translatable:** No
-
-  * **Longer Override Card Description**
-    - **Field Name:** field_override_card_longer_description
-    - **Label:** Longer Override Card Description
-    - **Type:** Text (plain)
-    - **Required:** No
-    - **Max characters:** 500
-    - **Tooltip Text:** Used to override the page’s card description. Leave blank if no need to override.
-    - **Cardinality:** 1
-    - **Translatable:** No
-
-  * **Override Promotional Image**
-
-    * **Field Name:** field_override_image_promotional
-    * **Label:** Promotional Image
-    * **Type:** Entity Reference
-      * Image browser
-      * Display mode: 1:1 crop
-      * **Allowed Content**
-        * cgov_image
-    * **Required:** No
-    * **Max characters:** 
-    * **Tooltip Text:** 
-    * **Cardinality:** 1
-    * **Translatable:** No
-
-  * **Button Text**
-
-    * **Field Name:** field_button_text
-    * **Label:** Button Text
-    * **Type:**  Text (plain)
-    * **Required:** Yes
-    * **Max characters:** 50
-    * **Tooltip Text:** Text of the button pointing to the featured content.
-    * **Cardinality:** 1
-    * **Translatable:** No
-
-  * **Button Alt Text**
-    * **Field Name:** field_button_alt
-    * **Label:** Button Alt Text
-    * **Type:**  Text (plain)
-    * **Required:** No
-    * **Max characters:** 125
-    * **Tooltip Text:** A description of the link destination for use by screen readers. Suggest using the title of the destination page.
-    * **Cardinality:** 1
-    * **Translatable:** No
-    * Should output "" when no alt text is not entered
-
-
+* [Multimedia Card Row](Paragraph-Type-Multimedia-Card-Row)
+* [Borderless Full Width Card](Paragraph-Type-Borderless-Full-Width-Card)
+* [Column Containers](Paragraph-Type-Column-Containers)
+* [Lists](Paragraph-Type-List)
+* [Dynamic Lists](paragraph-type-dynamic-list)
 
 ## Contents
 
@@ -265,8 +131,6 @@ This is for use by the bottom part of the News & Events Landing Page.
 - [External Promotional Card](paragraph-type-cards#external-promotional-card)
 - [Multimedia Card](paragraph-type-cards#multimedia-card)
 
-
-​      
 
 # Page Display
 

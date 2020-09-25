@@ -1,6 +1,6 @@
 A managed list of link items, which can appear with different styles.
 
-There are also [Dynamic Lists](#paragraph-types-dynamic-lists).
+There are also [Dynamic Lists](paragraph-type-dynamic-list).
 
 ## Properties
 
@@ -17,10 +17,11 @@ There are also [Dynamic Lists](#paragraph-types-dynamic-lists).
 
 ### List Items
 
-- [Internal Link](/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-Links#internal-link)
-- [External Link](/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-Links#external-link)
-- [Media Link](/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-Links#media-link)
-- *Note: As of July 2020, the Alternating Image list is not set up to accept media links. Backlog ticket #2705*
+- [Internal Link](Paragraph-Type-Links#internal-link)
+- [External Link](Paragraph-Type-Links#external-link)
+- [Media Link](Paragraph-Type-Links#media-link)
+
+*Note: As of July 2020, the Alternating Image list is not set up to accept media links. Backlog ticket #2705*
 
 
 ## Fields

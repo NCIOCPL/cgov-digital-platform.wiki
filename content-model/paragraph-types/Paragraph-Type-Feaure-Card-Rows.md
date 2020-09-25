@@ -73,39 +73,6 @@ Title-First Feature Card Row
     * **Cardinality:** 3
     * **Translatable:** No
 
-### Multimedia Row
-
-* **Display Name:** Multimedia Row
-* **Machine-readable Name:** cgov_multimedia_row
-* **Description:** Multimedia row with media player and featured item.
-* **Fields**
-  * **Multimedia Item**
-    * **Field Name:** field_mm_cards
-    * **Label:** Multimedia Item
-    * **Type:** Paragraphs
-      * Using Asymmetrical Translation Widget
-      * **Allowed Types:**
-        * cgov_card_multimedia
-    * **Required:** No
-    * **Max characters:** N/A
-    * **Tooltip Text:** The multimedia item of the Multimedia row.
-    * **Cardinality:** 1
-    * **Translatable:** No
-  * **Featured Item**
-    * **Field Name:** field_one_card
-    * **Label:** Featured Item
-    * **Type:** Paragraphs
-      * Using Asymmetrical Translation Widget
-      * **Allowed Types:**
-        * cgov_card_internal
-        * cgov_card_external
-        * cgov_card_raw_html
-    * **Required:** No
-    * **Max characters:** N/A
-    * **Tooltip Text:** The featured item of the Multimedia row.
-    * **Cardinality:** 1
-    * **Translatable:** No
-
 ### Title-First Feature Card Row 
 
 - **Display Name:** Title-First Feature Card Row
@@ -141,7 +108,6 @@ Title-First Feature Card Row
 
 ## Form Display Order
 
-* List Title
-* List Style
-* List Items
+* Title
+* Cards
 
