@@ -90,11 +90,14 @@ Text from the [Tagline field in the Hero Banner Paragraph](Paragraph-Type-Hero-B
   * **Label:** Contents
   * **Type:** Paragraphs
     * Using Asymmetrical Translation Widget
-    * **Allowed Types:**
+    * *Allowed Types:*
       * cgov_primary_feature_row
       * cgov_secondary_feature_row
+      * cgov_titlefirst_row
       * cgov_multimedia_row
-      * cgov_thumbnail_row
+      *  cgov_guide_row
+      * cgov_cgov_list
+      * cgov_dynamic_list
       * cgov_column_one
       * cgov_column_two
   * **Required:** No
@@ -115,8 +118,6 @@ Text from the [Tagline field in the Hero Banner Paragraph](Paragraph-Type-Hero-B
 - [Internal Promotional Card](paragraph-type-cards#internal-promotional-card)
 - [External Promotional Card](paragraph-type-cards#external-promotional-card)
 - [Multimedia Card](paragraph-type-cards#multimedia-card)
-
-
 
 ## Containers
 
@@ -226,26 +227,6 @@ Text from the [Tagline field in the Hero Banner Paragraph](Paragraph-Type-Hero-B
     * **Max characters:** N/A
     * **Tooltip Text:** The featured item of the Multimedia row.
     * **Cardinality:** 1
-    * **Translatable:** No
-
-### Thumbnail Card Row
-* **Display Name:** Thumbnail Card Row
-* **Machine-readable Name:** cgov_thumbnail_row
-* **Description:** Container for thumbnail cards.
-* **Fields**
-  * **Cards**
-    * **Field Name:** field_row_cards
-    * **Label:** Cards
-    * **Type:** Paragraphs
-      * Using Asymmetrical Translation Widget
-      * **Allowed Types:**
-        * cgov_card_internal
-        * cgov_card_external
-        * cgov_card_raw_html
-    * **Required:** No
-    * **Max characters:** N/A
-    * **Tooltip Text:** The cards for this card container.
-    * **Cardinality:** Unlimited
     * **Translatable:** No
 
 ### One Column Container
@@ -379,10 +360,6 @@ This is for use by the bottom part of the News & Events Landing Page.
     * **Cardinality:** 1
     * **Translatable:** No
     * Should output "" when no alt text is not entered
-
-
-
-
 
 ### Title-First Feature Card Row 
 
