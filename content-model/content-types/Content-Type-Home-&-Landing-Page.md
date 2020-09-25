@@ -112,122 +112,17 @@ Text from the [Tagline field in the Hero Banner Paragraph](Paragraph-Type-Hero-B
 
 # Paragraphs
 
-## Contents
-
-- [Raw HTML Content Block](Block-Type-Raw-HTML-Content-Blocks)
-- [Internal Promotional Card](paragraph-type-cards#internal-promotional-card)
-- [External Promotional Card](paragraph-type-cards#external-promotional-card)
-- [Multimedia Card](paragraph-type-cards#multimedia-card)
-
 ## Containers
 
-### Primary Feature Card Row
-* **Display Name:** Primary Feature Card Row
-* **Machine-readable Name:** cgov_primary_feature_row
-* **Description:** Container for Feature Cards displayed in the primary display style.
-* **Fields**
-  * **Title**
-    * **Field Name:** field_title
-    * **Label:** Title
-    * **Type:** Text Field
-    * **Required:** No
-    * **Max characters:** 255
-    * **Tooltip Text:** The text appearing at the top of the display on mobile.
-    * **Cardinality:** 1
-    * **Translatable:** No
-  * **Cards**
-    * **Field Name:** field_row_cards
-    * **Label:** Cards
-    * **Type:** Paragraphs
-      * Using Asymmetrical Translation Widget
-      * **Allowed Types:**
-        * cgov_card_internal
-        * cgov_card_external
-        * cgov_card_raw_html
-    * **Required:** No
-    * **Max characters:** N/A
-    * **Tooltip Text:** The cards for this card container.
-    * **Cardinality:** 3
-    * **Translatable:** No
+* [Primary Feature Card Row](Paragraph-Type-Feaure-Card-Rows)
+* [Secondary Feature Card Row](Paragraph-Type-Feaure-Card-Rows)
+* [Title-First Feature Card Row](Paragraph-Type-Feaure-Card-Rows) (only for Special Report Template)
+* [Guide Card Row](Paragraph-Type-Guide-Card-Row)
+* [Multimedia Card Row]
 
-### Secondary Feature Card Row
-* **Display Name:** Secondary Feature Card Row
-* **Machine-readable Name:** cgov_secondary_feature_row
-* **Description:** Container for Feature Cards displayed in the secondary display style.
-* **Fields**
-  * **Cards**
-    * **Field Name:** field_row_cards
-    * **Label:** Cards
-    * **Type:** Paragraphs
-      * Using Asymmetrical Translation Widget
-      * **Allowed Types:**
-        * cgov_card_internal
-        * cgov_card_external
-        * cgov_card_raw_html
-    * **Required:** No
-    * **Max characters:** N/A
-    * **Tooltip Text:** The cards for this card container.
-    * **Cardinality:** 3
-    * **Translatable:** No
 
-### Guide Card Row
-* **Display Name:** Guide Card Row
-* **Machine-readable Name:** cgov_guide_row
-* **Description:** Container for Guide Cards.
-* **Fields**
-  * **Title**
-    * **Field Name:** field_title
-    * **Label:** Title
-    * **Type:** Text Field
-    * **Required:** No
-    * **Max characters:** 255
-    * **Tooltip Text:** The text appearing at the top of the display on mobile.
-    * **Cardinality:** 1
-    * **Translatable:** No
-  * **Cards**
-    * **Field Name:** field_guide_cards
-    * **Label:** Cards
-    * **Type:** Paragraphs
-      * Using Asymmetrical Translation Widget
-      * **Allowed Types:**
-        * cgov_card_raw_html
-    * **Required:** No
-    * **Max characters:** N/A
-    * **Tooltip Text:** The cards for this card container.
-    * **Cardinality:** 3
-    * **Translatable:** No
 
-### Multimedia Row
-* **Display Name:** Multimedia Row
-* **Machine-readable Name:** cgov_multimedia_row
-* **Description:** Multimedia row with media player and featured item.
-* **Fields**
-  * **Multimedia Item**
-    * **Field Name:** field_mm_cards
-    * **Label:** Multimedia Item
-    * **Type:** Paragraphs
-      * Using Asymmetrical Translation Widget
-      * **Allowed Types:**
-        * cgov_card_multimedia
-    * **Required:** No
-    * **Max characters:** N/A
-    * **Tooltip Text:** The multimedia item of the Multimedia row.
-    * **Cardinality:** 1
-    * **Translatable:** No
-  * **Featured Item**
-    * **Field Name:** field_one_card
-    * **Label:** Featured Item
-    * **Type:** Paragraphs
-      * Using Asymmetrical Translation Widget
-      * **Allowed Types:**
-        * cgov_card_internal
-        * cgov_card_external
-        * cgov_card_raw_html
-    * **Required:** No
-    * **Max characters:** N/A
-    * **Tooltip Text:** The featured item of the Multimedia row.
-    * **Cardinality:** 1
-    * **Translatable:** No
+
 
 ### One Column Container
 This is for use by the Cancer Types Landing Page and the Spanish Grants and Training.
@@ -361,38 +256,14 @@ This is for use by the bottom part of the News & Events Landing Page.
     * **Translatable:** No
     * Should output "" when no alt text is not entered
 
-### Title-First Feature Card Row 
 
-- **Display Name:** Title-First Feature Card Row
-- **Machine-readable Name:** cgov_titlefirst_row
-- **Description:** row with left two column card and right one column card
-- **Fields**
-  - **Two Column Feature Card**
-    - **Field Name:** field_twocolumn_card [NEW NAME _ REVIEW]
-    - **Label:** Featured Item
-    - **Type**:  Paragraphs
-      - Using Asymmetrical Translation Widget
-      - Allowed Types:
-        - cgov_card_internal
-        - cgov_card_external
-    - **Required:** No
-    - **Max characters:** N/A
-    - **Tooltip Text:** Appears aligned left on desktop
-    - **Cardinality:** 1
-    - **Translatable:** No
-  - **One Column Feature Card**
-    - **Field Name:** field_onecolumn_card [NEW NAME _ REVIEW]
-    - **Label:** Featured Item
-    - **Type**:  Paragraphs
-      - Using Asymmetrical Translation Widget
-      - Allowed Types:
-        - cgov_card_internal
-        - cgov_card_external
-    - **Required:** No
-    - **Max characters:** N/A
-    - **Tooltip Text:** Appears aligned right on desktop
-    - **Cardinality:** 1
-    - **Translatable:** No
+
+## Contents
+
+- [Raw HTML Content Block](Block-Type-Raw-HTML-Content-Blocks)
+- [Internal Promotional Card](paragraph-type-cards#internal-promotional-card)
+- [External Promotional Card](paragraph-type-cards#external-promotional-card)
+- [Multimedia Card](paragraph-type-cards#multimedia-card)
 
 
 ​      
