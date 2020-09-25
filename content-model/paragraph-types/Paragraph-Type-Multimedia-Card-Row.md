@@ -1,5 +1,3 @@
-# Paragraph Type Multimedia Card Row
-
 The multimedia card row can be used on Home and Landing pages. It has one multimedia item (video or infographic) and one general feature card. 
 
 ## Properties

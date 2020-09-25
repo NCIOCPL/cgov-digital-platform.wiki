@@ -1,22 +1,21 @@
 # Content Type Home & Landing Page
 
 
-
-# Naming
+# Properties
 
 * **Display Name:** Home and Landing
 * **Machine-readable Name:** cgov_home_landing
 * **Description:**
   
-  > The starting point of the website. Home and landing pages utilize card containers to create a visually engaging page that helps users navigate to content of interest and content that meets their needs.
-  >
-  >
-  > This content type has two templates:
-  >
-  > - Standard
-  > - Special Report 
-  >
-  > The Special Report template will be used starting with the FY 2022 Annual Plan
+
+The starting point of the website. Home and landing pages utilize card containers to create a visually engaging page that helps users navigate to content of interest and content that meets their needs.
+
+This content type has two templates:
+
+- Standard
+- Special Report 
+
+The Special Report template will be used starting with the FY 2022 Annual Plan
 
 # Fields
 ## Common Fields
@@ -71,6 +70,7 @@ Text from the [Tagline field in the Hero Banner Paragraph](Paragraph-Type-Hero-B
 
 * On desktop, overlays the image as white text
 * On tablet, displays at the bottom of the image as white text in a dark gray box overlay
+
 #### Hero Banner Field 
 
   * **Field Name:** field_hero_banner
@@ -113,10 +113,9 @@ Text from the [Tagline field in the Hero Banner Paragraph](Paragraph-Type-Hero-B
 # Paragraphs
 
 ## Containers
-
-* [Primary Feature Card Row](Paragraph-Type-Feaure-Card-Rows)
-* [Secondary Feature Card Row](Paragraph-Type-Feaure-Card-Rows)
-* [Title-First Feature Card Row](Paragraph-Type-Feaure-Card-Rows) (only for Special Report Template)
+* [Primary Feature Card Row](Paragraph-Type-Feaure-Card-Rows#primary-feature-card-row)
+* [Secondary Feature Card Row](Paragraph-Type-Feaure-Card-Rows#secondary-feature-card-row)
+* [Title-First Feature Card Row](Paragraph-Type-Feaure-Card-Rows#title-first-feature-card-row) (only for Special Report Template)
 * [Guide Card Row](Paragraph-Type-Guide-Card-Row)
 * [Multimedia Card Row](Paragraph-Type-Multimedia-Card-Row)
 * [Borderless Full Width Card](Paragraph-Type-Borderless-Full-Width-Card)
@@ -127,6 +126,7 @@ Text from the [Tagline field in the Hero Banner Paragraph](Paragraph-Type-Hero-B
 ## Contents
 
 - [Raw HTML Content Block](Block-Type-Raw-HTML-Content-Blocks)
+- [Content Block](Block-Type-Content-Blocks)
 - [Internal Promotional Card](paragraph-type-cards#internal-promotional-card)
 - [External Promotional Card](paragraph-type-cards#external-promotional-card)
 - [Multimedia Card](paragraph-type-cards#multimedia-card)
@@ -139,7 +139,7 @@ Text from the [Tagline field in the Hero Banner Paragraph](Paragraph-Type-Hero-B
 
 
 
-# Deprecated fields
+# Deprecated Fields
 
 * Remove: 
   * Date Display - we will never display dates on a home or landing page
@@ -147,7 +147,7 @@ Text from the [Tagline field in the Hero Banner Paragraph](Paragraph-Type-Hero-B
   * Homepage Type - used for pre-nvcg to select a timely content zone layout, which we no longer have.
   * Co-location Message - With being on cloud, we should not need co-lo anymore.
 
-  # Layout Builder Regions (FUTURE REQUIREMENTS)
+# Layout Builder Regions (FUTURE REQUIREMENTS)
 Layout builder will not be used as the large number of pending issues.
 
 * Hero Header/Banner

@@ -6,40 +6,19 @@ Raw HTML to be used as a Card or content in a Column.
 
 * **Machine-readable Name:** cgov_card_raw_html
 
-  
-
 ## Fields
 
-**Block Description**
+### Raw HTML Content
 
-- **Field Name:**  ????
-- **Label:** Block Description
-- **Type:** Plain Text
-- **Required:** Yes
-- **Max characters:** 
-- **Tooltip Text:** A brief description of your block
-- **Cardinality:** 1
-- **Translatable:** No
-
-
-
-**Body (HTML Content)**
-
-- **Field Name:** field_html_content
-- **Label:** Body
-- **Type:** Full HTML Field
+- **Field Name:**  ????  [NEED CONFIRMATION ]
+- **Label:** Raw HTML Content
+- **Type:** Plain text
 - **Required:** No
-- **Max characters:** N/A
-- **Tooltip Text:**
+- **Max characters:** 
+- **Tooltip Text:** n/a
 - **Cardinality:** 1
 - **Translatable:** No
-
-
 
 ## Form Display Order
 
-How the fields should display on the form:
-
-- Language Dropdown
-- Block Description
-- Body
+- Raw HTML Content
