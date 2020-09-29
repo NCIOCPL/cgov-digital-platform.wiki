@@ -29,7 +29,7 @@
 
 ### Tagline Text Overlay
 
-Text from the [Tagline field in the Hero Banner Paragraph](Paragraph-Type-Hero-Banner)
+Text from the [Tagline field in the Hero Banner Paragraph](#tagline)
 
 * On desktop, overlays the image as white text
 * On tablet, displays at the bottom of the image as white text in a dark gray box overlay
