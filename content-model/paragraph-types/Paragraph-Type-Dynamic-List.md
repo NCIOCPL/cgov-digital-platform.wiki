@@ -11,10 +11,10 @@ Dynamic list of items based on a Drupal view.
 
 **A dynamic list can be placed in:**
 
-Mini landing page contents
-Column one main contents
-Column two main contents
-Column two secondary contents
+* Mini landing page contents
+* Column one main contents
+* Column two main contents
+* Column two secondary contents
 
 
 
@@ -33,7 +33,7 @@ Column two secondary contents
 * **Translatable:** Yes
 
 ### Source View
-* **Field Name:** ????
+* **Field Name:** :question::question::question:
 * **Label:** Source View
 * **Type:** Dropdown
 * **Required**: No
