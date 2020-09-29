@@ -12,7 +12,7 @@ The Borderless Full-Width Card presents a single piece of content with title, te
 
 ### Image
 
-Image pulls 1:1 crop of associated image or ovverride
+Image pulls 1:1 crop of associated image or override
 
 ## Fields
 
@@ -27,7 +27,8 @@ Image pulls 1:1 crop of associated image or ovverride
 * **Label:** Featured Item
 * **Type:**  Entity Reference
   * Use Content Browser
-  * **Allowed Types:** Internal Cards
+  * **Allowed Types:** 
+    * [Internal Cards](paragraph-type-cards#internal-promotional-card)
     * Nodes - If we limit the types, then we will have issues with sub-profiles needing to control what is allowed. So we should NOT limit the Node type - then it will allow whatever types exist in the profile.
 * **Required:** Yes
 * **Max characters:** N/A
