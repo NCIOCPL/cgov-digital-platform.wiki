@@ -4,11 +4,11 @@ When we define display fallback rules below, ensure that you review the specific
 - [Descriptions](#descriptions)
 - [Content Dates](#content-dates)
 - [Images](#images)
-- [Other Common Fields](#other-common-fields)
 - [Content Fields](#content-fields)
 - [Citations](#citations)
 - [Containers](#containers)
 - [Override Fields](#override-fields)
+- [Other Common Fields](#other-common-fields)
 
 
 ## Title Fields
@@ -170,76 +170,7 @@ This is used for promotional images
 * **Cardinality:** 1
 * **Translatable:** Yes
 
-## Other Common Fields
-### Pretty URL 
-Used as the "tail" of the URL. When building URL aliases for the page, the parent section's pretty URL path is pre-pended to this. If empty, then the page inherits the parent section's pretty URL path as its alias.
-* **Field Name:** field_pretty_url
-* **Label:** Pretty URL
-* **Required**: No
-* **Max Characters:** 100
-* Validation Rules:
-  * No capital letters
-  * Only allows 0-9, a-z, and - (dash)
-  * When preceded by the parent section's pretty URL path, the full alias must be unique within the site
-    * This includes validating against any microsite (future requirement)
-* **Tooltip Text:** Used as the last segment of the URL. Leave blank if page is the designated landing page in the site section. Do not include slash (/). All lowercase, with no spaces; use hyphens to separate words.
-* **Tooltip Text on the FILE media type ONLY:** Used as the last segment of the URL. Do not include slash (/). All lowercase, with no spaces; use hyphens to separate words. Append with file extension (pretty-url.pdf)
-* **Cardinality:** 1
-* **Translatable:** Yes
 
-### [Site Sections](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Vocabularies-Site-Sections)
-
-### Search Engine Restrictions*
-Used to indicate how this page should be handled by both internal (sitewide search) and external (google) search engines.
-* **Field Name:** field_search_engine_restrictions
-* **Label:** Search Engine Restrictions
-* **Type:** Dropdown
-  * Include in search (default)
-  * Exclude from search
-* **Required**: Yes
-* Validations:
-  * Include in search would be selected by default, with the option to switch to exclude
-* **Tooltip Text:** Indicate how a page should be handled by both internal (sitewide search) and external (Google) search engines.
-* App Modules should not show up in the sitemap. Its the job of the app module to "deal" with its own sitemap. See [NCISEO-151](https://tracker.nci.nih.gov/browse/NCISEO-151))
-* **Cardinality:** 1
-* **Translatable:** Yes
-
-### Syndicate
-Used to syndicate content out to HHS - is this allowed for all microsites?
-* **Field Name:** field_syndicate
-* **Label:** Syndicate
-* **Type:** Checkbox 
-  * Syndicate (default depends on content type, see each content type)
-* **Required**: No
-* Validations:
-* **Cardinality:** 1
-* **Translatable:** Yes
-
-### Syndication Keywords
-Keywords that are used for HHS Syndication
-* **Field Name:** syndication_keywords
-* **Label:** Syndication Keywords
-* **Required**: No
-* **Type:** Text Field
-* Validations:
-   * This would only be available on content types that are syndicated
-* **Tooltip Text:** Keywords used for HHS Syndication. Use a comma, followed by a space, to separate keywords. 
-* **Cardinality:** 1
-* *Translatable:* Yes
-* Future requirement/possibility of becoming a taxonomy
-
-### Public Use 
-Used to display whether the information on the page is considered to be for public use/reuse.  For articles and blog posts, this should be default to checked. 
-* **Field Name:** field_public_use
-* **Label:** Public Use
-* **Type:** Checkbox **(default depends on content type, see each content type)**
-   * Public Use
-* **Required**: No
-* Validations:
-  * If this is checked, the Public Reuse text should then appear on the page
-* Tooltip Text: 
-* **Cardinality:** 1
-* **Translatable:** Yes
 
 ## Content Fields
 ### Intro Text
@@ -371,3 +302,74 @@ Used with Links in Lists
 * **Tooltip Text:** None
 * **Cardinality:** 1
 * **Translatable:** No
+
+## Other Common Fields
+### Pretty URL 
+Used as the "tail" of the URL. When building URL aliases for the page, the parent section's pretty URL path is pre-pended to this. If empty, then the page inherits the parent section's pretty URL path as its alias.
+* **Field Name:** field_pretty_url
+* **Label:** Pretty URL
+* **Required**: No
+* **Max Characters:** 100
+* Validation Rules:
+  * No capital letters
+  * Only allows 0-9, a-z, and - (dash)
+  * When preceded by the parent section's pretty URL path, the full alias must be unique within the site
+    * This includes validating against any microsite (future requirement)
+* **Tooltip Text:** Used as the last segment of the URL. Leave blank if page is the designated landing page in the site section. Do not include slash (/). All lowercase, with no spaces; use hyphens to separate words.
+* **Tooltip Text on the FILE media type ONLY:** Used as the last segment of the URL. Do not include slash (/). All lowercase, with no spaces; use hyphens to separate words. Append with file extension (pretty-url.pdf)
+* **Cardinality:** 1
+* **Translatable:** Yes
+
+### [Site Sections](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Vocabularies-Site-Sections)
+
+### Search Engine Restrictions*
+Used to indicate how this page should be handled by both internal (sitewide search) and external (google) search engines.
+* **Field Name:** field_search_engine_restrictions
+* **Label:** Search Engine Restrictions
+* **Type:** Dropdown
+  * Include in search (default)
+  * Exclude from search
+* **Required**: Yes
+* Validations:
+  * Include in search would be selected by default, with the option to switch to exclude
+* **Tooltip Text:** Indicate how a page should be handled by both internal (sitewide search) and external (Google) search engines.
+* App Modules should not show up in the sitemap. Its the job of the app module to "deal" with its own sitemap. See [NCISEO-151](https://tracker.nci.nih.gov/browse/NCISEO-151))
+* **Cardinality:** 1
+* **Translatable:** Yes
+
+### Syndicate
+Used to syndicate content out to HHS - is this allowed for all microsites?
+* **Field Name:** field_syndicate
+* **Label:** Syndicate
+* **Type:** Checkbox 
+  * Syndicate (default depends on content type, see each content type)
+* **Required**: No
+* Validations:
+* **Cardinality:** 1
+* **Translatable:** Yes
+
+### Syndication Keywords
+Keywords that are used for HHS Syndication
+* **Field Name:** syndication_keywords
+* **Label:** Syndication Keywords
+* **Required**: No
+* **Type:** Text Field
+* Validations:
+   * This would only be available on content types that are syndicated
+* **Tooltip Text:** Keywords used for HHS Syndication. Use a comma, followed by a space, to separate keywords. 
+* **Cardinality:** 1
+* *Translatable:* Yes
+* Future requirement/possibility of becoming a taxonomy
+
+### Public Use 
+Used to display whether the information on the page is considered to be for public use/reuse.  For articles and blog posts, this should be default to checked. 
+* **Field Name:** field_public_use
+* **Label:** Public Use
+* **Type:** Checkbox **(default depends on content type, see each content type)**
+   * Public Use
+* **Required**: No
+* Validations:
+  * If this is checked, the Public Reuse text should then appear on the page
+* Tooltip Text: 
+* **Cardinality:** 1
+* **Translatable:** Yes
