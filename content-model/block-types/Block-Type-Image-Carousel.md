@@ -1,11 +1,10 @@
-For phase 1 of the migration - this is being implemented as a custom block
+A collection of graphics (images) that can be added to a page for users to rotate through.
 
-## Naming
+For phase 1 of the migration this is being implemented as a custom block.
+
+## Properties
 * **Display Name:** Image Carousel
 * **Machine-readable Name:** cgov_image_carousel
-
-## Description
-A collection of graphics (images) that can be added to a page for users to rotate through.
 
 ### Additional Behaviors
 * Example: https://www.cancer.gov/types/skin/moles-fact-sheet
@@ -13,9 +12,12 @@ A collection of graphics (images) that can be added to a page for users to rotat
 * Display caption associated with the image. If no caption, leave blank.
 * Display photo credit associated with image. If no credit, leave blank.
 
-## Fields
-* [Name](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Common-Fields#Page-Title) - in the common fields listing, this is referred to as Page Title (the H1). For media entities, Drupal calls this the 'Name' field and does not allow you to override the label unlike node.
-* Carousel Title
+
+## Common Fields
+*[Name (Block description)](Common-Fields#Page-Title) - in the common fields listing, this is referred to as Page Title (the H1). For media entities, Drupal calls this the 'Name' field and does not allow you to override the label unlike node.
+
+## Local Fields
+### Carousel Title
   * **Field Name:** field_carousel_image_title
   * **Label:** Image Carousel Title
   * **Type:** Text (plain)
@@ -23,7 +25,8 @@ A collection of graphics (images) that can be added to a page for users to rotat
   * **Tooltip Text:** Optional title to display above the image carousel on the front end.
   * **Translatable:** yes
   * Cardinality: Unlimited
-* Images
+
+### Images
   * **Field Name:** field_carousel_images
   * **Label:** Images
   * **Type:** Entity Reference
