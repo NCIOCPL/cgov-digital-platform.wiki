@@ -1,11 +1,6 @@
 * **Display Name:** Hero Banner
 * **Machine-readable Name:** cgov_hero_banner
 * **Description:** Hero Banner for Home and Landing Pages.
-* **Fields**
-  * field_desktop_hero
-  * field_tablet_hero
-  * field_mobile_hero
-  * field_tagline
 
 
 ## Display Properties
@@ -35,7 +30,14 @@ Text from the [Tagline field in the Hero Banner Paragraph](#tagline)
 * On tablet, displays at the bottom of the image as white text in a dark gray box overlay
 
 
-## Desktop Banner
+## Fields
+* **Fields**
+  * field_desktop_hero
+  * field_tablet_hero
+  * field_mobile_hero
+  * field_tagline
+
+### Desktop Banner
 
 * **Field Name:** field_desktop_hero
 * **Label:** Desktop Hero
@@ -50,7 +52,7 @@ Text from the [Tagline field in the Hero Banner Paragraph](#tagline)
 
 
 
-## Tablet Banner
+### Tablet Banner
 
 * **Field Name:** field_tablet_hero
 * **Label:** Tablet Hero
@@ -65,7 +67,7 @@ Text from the [Tagline field in the Hero Banner Paragraph](#tagline)
 
 
 
-## Mobile Banner
+### Mobile Banner
 
 * **Field Name:** field_mobile_hero
 * **Label:** Mobile Hero
@@ -78,9 +80,7 @@ Text from the [Tagline field in the Hero Banner Paragraph](#tagline)
 * **Cardinality:** 1
 * **Translatable:** No
 
-
-
-## Tagline
+### Tagline
 
 * **Field Name:** field_tagline
 * **Label:** Tagline
