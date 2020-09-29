@@ -18,5 +18,5 @@ Content paragraphs go inside container paragraphs. [Blocks](Block-Types) can als
 | [Feature Card Rows](Paragraph-Type-Feaure-Card-Rows)         | Primary, Secondary, Title-First | Home & Landing                  |
 | [Guide Card Row](Paragraph-Type-Guide-Card-Row)              |                                 | Home & Landing                  |
 | [Multimedia Card Row](Paragraph-Type-Multimedia-Card-Row)    |                                 | Home & Landing                  |
-| [Column Containers](paragraph-type-column-container)         | One, Two                        | Home & Landing                  |
+| [Column Containers](Paragraph-Type-Column-Containers)         | One, Two                        | Home & Landing                  |
 | [Borderless Full-Width Card](Paragraph-Type-Borderless-Full-Width-Card) |                                 | Home & Landing (Special Report) |
