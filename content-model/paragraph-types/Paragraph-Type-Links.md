@@ -1,14 +1,12 @@
-Links are placed inside of [Lists](paragraph-type-lists), Related Resources Field, CTHP More Info Field, Cancer Research Pages.
+Links are placed inside of [Lists](Paragraph-Type-List), Related Resources Field, CTHP More Info Field, Cancer Research Pages.
 
 ## Properties
 
 There are three types of links:
 
-[Internal Link](#internal-link) - pulling content from within the site
-
-[External Link](#external-link) - custom URL and display fields
-
-[Media link](#media-link) - pulls internal media content (infographics, videos, etc.)
+* [Internal Link](#internal-link) - pulling content from within the site
+* [External Link](#external-link) - custom URL and display fields
+* [Media link](#media-link) - pulls internal media content (infographics, videos, etc.)
 
 
 
