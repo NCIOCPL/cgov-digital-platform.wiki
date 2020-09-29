@@ -1,16 +1,15 @@
+Basic content block for [Mini Landing pages](Content-Type-Mini-Landing-Page). Can also be placed inside [Guide Card rows](Paragraph-Type-Guide-Card-Row) on [Home & Landing pages](Content-Type-Home-&-Landing-Page). 
+
+The Content Heading field only has correct formatting when used within a guide card.
+
 ## Properties
 
 * **Display Name:** Content Blocks
 * **Machine-readable Name:** cgov_content_block
 
-Basic content block for Mini Landing pages. Can also be placed inside guide card rows on Home & Landing pages. 
-
-The Content Heading field only has correct formatting when used within a guide card.
-
 ## Fields
 
 ### Title (Content Heading)
-
 - **Field Name:**  ????
 - **Label:** Content Heading
 - **Type:** Plain Text
@@ -20,8 +19,9 @@ The Content Heading field only has correct formatting when used within a guide c
 - **Cardinality:** 1
 - **Translatable:** No
 
-### Body (HTML Content)
+NOTE: The tooltip is inaccurate - the title will appear, but is unformatted. 
 
+### Body (HTML Content)
 - **Field Name:** field_html_content
 - **Label:** Body
 - **Type:** Text (WYSIWYG)
@@ -32,6 +32,5 @@ The Content Heading field only has correct formatting when used within a guide c
 - **Translatable:** No
 
 ## Form Display Order
-
 - Content heading
 - HTML Content
