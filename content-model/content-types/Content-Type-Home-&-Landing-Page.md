@@ -42,10 +42,7 @@ The Special Report template will be used starting with the FY 2022 Annual Plan
 - **Translatable:** No
 
 ### Hero Banner
-
 Display properties are on the [Hero Banner Paragraph page](Paragraph-Type-Hero-Banner#display-properties)
-
-#### Hero Banner Field 
 
   * **Field Name:** field_hero_banner
   * **Label:** Contents
@@ -84,9 +81,9 @@ Display properties are on the [Hero Banner Paragraph page](Paragraph-Type-Hero-B
 [[/images/diagrams/layout/home_and_landing/home_and_landing.png|Layout Builder Structure]]
 
 
-# Paragraphs
+#### Paragraphs
 
-## Containers
+##### Containers
 * [Primary Feature Card Row](Paragraph-Type-Feaure-Card-Rows#primary-feature-card-row)
 * [Secondary Feature Card Row](Paragraph-Type-Feaure-Card-Rows#secondary-feature-card-row)
 * [Title-First Feature Card Row](Paragraph-Type-Feaure-Card-Rows#title-first-feature-card-row) (only for Special Report Template)
@@ -97,7 +94,7 @@ Display properties are on the [Hero Banner Paragraph page](Paragraph-Type-Hero-B
 * [Lists](Paragraph-Type-List)
 * [Dynamic Lists](paragraph-type-dynamic-list)
 
-## Contents
+##### Contents
 
 - [Hero Banner](Paragraph-Type-Hero-Banner) 
 - [Raw HTML Content Block](Block-Type-Raw-HTML-Content-Blocks)
