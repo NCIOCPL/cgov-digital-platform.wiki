@@ -1,20 +1,17 @@
 Cards can be used within paragraph containers, as well as inline in body copy. 
 
-## Properties
-
 There are different types of cards:
 
-[Internal Promotional Card](#internal-promotional-card)
-
-[External Promotional Card](#external-promotional-card)
-
-[Multimedia Card](#multimedia-card)
+- [Internal Promotional Card](#internal-promotional-card)
+- [External Promotional Card](#external-promotional-card)
+- [Multimedia Card](#multimedia-card)
 
 
 
 ## Internal Promotional Card
 This is used for both Primary feature, Secondary feature and thumbnail cards to promote content from within the site. 
 
+### Properties
 - **Display Name:** Promo Card
 - **Machine-readable Name:** cgov_card_internal
 - **Description:** Feature content in a card display. 
@@ -54,6 +51,7 @@ This is used for both Primary feature, Secondary feature and thumbnail cards to 
 This is used for both Primary and Secondary feature cards to promote content outside of the web site.
 NOTE: This uses the same override fields as above to hopefully simplify templates used for the cards.
 
+### Properties
 * **Display Name:** External Promo Card
 * **Machine-readable Name:** cgov_card_external
 * **Description:** Featured external content in a card display.
@@ -105,6 +103,7 @@ NOTE: This uses the same override fields as above to hopefully simplify template
 
 This is used for the multimedia card.
 
+### Properties* 
 * **Display Name:** Multimedia Card
 * **Machine-readable Name:** cgov_card_multimedia
 * **Description:** Multimedia card with player.
