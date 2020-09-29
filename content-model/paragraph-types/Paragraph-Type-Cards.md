@@ -48,8 +48,8 @@ This is used for both Primary feature, Secondary feature and thumbnail cards to 
 
 ## External Promotional Card
 
-This is used for both Primary and Secondary feature cards to promote content outside of the web site.
-NOTE: This uses the same override fields as above to hopefully simplify templates used for the cards.
+This is used for both Primary and Secondary feature cards to promote content outside of the site.
+NOTE: This uses the same override fields as Internal Promotional Cards to hopefully simplify templates used for the cards.
 
 ### Properties
 * **Display Name:** External Promo Card
@@ -59,27 +59,12 @@ NOTE: This uses the same override fields as above to hopefully simplify template
 ### Common Fields
 
 - [Promotional Image](Common-Fields#promotional-image) 
+- [Override Card Title](Common-Fields#override-card-title)
+- [Override Card Description](Common-Fields#override-card-description)
+
 
 ### Local Fields
 
-* **Card Title**
-  * **Field Name:** field_override_card_title
-  * **Label:** Card Title
-  * **Type:** Text (plain)
-  * **Required:** No
-  * **Max characters:** 100
-  * **Tooltip Text:** 
-  * **Cardinality:** 1
-  * **Translatable:** No
-* **Card Description**
-  * **Field Name:** field_override_card_description
-  * **Label:** Card Description
-  * **Type:**  Text (plain)
-  * **Required:** No
-  * **Max characters:** 255
-  * **Tooltip Text:** 
-  * **Cardinality:** 1
-  * **Translatable:** No
 * **Featured Item Url**
   * **Field Name:** field_featured_url
   * **Label:** Featured Item Url
@@ -127,7 +112,6 @@ This is used for the multimedia card.
 #### Form Display
 
 - Featured Media
-
 
 
 ### Media Link Title Display Rules
