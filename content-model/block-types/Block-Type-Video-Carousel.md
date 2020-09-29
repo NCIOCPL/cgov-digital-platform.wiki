@@ -1,22 +1,31 @@
-## Naming
+A set of related videos put together in one collection that can be added to a page.
+
+## Properties
 * **Display Name:** Video Carousel 
 * **Machine-readable Name:** cgov_video_carousel
-
-## Description
-A set of related videos put together in one collection that can be added to a page.
 
 ### Additional Behaviors
 * Video carousels can only be added to inner pages (not home/landing pages)
 * Example: https://www.cancer.gov/about-cancer/diagnosis-staging/prognosis
 
 ## Fields
-* Name (Title?)
-* Video Playlist URL
+
+### Title (Block Description)
+Need details ❓ ❓ ❓ 
+  * **Field Name:** ❓
+  * **Label:** Block description
+  * **Type:** Text
+  * **Required:** Yes
+  * **Tooltip Text:** A brief description of your block.
+  * **Translatable:** ❓
+  * Cardinality: 1
+
+### Youtube Playlist ID
   * **Field Name:** field_carousel_video
-  * **Label:** Video Carousel URL
+  * **Label:** Youtube Playlist ID
   * **Type:** link (to youtube)
   * **Required:** Yes
-  * **Tooltip Text:** Enter the full YouTube URL for the video playlist.
+  * **Tooltip Text:** Add a valid youtube playlist ID
   * **Translatable:** yes
   * Cardinality: 1
 
