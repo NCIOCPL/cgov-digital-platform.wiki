@@ -13,8 +13,8 @@ Title-First Feature Card Row has a two-column and one-column alternate layout. I
 - [Title-First Feature Card Row](#title-first-feature-card-row)
 
 ### Allowable Contents
-- [Cards - Internal, External, Multimedia](/NCIOCPL/cgov-digital-platform/wiki/paragraph-type-cards)
-- [Raw HTML Content Blocks](/NCIOCPL/cgov-digital-platform/wiki/Block-Type-Raw-HTML-Content-Blocks)
+- [Cards - Internal, External, Multimedia](paragraph-type-cards)
+- [Raw HTML Content Blocks](Block-Type-Raw-HTML-Content-Blocks)
 
 ## Primary Feature Card Row
 
@@ -42,9 +42,9 @@ Title-First Feature Card Row has a two-column and one-column alternate layout. I
 * **Type:** Paragraphs
   * Using Asymmetrical Translation Widget
   * **Allowed Types:**
-    * cgov_card_internal
-    * cgov_card_external
-    * cgov_card_raw_html
+    * [cgov_card_internal](paragraph-type-cards#internal-promotional-card)
+    * [cgov_card_external](paragraph-type-cards#external-promotional-card)
+    * [cgov_card_raw_html](Block-Type-Raw-HTML-Content-Blocks)
 * **Required:** No
 * **Max characters:** N/A
 * **Tooltip Text:** The cards for this card container.
@@ -61,9 +61,7 @@ Title-First Feature Card Row has a two-column and one-column alternate layout. I
 ### Properties
 
 * **Display Name:** Secondary Feature Card Row
-
 * **Machine-readable Name:** cgov_secondary_feature_row
-
 * **Description:** Container for Feature Cards displayed in the secondary display style.
 
 ### Fields
@@ -75,9 +73,9 @@ Title-First Feature Card Row has a two-column and one-column alternate layout. I
   * **Type:** Paragraphs
     * Using Asymmetrical Translation Widget
     * **Allowed Types:**
-      * cgov_card_internal
-      * cgov_card_external
-      * cgov_card_raw_html
+      *[cgov_card_internal](paragraph-type-cards#internal-promotional-card)
+      * [cgov_card_external](paragraph-type-cards#external-promotional-card)
+      * [cgov_card_raw_html](Block-Type-Raw-HTML-Content-Blocks)
   * **Required:** No
   * **Max characters:** N/A
   * **Tooltip Text:** The cards for this card container.
@@ -100,13 +98,13 @@ Title-First Feature Card Row has a two-column and one-column alternate layout. I
 
 #### Two Column Feature Card
 
-- **Field Name:** field_twocolumn_card [NEW NAME _ REVIEW]
+- **Field Name:** field_twocolumn_card [NEW NAME _ REVIEW :question::question::question:]
 - **Label:** Featured Item
 - **Type**:  Paragraphs
   - Using Asymmetrical Translation Widget
   - Allowed Types:
-    - cgov_card_internal
-    - cgov_card_external
+      - [cgov_card_internal](paragraph-type-cards#internal-promotional-card)
+      - [cgov_card_external](paragraph-type-cards#external-promotional-card)
 - **Required:** No
 - **Max characters:** N/A
 - **Tooltip Text:** Appears aligned left on desktop
@@ -115,24 +113,17 @@ Title-First Feature Card Row has a two-column and one-column alternate layout. I
 
 #### One Column Feature Card
 
-- **Field Name:** field_onecolumn_card :question::question::question:
-
+- **Field Name:** field_onecolumn_card [NEW NAME _ REVIEW :question::question::question:]
 - **Label:** Featured Item
-
 - **Type**:  Paragraphs
   - Using Asymmetrical Translation Widget
   - Allowed Types:
     - cgov_card_internal
     - cgov_card_external
-  
 - **Required:** No
-
 - **Max characters:** N/A
-
 - **Tooltip Text:** Appears aligned right on desktop
-
 - **Cardinality:** 1
-
 - **Translatable:** No
 
 ### Form Display Order
