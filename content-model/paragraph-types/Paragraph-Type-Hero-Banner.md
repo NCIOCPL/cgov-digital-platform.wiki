@@ -8,6 +8,32 @@
   * field_tagline
 
 
+## Display Properties
+### Recommended Image Sizes
+
+**Standard Template**
+-  Desktop: 1350x297px
+-  Tablet: 1000x343px
+
+**Special Report Template**
+
+- Desktop: 1440x540px
+- Tablet: 1024x384px
+- Mobile: 640x380px
+
+### Breakpoints
+
+- Desktop Hero (1025px and above)
+- Tablet Hero (< 1024px and smaller for Standard template, 1024 - 641px for Special Report template)
+- Mobile Hero (640 - 320px for Special Report template)
+
+### Tagline Text Overlay
+
+Text from the [Tagline field in the Hero Banner Paragraph](Paragraph-Type-Hero-Banner)
+
+* On desktop, overlays the image as white text
+* On tablet, displays at the bottom of the image as white text in a dark gray box overlay
+
 
 ## Desktop Banner
 
