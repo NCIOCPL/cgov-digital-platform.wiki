@@ -28,9 +28,9 @@ There are three types of links:
 
 **Internal Link**
 
-- **Field Name:** field_media_link [????]
+- **Field Name:** field_media_link :question::question::question:
 - **Label:** Link
-- **Type**: Entity Reference to Content [??????]
+- **Type**: Entity Reference to Content :question::question::question:
   - Field Widget: Entity Browser field
 - Selection Display: Rendered Entity using `Entity Browser Selected Entity`
 - **Required:** Yes
@@ -61,35 +61,35 @@ There are three types of links:
 
 #### Link
 
-- **Field Name:** field_external_link [??????]
+- **Field Name:** field_external_link :question::question::question::question:
 - **Label:** Link
-- **Type**: URL field [??????]
+- **Type**: URL field :question::question::question::question:
 - **Required:** Yes
 - **Tooltip Text:** Start typing the title of a piece of content to select it. You can also enter an internal path such as */node/add* or an external URL such as *http://example.com*. Enter *<front>* to link to the front page.  [IS THIS RIGHT? WHY WOULD YOU TYPE AHEAD FOR THIS?]
 -  **Cardinality:** 1
-- **Translatable:** ??
+- **Translatable:** :question::question:
 
 #### Title
 
-- **Field Name:** ???
+- **Field Name:** :question::question::question:
 - **Label:** Title 
 - **Type**: Plain text 
 - **Required:** Yes
-- **Max characters:** ???
+- **Max characters:** :question::question::question:
 - **Tooltip Text:** None
 - **Cardinality:** 1 
-- **Translatable:** ??
+- **Translatable:** :question::question::question:
 
 #### List Description
 
-- **Field Name:** ???
+- **Field Name:** :question::question:
 - **Label:** List Description 
 - **Type**: Plain text 
 - **Required:** No
-- **Max characters:** ???
+- **Max characters:** :question::question::question:
 - **Tooltip Text:** Description used in lists.
 - **Cardinality:** 1 
-- **Translatable:** ??
+- **Translatable:** :question::question::question:
 
 ### Form Display
 
