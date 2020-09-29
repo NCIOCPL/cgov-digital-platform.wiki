@@ -1,13 +1,3 @@
-# Content Type Home & Landing Page
-
-
-# Properties
-
-* **Display Name:** Home and Landing
-* **Machine-readable Name:** cgov_home_landing
-* **Description:**
-  
-
 The starting point of the website. Home and landing pages utilize card containers to create a visually engaging page that helps users navigate to content of interest and content that meets their needs.
 
 This content type has two templates:
@@ -16,6 +6,13 @@ This content type has two templates:
 - Special Report 
 
 The Special Report template will be used starting with the FY 2022 Annual Plan
+
+# Properties
+
+* **Display Name:** Home and Landing
+* **Machine-readable Name:** cgov_home_landing
+* **Description:**
+  
 
 # Fields
 ## Common Fields
@@ -102,6 +99,7 @@ Display properties are on the [Hero Banner Paragraph page](Paragraph-Type-Hero-B
 
 ## Contents
 
+- [Hero Banner](Paragraph-Type-Hero-Banner) 
 - [Raw HTML Content Block](Block-Type-Raw-HTML-Content-Blocks)
 - [Content Block](Block-Type-Content-Blocks)
 - [Internal Promotional Card](paragraph-type-cards#internal-promotional-card)
