@@ -11,6 +11,7 @@ Guide Cards appear on Home and Landing pages. They come in sets of three, and ca
 - [Content Blocks (cgov_content_block)](/NCIOCPL/cgov-digital-platform/wiki/Block-Type-Content-Blocks) 
 - [Raw HTML Content Blocks (cgov_card_raw_html)](/NCIOCPL/cgov-digital-platform/wiki/Block-Type-Raw-HTML-Content-Blocks)
 
+Content Blocks are commonly used for guide cards, as they have formatted titles.
 
 ## Fields
 
@@ -32,8 +33,8 @@ Guide Cards appear on Home and Landing pages. They come in sets of three, and ca
 * **Type:** Paragraphs
   * Using Asymmetrical Translation Widget
   * **Allowed Types:**
-    * [Content Blocks (cgov_content_block)](/NCIOCPL/cgov-digital-platform/wiki/Block-Type-Content-Blocks) 
-    * [Raw HTML Content Blocks (cgov_card_raw_html)](/NCIOCPL/cgov-digital-platform/wiki/Block-Type-Raw-HTML-Content-Blocks)
+    * [Content Blocks (cgov_content_block)](Block-Type-Content-Blocks) 
+    * [Raw HTML Content Blocks (cgov_card_raw_html)](Block-Type-Raw-HTML-Content-Blocks)
 * **Required:** No
 * **Max characters:** N/A
 * **Tooltip Text:** The cards for this card container.
