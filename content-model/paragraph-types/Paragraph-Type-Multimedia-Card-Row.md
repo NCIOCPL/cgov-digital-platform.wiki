@@ -21,7 +21,7 @@ The multimedia card row can be used on Home and Landing pages. It has one multim
 * **Type:** Paragraphs
   * Using Asymmetrical Translation Widget
   * **Allowed Types:**
-    * Multimedia Card (cgov_card_multimedia)
+    * [Multimedia Card (cgov_card_multimedia)](paragraph-type-cards#multimedia-card)
 * **Required:** No
 * **Max characters:** N/A
 * **Tooltip Text:** The multimedia card for the multimedia row.
@@ -35,9 +35,9 @@ The multimedia card row can be used on Home and Landing pages. It has one multim
 * **Type:** Paragraphs
   * Using Asymmetrical Translation Widget
   * **Allowed Types:**
-    * Internal (cgov_card_internal)
-    * External Card (cgov_card_external)
-    * Raw HTML Content (cgov_card_raw_html)
+    * [Internal (cgov_card_internal)](paragraph-type-cards#internal-promotional-card)
+    * [External Card (cgov_card_external)](paragraph-type-cards#external-promotional-card)
+    * [Raw HTML Content (cgov_card_raw_html)](Block-Type-Raw-HTML-Content-Blocks)
 * **Required:** No
 * **Max characters:** N/A
 * **Tooltip Text:** The feature card for the multimedia row.
@@ -46,6 +46,5 @@ The multimedia card row can be used on Home and Landing pages. It has one multim
 
 ## Form Display Order
 
-* Multimeida card
+* Multimedia card
 * Feature card 
-
