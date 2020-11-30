@@ -24,7 +24,7 @@ Here's where to start when you get your Mac.
   ```
   /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
   ```
-  The above command is depricated and has been rewritten for bash.  Run the following command
+  The above command is deprecated and has been rewritten for bash.  Run the following command
   instead:
   ```
   /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install.sh)"
