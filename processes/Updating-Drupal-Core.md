@@ -6,7 +6,7 @@
 ## Steps to Update Drupal Core
 1. Checkout a new branch
 3. `composer cgov-clean && composer install` to install a fresh set of composer packages.
-6. `composer update drupal/core webflo/drupal-core-require-dev --with-dependencies`
+6. `composer update drupal/core --with-dependencies`
    * if you see `The package has modified files:` answer *y* to discard the changes. These were most likely files that patched after the last update. (I assume you did not edit your core by hand...)
    * IF A PATCH CANNOT BE APPLIED:
      1. Find the issue for the patch
