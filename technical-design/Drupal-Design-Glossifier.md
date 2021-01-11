@@ -4,7 +4,9 @@ Glossification is the act of taking a block of HTML markup, analyzing that block
 # Components 
 
 ## WYSIWYG Button
-The 
+The WYSIWYG button is a CK Editor plugin that appears for certain WYSIWYG editor configurations. This can be seen in the following image:
+[[/images/other/Glossification_Button.png|WYSIWYG Editor]]
+
 
 
 ## Dictionary Popup
