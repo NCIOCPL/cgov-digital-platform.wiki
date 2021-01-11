@@ -1,6 +1,24 @@
 # Overview
 Glossification is the act of taking a block of HTML markup, analyzing that block to find phrases that exist in the Cancer.gov Dictionary of Cancer Terms, and presenting an editor with a user interface to select which phrases they want to appear on the web site a dictionary popup links.
 
+A post-Drupal migration glossified link has the format:
+```
+<a 
+  class="definition" 
+  data-glossary-id="CDR0000DDDDDD" 
+  href="/Common/PopUps/popDefinition.aspx?id=CDR0000DDDDDD&amp;version=Patient&amp;language=en">TERM</a>
+```
+
+There are also legacy definition links
+```
+<a 
+  class="definition"
+  href="/Common/PopUps/popDefinition.aspx?id=DDDDD&amp;version=patient&amp;language=English&amp;dictionary=Cancer.gov" 
+  onclick="javascript:popWindow('defbyid','CDR00000DDDDD&amp;version=patient&amp;language=English&amp;dictionary=Cancer.gov'); return(false);">TERM</a>
+```
+
+
+
 # Components 
 
 ## Backend
@@ -33,6 +51,9 @@ The plugin lives in the `pdq_glossifier` module. The items related to the plugin
       3. Display the content with checkboxes preceeding the suggestions. Check the checkboxes for the previously selected positions and terms. NOTE: There will be multiple instances of a suggestion and not all instances will, but could, be glossified. 
       4. The Editor selects items (and can even UNSELECT previously selected items) and clicks save.
       5. The markup with properly wrapped terms is saved to the editor. (but it is not saved to Drupal until the node is saved)
+
+>**_NOTE:_** Editors may edit the term name after glossifying through view source. The current JS handles this condition.
+
 ## Glossifier API
 The `glossifier` service scans an HTML fragment and identifies portions of that fragment which match entries in the NCI Dictionary of Cancer Terms. The service, which is available at `/pdq/api/glossifier`, takes three parameters, each of which is required, though the `dictionaries` and `languages` parameters can be empty arrays. The parameters and the returned result are encoded as `JSON` arrays.
 
