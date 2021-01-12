@@ -17,15 +17,15 @@ There are also legacy definition links
   onclick="javascript:popWindow('defbyid','CDR00000DDDDD&amp;version=patient&amp;language=English&amp;dictionary=Cancer.gov'); return(false);">TERM</a>
 ```
 
-
-
 # Components 
 
 ## Backend
-The following are the backend (Drupal) components that add the glossary links into content. 
+The following are the backend (Drupal) components that add the glossary links into content. These components all live in the `pdq_glossifier` module.
 ### WYSIWYG Button
 The WYSIWYG button is a [CK Editor plugin](https://api.drupal.org/api/drupal/core%21modules%21ckeditor%21src%21CKEditorPluginInterface.php/interface/CKEditorPluginInterface/8.9.x) that appears for certain WYSIWYG editor configurations. (a nice [non-API generated overview](https://www.axelerant.com/resources/team-blog/drupal-8-and-approach-ckeditor-plugins)) This can be seen in the following image:
 [[/images/other/Glossification_Button.png|WYSIWYG Editor]]
+
+>**_NOTE:_** The current code only supports glossifying Dictionary of Cancer Term terms. Additionally URLs are hardcoded to the pre-migration path which is being deprecated.
 
 The plugin lives in the `pdq_glossifier` module. The items related to the plugin are:
 * `/src`
@@ -59,8 +59,12 @@ The `glossifier` service scans an HTML fragment and identifies portions of that 
 
 See [the glossifier service API documentation](Glossifier-service-API) for more information.
 
-## Front-end
-The front-end components are those items that work client-side on the published web pages in order to allow popups to work.
-## Dictionary Popup
+Information on populating the glossifier API can be found at [Populating the glossifier information](Populating-the-glossifier-information).
 
+## Front-end
+The front-end components are those items that work client-side on the published web pages in order to allow popups to work. 
+## Dictionary Popup
+The dictionary popup code lives in the Cancer.gov front-end
 ## Glossary API
+
+The glossary API is what the Dictionaries and popups use as the defintion source. See the [Glossary API Wiki](https://github.com/NCIOCPL/glossary-api/wiki) or the [API Swagger page](https://webapis.cancer.gov/glossary/v1/index.html).
