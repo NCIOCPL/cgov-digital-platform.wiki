@@ -62,9 +62,22 @@ See [the glossifier service API documentation](Glossifier-service-API) for more 
 Information on populating the glossifier API can be found at [Populating the glossifier information](Populating-the-glossifier-information).
 
 ## Front-end
-The front-end components are those items that work client-side on the published web pages in order to allow popups to work. 
+The front-end components are those items that work client-side on the published web pages in order to allow popups to work.
+
 ## Dictionary Popup
-The dictionary popup code lives in the Cancer.gov front-end
+The dictionary popup code lives in the Cancer.gov front-end. The location of the [glossary popup code](https://github.com/NCIOCPL/cgov-digital-platform/blob/5ad9f0d4e2d791f87a593f165549ed01478633bc/docroot/profiles/custom/cgov_site/themes/custom/cgov/cgov_common/src/libraries/popups/glossaryPopups.js) resides in the cgov_common theme.
+
+The popup code supports both:
+* the post-Drupal migration glossified link (css selector - `a.definition[data-glossary-id]`)
+* the legacy definition links (css selector - `'a.definition[href*="popDefinition.aspx"]:not([data-glossary-id])'`)
+
+The code:
+1. attaches a click handler to each matching element. 
+
+On a click the code:
+1. Fetches the definition from the API
+2. Creates an NCIModal element
+3. Displays the definition content in the modal
 ## Glossary API
 
 The glossary API is what the Dictionaries and popups use as the defintion source. See the [Glossary API Wiki](https://github.com/NCIOCPL/glossary-api/wiki) or the [API Swagger page](https://webapis.cancer.gov/glossary/v1/index.html).
