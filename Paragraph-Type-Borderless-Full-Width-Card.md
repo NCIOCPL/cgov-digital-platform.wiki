@@ -30,7 +30,7 @@ Image pulls 1:1 crop of associated image or override
 - **Type:** Entity Reference
     - Use Content Browser
     - **Allowed Types:**
-        - [Internal Cards](/paragraph-type-cards#internal-promotional-card)
+        - [Internal Cards](paragraph-type-cards#internal-promotional-card)
 - **Required:** Yes
 - **Max characters:** N/A
 - **Tooltip Text:**
@@ -53,7 +53,7 @@ Image pulls 1:1 crop of associated image or override
 - **Field Name:** field_button_text
 - **Label:** Button Text
 - **Type:** Text (plain)
-- **Required:** NO (Change Feb 2021)
+- **Required:** NO (Change Feb 2021) :exclamation:
 - **Max characters:** 50
 - **Tooltip Text:** Text of the button pointing to the featured content.
 - **Cardinality:** 1
