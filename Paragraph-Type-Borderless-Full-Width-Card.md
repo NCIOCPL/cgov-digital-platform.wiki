@@ -20,8 +20,8 @@ Image pulls 1:1 crop of associated image or override
 
 ### Common Fields
 
-- [Override Card Title](/Common-Fields#override-card-title)
-- [Override Promotional Image](/Common-Fields#override-promotional-image)
+- [Override Card Title](Common-Fields#override-card-title)
+- [Override Promotional Image](Common-Fields#override-promotional-image)
 
 ### Featured Item
 
