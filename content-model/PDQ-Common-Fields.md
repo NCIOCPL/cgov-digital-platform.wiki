@@ -47,7 +47,25 @@ CDRID of the pronunciation audio file for a term, in the language of the node it
 
 * H1 Page Title: node title
 * Browser Metatitle: node title
+
+  The **Browser Title** (`field_browser_title`) is populated from the CDR element `AltTitle` with 
+  the attribute of `TitleType=Short`.  (see (https://github.com/NCIOCPL/cgov-digital-platform/blob/ac18d429b62c5affa48fae64c731ca323df9095f/docroot/profiles/custom/cgov_site/modules/custom/pdq_cancer_information_summary/src/Plugin/rest/resource/PDQResource.php#L281 "code") 
+  The CDR restricts the Short title to 64 characters.  
+  Another optional `AltTitle` in the CDR document with the attribute of `TitleType=Navlabel` 
+  is limited to 100 characters but this title is currently not used within Drupal.
+
+  **Note**:  
+  The left navigation label for a summary document in Drupal is not populated by the "Navlabel 
+  title" in the CDR.  The content for the `nav_label` field is coming from the browser title 
+  (see (https://github.com/NCIOCPL/cgov-digital-platform/blob/ac18d429b62c5affa48fae64c731ca323df9095f/docroot/profiles/custom/cgov_site/modules/custom/pdq_cancer_information_summary/pdq_cancer_information_summary.module#L91 "code") unless
+  the `field_navigation_label` is present.  This field is manually entered to modify the left nav
+  label.  This value will override the default browser title if it exists.
+
 * Card Title: browser title
+
+  The **Card Title** is populated with the content of the browser title, meaning a modified 
+  short title will update both, the browser title as well as the card title.
+
 * cgov_list Title: node title
 * Related Pages List Title (Related Resources): node title
 * CTHP Guide Card PDQ Link: browser title
