@@ -49,7 +49,7 @@ CDRID of the pronunciation audio file for a term, in the language of the node it
 * Browser Metatitle: node title
 
   The **Browser Title** (`field_browser_title`) is populated from the CDR element `AltTitle` with 
-  the attribute of `TitleType=Short`.  (see (https://github.com/NCIOCPL/cgov-digital-platform/blob/ac18d429b62c5affa48fae64c731ca323df9095f/docroot/profiles/custom/cgov_site/modules/custom/pdq_cancer_information_summary/src/Plugin/rest/resource/PDQResource.php#L281 "code") 
+  the attribute of `TitleType=Short`.  (see [code](https://github.com/NCIOCPL/cgov-digital-platform/blob/ac18d429b62c5affa48fae64c731ca323df9095f/docroot/profiles/custom/cgov_site/modules/custom/pdq_cancer_information_summary/src/Plugin/rest/resource/PDQResource.php#L281)) 
   The CDR restricts the Short title to 64 characters.  
   Another optional `AltTitle` in the CDR document with the attribute of `TitleType=Navlabel` 
   is limited to 100 characters but this title is currently not used within Drupal.
@@ -57,7 +57,7 @@ CDRID of the pronunciation audio file for a term, in the language of the node it
   **Note**:  
   The left navigation label for a summary document in Drupal is not populated by the "Navlabel 
   title" in the CDR.  The content for the `nav_label` field is coming from the browser title 
-  (see (https://github.com/NCIOCPL/cgov-digital-platform/blob/ac18d429b62c5affa48fae64c731ca323df9095f/docroot/profiles/custom/cgov_site/modules/custom/pdq_cancer_information_summary/pdq_cancer_information_summary.module#L91 "code") unless
+  (see [code] (https://github.com/NCIOCPL/cgov-digital-platform/blob/ac18d429b62c5affa48fae64c731ca323df9095f/docroot/profiles/custom/cgov_site/modules/custom/pdq_cancer_information_summary/pdq_cancer_information_summary.module#L91)) unless
   the `field_navigation_label` is present.  This field is manually entered to modify the left nav
   label.  This value will override the default browser title if it exists.
 
