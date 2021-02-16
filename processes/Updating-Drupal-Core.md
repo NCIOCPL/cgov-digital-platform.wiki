@@ -15,7 +15,7 @@
           1. Rollback any changes so far in your branch. We will need to start fresh.
           1. `composer cgov-clean` && `composer install`
           1. Update the URL of the patch file in composer.json
-          2. Now try `composer update drupal/core webflo/drupal-core-require-dev --with-dependencies`
+          2. Now try `composer update drupal/core --with-dependencies`
         * If there is no updated patch:
           1. [log the outcome with details](Drupal-Core-Update-Log)
           1. Wait for an updated patch
