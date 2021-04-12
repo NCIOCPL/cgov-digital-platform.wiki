@@ -157,6 +157,8 @@ How the fields should display on the form
 
 ## Note: Site Sections should NOT be translated
 
+Section navigations will show the number of levels as specified in the CMS - up to 5 on both desktop and mobile. 
+
 ### Section Navigation Rules
 * If a Site Section does not have a "Landing Page" then the Site Section will not show in any navigation.
   * Additionally none of its children will not show in navigation as well.
