@@ -26,6 +26,9 @@ We will follow the [git-flow](https://nvie.com/posts/a-successful-git-branching-
 1. Developers will create `ticket/num-short-name` branches (**in their fork**) to implement their tickets
       * This branch should created off of a **upstream** `develop`, `release/vX.Y.Z`, `hotfix/vX.Y.Z` or `feature/short-name` branch in their fork
       * **One GitHub Issue (ticket), per branch please**
+        * Similarly, one commit per GitHub Issue.
+        * This allows all the related changes to appear together in the code history.
+        * It also any problems to be resolved (via squashing) in the same commit without preventing other changes from being merged into the parent branch.
       * The title for the commit should reflect the work in the main ticket and MUST include the issue number.
          * For example "(#92) Implemented the Chicken Module"
 1. When the developer is done, they will submit a pull request to merge the changes into the `develop`, `release/vX.Y.Z` or `feature/short-name` branch of the NCIOCPL/cgov-digital-platform repository
