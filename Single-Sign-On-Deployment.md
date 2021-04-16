@@ -107,7 +107,7 @@ openssl req -x509 -sha256 -nodes -days 3652 -newkey rsa:2048 -keyout saml.pem -o
 
 ## Exchange SAML metadata
 
-After a code deployment which includes SAML configuration, the metadata can be obtained by going to the server's `/simplesaml/module.php/core/frontpage_federation.php` path and clicking on the "Show metadata" link.
+After a code deployment which includes SAML configuration, the metadata can be obtained by going to the server's `/simplesaml/module.php/core/frontpage_federation.php` path and clicking on the "Show metadata" link.  (**NOTE:** This requires the SAML admin password, set in the `AUTH_ADMIN_PASSWORD` member of the `secrets.settings.php` created in the [Create secrets file step](#create-secrets-file) above.
 
 The location for obtaining metadata for the NIH IDP varies according to the deployment tier:
 * **Dev:** https://auth.nih.gov/saml2/idp/saml2-nih-wamdev-idp.xml
