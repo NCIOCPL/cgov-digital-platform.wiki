@@ -111,8 +111,40 @@ After a code deployment which includes SAML configuration, the metadata can be o
 
 The location for obtaining metadata for the NIH IDP varies according to the deployment tier:
 * **Dev:** https://auth.nih.gov/saml2/idp/saml2-nih-wamdev-idp.xml
-* **Stage:** https://auth.nih.gov/saml2/idp/saml2-nih-wamstage-idp.xml (not verified)
-* **Prod:** https://auth.nih.gov/saml2/idp/saml2-nih-wamprod-idp.xml (not verified)
+* **Stage:** https://auth.nih.gov/saml2/idp/saml2-nih-wamstage-idp-2023.xml
+* **Prod:** https://auth.nih.gov/saml2/idp/saml2-nih-wamprod-2023-idp.xml
+
+## Updating SAML metadata
+
+NIH may periodically make changes to the login system requiring the SAML metadata to be updated (e.g. rotating the signing certificate). Updating the metadata requires synchronization with the login team in order to prevent an outage.
+
+**Steps:**
+
+1. Obtain the updated metadata XML from the relevant IDP (see above list of links, but expect the embedded version number to change).
+2. Convert the XML to the SimpleSAMLphp format.
+   1. Login to the CMS site's `/simplesaml/module.php/core/frontpage_federation.php` page. (**NOTE:** This requires the SAML admin password, set in the `AUTH_ADMIN_PASSWORD` member of the `secrets.settings.php` created in the [Create secrets file step](#create-secrets-file) above.
+   2. Under the "Tools" heading, click the "XML to SimpleSAMLphp metadata converter" link.
+   3. Paste the XML into the "XML metadata" field.
+   4. Click the "Parse" button at the bottom of the page.
+   5. Copy the output from the "saml20-idp-remote" field into a file named `saml20-idp-remote.php-new`.
+3. Upload the converted metadata file.
+   ```
+   scp saml20-idp-remote.php-new AH_SITE_GROUP@SERVER_NAME:/mnt/files/AH_SITE_GROUP.AH_SITE_ENVIRONMENT/saml/config
+   ```
+   * `AH_SITE_GROUP` is the userid for sshing to the server.
+   * `SERVER_NAME` is the specific server.
+   * `AH_SITE_ENVIRONMENT` is environment name.
+   * The `AH_SITE_GROUP` and `AH_SITE_ENVIRONMENT` are, of course, the same values as the matching environment variables. 😉
+4. Switch out the metadata file.
+   * Obviously, this is the step requiring coordination with the login team.
+   1. ssh to the server being updated.
+   2. `cd /mnt/files/$AH_SITE_GROUP.$AH_SITE_ENVIRONMENT/saml/config`
+   3. `cp saml20-idp-remote.php saml20-idp-remote.php-old`
+   4. When the login team is ready:
+      ```
+      cp saml20-idp-remote.php-new saml20-idp-remote.php`
+      ```
+
 
 ## Activating SAML authentication
 
