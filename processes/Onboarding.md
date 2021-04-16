@@ -5,6 +5,8 @@ To get started:
 1. Next, read the instructions in the main project [README.md](https://github.com/NCIOCPL/cgov-digital-platform/blob/develop/README.md)
 1. Finally, to setup your local dev environment, you'll end up in the [Docker README.md](https://github.com/NCIOCPL/cgov-digital-platform/blob/develop/docker/README.md)
 
+Please also be aware of the [Project Git Process](Project-Git-Process).
+
 ## Mac Setup
 Here's where to start when you get your Mac.
 
