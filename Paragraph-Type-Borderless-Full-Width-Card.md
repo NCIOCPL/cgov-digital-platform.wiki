@@ -61,7 +61,7 @@ Image pulls 1:1 crop of associated image or override
 
 ### Button Alt Text
 
-Should output "" when no alt text is not entered
+Should output "" when no alt text is entered
 
 - **Field Name:** field_button_alt
 - **Label:** Button Alt Text
