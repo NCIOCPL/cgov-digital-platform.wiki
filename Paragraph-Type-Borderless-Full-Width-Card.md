@@ -115,7 +115,7 @@ Should output "" when no alt text is entered
 ## Form Display Order
 
 - Featured Item
-- Theme
+- Card Theme
 - Image Position
 - Override Card Title
 - Longer Override Card Description
