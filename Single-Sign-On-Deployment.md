@@ -118,6 +118,8 @@ The location for obtaining metadata for the NIH IDP varies according to the depl
 
 NIH may periodically make changes to the login system requiring the SAML metadata to be updated (e.g. rotating the signing certificate). Updating the metadata requires synchronization with the login team in order to prevent an outage.
 
+**IMPORTANT:** Because our sites share a single copy of the IDP metadata, they must all be updated at the same time!
+
 **Steps:**
 
 1. Obtain the updated metadata XML from the relevant IDP (see above list of links, but expect the embedded version number to change).
