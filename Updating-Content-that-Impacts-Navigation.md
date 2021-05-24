@@ -55,7 +55,7 @@ If you are editing the footer, the social media icons require different span cla
 
 ## Scenario - Adding a Page
 
-If adding a page that would appear in the left navigation, the megamenu, and the mobile navigation - for example, a second level page on Cancer.gov - these are the steps to be completed:
+To add a page that adding a page that would appear in navigation, these are the steps to be completed:
 
 - [ ] Create the site section for the new page
   - [ ] The site section won't show until there is a landing page attached to it - but you can also hide it by checking the "hide" boxes
@@ -65,9 +65,11 @@ If adding a page that would appear in the left navigation, the megamenu, and the
 - [ ] Update the site section 
   - [ ] Assign the new page as the landing page
   - [ ] Unhide the site section (if necessary)
+
+
+If the page also appears in the megamenu:
 - [ ] Update the Raw HTML content block for the appropriate megamenu 
 - [ ] Ask the dev team to clear the cache
-
 
 
 ## Scenario - Updating a Navigation Label
