@@ -37,6 +37,8 @@ To create a news releases section for each new year:
 
 9. Update the "manual navigation" at the top of the previous years mini landing pages to include a link to the newly created page. Remove the oldest year's page.
 
+10. Update English and/or Spanish sitemap page to reflect changes.
+
 ### Removing news content after 5 years
 Our rule has been to retire news-related content after 5 years. As a new year's news content added, follow the steps in bullets #8 and #9 to remove links pointing to the oldest news page from the mega menu and tabular navigation on all news mini landing pages. 
 
