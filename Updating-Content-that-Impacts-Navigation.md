@@ -69,7 +69,7 @@ To add a page that adding a page that would appear in navigation, these are the 
 
 If the page also appears in the megamenu:
 - [ ] Update the Raw HTML content block for the appropriate megamenu 
-- [ ] Ask the dev team to clear the cache
+- [ ] Clear the cache by going to Configuration > Search and Metadata > Invalidate main nav from cache. NOTE: This should be done in the evening (8PM ET or later) to avoid slowing down the site during heavy use hours.
 
 
 ## Scenario - Updating a Navigation Label
