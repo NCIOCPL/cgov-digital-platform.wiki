@@ -65,5 +65,6 @@
   * [Updating Navigation](Updating-Content-that-Impacts-Navigation) 
   * [Drupal HTML Crib Notes](Drupal-HTML-Crib-Notes)
   * [Redirects](Redirects)
+  * [Setting up a Microsite](Setting-up-a-Microsite---IA-and-Content-Tasks)  
 * Product
   * [Writing Complete Stories](Writing-Complete-Stories)
