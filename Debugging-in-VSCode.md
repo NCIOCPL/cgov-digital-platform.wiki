@@ -29,13 +29,15 @@
    * If there is not:
      1. Select `add configuration`
      1. Select PHP for the environment type. This will bring up the `launch.json` for editing.
-1. edit the `Listen for XDebug` configuration to set `pathMappings` so that it maps `"/var/www/docroot"` to the location of `docroot` on your host machine
-```
-            "pathMappings": {
-              "/var/www/docroot": "${workspaceRoot}/docroot",
-              "/var/www/vendor": "${workspaceRoot}/vendor"
-            }
-```
+1. edit the `Listen for XDebug` configuration to:
+   1. Ensure the port is set to `9000`
+   1. set `pathMappings` so that it maps `"/var/www/docroot"` to the location of `docroot` on your host machine
+      ```
+      "pathMappings": {
+        "/var/www/docroot": "${workspaceRoot}/docroot",
+        "/var/www/vendor": "${workspaceRoot}/vendor"
+      }
+      ```
 
 # Configure PHPStorm
 
