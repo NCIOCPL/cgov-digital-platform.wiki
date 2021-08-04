@@ -25,4 +25,7 @@ $ rm /var/www/docroot/sites/default/files/translations/drupal-8.x.es.po
 # Then retest or `blt cgov:reinstall` and try again
 ```
 
+# Creating Tests
+1. Test classes must end in `Test`
+
 
