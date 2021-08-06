@@ -1,8 +1,7 @@
 When a content change necessitates a change to navigation, there are multiple steps that need to be taken to make sure that everything appears correctly.
 
 - [What Drives Navigation](#what-drives-navigation)
-- [Formatting Issues](#formatting-issues)
-- [Pro Tips](#pro-tips)
+- [Mega Menu - Formatting Issues](#mega-menu-formatting-issues)
 - [Scenario - Adding a Page](#scenario---adding-a-page)
 - [Scenario - Updating a Navigation Label](#scenario---updating-a-navigation-label)
 
@@ -11,12 +10,11 @@ When a content change necessitates a change to navigation, there are multiple st
 
 Navigation is split in two systems:
 
-Site sections drive the left navigation, breadcrumbs, and mobile navigation.
+1. Site sections drive the left navigation, breadcrumbs, and mobile navigation.
+1. Drupal blocks of raw HTML create the desktop megamenus.
 
-Drupal blocks of raw HTML create the desktop megamenus.
 
-
-## Formatting Issues
+## Mega Menu - Formatting Issues
 
 Certain formatting issues can affect the appearance and function of navigation. 
 
@@ -45,7 +43,7 @@ If you are editing the footer, the social media icons require different span cla
 
 
 
-## Pro Tips
+### Pro Tips
 
 * Make sure you get a clean copy of the CURRENT code blocks before you start updating. Drupal can be finicky about specifics in HTML formatting, and one error may cause the menu to become invisible. 
 * Test any changes on DEV first. 
