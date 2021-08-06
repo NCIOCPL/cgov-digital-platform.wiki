@@ -56,7 +56,16 @@ If you are editing the footer, the social media icons require different span cla
 To add a page that adding a page that would appear in navigation, these are the steps to be completed:
 
 - [ ] Create the site section for the new page
-  - [ ] The site section won't show until there is a landing page attached to it - but you can also hide it by checking the "hide" boxes
+1. Go to Structure > Taxonomy > Site Sections and Add a Term
+1. Set the **Name** of the site section. Use something distinct (e.g., instead of _Research_, use _Lung Cancer Research_)
+1. Fill in the **Pretty URL**. This will be the last segment of the URL of the page assigned to this site section. Do not include slash (/). Only use lowercase letters and hyphens to separate words.
+1. Set the **Navigation Label** to override the site section Name in the left nav. If this field is left blank, the site section Name will appear in the left nav. 
+1. If the page assigned to this site section will be the start of its own site section, select **Set Section Nav Root**. Otherwise, leave this unchecked.
+1. **Relations:**
+   * DO NOT forget this easy to miss field! 
+   * Find and select the site section that will be the parent of the term you are currently creating.
+   * You can set the weight (order) here, or when completed, view the list terms and drag to reorder.
+1. Leave the **Landing Page** field blank until the new page is ready to go live. Site sections display immediately once a landing page is set, even if the page has not been published (the site section will display in the navigation and when selected, will give an error message). You can also hide it by checking the "hide" boxes.
 - [ ] Create the page
   - [ ] Assign the site section to the page
 - [ ] Publish the page
