@@ -78,7 +78,7 @@ If you are updating the navigation label - the text that appears in the breadcru
 
 - [ ] Update the site section navigation label
 - [ ] Update the Raw HTML content block for the appropriate megamenu
-- [ ] Ask the dev team to clear the cache
+- [ ] Clear the main nav cache 
 
 
 
