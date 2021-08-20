@@ -2,7 +2,6 @@
 
 - [Callout Boxes](#callout-boxes)
 - [Pull Quotes](#pull-quotes)
-- [Manual On This Page](#manual-on-this-page)
 - [Columns](#columns)
 - [Tables](#tables)
 
@@ -102,52 +101,6 @@
    <p class="pullquote-text">QUOTEHERE</p>
 </div>
 ```
-
-
-
-## Manual On This Page
-
-Only should be used for content types that don't allow repeating blocks. 
-
-### Shows one header level on desktop; accordions on mobile
-
-```html
-<div class="accordion" data-otp-selector="">
-   <section id="first-heading-name-here">
-      <h2>Heading</h2>
-      <p>Text goes here.</p>
-   </section>
-   <section id="second-heading-name-here">
-      <h2>Heading</h2>
-      <p>Text goes here.</p>
-   </section>
-   ... [continue sections as needed]  
-</div>
-```
-
-
-
-### Shows TWO header levels on desktop; only `<h2>` accordions on mobile
-
-```html
-<div class="accordion" data-otp-selector="" data-otp-depth="2">
-   <section id="first-heading-name-here">
-      <h2>Heading</h2>
-      <p>Text goes here.</p>
-      <h3>Sub-Heading to Show in Desktop OTP Links</h3>
-      <p>Text goes here.</p>
-      <h3>Sub-Heading to Show in Desktop OTP Links</h3>
-      <p>Text goes here.</p>
-   </section>
-   <section id="second-heading-name-here">
-      <h2>Heading</h2>
-      <p>Text goes here.</p>
-   </section>
-   ... [continue sections as needed]  
-</div>
-```
-
-
 
 ## Columns
 
