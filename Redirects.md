@@ -24,7 +24,7 @@ Also the order of precedence (currently its page on site, file on site, redirect
 * Use this when you have many redirects, too many to manually enter one by one. These redirects do not begin working right away; they take a bit of time to redirect (one-a few hours) 
 * Under Configuration > Search and metadata > URL redirects > CGov Redirect Manager
 * You will need to put all your redirects in a .csv file for this bulk upload. The file should be formatted as follows:
-  * Two columns: From URL, To URL
+  * Two columns: From URL, To URL. DO NOT include a header row. 
   * From URLs should be relative
   * To URLs can be relative or absolute
 * Relative URLs: enter the path starting after `www.cancer.gov`. In the CSV file, include the forward slash [ / ]. Spanish URLs should include `/espanol/`
