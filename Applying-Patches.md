@@ -24,5 +24,3 @@ To add a patch to drupal module foobar:
 5. Launch container
 6. `cgov:rebuild-feq && blt cgov:reinstall --no-interaction`
 7. `blt test`
-8. ???
-9. profit.
