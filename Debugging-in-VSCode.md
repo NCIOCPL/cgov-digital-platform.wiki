@@ -19,6 +19,14 @@
 1. Run `DRUSH_ALLOW_XDEBUG=1 drush [command]` to start debugging.
 1. Run `phpdismod -s cli xdebug` to stop xdebug when done.
 
+# Debugging BLT on the Command Line in VS Code
+1. [Configure VSCode](#Configure-VSCode)
+1. Enter into a shell in your container
+1. Run `phpenmod -s cli xdebug` to enable the xdebug module for the command line.
+1. Set breakpoint and start `Listen for XDebug` debug configuration.
+1. Run `BLT_ALLOW_XDEBUG=1 blt [command]` to start debugging.
+1. Run `phpdismod -s cli xdebug` to stop xdebug when done.
+
 # Configure VSCode
 1. open Visual Studio Code and install PHP Debug (the one created by Felix Becker)
 1. click on the debug symbol in the left sidebar (⇧⌘D)
