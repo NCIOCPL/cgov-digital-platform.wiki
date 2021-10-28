@@ -43,7 +43,6 @@ Here's where to start when you get your Mac.
 * Install Docker: https://docs.docker.com/docker-for-mac/install/
 
 * Install Composer: https://getcomposer.org/download/
-    * Important: We are at the time of this writing (August 2021) still using version 1 of Composer. When you run the `php composer-setup.php` command, you'll need to include the `--1 option` or else version 2 will be installed.
     * Note: After running the first three steps in the download process from your home directory, you'll have to move the composer.phar file to `/usr/local/bin` and rename it to `composer`. Do this by running the command:
         ```
         sudo mv composer.phar /usr/local/bin/composer
