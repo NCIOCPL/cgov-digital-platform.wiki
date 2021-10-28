@@ -10,38 +10,43 @@ Please also be aware of the [Project Git Process](Project-Git-Process).
 ## Mac Setup
 Here's where to start when you get your Mac.
 
-* Change your terminal to run bash instead of shell:
+1. Change your terminal to run bash instead of sh:
     1) Launch the Terminal application
     2) Go to preferences (Menu > Terminal > Preferences — or just [Cmd] [Comma])
     3) Mid-screen, change “Shells open with” to “Command (complete path)” and enter the value /bin/bash.
-    4) Note:  The "typical" command to change the default shell (chsh) will not work.
-
-* Open a terminal and run the following command:
-    ```
-    sudo xcodebuild -license
-    ```
-  This will allow you to build MacOS apps
-
-* Install [Homebrew](https://brew.sh/) by running the command
-  ```
-  /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
-  ```
-  The above command is deprecated and has been rewritten for bash.  Run the following command
-  instead:
-  ```
-  /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install.sh)"
-  ```
-
-* Install dnsmasq. This will allow http://*.devbox to resolve to your docker container.
-  1. `brew install dnsmasq`
-  1. `sudo echo 'address=/devbox/127.0.0.1' >> /usr/local/etc/dnsmasq.conf`
-  1. `sudo mkdir -p /etc/resolver`
-  1. `echo 'nameserver 127.0.0.1' | sudo tee /etc/resolver/devbox` to setup DNS for the sites
-  1. `brew services restart dnsmasq`
-     * This may not work anymore. If it does not work, `grep dnsmasq /var/log/system.log` and look for `Service exited with abnormal code: 2`. This means you need to follow alternative measures:
-       * Alternative way to run: https://medium.com/@narakuw/brew-install-dnsmasq-in-macos-sierra-26021c824be8
-* Install Docker: https://docs.docker.com/docker-for-mac/install/
-
+    4) Note:  The "typical" command to change the default shell (`chsh`) will not work.
+2. Enable the Mac developer tools so you can actually use Git and other command line things.
+   1. Open a terminal and run the following command:
+      ```
+      sudo xcodebuild -license
+      ```
+3. Install [Homebrew](https://brew.sh/). The most up to date instructions are on that page, but they currently are:
+   1. Open a terminal and run the following command:
+      ```
+      /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+      ```
+4. Install dnsmasq. This will allow http://*.devbox to resolve to your docker container.
+   1. `brew install dnsmasq`
+   2. `sudo echo 'address=/devbox/127.0.0.1' >> /usr/local/etc/dnsmasq.conf`
+   3. `sudo mkdir -p /etc/resolver`
+   4. `echo 'nameserver 127.0.0.1' | sudo tee /etc/resolver/devbox` to setup DNS for the sites
+   5. `brew services restart dnsmasq`
+5. Install Docker for Mac
+   1. Go to https://docs.docker.com/desktop/mac/install/
+   2. Select the right binary for your Mac's architecture. (As of 10/2021 I have not heard anyone getting Apple Silicon yet from IT)
+   3. Follow the instructions to install. (You may need to create an account. As of 10/2021, you know, just do that)
+   4. Once installed you most likely want to increase the memory and cores of the Linux virtual machine Docker for Mac creates.
+      1. Find the docker icon in the system tray at the top right of your window
+      2. Left-click and select "preferences". This will open the Docker preferences panel.
+      3. Select "Resources" on the left side of the panel.
+         * **CPUs:** The number of CPUs are defined as the number of cores/hyperthreads. So a 8 core i7 processor has about 12 "CPUs" available. The default 2 is probably too low, but do not go soo high that you cannot run anything. I
+         * **Memory:** I would give the machine *at least* 6GB of RAM. Anything more than 8GB is probably unnecessary.
+           * NOTE 1: You still need to make sure your computer has enough resources to run things. However, newer Macs on the team are coming with 16GB RAM, so 8 would not be too much.
+           * NOTE 2: This is the configuration for ALL the docker containers. So I am accounting for any other containers running with CGDP.
+         * **SWAP:** Leave it at 2 GB. I have not tried to increase it, but I also did not see a need.
+         * **Disk image size:** Personally I have ramped up my Disk image size to 128GB just to be on the safe side. Some CGDP site backups are large. Additionally the VM also holds all the Docker images, which can start taking up space as well. Currently I am only using 68GB of 128GB, but that is more than what the default is. 
+           * NOTE: The CGDP with the default content **will fit** in the default image size with a few other docker images.
+         
 * Install Composer: https://getcomposer.org/download/
     * Note: After running the first three steps in the download process from your home directory, you'll have to move the composer.phar file to `/usr/local/bin` and rename it to `composer`. Do this by running the command:
         ```
