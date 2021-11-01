@@ -46,7 +46,9 @@ Here's where to start when you get your Mac.
          * **SWAP:** Leave it at 2 GB. I have not tried to increase it, but I also did not see a need.
          * **Disk image size:** Personally I have ramped up my Disk image size to 128GB just to be on the safe side. Some CGDP site backups are large. Additionally the VM also holds all the Docker images, which can start taking up space as well. Currently I am only using 68GB of 128GB, but that is more than what the default is. 
            * NOTE: The CGDP with the default content **will fit** in the default image size with a few other docker images.
-         
+6. Install PHP
+   1. Run `brew install php@7.4`
+   2. 
 * Install Composer: https://getcomposer.org/download/
     * Note: After running the first three steps in the download process from your home directory, you'll have to move the composer.phar file to `/usr/local/bin` and rename it to `composer`. Do this by running the command:
         ```
