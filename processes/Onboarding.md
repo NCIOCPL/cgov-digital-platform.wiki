@@ -54,8 +54,41 @@ Here's where to start when you get your Mac.
 7. Install Composer
    1. Run `curl -sS https://getcomposer.org/installer | php -- --install-dir=/usr/local/bin --filename=composer --2`
       * You should have write access to `/usr/local/bin` if you can do brew.
-Ah* Install Visual Studio Code (the suggested IDE): https://code.visualstudio.com/download
-    * Install the necessary VS Code plugins for development as well:
-        * PHP Intellisense - Allows VSCode to provide intelligent autocompletion and syntax highlighting.
-        * phpcs - PHP CodeSniffer to catch coding errors (including coding standards) early in the development process.
-        * EditorConfig - Automates some compliance with the Drupal coding standards.
+8. Install Visual Studio Code (the suggested IDE): https://code.visualstudio.com/download
+   1. Install the necessary VS Code plugins for development as well:
+      * PHP Debug (felixfbecker.php-pack)
+      * PHP Intelephense (bmewburn.vscode-intelephense-client)
+        * Add the following to your settings.json:
+          ```
+          "intelephense.files.associations": [
+            "*.module",
+            "*.theme",
+            "*.php",
+            "*.phtml"
+          ],
+          "intelephense.environment.phpVersion": "7.4.0",
+          "intelephense.maxMemory": 4000,
+          "intelephense.files.exclude": [
+            "**/.git/**",
+            "**/.svn/**",
+           "**/.hg/**",
+           "**/CVS/**",
+           "**/.DS_Store/**",
+           "**/node_modules/**",
+           "**/bower_components/**",
+           "**/vendor/**/{Tests,tests}/**",
+           "**/.history/**",
+           "**/vendor/**/vendor/**",
+           "**/nano/**",
+           "**/rare-brain-spine-tumor/**",
+           "**/pediatric-adult-rare-tumor/**",
+           "**/automation-installed/**",
+           "**/automation-refreshed/**",
+           "**/connect-prevention-study/**"
+          ],
+          ```
+      * phpcs (ikappas.phpcs)
+      * Prettier (esbenp.prettier-vscode)
+      * Live Share (ms-vsliveshare.vsliveshare)
+      * EditorConfig (editorconfig.editorconfig)
+      * YAML (redhat.vscode-yaml)
