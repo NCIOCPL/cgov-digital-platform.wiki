@@ -58,6 +58,7 @@ Here's where to start when you get your Mac.
    1. Install the necessary VS Code plugins for development as well:
       * PHP Debug (felixfbecker.php-pack)
       * PHP Intelephense (bmewburn.vscode-intelephense-client)
+        * Search extensions for `@builtin php` and disable extension PHP Language Features (vscode.php-language-features)
         * Add the following to your settings.json:
           ```
           "intelephense.files.associations": [
