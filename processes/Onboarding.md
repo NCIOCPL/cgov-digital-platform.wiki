@@ -48,17 +48,13 @@ Here's where to start when you get your Mac.
            * NOTE: The CGDP with the default content **will fit** in the default image size with a few other docker images.
 6. Install PHP
    1. Run `brew install php@7.4`
-   2. 
-* Install Composer: https://getcomposer.org/download/
-    * Note: After running the first three steps in the download process from your home directory, you'll have to move the composer.phar file to `/usr/local/bin` and rename it to `composer`. Do this by running the command:
-        ```
-        sudo mv composer.phar /usr/local/bin/composer
-        ```
-    * After this is done, you can run the last step of the download process at the link above.
-
-* Remove limit on PHP usage by adding `memory_limit = -1` to /etc/php.ini (create the file if it isn't there).
-
-* Install Visual Studio Code (the suggested IDE): https://code.visualstudio.com/download
+   2. Follow any additional instructions on the screen. Depending on the version of MacOS and whatnot, you may have an older version pre-installed. In these cases brew will not usually replace the version of php, so you may need to add the PHP 7.4 version into your path ahead of everything else.
+   3. Edit `/usr/local/etc/php/7.4/php.ini` and set `memory_limit = -1`
+      * This removes any memory limits, which `composer install` usually hits.
+7. Install Composer
+   1. Run `curl -sS https://getcomposer.org/installer | php -- --install-dir=/usr/local/bin --filename=composer --2`
+      * You should have write access to `/usr/local/bin` if you can do brew.
+Ah* Install Visual Studio Code (the suggested IDE): https://code.visualstudio.com/download
     * Install the necessary VS Code plugins for development as well:
         * PHP Intellisense - Allows VSCode to provide intelligent autocompletion and syntax highlighting.
         * phpcs - PHP CodeSniffer to catch coding errors (including coding standards) early in the development process.
