@@ -7,9 +7,10 @@ To get started:
 
 Please also be aware of the [Project Git Process](Project-Git-Process).
 
-## Mac Setup
-Here's where to start when you get your Mac.
+## 1. Install Software
+Here's where to start when you get your Mac. (Right now, that is all we support...)
 
+### Mac Software
 1. Change your terminal to run bash instead of sh:
     1) Launch the Terminal application
     2) Go to preferences (Menu > Terminal > Preferences — or just [Cmd] [Comma])
@@ -93,3 +94,8 @@ Here's where to start when you get your Mac.
       * Live Share (ms-vsliveshare.vsliveshare)
       * EditorConfig (editorconfig.editorconfig)
       * YAML (redhat.vscode-yaml)
+
+## 2. Get your Drupal Site Up and Running
+1. Create a fork of this repo
+2. Clone your new fork
+3. Open a command prompt 
