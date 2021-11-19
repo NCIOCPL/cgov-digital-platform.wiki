@@ -4,9 +4,19 @@
 ```
 
 ## Steps to Update Drupal Core
+
+There are four packages which are meant to be in sync with each other:
+
+- drupal/core
+- drupal/core-composer-scaffold
+- drupal/core-recommended
+- drupal/core-dev  (This is development dependency)
+
 1. Checkout a new branch
 3. `composer cgov-clean && composer install` to install a fresh set of composer packages.
-6. `composer update drupal/core --with-dependencies`
+6. `composer require drupal/core:~x.y.z drupal/core-composer-scaffold:~x.y.z drupal/core-recommended:~x.y.z  --update-with-dependencies`<br>
+   `composer require drupal/core-dev:~x.y.z  --dev --update-with-dependencies`
+   * where `x.y.z` is the full version number (e.g. `9.2.9`)
    * if you see `The package has modified files:` answer *y* to discard the changes. These were most likely files that patched after the last update. (I assume you did not edit your core by hand...)
    * IF A PATCH CANNOT BE APPLIED:
      1. Find the issue for the patch
