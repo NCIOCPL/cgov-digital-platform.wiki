@@ -31,3 +31,6 @@ Also the order of precedence (currently its page on site, file on site, redirect
 * Relative URLs: enter the path starting after `www.cancer.gov`. In the CSV file, include the forward slash [ / ]. Spanish URLs should include `/espanol/`
   * English: `/foo,/bar` (_cancer.gov/foo_ will redirect to _cancer.gov/bar_)
   * Spanish: `/espanol/foo,/espanol/bar` (_cancer.gov/espanol/foo_ will redirect to _cancer.gov/espanol/bar_)
+
+### Troubleshooting
+There is a known issue [(#3248)](https://github.com/NCIOCPL/cgov-digital-platform/issues/3248) where redirects fail because a page still exists at the old URL, but in the "Archived" state. To work around this, edit the page and change its pretty-url field to end with `-archived`.  To find the page, go the URL which is failing to redirect and change the browser's address field to the CMS URL.  (i.e. If `www.cancer.gov/old-url` is failing to redirect, go to that page and change the address field to `www-cms.cancer.gov/old-url`.) This will reveal the existing page.
