@@ -3,7 +3,7 @@ What types of redirects do we need?
 * Promo URL is needed - Advanced Editors only have access to this
 
 Also the order of precedence (currently its page on site, file on site, redirect map and then promo URL).
-* This means that if you Archive a page, you need to change the URL (add -old to the pretty URL) first, archive the page, then create the new redirect.  
+* This means that if you Archive a page, you need to change the URL (add `-old` to the pretty URL) first, archive the page, then create the new redirect.  
 
 ### Adding a Redirect Directly in Drupal 
 * Manually create redirect(s) in the system. This is best for adding a small number of redirects. 
@@ -33,6 +33,6 @@ Also the order of precedence (currently its page on site, file on site, redirect
   * Spanish: `/espanol/foo,/espanol/bar` (_cancer.gov/espanol/foo_ will redirect to _cancer.gov/espanol/bar_)
 
 ### Troubleshooting
-There is a known issue [(#3248)](https://github.com/NCIOCPL/cgov-digital-platform/issues/3248) where redirects fail because a page still exists at the old URL, but in the "Archived" state. To work around this, edit the page, change its pretty-url field to end with `-archived`, and move it back to the "Archived" state.
+There is a known issue [(#3248)](https://github.com/NCIOCPL/cgov-digital-platform/issues/3248) where redirects fail because a page still exists at the old URL, but in the "Archived" state. To work around this, edit the page, change its pretty-url field to end with `-old`, and move it back to the "Archived" state.
 
 To find the page, go the URL which is failing to redirect and change the browser's address field to the CMS URL.  (i.e. If `www.cancer.gov/old-url` is failing to redirect, go to that page and change the address field to `www-cms.cancer.gov/old-url`.) This will reveal the existing page.
