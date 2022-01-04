@@ -1,6 +1,6 @@
 # Welcome to the NCI CancerGov Digital Platform team!
 
-**Please also be aware of the [Project Git Process](Project-Git-Process).**
+>**Please also be aware of the [Project Git Process](Project-Git-Process).**
 
 ## 1. Install Software
 Here's where to start when you get your Mac. (Right now, that is all we support...)
