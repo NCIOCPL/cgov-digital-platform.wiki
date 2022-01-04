@@ -2,6 +2,10 @@
 
 >**Please also be aware of the [Project Git Process](Project-Git-Process).**
 
+```diff
+  - DO NOT INSTALL ANY WEB SERVERS OR MYSQL INSTANCES ON YOUR MACHINE. IF ANY ARE RUNNING STOP THEM NOW. THE DOCKER CONTAINER BINDS TO PORT 80 and 3306!!!
+```
+
 ## 1. Install Software
 Here's where to start when you get your Mac. (Right now, that is all we support...)
 
@@ -93,4 +97,14 @@ Here's where to start when you get your Mac. (Right now, that is all we support.
 ## 2. Get your Drupal Site Up and Running
 1. Create a fork of this repo
 2. Clone your new fork
-3. Open a command prompt 
+3. Open a command prompt
+   1. Outside the container run the following commands:
+      1. `composer cgov-init`
+         * This sets up some commit hooks and some other things for Docker
+      2. `composer install`
+      3. `docker-composer -f ./docker/docker-composer.yml up -d`
+         * **DO NOT HAVE ANYTHING RUNNING ON PORT 80 or 3306!!!!!**
+         * This starts your container
+      4. `docker-composer -f ./docker/docker-composer.yml exec -it web bash`
+         * This enters your container.        
+    
