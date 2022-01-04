@@ -114,3 +114,10 @@ Here's where to start when you get your Mac. (Right now, that is all we support.
          * This installs Drupal and builds the front end. Really we just need the couple of setup commands but have yet to find time to make them so that we don't need to do the setup first.
       2. `blt cgov:reinstall --no-interaction`
          * This installs Drupal (again) along with our default content and translation packages and a bunch of other things needed to make our site work. THIS is the command you will use on a frequent basis to install Drupal.
+
+### Start Developing
+Important Links:
+1. [Our Git Process, i.e. how commits and PRs should be done](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Project-Git-Process)
+2. [Debugging with XDebug](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Debugging-in-VSCode) - You should know how to debug BLT, Drush, and the website with XDebug
+3. [Technical Design Notes](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Drupal-Design-Overview) - which may have some incorrect info as time has passed, but is usually correct.
+4. [Drupal Content Model](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Content-Model-Overview) - Our content types, media, taxonomies, etc. This is mostly kept up to date by our Information Architects who own this model.
