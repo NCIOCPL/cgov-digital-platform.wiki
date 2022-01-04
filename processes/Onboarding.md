@@ -3,7 +3,9 @@
 >**Please also be aware of the [Project Git Process](Project-Git-Process).**
 
 ```diff
-- DO NOT INSTALL ANY WEB SERVERS OR MYSQL INSTANCES ON YOUR MACHINE. IF ANY ARE RUNNING STOP THEM NOW. THE DOCKER CONTAINER BINDS TO PORT 80 and 3306!!!
+- DO NOT INSTALL ANY WEB SERVERS OR MYSQL INSTANCES ON YOUR MACHINE.
+- IF ANY ARE RUNNING STOP THEM NOW. 
+- THE DOCKER CONTAINER BINDS TO PORT 80 and 3306!!!
 ```
 
 ## 1. Install Software
@@ -107,4 +109,8 @@ Here's where to start when you get your Mac. (Right now, that is all we support.
          * This starts your container
       4. `docker-composer -f ./docker/docker-composer.yml exec -it web bash`
          * This enters your container.        
-    
+   2. Inside the container run the following commands
+      1. `blt setup --no-interaction`
+         * This installs Drupal and builds the front end. Really we just need the couple of setup commands but have yet to find time to make them so that we don't need to do the setup first.
+      2. `blt cgov:reinstall --no-interaction`
+         * This installs Drupal (again) along with our default content and translation packages and a bunch of other things needed to make our site work. THIS is the command you will use on a frequent basis to install Drupal.
