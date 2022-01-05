@@ -116,6 +116,8 @@ Here's where to start when you get your Mac. (Right now, that is all we support.
          * This installs Drupal and builds the front end. Really we just need the couple of setup commands but have yet to find time to make them so that we don't need to do the setup first.
       2. `blt cgov:reinstall --no-interaction`
          * This installs Drupal (again) along with our default content and translation packages and a bunch of other things needed to make our site work. THIS is the command you will use on a frequent basis to install Drupal.
+   3. Outside of container
+      1. Open a web browser and view http://www.devbox to see your web site.
 
 ### Start Developing
 Important Links:
