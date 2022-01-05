@@ -104,6 +104,8 @@ Here's where to start when you get your Mac. (Right now, that is all we support.
       1. `composer cgov-init`
          * This sets up some commit hooks and some other things for Docker
       2. `composer install`
+      3. **IF ON NIH VPN LOG OFF!**
+         * Some of the packages in our Dockerfile are blocked by the NIH network.
       3. `docker-compose -f ./docker/docker-compose.yml up -d`
          * **DO NOT HAVE ANYTHING RUNNING ON PORT 80 or 3306!!!!!**
          * This starts your container
