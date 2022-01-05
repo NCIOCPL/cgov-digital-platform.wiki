@@ -109,7 +109,7 @@ Here's where to start when you get your Mac. (Right now, that is all we support.
       3. `docker-compose -f ./docker/docker-compose.yml up -d`
          * **DO NOT HAVE ANYTHING RUNNING ON PORT 80 or 3306!!!!!**
          * This starts your container
-      4. `docker-compose -f ./docker/docker-compose.yml exec -it web bash`
+      4. `docker-compose -f ./docker/docker-compose.yml exec web bash`
          * This enters your container.        
    2. Inside the container run the following commands
       1. `blt setup --no-interaction`
