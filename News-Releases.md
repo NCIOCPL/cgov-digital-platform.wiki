@@ -35,7 +35,8 @@ To create a news releases section for each new year:
 8. Update mega menu raw html block to add new year under All News Releases. Make sure All News Releases links to the newly added year's page. 
     * After mega menu is updated in the CMS, work with devs to clear the cache. Remove the oldest year's page, as we have a rule to retire news content older than 5 years.
 
-9. Update the "manual navigation" at the top of the previous years mini landing pages to include a link to the newly created page. Remove the oldest year's page.
+9. Update the "manual navigation" at the top of each mini landing page for each of the previous years to include a link to the newly created page. Remove the oldest year from the manual navigation (an impact analysis report will need to be run on the press releases from that year before they can be removed from the site).
+
 
 10. Update English and/or Spanish sitemap page to reflect changes.
 
