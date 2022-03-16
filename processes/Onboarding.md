@@ -104,6 +104,10 @@ Here's where to start when you get your Mac. (Right now, that is all we support.
       1. `composer cgov-init`
          * This sets up some commit hooks and some other things for Docker
       2. `composer install`
+         * If you have a slow internet connection (e.g. satellite) you may need to run this as:
+           ```
+           COMPOSER_PROCESS_TIMEOUT=600 composer install
+           ```
       3. **IF ON NIH VPN LOG OFF!**
          * Some of the packages in our Dockerfile are blocked by the NIH network.
       3. `docker-compose -f ./docker/docker-compose.yml up -d`
