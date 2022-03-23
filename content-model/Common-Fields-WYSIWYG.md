@@ -67,3 +67,8 @@
     * Left-aligned with author/attribute
     * Left-aligned without author/attribute
   * Tweet This
+
+### Notes for Translations
+  * When a piece of content is translated, the wysiwyg content is automatically pulling in the html from the original language (e.g. the English content will appear in the Spanish translation). 
+  * Users will typically just clear out the wysiwyg and add in the Spanish content. 
+  * Noting here that we should not expect that any managed links or embedded content would automatically pulled in the spanish version of that link or embedded content (even if it exists).
