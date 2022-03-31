@@ -10,11 +10,11 @@ This is a reusable block that holds YAML for a navigation item's NCIDS Mega Menu
 
 ### Fields
 
-#### Yah-mel Content
+#### Yaml Content
 - **Field Name:**  field_yaml_content
 - **Label:** Yaml Content
-- **Type:** ❓ ❓ 
-- **Validation Schema**: ❓:question: 
+- **Type:** `json_data` (to be implemented as https://github.com/NCIOCPL/cgov-digital-platform/issues/3337)
+- **Validation Schema**: ❓TBD❓  
 - **Required:** Yes
 - **Tooltip Text:** N/A
 - **Cardinality:** 1
