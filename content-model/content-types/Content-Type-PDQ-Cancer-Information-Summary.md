@@ -92,7 +92,7 @@ TBD
 
 ## Notes
 In Drupal:
-Site Section Name uses the browser title from PDQ Cancer Info Summary Content Type if a nav label override is not provided.  
+Site Section Name uses the browser title from PDQ Cancer Info Summary Content Type. This will display in the left navigation only if a nav label override is not provided in Drupal.
 
 In the CDR:
 We are not currently using the Navlabel alt title in CDR on the front-end of Cancer.gov.
