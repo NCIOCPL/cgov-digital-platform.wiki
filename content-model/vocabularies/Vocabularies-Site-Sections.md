@@ -134,6 +134,18 @@ Used as the "tail" of the URL. When building URL aliases for the section, the pa
 * **Cardinality:** 1
 * **Translatable:** 
 
+### Megamenu Contents
+>**_NOTE:_** ❗❗This is a proposed change to be implemented in https://github.com/NCIOCPL/cgov-digital-platform/issues/3322. This is not part of the system at this type.❗❗
+* **Field Name:** field_ncids_mega_menu_content
+* **Label:** NCIDS Megamenu Contents
+* **Type:** Entity Reference
+  * Entity Type: block_content
+  * Allows `ncids_mega_menu_content`
+* **Required:** No
+* **Validation Rules:** None
+* **Cardinality:** 1
+* **Translatable:** 
+
 ### Set Breadcrumb Root
 * **Field Name:** field_breadcrumb_root
 * **Label:** Set Breadcrumb Root
