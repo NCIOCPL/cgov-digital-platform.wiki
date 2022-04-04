@@ -32,7 +32,7 @@ Here's where to start when you get your Mac. (Right now, that is all we support.
    2. `sudo echo 'address=/devbox/127.0.0.1' >> /usr/local/etc/dnsmasq.conf`
    3. `sudo mkdir -p /etc/resolver`
    4. `echo 'nameserver 127.0.0.1' | sudo tee /etc/resolver/devbox` to setup DNS for the sites
-   5. `brew services restart dnsmasq`
+   5. `sudo brew services restart dnsmasq`
 5. Install Docker for Mac
    1. Go to https://docs.docker.com/desktop/mac/install/
    2. Select the right binary for your Mac's architecture. (As of 10/2021 I have not heard anyone getting Apple Silicon yet from IT)
