@@ -100,7 +100,10 @@ Here's where to start when you get your Mac. (Right now, that is all we support.
       * YAML (redhat.vscode-yaml)
 
 ## 2. Setup Node and .npmrc
-TBD
+TBD @arcepaul to document
+NOTES:
+1. You build with node inside the container only. Installing it is only to get a .npmrc
+2. You only need a token that can read packages. However, `npm login` requires more than that. So either document the token creation for just read and how to edit the .npmrc directly, OR, document the token for login. This is the local machine's .npmrc, so if you work on other projects you will need the read-write one.
 
 ## 3. Get your Drupal Site Up and Running
 1. Create a fork of this repo
