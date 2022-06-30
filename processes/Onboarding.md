@@ -99,7 +99,10 @@ Here's where to start when you get your Mac. (Right now, that is all we support.
       * EditorConfig (editorconfig.editorconfig)
       * YAML (redhat.vscode-yaml)
 
-## 2. Get your Drupal Site Up and Running
+## 2. Setup Node and .npmrc
+TBD
+
+## 3. Get your Drupal Site Up and Running
 1. Create a fork of this repo
 2. Clone your new fork
 3. Open a command prompt
