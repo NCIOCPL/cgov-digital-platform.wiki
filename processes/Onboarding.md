@@ -105,8 +105,8 @@ Here's where to start when you get your Mac. (Right now, that is all we support.
   @nciocpl:registry=https://npm.pkg.github.com
   ```
 2. You will also need to `npm login` 
-  * a. Generate a Personal Access Token(PAT) for use as your password for logging in.  Follow github's documentation for [creating a personal access token](https://docs.github.com/en/enterprise-server@3.4/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token).  Create your PAT with the **repo** scope checked. (If you work on other projects you may need other permissions which you should add at this time, such as  write:packages + read:packages if you will be publishing packages)
-  * b. Login using `npm login --scope=@NCIOCPL --registry=https://npm.pkg.github.com/`.  Use your PAT as the password and enter the email associated with your github account to complete login.
+    a. Generate a Personal Access Token(PAT) for use as your password for logging in.  Follow github's documentation for [creating a personal access token](https://docs.github.com/en/enterprise-server@3.4/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token).  Create your PAT with the **repo** scope checked. (If you work on other projects you may need other permissions which you should add at this time, such as  write:packages + read:packages if you will be publishing packages)
+    b. Login using `npm login --scope=@NCIOCPL --registry=https://npm.pkg.github.com/`.  Use your PAT as the password and enter the email associated with your github account to complete login.
 
 TBD @arcepaul to document
 NOTES:
