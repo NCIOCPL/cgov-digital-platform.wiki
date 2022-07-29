@@ -12,7 +12,7 @@ window.My_App_Module_Init = (config) => {
 ```
 For a react app, `appEl.innerText = 'Hello World';` would end up being something like `ReactDOM.render(<App />, appEl);`.
 
-#### Runtime Configuration
+#### JS Runtime Configuration
 Your init function will be passed a configuration object with a combination of items from the [App Module Configuration](#app-module-configuration) and information from Drupal about the page. This information contains, as a flat object, the following:
 * All of the elements from the `frontEndConfig` section of the [App Module Configuration](#app-module-configuration).
 * `baseHost` - the value of the current baseHost. If you need to use an absolute URL back to your app or another page, you want to use this.
@@ -24,7 +24,7 @@ Your init function will be passed a configuration object with a combination of i
   * 2-language character code (e.g., `en` for English)
   * The path of that version
 
-A few notes:
+### A few notes about JS
 * The entire application must be bundled into a single .js file and hosted on another web site. 
   * There is no way to upload the file to the Drupal server.
 * As above you can see that .js must add an initialize function onto the Window object. The name must be UNIQUE as to not clash with any other variables that may already exist. 
