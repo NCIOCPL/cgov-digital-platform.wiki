@@ -5,20 +5,26 @@ JS-Only App Modules are used for any JavaScript (usually React-based) app module
 ### Javascript
 The simplest app module you can make is something like the following:
 ```
-window.My_App_Module_Init = () => { 
+window.My_App_Module_Init = (config) => { 
   const appEl = document.getElementById('my-app-module');
   appEl.innerText = 'Hello World';
 }
 ```
+For a react app, `appEl.innerText = 'Hello World';` would end up being something like `ReactDOM.render(<App />, appEl);`.
 
-* The entire application must be bundled into a single .js file and hosted on another web site. There is no way to upload the file to the Drupal server.
-* The .js must add an initialize function onto the Window object, with an UNIQUE name, as part of processing the javascript file. This will be specified in the [App Module Configuration](#app-module-configuration) and called upon load of your provided JS file.
+A few notes:
+* The entire application must be bundled into a single .js file and hosted on another web site. 
+  * There is no way to upload the file to the Drupal server.
+* As above you can see that .js must add an initialize function onto the Window object. The name must be UNIQUE as to not clash with any other variables that may already exist. 
+  * This function name will be specified in the [App Module Configuration](#app-module-configuration) and called upon load of your provided JS file.
+* **DON'T** output the entire HTML for a web page. The application container (specified in the [App Module Configuration](#app-module-configuration)) will be placed within the content area of the page.
 
 ### CSS
-
-
-### Some DOs and DON'Ts
-- **DON'T** output the entire HTML for a web page. This application container will be placed within the content area of the page.
+* The CSS for the application should be bundled into a single .css file and hosted on another web site.
+  * There is no way to upload the file to the Drupal server.
+* We recommend using a system like [BEM])(http://getbem.com/) for styling specific elements of your app
+  * The CSS should NOT interfere with other classes on the web site.
+  * The CSS SHOULD NOT define default element styles (e.g. `a { color: blue; }`)
 
 ## App Module Configuration
 ```
