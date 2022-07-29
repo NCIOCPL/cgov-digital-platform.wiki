@@ -22,7 +22,7 @@ A few notes:
 ### CSS
 * The CSS for the application should be bundled into a single .css file and hosted on another web site.
   * There is no way to upload the file to the Drupal server.
-* We recommend using a system like [BEM])(http://getbem.com/) for styling specific elements of your app
+* We recommend using a system like [BEM](http://getbem.com/) for styling specific elements of your app
   * The CSS should NOT interfere with other classes on the web site.
   * The CSS SHOULD NOT define default element styles (e.g. `a { color: blue; }`)
 
