@@ -12,6 +12,18 @@ window.My_App_Module_Init = (config) => {
 ```
 For a react app, `appEl.innerText = 'Hello World';` would end up being something like `ReactDOM.render(<App />, appEl);`.
 
+#### Runtime Configuration
+Your init function will be passed a configuration object with a combination of items from the [App Module Configuration](#app-module-configuration) and information from Drupal about the page. This information contains, as a flat object, the following:
+* All of the elements from the `frontEndConfig` section of the [App Module Configuration](#app-module-configuration).
+* `baseHost` - the value of the current baseHost. If you need to use an absolute URL back to your app or another page, you want to use this.
+* `basePath` - The url of this page. For 
+* `canonicalHost` - The canonical host for the page. This _can_ be different than the `baseHost`. You should use this host when creating a `<link rel="canonical" />` element. (This is usually used for SEO purposes and MIGHT not be the same host as the app is running on.)
+* `language` - This should be the language of the page that is holding the app module.
+* `rootId` - The `rootId` of the `drupalConfig` from the [App Module Configuration](#app-module-configuration).
+* `alternateLanguageUrls` - an object that is a collection of the various translations of the current page:
+  * 2-language character code (e.g., `en` for English)
+  * The path of that version
+
 A few notes:
 * The entire application must be bundled into a single .js file and hosted on another web site. 
   * There is no way to upload the file to the Drupal server.
