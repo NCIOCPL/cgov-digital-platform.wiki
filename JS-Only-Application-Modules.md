@@ -46,6 +46,7 @@ A few notes:
     ...This will be passed into the initialize function...
   }
 }
+```
 
 The config has two parts:
 - drupalConfig -- this is configuration for Drupal to know how to
