@@ -24,7 +24,7 @@ Your init function will be passed a configuration object with a combination of i
   * 2-language character code (e.g., `en` for English)
   * The path of that version
 
-### A few notes about JS
+#### A few notes about JS
 * The entire application must be bundled into a single .js file and hosted on another web site. 
   * There is no way to upload the file to the Drupal server.
 * As above you can see that .js must add an initialize function onto the Window object. The name must be UNIQUE as to not clash with any other variables that may already exist. 
