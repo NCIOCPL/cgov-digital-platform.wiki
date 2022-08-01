@@ -121,6 +121,10 @@ There are three types of links:
 - Field Widget: Entity Browser field
   - Use Media Browser (NOTE: Images show for now - just deal with it.)
   - Selection Display: Rendered Entity using `Entity Browser Selected Entity`
+  - Allowed Bundles:
+    - cgov_video
+    - cgov_file
+    - cgov_infographic
 - **Required:** yes
 - **Tooltip Text:** None
 - **Cardinality:** 1
