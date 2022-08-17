@@ -117,8 +117,9 @@ NOTES:
 1. Create a fork of this repo
 2. Clone your new fork
 3. Set the upstream remote:
-   * Run `git remote add upstream https://github.com/nciocpl/cgov-digital-platform.git` to let the local repo know about the original source. (This will allow you to refresh your local develop from the original source)
-   * Run `git remote set-url --push upstream DISABLE` to protect you from accidentally pushing anything to the nciocpl repo
+   1. Run `git remote add upstream https://github.com/nciocpl/cgov-digital-platform.git` to let the local repo know about the original source. (This will allow you to refresh your local develop from the original source)
+   2. Run `git remote set-url --push upstream DISABLE` to protect you from accidentally pushing anything to the nciocpl repo
+   3. Run `git fetch upstream` to pulldown the references for all of the upstream branches 
 4. Open a command prompt
    1. Outside the container run the following commands:
       1. `composer cgov-init`
