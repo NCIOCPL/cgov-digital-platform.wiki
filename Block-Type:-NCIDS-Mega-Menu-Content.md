@@ -1,5 +1,3 @@
->**_NOTE:_** ❗❗This is a proposed change to be implemented in https://github.com/NCIOCPL/cgov-digital-platform/issues/3322. This is not part of the system at this type.❗❗
-
 ## NCIDS Mega Menu Content
 This is a reusable block that holds YAML for a navigation item's NCIDS Mega Menu. 
 
