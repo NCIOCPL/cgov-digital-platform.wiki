@@ -6,20 +6,20 @@ Also the order of precedence (currently its page on site, file on site, redirect
 * This means that if you Archive a page, you need to change the URL (add `-old` to the pretty URL) first, archive the page, then create the new redirect.  
 
 ### Adding a Redirect Directly in Drupal 
-* If you are archiving a page (rather than deleting it from the CMS), you first need to change the URL before you archive the page and create the new redirect (see order of precedence note above)
 * Manually create redirect(s) in the system. This is best for adding a small number of redirects. 
 * Once published, the redirect should work immediately (note there's an outstanding bug ([#2745](https://github.com/NCIOCPL/cgov-digital-platform/issues/2745)) for redirects not working because 404s are cached)
-* Under Configuration > Search and metadata > URL redirects > Add redirect
-* '**Path**' 
-  * Must be a node within the CMS
-  * Enter the path of the URL starting after `www.cancer.gov/` for English and after `www.cancer.gov/espanol/` for Spanish (i.e., do not include `espanol` in the path here for Spanish redirects)
-  * Do not include forward slash [ / ] when entering the path in this field
-* '**To**'
-  * If a page within the CMS is moved to another section of the site, begin typing the Page Title in this field and select it from the dropdown 
-    * If the content has a translation, either the English or the Spanish title may appear, depending on if you have come into the CMS from an English or Spanish page (and see `www-cms.cancer.gov/espanol/admin`...). You can select whichever appears - the language dropdown is what will determine the redirect. 
-  * If you need to redirect to a page not on Cancer.gov (i.e., an external URL), enter the full URL in this field, starting with _https://_
-* Keep as 301 permanent redirect
-* Select the language for your redirect from the dropdown
+1. If you are archiving a page (rather than deleting it from the CMS), you first need to change the URL before you archive the page and create the new redirect (see order of precedence note above)
+1. Under Configuration > Search and metadata > URL redirects > Add redirect
+1. '**Path**' 
+    * Must be a node within the CMS
+    * Enter the path of the URL starting after `www.cancer.gov/` for English and after `www.cancer.gov/espanol/` for Spanish (i.e., do not include `espanol` in the path here for Spanish redirects)
+    * Do not include forward slash [ / ] when entering the path in this field
+1. '**To**' 
+   * If a page within the CMS is moved to another section of the site, begin typing the Page Title in this field and select it from the dropdown 
+   * If the content has a translation, either the English or the Spanish title may appear, depending on if you have come into the CMS from an English or Spanish page (and see `www-cms.cancer.gov/espanol/admin`...). You can select whichever appears - the language dropdown is what will determine the redirect. 
+   * If you need to redirect to a page not on Cancer.gov (i.e., an external URL), enter the full URL in this field, starting with _https://_
+1. Keep as 301 permanent redirect
+1. Select the language for your redirect from the dropdown
 
 ### Redirect Import Manager
 * Use this when you have many redirects, too many to manually enter one by one. These redirects do not begin working right away; they take a bit of time to redirect (one-a few hours) 
