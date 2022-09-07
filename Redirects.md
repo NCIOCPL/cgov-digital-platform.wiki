@@ -6,6 +6,7 @@ Also the order of precedence (currently its page on site, file on site, redirect
 * This means that if you Archive a page, you need to change the URL (add `-old` to the pretty URL) first, archive the page, then create the new redirect.  
 
 ### Adding a Redirect Directly in Drupal 
+* If you are archiving a page (rather than deleting it from the CMS), you first need to change the URL before you archive the page and create the new redirect (see order of precedence note above)
 * Manually create redirect(s) in the system. This is best for adding a small number of redirects. 
 * Once published, the redirect should work immediately (note there's an outstanding bug ([#2745](https://github.com/NCIOCPL/cgov-digital-platform/issues/2745)) for redirects not working because 404s are cached)
 * Under Configuration > Search and metadata > URL redirects > Add redirect
