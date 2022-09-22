@@ -9,6 +9,36 @@ Content paragraphs go inside container paragraphs. [Blocks](Block-Types) can als
 | [Links](Paragraph-Type-Links)             | Internal, External, Media      | Lists, Related Resources Field, <br />CTHP More Info Field, Cancer Research Pages |
 | [Cards](paragraph-type-cards)             | Internal, External, Multimedia | Card Rows, Body                                              |
 
+## NCIDS Home & Landing Page Components
+| Bundle | Variations/Templates |
+| ------ | ---------- |
+| [Hero](paragraph-type-ncids-hero) | N/A |
+| [Promo Block](paragraph-type-ncids-call-to-action) | ??? |
+| [Call to Action Strip](paragraph-type-ncids-call-to-action-strip) | |
+| [Audience Guide Card Row](paragraph-type-ncids-audience-guide-card-row) | |
+| [Guide Card Row](paragraph-type-ncids-guide-card-row) | |
+| [Feature Card Row](paragraph-type-ncids-feature-card-row) | |
+| [Thumbnail Card Row](paragraph-type-ncids-thumbnail-card-row) | |
+| [Inline Video](paragraph-type-ncids-inline-video)| |
+| [Factoid](paragraph-type-ncids-factoid)| |
+| [Quote](paragraph-type-ncids-quote)| |
+| [Content Grid](paragraph-type-ncids-content-grid)| |
+| Alternating Guide Card ||
+| Full-Width Promo Block ||
+| No-Image Promo Block ||
+
+### NCIDS Supporting Contents
+| Bundle | Variations |
+| ------ | ---------- |
+| [Call to Action](paragraph-type-ncids-call-to-action) | Internal, External, Media |
+| [Guide Card](paragraph-type-ncids-guide-card) | |
+| [Audience Guide Card](paragraph-type-ncids-audience-guide-card) | |
+| [Feature Card](paragraph-type-ncids-feature-card) | Internal, External, Media |
+| [Multi-link Feature Card](paragraph-type-ncids-multi-link-feature-card) | Internal, External, Media |
+| [Thumbnail Card](paragraph-type-ncids-feature-card) | Internal, External, Media |
+
+
+
 ## Containers
 
 | Bundle                                                       | Variations/Templates            | Uses                            |
