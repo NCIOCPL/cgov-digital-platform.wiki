@@ -30,3 +30,15 @@ _ This is a set of headings for each of the local fields _
 _This is the order that content editors should see the fields_
 * _Field 1_
 * _Field 2_
+
+---
+
+## Field Type Templates
+
+### Text (Plain)
+This is a plain text field with nothing special.
+- **Max Length**: _The maximum length for the text_
+
+### Image -- TBD
+
+
