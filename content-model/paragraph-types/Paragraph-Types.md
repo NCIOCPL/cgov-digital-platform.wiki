@@ -19,7 +19,6 @@ Content paragraphs go inside container paragraphs. [Blocks](Block-Types) can als
 | [Call to Action Strip](paragraph-type-ncids-call-to-action-strip) | N/A |
 | [Audience Guide Card Row](paragraph-type-ncids-audience-guide-card-row) | N/A |
 | [Guide Card Row](paragraph-type-ncids-guide-card-row) | |
-| [Alternating Guide Card](paragraph-type-ncids-alternating-guide-card) | |
 | [Feature Card Row](paragraph-type-ncids-feature-card-row) | |
 | [Thumbnail Card Row](paragraph-type-ncids-thumbnail-card-row) | |
 | [Inline Video](paragraph-type-ncids-inline-video)| |
