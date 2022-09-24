@@ -12,7 +12,7 @@ Call to Action Strip components can be placed:
 * **Machine-readable Name:** ncids_call_to_action_strip
 * **Description:** NCIDS Call to Action Strip Component for Home and Landing Pages
 
-### Call to Action Items
+### Call to Action Items Allowed Paragraphs
 * [Internal Call to Action](https://github.com/NCIOCPL/cgov-digital-platform/wiki/paragraph-type-ncids-call-to-action#internal-call-to-action)
 * [External Call to Action](https://github.com/NCIOCPL/cgov-digital-platform/wiki/paragraph-type-ncids-call-to-action#external-call-to-action)
 * [Media Call to Action](https://github.com/NCIOCPL/cgov-digital-platform/wiki/paragraph-type-ncids-call-to-action#media-call-to-action)
