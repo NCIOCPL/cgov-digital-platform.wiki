@@ -1,4 +1,4 @@
->**_NOTE:_** ❗❗This is a proposed change to be implemented in https://github.com/NCIOCPL/cgov-digital-platform/issues/XXX. This is not part of the system at this time.❗❗
+>**_NOTE:_** ❗❗This is a proposed change to be implemented in [Story: Build NCIDS Hero](https://github.com/NCIOCPL/cgov-digital-platform/issues/3488). This is not part of the system at this time.❗❗
 
 A NCIDS Hero component, which includes an image, tagline, and optional primary and secondary calls to action (latter is call to action strip).
 
