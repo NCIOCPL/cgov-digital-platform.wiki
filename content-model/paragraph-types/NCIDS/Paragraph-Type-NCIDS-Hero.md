@@ -1,6 +1,6 @@
 >**_NOTE:_** ❗❗This is a proposed change to be implemented in https://github.com/NCIOCPL/cgov-digital-platform/issues/XXX. This is not part of the system at this time.❗❗
 
-A NCIDS Hero component, which includes an image, tagline, and optional primary call to action and secondary calls to action.
+A NCIDS Hero component, which includes an image, tagline, and optional primary and secondary calls to action (latter is call to action strip).
 
 ## Properties
 
@@ -14,41 +14,72 @@ A NCIDS Hero component, which includes an image, tagline, and optional primary c
 - Hero with Primary Call to Action 
 - Hero with Primary and Secondary Calls to Action
 
-
 ## Fields
-- field_desktop_hero
-- field_mobile_hero
-- field_tablet_hero
-- field_tagline
-- field_primary_call_to_action
-- field_secondary_calls_to_action
-- 
 
-### Desktop Hero Image
-Use existing [Desktop Banner](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-Hero-Banner#desktop-banner) field.
+### NCIDS Desktop Hero Image
+* **Field Name:** field_desktop_hero
+* **Label:** Desktop Hero Image
+* **Type:** image
+  * Allow alt field
+  * Disable Title field
+  * Display should just be original image
+* **Required:** Yes
+* **Tooltip Text:** The desktop image for the NCIDS Hero component
+* **Cardinality:** 1
+* **Translatable:** No
 
-### Mobile Hero Image
-Use existing [Mobile Banner](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-Hero-Banner#mobile-banner) field.
-NOTE: This field will be required on this paragraph type.
+_NOTE:_ Should we reuse this existing field_desktop_hero field from [Hero Banner](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-Hero-Banner#desktop-banner)?
 
-### Tablet Hero Image
-Use existing [Desktop Banner](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-Hero-Banner#tablet-banner) field.
-NOTE: This field will be required on this paragraph type.
+### NCIDS Mobile Hero Image
+* **Field Name:** field_mobile_hero
+* **Label:** Mobile Hero Image
+* **Type:** image
+  * Allow alt field
+  * Disable Title field
+  * Display should just be original image
+* **Required:** no
+* **Tooltip Text:** The tablet image for the NCIDS Hero component
+* **Cardinality:** 1
+* **Translatable:** No
+
+_NOTE:_ Should we reuse this existing field_mobile_hero field from [Hero Banner](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-Hero-Banner#mobile-banner)?
+
+### NCIDS Tablet Hero Image
+* **Field Name:** field_tablet_hero
+* **Label:** Tablet Hero Image
+* **Type:** image
+  * Allow alt field
+  * Disable Title field
+  * Display should just be original image
+* **Required:** Yes
+* **Tooltip Text:** The tablet image for the NCIDS Hero component
+* **Cardinality:** 1
+* **Translatable:** No
+
+_NOTE:_ Should we reuse this existing field_tablet_hero field from [Hero Banner](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-Hero-Banner#tablet-banner)?
 
 ### Tagline
-Use existing [Tagline](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-Hero-Banner#tagline) field.
+
+* **Field Name:** field_tagline
+* **Label:** Tagline
+* **Type:** text (plain)
+* **Required:** yes
+* **Max Characters:** 255 
+* **Tooltip Text:** The tagline
+* **Cardinality:** 1
+* **Translatable:** No
 
 ### Primary Call to Action Link
   * **Field Name:** field_primary_call_to_action
   * **Label:** Primary Call to Action Link
   * **Type:** Paragraph
     * **Allowed Types:**
-      * ncids_internal_link
-      * _external_link
-      * cgov_media_link
+      * ncids_internal_call_to_action
+      * ncids_external_call_to_action
+      * ncids_media_call_to_action
   * **Required:** No
   * **Max characters:** N/A
-  * **Tooltip Text:** The primary call to action to display.
+  * **Tooltip Text:** The primary call to action link to display.
   * **Cardinality:** Unlimited
   * **Translatable:** Yes
 
@@ -58,14 +89,14 @@ Use existing [Tagline](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Par
   * **Type:** Paragraph
     * Using Asymmetrical Translation Widget
     * **Allowed Types:**
-      * field_call_to_action_strip
+      * ncids_call_to_action_strip
   * **Required:** No
   * **Max characters:** N/A
   * **Tooltip Text:** The secondary calls to action to display.
   * **Cardinality:** Unlimited
   * **Translatable:** Yes
 
-## Form Display Order
+### Form Display Order
 * Desktop Hero Image
 * Mobile Hero Image
 * Tablet Hero Image
