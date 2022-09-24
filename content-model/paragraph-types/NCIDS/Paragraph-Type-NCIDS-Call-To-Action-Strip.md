@@ -5,7 +5,7 @@ A NCIDS Call to Action Strip component, which includes three calls to action.
 ## Properties
 
 * **Display Name:** NCIDS Call to Action Strip
-* **Machine-readable Name:** field_ncids_call_to_action_strip
+* **Machine-readable Name:** ncids_call_to_action_strip
 * **Description:** NCIDS Call to Action Strip Component for Home and Landing Pages
 
 ### Call to Action Items
