@@ -2,7 +2,9 @@
 
 A NCIDS Call to Action Strip component, which includes three calls to action.
 
-Call to Action Strip components are placed in the [Landing Page Contents field](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Content-Type-Home-&-Landing-Page#landing-page-contents) on Home and Landing Pages with the NCIDS Style, and in the [Secondary Calls to Action field](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-NCIDS-Hero) on NCIDS Hero components.
+Call to Action Strip components can be placed:
+- in the [Landing Page Contents field](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Content-Type-Home-&-Landing-Page#landing-page-contents) on Home and Landing Pages with the NCIDS Style
+- in the [Secondary Calls to Action field](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-NCIDS-Hero) on NCIDS Hero components
 
 ## Properties
 
