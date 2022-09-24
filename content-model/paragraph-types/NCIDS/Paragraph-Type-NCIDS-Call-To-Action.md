@@ -1,6 +1,9 @@
 >**_NOTE:_** ❗❗This is a proposed change to be implemented in [Story: Build NCIDS Call to Action Strip](https://github.com/NCIOCPL/cgov-digital-platform/issues/3487). This is not part of the system at this time.❗❗
 
-Calls to Action are placed inside of [Primary Call to Action field](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-NCIDS-Hero#primary-call-to-action-link) in NCIDS Hero components, [NCIDS Call to Action Strip components](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-NCIDS-Call-To-Action-Strip), and [NCIDS Alternating Promo Block components](https://github.com/NCIOCPL/cgov-digital-platform/wiki/paragraph-type-ncids-alternating-promo-block).
+Calls to Action can be placed:
+- in the [Primary Call to Action field](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-NCIDS-Hero#primary-call-to-action-link) in NCIDS Hero components
+- in [Call to Action Items field](https://github.com/NCIOCPL/cgov-digital-platform/wiki/paragraph-type-ncids-call-to-action-strip#call-to-action-items) in NCIDS Call to Action Strip components
+- in [NCIDS Alternating Promo Block components](https://github.com/NCIOCPL/cgov-digital-platform/wiki/paragraph-type-ncids-alternating-promo-block).
 
 (**NOTE**: More will be added here as MVP2 components get requirements).
 
