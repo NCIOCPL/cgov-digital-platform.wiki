@@ -15,6 +15,19 @@ A NCIDS Call to Action Strip component, which includes three calls to action.
 
 ## Fields
 
+### Call to Action Strip Theme
+
+- **Field Name:** field_call_to_action_strip_theme
+- **Label:** Call to Action Strip Theme
+- **Type:** Dropdown
+    - Dark
+    - Light
+- **Required:** Yes
+- **Max characters:** N/A
+- **Tooltip Text:** Changes the background color of the call to action strip.
+- **Cardinality:** 1
+- **Translatable:** No
+
 ### Call to Action Items
   * **Field Name:** field_call_to_action_items
   * **Label:** Call to Action Items
@@ -29,3 +42,7 @@ A NCIDS Call to Action Strip component, which includes three calls to action.
   * **Tooltip Text:** Call to action items for the NCIDS Call to Action Strip.
   * **Cardinality:** Unlimited
   * **Translatable:** Yes
+
+### Form Display
+- Call to Action Strip Theme
+- Call to Action Items
