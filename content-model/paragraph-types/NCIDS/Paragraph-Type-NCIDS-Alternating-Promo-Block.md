@@ -69,7 +69,7 @@ NCIDS Alternating Promo Blocks are placed inside of the [Landing Page Contents f
 * **Translatable:** No
 
 ### Call to Action Link
-  * **Field Name:** field_primary_call_to_action_link
+  * **Field Name:** field_primary_call_to_action_link (_existing field, if NCIDS Hero is created first_)
   * **Label:** Call to Action Link
   * **Type:** Paragraph
     * **Allowed Types:**
