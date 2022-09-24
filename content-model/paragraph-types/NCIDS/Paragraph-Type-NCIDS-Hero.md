@@ -62,7 +62,7 @@ _NOTE:_ Should we reuse this existing field_tablet_hero field from [Hero Banner]
 
 ### Tagline
 
-* **Field Name:** field_tagline
+* **Field Name:** field_tagline (_existing field_)
 * **Label:** Tagline
 * **Type:** text (plain)
 * **Required:** yes
@@ -72,7 +72,7 @@ _NOTE:_ Should we reuse this existing field_tablet_hero field from [Hero Banner]
 * **Translatable:** No
 
 ### Primary Call to Action Link
-  * **Field Name:** field_primary_call_to_action
+  * **Field Name:** field_primary_call_to_action_link (_existing field, if NCIDS Alternating Promo Block is created first_)
   * **Label:** Primary Call to Action Link
   * **Type:** Paragraph
     * **Allowed Types:**
