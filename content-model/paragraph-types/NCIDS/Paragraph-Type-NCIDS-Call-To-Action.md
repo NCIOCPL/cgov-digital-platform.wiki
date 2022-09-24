@@ -1,6 +1,6 @@
 >**_NOTE:_** ❗❗This is a proposed change to be implemented in https://github.com/NCIOCPL/cgov-digital-platform/issues/XXX. This is not part of the system at this time.❗❗
 
-Calls to Action are placed inside of [NCIDS Primary Call to Action](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-NCIDS-Hero#primary-call-to-action-link), [NCIDS Call to Action Strip] (https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-NCIDS-Call-To-Action-Strip), and [NCIDS Alternating Promo Block](https://github.com/NCIOCPL/cgov-digital-platform/wiki/paragraph-type-ncids-alternating-promo-block).
+Calls to Action are placed inside of [NCIDS Primary Call to Action](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-NCIDS-Hero#primary-call-to-action-link), [NCIDS Call to Action Strip](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-NCIDS-Call-To-Action-Strip), and [NCIDS Alternating Promo Block](https://github.com/NCIOCPL/cgov-digital-platform/wiki/paragraph-type-ncids-alternating-promo-block).
 
 (**NOTE**: More will be added here as MVP2 components get requirements).
 
