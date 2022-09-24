@@ -38,13 +38,13 @@ NOTE: This field will be required on this paragraph type.
 ### Tagline
 Use existing [Tagline](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-Hero-Banner#tagline) field.
 
-### Primary Call to Action
+### Primary Call to Action Link
   * **Field Name:** field_primary_call_to_action
-  * **Label:** Primary Call to Action
+  * **Label:** Primary Call to Action Link
   * **Type:** Paragraph
     * **Allowed Types:**
-      * cgov_internal_link
-      * cgov_external_link
+      * ncids_internal_link
+      * _external_link
       * cgov_media_link
   * **Required:** No
   * **Max characters:** N/A
