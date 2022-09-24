@@ -2,6 +2,8 @@
 
 A NCIDS Hero component, which includes an image, tagline, and optional primary and secondary calls to action (latter is call to action strip).
 
+NCIDS Heros are placed inside of the [Landing Page Contents field](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Content-Type-Home-&-Landing-Page#landing-page-contents).
+
 ## Properties
 
 * **Display Name:** NCIDS Hero
