@@ -50,27 +50,42 @@ NCIDS Alternating Promo Blocks are placed inside of the [Landing Page Contents f
 * **Cardinality:** 1
 * **Translatable:** Yes
 
-### Promo Block Heading
+### Heading
 * **Field Name:** field_container_heading (_existing field_)
-* **Label:** Promo Block Heading
+* **Label:** Heading
 * **Type:** text plain, string
 * **Required:** No
 * **Tooltip Text:** Heading for the NCIDS Promo Block component.
 * **Cardinality:** 1
 * **Translatable:** No
 
-### Promo Block Description
+### Description
 * **Field Name:** field_container_description
-* **Label:** Promo Block Description
+* **Label:** Description
 * **Type:** text plain, long
 * **Required:** no
 * **Tooltip Text:** Description for the NCIDS Promo Block component.
 * **Cardinality:** 1
 * **Translatable:** No
 
+### Call to Action Link
+  * **Field Name:** field_primary_call_to_action_link
+  * **Label:** Call to Action Link
+  * **Type:** Paragraph
+    * **Allowed Types:**
+      * ncids_internal_call_to_action
+      * ncids_external_call_to_action
+      * ncids_media_call_to_action
+  * **Required:** No
+  * **Max characters:** N/A
+  * **Tooltip Text:** The primary call to action link to display.
+  * **Cardinality:** Unlimited
+  * **Translatable:** Yes
+
 ### Form Display Order
 * Promo Block Theme
 * Image Position
 * Alternating Promo Block Image
-* Promo Block Heading
-* Promo Block Description
+* Heading
+* Description
+* Call to Action Link
