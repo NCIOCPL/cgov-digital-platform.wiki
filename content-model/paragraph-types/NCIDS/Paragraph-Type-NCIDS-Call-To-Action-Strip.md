@@ -1,1 +1,31 @@
 >**_NOTE:_** ❗❗This is a proposed change to be implemented in https://github.com/NCIOCPL/cgov-digital-platform/issues/XXX. This is not part of the system at this time.❗❗
+
+A NCIDS Call to Action Strip component, which includes three calls to action.
+
+## Properties
+
+* **Display Name:** NCIDS Call to Action Strip
+* **Machine-readable Name:** field_ncids_call_to_action_strip
+* **Description:** NCIDS Call to Action Strip Component for Home and Landing Pages
+
+### Call to Action Items
+* [Internal Call to Action](https://github.com/NCIOCPL/cgov-digital-platform/wiki/paragraph-type-ncids-call-to-action#internal-call-to-action)
+* [External Call to Action](https://github.com/NCIOCPL/cgov-digital-platform/wiki/paragraph-type-ncids-call-to-action#external-call-to-action)
+* [Media Call to Action](https://github.com/NCIOCPL/cgov-digital-platform/wiki/paragraph-type-ncids-call-to-action#media-call-to-action)
+
+## Fields
+
+### Call to Action Items
+  * **Field Name:** field_call_to_action_items
+  * **Label:** Call to Action Items
+  * **Type:** Paragraphs
+    * Using Asymmetrical Translation Widget
+    * **Allowed Types:**
+      * ncids_internal_call_to_action
+      * ncids_external_call_to_action
+      * ncids_media_call_to_action
+  * **Required:** Yes
+  * **Max characters:** N/A
+  * **Tooltip Text:** Call to action items for the NCIDS Call to Action Strip.
+  * **Cardinality:** Unlimited
+  * **Translatable:** Yes
