@@ -1,11 +1,11 @@
 >**_NOTE:_** ❗❗This is a proposed change to be implemented in [Story: Build NCIDS Audience Guide Card Row](https://github.com/NCIOCPL/cgov-digital-platform/issues/3489). This is not part of the system at this time.❗❗
 
-A NCIDS Audience Guide Card Row component, which displays two [Audience Guide Cards](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-NCIDS-Audience-Guide-Card).
+A NCIDS Audience Guide Card Row component, which displays two [NCIDS Audience Guide Cards](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-NCIDS-Audience-Guide-Card).
 
 NCIDS Audience Guide Card Rows are placed inside of the [Landing Page Contents field](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Content-Type-Home-&-Landing-Page#landing-page-contents) of Home and Landing pages with the NCIDS Style.
-## Properties
 
-* **Display Name:** Audience Guide Card Row
+## Properties
+* **Display Name:** NCIDS Audience Guide Card Row
 * **Machine-readable Name:** ncids_audience_guide_card_row
 * **Description:** NCIDS Audience Guide Card Row Component for Home and Landing Pages
 
