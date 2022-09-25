@@ -93,8 +93,8 @@ This is used for the multimedia card.
 ### Local Fields
 
 #### Featured Media
-z8**Field Name:** field_featured_media (_existing field_)
-**Label:** Featured Media
+* **Field Name:** field_featured_media (_existing field_)
+* **Label:** Featured Media
 * **Type:**  Entity Reference
 * Use Content Browser
 * **Allowed Types:**
