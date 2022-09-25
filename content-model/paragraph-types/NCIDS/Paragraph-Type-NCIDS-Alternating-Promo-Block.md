@@ -1,6 +1,6 @@
 >**_NOTE:_** ❗❗This is a proposed change to be implemented in [Story: Build NCIDS Alternating Promo Block with Dark Text Box](https://github.com/NCIOCPL/cgov-digital-platform/issues/3490). This is not part of the system at this time.❗❗
 
-A NCIDS Alternating Promo Block component, which includes an image, title, description, and [call to action](https://github.com/NCIOCPL/cgov-digital-platform/wiki/paragraph-type-ncids-call-to-action).
+A NCIDS Alternating Promo Block component, which includes an image, title, description, and [NCIDS Call to Action](https://github.com/NCIOCPL/cgov-digital-platform/wiki/paragraph-type-ncids-call-to-action).
 
 NCIDS Alternating Promo Blocks are placed inside of the [Landing Page Contents field](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Content-Type-Home-&-Landing-Page#landing-page-contents) of Home and Landing pages with the NCIDS Style.
 
