@@ -22,6 +22,3 @@
 * **Tooltip Text:** 
 * **Cardinality:** 1
 * **Translatable:** No
-
-#### Form Display
-- Featured Video
