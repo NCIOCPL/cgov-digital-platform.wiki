@@ -1,6 +1,8 @@
->**_NOTE:_** ❗❗This is a proposed change to be implemented in https://github.com/NCIOCPL/cgov-digital-platform/issues/XXX. This is not part of the system at this time.❗❗
+>**_NOTE:_** ❗❗This is a proposed change to be implemented in [Story: Create NCIDS Audience Guide Card Row](https://github.com/NCIOCPL/cgov-digital-platform/issues/3489). This is not part of the system at this time.❗❗
 
-NCIDS Audience Guide Card can be used within NCIDS Audience Guide Card Rows.
+A NCIDS Audience Guide Card component, which includes heading, image, description, and list of links.
+
+NCIDS Audience Guide Card can be placed in the [Cards field](https://github.com/NCIOCPL/cgov-digital-platform/wiki/paragraph-type-ncids-audience-guide-card-row#cards) on a NCIDS Audience Guide Card Row.
 
 ## Properties
 - **Display Name:** NCIDS Audience Guide Card
