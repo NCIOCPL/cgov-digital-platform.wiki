@@ -28,7 +28,7 @@ There are three types of links:
 
 **Internal Link**
 
-- **Field Name:** field_media_link :question::question::question:
+- **Field Name:** field_internal_link
 - **Label:** Link
 - **Type**: Entity Reference to Content :question::question::question:
   - Field Widget: Entity Browser field
@@ -63,9 +63,9 @@ There are three types of links:
 
 - **Field Name:** field_external_link :question::question::question::question:
 - **Label:** Link
-- **Type**: URL field :question::question::question::question:
+- **Type**: Text field
 - **Required:** Yes
-- **Tooltip Text:** Start typing the title of a piece of content to select it. You can also enter an internal path such as */node/add* or an external URL such as *http://example.com*. Enter *<front>* to link to the front page.  [IS THIS RIGHT? WHY WOULD YOU TYPE AHEAD FOR THIS?]
+- **Tooltip Text:** 
 -  **Cardinality:** 1
 - **Translatable:** :question::question:
 
