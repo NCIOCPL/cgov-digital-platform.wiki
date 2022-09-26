@@ -26,9 +26,9 @@ There are three types of call to action:
 ### Local Fields
 
 #### Internal Call to Action Link
-- **Field Name:** field_internal_call_to_action_link :question::question::question:
+- **Field Name:** field_internal_link
 - **Label:** Link
-- **Type**: Entity Reference to Content :question::question::question:
+- **Type**: Entity Reference to Content
   - Field Widget: Entity Browser field
 - Selection Display: Rendered Entity using `Entity Browser Selected Entity`
 - **Required:** Yes
@@ -78,7 +78,7 @@ _NOTE_: Should we reuse the existing field_button_alt field from [Borderless Ful
 
 #### External Call to Action Link
 
-- **Field Name:** field_external_call_to_action_link
+- **Field Name:** field_external_link
 - **Label:** Link
 - **Type**: Text (plain)
 - **Required:** Yes
