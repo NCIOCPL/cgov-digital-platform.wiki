@@ -47,7 +47,6 @@ There are three types of links:
 
 
 ## External Link
-
 - **Display Name:** External Link
 - **Machine-readable Name:** cgov_external_link
 - **Description:** Link to external content
@@ -55,13 +54,14 @@ There are three types of links:
 
 ### Common Fields
 
-- [Promotional Image](Common-Fields#promotional-image) 
+- [Override Title](Common-Fields#override-title)
+- [Override Description](Common-Fields#override-description)
+- [Override Promotional Image](Common-Fields#override-promotional-image)
 
 ### Local Fields
 
 #### Link
-
-- **Field Name:** field_external_link :question::question::question::question:
+- **Field Name:** field_external_link
 - **Label:** Link
 - **Type**: Text field
 - **Required:** Yes
@@ -69,30 +69,7 @@ There are three types of links:
 -  **Cardinality:** 1
 - **Translatable:** :question::question:
 
-#### Title
-
-- **Field Name:** :question::question::question:
-- **Label:** Title 
-- **Type**: Plain text 
-- **Required:** Yes
-- **Max characters:** :question::question::question:
-- **Tooltip Text:** None
-- **Cardinality:** 1 
-- **Translatable:** :question::question::question:
-
-#### List Description
-
-- **Field Name:** :question::question:
-- **Label:** List Description 
-- **Type**: Plain text 
-- **Required:** No
-- **Max characters:** :question::question::question:
-- **Tooltip Text:** Description used in lists.
-- **Cardinality:** 1 
-- **Translatable:** :question::question::question:
-
 ### Form Display
-
 - Link
 - Title 
 - List Description 
