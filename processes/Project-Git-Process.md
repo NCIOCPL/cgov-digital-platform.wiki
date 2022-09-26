@@ -1,5 +1,4 @@
 # High-level overview of our git process
-* Developers work off their forks of the repository and submit pull requests to add thier code.
 * One Git Issue per commit - no multi-fixes in the same commit.
 * The commit message should follow the format of `(#<ISSUENUM>) Descriptive Message`.
   * Descriptive multiline comments are appreciated as well.
@@ -22,9 +21,8 @@ We will follow the [git-flow](https://nvie.com/posts/a-successful-git-branching-
    * `feature/short-name` branches can be created for more complex work that may encompass multiple tickets, and be worked on by multiple developers. For example implementing a new complex modules (e.g. an app module like Clinical Trials Search) can be done here and merged into develop when complete.     
    * `hotfix/vX.Y.Z` branches are created from master and are for pressing hot fixes.
 
-1. **All development should be done against a fork of the repo** See [Working with your Fork](Working-with-your-Fork) below. 
-1. Developers will create `ticket/num-short-name` branches (**in their fork**) to implement their tickets
-      * This branch should created off of a **upstream** `develop`, `release/vX.Y.Z`, `hotfix/vX.Y.Z` or `feature/short-name` branch in their fork
+1. Developers will create `ticket/num-short-name` branches to implement their tickets
+      * This branch should created off of a **upstream** `develop`, `release/vX.Y.Z`, `hotfix/vX.Y.Z` or `feature/short-name` 
       * **One GitHub Issue (ticket), per branch please**
         * Similarly, one commit per GitHub Issue.
         * This allows all the related changes to appear together in the code history.
@@ -45,13 +43,3 @@ We will follow the [git-flow](https://nvie.com/posts/a-successful-git-branching-
    * A PR **_MUST_** be up to date before it will be accepted. This is to ensure that it will build successfully.
 1. If all conditions are met, a GitHub administrator will use the github "Rebase and Merge" option to pull the PR.
 
-# Working with your Fork
-## Setting it up
-1. Fork through the GitHub interface
-   1. Go to the repository's home page.
-   2. Click the "Fork" button in the upper right corner.
-   3. If prompted, choose your user account as the fork's destination.
-2. Clone your fork locally
-3. Set the upstream remote:
-   * Run `git remote add upstream https://github.com/nciocpl/cgov-digital-platform.git` to let the local repo know about the original source. (This will allow you to refresh your local develop from the original source)
-   * Run `git remote set-url --push upstream DISABLE` to protect you from accidentally pushing anything to the nciocpl repo
