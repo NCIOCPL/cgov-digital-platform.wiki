@@ -114,12 +114,7 @@ NOTES:
 2. You only need a token that can read packages. However, `npm login` requires more than that. So either document the token creation for just read and how to edit the .npmrc directly, OR, document the token for login. This is the local machine's .npmrc, so if you work on other projects you will need the read-write one.
 
 ## 3. Get your Drupal Site Up and Running
-1. Create a fork of this repo
-2. Clone your new fork
-3. Set the upstream remote:
-   1. Run `git remote add upstream https://github.com/nciocpl/cgov-digital-platform.git` to let the local repo know about the original source. (This will allow you to refresh your local develop from the original source)
-   2. Run `git remote set-url --push upstream DISABLE` to protect you from accidentally pushing anything to the nciocpl repo
-   3. Run `git fetch upstream` to pulldown the references for all of the upstream branches 
+1. Clone this repo
 4. Open a command prompt
    1. Outside the container run the following commands:
       1. `composer cgov-init`
