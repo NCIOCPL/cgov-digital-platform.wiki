@@ -31,5 +31,5 @@ NCIDS Feature Card Rows are placed inside of the [Landing Page Contents field](h
 * **Required:** No
 * **Max characters:** N/A
 * **Tooltip Text:** The NCIDS Feature Cards for this card container.
-* **Cardinality:** 2
+* **Cardinality:** 3
 * **Translatable:** No
