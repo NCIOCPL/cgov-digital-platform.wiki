@@ -54,7 +54,8 @@ Here's where to start when you get your Mac. (Right now, that is all we support.
 6. Install PHP
    1. Run `brew install php@7.4`
       * NOTE: For Mac devs: The recent upgrade to Monterey removes php.  Run the following:
-      ```brew install php@7.4 brew-php-switcher
+      ```
+         brew install php@7.4 brew-php-switcher
          brew link php@7.4
       ```
    2. Follow any additional instructions on the screen. Depending on the version of MacOS and whatnot, you may have an older version pre-installed. In these cases brew will not usually replace the version of php, so you may need to add the PHP 7.4 version into your path ahead of everything else.
