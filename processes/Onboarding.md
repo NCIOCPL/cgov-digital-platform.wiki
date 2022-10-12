@@ -53,6 +53,10 @@ Here's where to start when you get your Mac. (Right now, that is all we support.
            * NOTE: The CGDP with the default content **will fit** in the default image size with a few other docker images.
 6. Install PHP
    1. Run `brew install php@7.4`
+      * NOTE: For Mac devs: The recent upgrade to Monterey removes php.  Run the following:
+      ```brew install php@7.4 brew-php-switcher
+         brew link php@7.4
+      ```
    2. Follow any additional instructions on the screen. Depending on the version of MacOS and whatnot, you may have an older version pre-installed. In these cases brew will not usually replace the version of php, so you may need to add the PHP 7.4 version into your path ahead of everything else.
    3. Edit `/usr/local/etc/php/7.4/php.ini` and set `memory_limit = -1`
       * This removes any memory limits, which `composer install` usually hits.
@@ -108,7 +112,6 @@ Here's where to start when you get your Mac. (Right now, that is all we support.
    1. Generate a Personal Access Token(PAT) for use as your password for logging in.  Follow github's documentation for [creating a personal access token](https://docs.github.com/en/enterprise-server@3.4/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token).  Create your PAT with the **repo** scope checked. (If you work on other projects you may need other permissions which you should add at this time, such as  **write:packages** + **read:packages** if you will be publishing packages)
    2. Login using `npm login --scope=@NCIOCPL --registry=https://npm.pkg.github.com/`.  Use your PAT as the password and enter the email associated with your github account to complete login.
 
-TBD @arcepaul to document
 NOTES:
 1. You build with node inside the container only. Installing it is only to get a .npmrc
 2. You only need a token that can read packages. However, `npm login` requires more than that. So either document the token creation for just read and how to edit the .npmrc directly, OR, document the token for login. This is the local machine's .npmrc, so if you work on other projects you will need the read-write one.
