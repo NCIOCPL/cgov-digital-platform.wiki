@@ -13,7 +13,7 @@ Content paragraphs go inside container paragraphs. [Blocks](Block-Types) can als
 | Bundle | Variations |
 | ------ | ---------- |
 | [Hero](paragraph-type-ncids-hero) | Dark or Light Theme |
-| [Alternating Promo Block](paragraph-type-ncids-alternating-promo-block) | Dark or Light Theme |
+| [Alternating Promo Block](paragraph-type-ncids-alternating-promo-block) | Internal, External<br />Dark or Light Theme |
 | [Full-Width Image Promo Block](paragraph-type-ncids-full-width-image-promo-block) ||
 | [No Image Promo Block](paragraph-type-ncids-no-image-promo-block) ||
 | [Call to Action Strip](paragraph-type-ncids-call-to-action-strip) | Dark or Light Theme |
