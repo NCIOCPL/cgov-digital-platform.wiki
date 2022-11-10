@@ -44,7 +44,7 @@ Call to Action Strip components can be placed:
   * **Required:** Yes
   * **Max characters:** N/A
   * **Tooltip Text:** Call to action items for the NCIDS Call to Action Strip.
-  * **Cardinality:** Unlimited
+  * **Cardinality:** 3
   * **Translatable:** Yes
 
 ### Form Display
