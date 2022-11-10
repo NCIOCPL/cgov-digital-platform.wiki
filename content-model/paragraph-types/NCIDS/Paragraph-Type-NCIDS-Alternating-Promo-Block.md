@@ -79,7 +79,7 @@ Both of these types include a theme, image position, link (internal or external)
 - **Label:** Button Alt Text
 - **Type:** Text (plain)
 - **Required:** No
-- **Max characters:** 125
+- **Max characters:** 255
 - **Tooltip Text:** A description of the link destination for use by screen readers. Suggest using the title of the destination page.
 - **Cardinality:** 1
 - **Translatable:** No
@@ -160,7 +160,7 @@ Both of these types include a theme, image position, link (internal or external)
 - **Label:** Button Alt Text
 - **Type:** Text (plain)
 - **Required:** No
-- **Max characters:** 125
+- **Max characters:** 255
 - **Tooltip Text:** A description of the link destination for use by screen readers. Suggest using the title of the destination page.
 - **Cardinality:** 1
 - **Translatable:** No
