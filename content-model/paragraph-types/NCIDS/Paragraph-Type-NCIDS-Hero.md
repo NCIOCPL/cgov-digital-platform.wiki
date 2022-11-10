@@ -95,7 +95,7 @@ _NOTE:_ Should we reuse this existing field_tablet_hero field from [Hero Banner]
   * **Required:** No
   * **Max characters:** N/A
   * **Tooltip Text:** The supporting calls to action to display.
-  * **Cardinality:** Unlimited
+  * **Cardinality:** 3
   * **Translatable:** Yes
 
 ### Form Display Order
