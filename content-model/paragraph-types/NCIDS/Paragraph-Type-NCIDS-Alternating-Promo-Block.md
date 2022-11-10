@@ -106,7 +106,7 @@ Both of these types include a theme, image position, link (internal or external)
 - [Override Title](Common-Fields#override-title)
   - _NOTE:_ This field is required on external items.
 - [Override Description](Common-Fields#override-description)
-  - _NOTE:_ This field is required on external items.
+  - _NOTE:_ This field is optional on external items.
 - [Override Promotional Image](Common-Fields#override-promotional-image)
   - _NOTE:_ This field is required on external items.
 
