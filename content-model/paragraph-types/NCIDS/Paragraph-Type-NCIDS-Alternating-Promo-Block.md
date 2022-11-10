@@ -24,9 +24,7 @@ Both of these types include a theme, image position, link (internal or external)
 
 ### Common Fields
 - [Override Title](Common-Fields#override-title)
-  - If this isn't set, pull the page title.
 - [Override Description](Common-Fields#override-description)
-  - If this isn't set, pull the list description.
 - [Override Promotional Image](Common-Fields#override-promotional-image)
 
 ### Local Fields
