@@ -57,6 +57,8 @@ NCIDS Audience Guide Card can be placed in the [Cards field](https://github.com/
   * **Cardinality:** 6
   * **Translatable:** Yes
 
+NOTE: If no override title, pull the card title.
+
 ### Form Display
 
 - Heading
