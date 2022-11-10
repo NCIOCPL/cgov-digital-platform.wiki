@@ -85,16 +85,16 @@ _NOTE:_ Should we reuse this existing field_tablet_hero field from [Hero Banner]
   * **Cardinality:** Unlimited
   * **Translatable:** Yes
 
-### Secondary Calls to Action
-  * **Field Name:** field_secondary_calls_to_action
-  * **Label:** Secondary Calls to Action
+### Supporting Calls to Action
+  * **Field Name:** field_supporting_calls_to_action
+  * **Label:** Supporting Calls to Action
   * **Type:** Paragraph
     * Using Asymmetrical Translation Widget
     * **Allowed Types:**
       * ncids_call_to_action_strip
   * **Required:** No
   * **Max characters:** N/A
-  * **Tooltip Text:** The secondary calls to action to display.
+  * **Tooltip Text:** The supporting calls to action to display.
   * **Cardinality:** Unlimited
   * **Translatable:** Yes
 
@@ -104,4 +104,4 @@ _NOTE:_ Should we reuse this existing field_tablet_hero field from [Hero Banner]
 * Tablet Hero Image
 * Tagline
 * Primary Call to Action
-* Secondary Calls to Action
+* Supporting Calls to Action
