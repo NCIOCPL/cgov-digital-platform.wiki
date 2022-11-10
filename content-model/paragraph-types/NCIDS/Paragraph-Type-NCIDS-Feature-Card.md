@@ -20,8 +20,11 @@ There are three different types of cards:
 
 ### Common Fields
 - [Override Card Title](Common-Fields#override-card-title)
+  - Optional
 - [Override Card Description](Common-Fields#override-card-description)
+  - Optional
 - [Override Promotional Image](Common-Fields#override-promotional-image)
+  - Optional
 
 ### Local Fields
 #### Featured Item
@@ -54,9 +57,12 @@ NOTE: This uses the same override fields as Internal Feature Cards to hopefully 
 * **Description:** Featured external content in a card display.
 
 ### Common Fields
-- [Promotional Image](Common-Fields#promotional-image) 
+- [Promotional Image](Common-Fields#promotional-image)
+  - Optional
 - [Override Card Title](Common-Fields#override-card-title)
+  - Required
 - [Override Card Description](Common-Fields#override-card-description)
+  - Optional
 
 ### Local Fields
 #### Featured Item Url
