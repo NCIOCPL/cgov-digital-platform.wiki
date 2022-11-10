@@ -16,6 +16,7 @@ NCIDS Audience Guide Card can be placed in the [Cards field](https://github.com/
 * **Label:** Heading
 * **Type:** text plain, string
 * **Required:** No
+* **Character Limit:** ???
 * **Tooltip Text:** Heading for the NCIDS Audience Guide Card.
 * **Cardinality:** 1
 * **Translatable:** No
@@ -30,6 +31,16 @@ NCIDS Audience Guide Card can be placed in the [Cards field](https://github.com/
 * Tooltip Text: Displays on NCIDS Audience Guide Card components.
 * **Cardinality:** 1
 * **Translatable:** Yes
+
+### Guide Card Description
+* **Field Name:** field_guide_card_description
+* **Label:** Heading
+* **Type:** text plain, string
+* **Required:** Yes
+* **Character Limit:** ???
+* **Tooltip Text:** Description for the NCIDS Audience Guide Card.
+* **Cardinality:** 1
+* **Translatable:** No
 
 ### Guide Card Links
   * **Field Name:** field_list_items
@@ -50,4 +61,5 @@ NCIDS Audience Guide Card can be placed in the [Cards field](https://github.com/
 
 - Heading
 - Audience Guide Card Image
+- Card Description
 - Guide Card Links
