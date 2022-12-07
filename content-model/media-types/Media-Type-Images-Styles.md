@@ -63,14 +63,15 @@ In order for a crop to be added to the image upload, it must be used in a style.
 # NCIDS Image Styles
 
 ## NCIDS Feature Card 16:9
-_FUTURE: This will be implemented as part of [#3690](https://github.com/NCIOCPL/cgov-digital-platform/issues/3690).
+_FUTURE: This will be implemented as part of [#3690](https://github.com/NCIOCPL/cgov-digital-platform/issues/3690)._
 * **Name:** NCIDS Feature Card 16:9
 * **Machine Name:** cgov_featured_16x9
 * **Effects:**
   * Manual Crop using *[16x9](Media-Type-Images-Crops#16x9)* crop
-  * Scale width 700
+  * Scale width ???
 
 ## NCIDS Feature Card 4:3
+_FUTURE: This will be implemented as part of [#3691](https://github.com/NCIOCPL/cgov-digital-platform/issues/3691)._
 * **Name:** NCIDS Feature Card 4:3
 * **Machine Name:** cgov_featured_4x3
 * **Effects:**
