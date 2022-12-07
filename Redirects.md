@@ -2,8 +2,15 @@ What types of redirects do we need?
 * Everything is a 301 redirect.
 * Promo URL is needed - Advanced Editors only have access to this
 
-Also the order of precedence (currently its page on site, file on site, redirect map and then promo URL).
-* This means that if you Archive a page, you need to change the URL (add `-old` to the pretty URL) first, archive the page, then create the new redirect.  
+### Order of Precedence for Archived Pages 
+* If you **DELETE** a page from the CMS, no additional action is needed. 
+  * Follow the workflow to archive the page and then you can delete it. 
+* You can **ARCHIVE** a page if the content may need to be resurrected or needs to be kept in the CMS for some specific reason or timeframe. 
+  * Archiving the page removes it from the live site but keeps it in the CMS. Servers can still access the page which interferes with redirects based on the order of precedence (currently its page on site, file on site, redirect map and then promo URL). 
+  * This means that if you archive a page, you need to 
+    1) change the URL first (add `-old` to the pretty URL), 
+    2) archive the page, 
+    3) then create the new redirect.  
 
 ### Adding a Redirect Directly in Drupal 
 * Manually create redirect(s) in the system. This is best for adding a small number of redirects. 
