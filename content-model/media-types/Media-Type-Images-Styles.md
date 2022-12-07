@@ -60,4 +60,21 @@ In order for a crop to be added to the image upload, it must be used in a style.
     * Manual Crop using *[9x16](Media-Type-Images-Crops#9x16)* crop
 
 
+# NCIDS Image Styles
+
+## NCIDS Feature Card 16:9
+* **Name:** NCIDS Feature Card 16:9
+* **Machine Name:** cgov_featured_16x9
+* **Effects:**
+  * Manual Crop using *[16x9](Media-Type-Images-Crops#16x9)* crop
+  * Scale width 700
+
+## NCIDS Feature Card 4:3
+* **Name:** NCIDS Feature Card 4:3
+* **Machine Name:** cgov_featured_4x3
+* **Effects:**
+  * Manual Crop using *[4x3](Media-Type-Images-Crops#4x3)* crop
+  * Scale width ???
+
+
 
