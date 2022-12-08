@@ -30,13 +30,13 @@
 # Configure VSCode
 1. open Visual Studio Code and install PHP Debug (the one created by Felix Becker)
 1. click on the debug symbol in the left sidebar (⇧⌘D)
-1. click on the dropdown in the "Debug" panel in the upper left portion of the application window
-   * If there is a `Listen for XDebug` option:
-     1. Select the `Listen for XDebug` option
-     1. click on the gear icon in the "Debug" panel to bring up `launch.json` for editing
-   * If there is not:
-     1. Select `add configuration`
-     1. Select PHP for the environment type. This will bring up the `launch.json` for editing.
+1. click on "Show all automatic debug configurations" 
+   1. click on "Add Configuration"
+   1. click on "PHP"
+      * A launch.json file should be created for you and the editor should appear
+1. modify the newly created launch.json file to remove all configurations but "Listen for Xdebug". At the time of writing, these are the configurations that needed to be removed:
+   * "Launch currently open script"
+   * "Launch Built-in web server"
 1. edit the `Listen for XDebug` configuration to:
    1. Ensure the port is set to `9000`
    1. set `pathMappings` so that it maps `"/var/www/docroot"` to the location of `docroot` on your host machine
