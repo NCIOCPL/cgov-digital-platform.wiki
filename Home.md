@@ -1,12 +1,12 @@
 Welcome to the cgov-digital-platform wiki!
 
 # Getting Started
-* #### [How Do I Setup My Computer for Development?](Onboarding)
+* #### [How Do I Setup My Computer for Development?](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Onboarding)
 
 # Things you must know
-* #### [Coding Guidelines (Front & Back)](Coding-Standards)
-* #### [What Commands Do I Need To Know](Command-Line-Cheat-Sheet)
-* #### [What to do when creating a content type](SOP-Creating-Content-Types)
+* #### [Coding Guidelines (Front & Back)](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Coding-Standards)
+* #### [What Commands Do I Need To Know](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Command-Line-Cheat-Sheet)
+* #### [What to do when creating a content type](https://github.com/NCIOCPL/cgov-digital-platform/wiki/SOP-Creating-Content-Types)
 
 
 # Tips and Tricks
