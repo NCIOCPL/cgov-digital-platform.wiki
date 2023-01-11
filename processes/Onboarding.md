@@ -33,6 +33,7 @@ Here's where to start when you get your Mac. (Right now, that is all we support.
 4. Install dnsmasq. This will allow http://*.devbox to resolve to your docker container.
    1. `brew install dnsmasq`
    2. `sudo echo 'address=/devbox/127.0.0.1' >> /usr/local/etc/dnsmasq.conf`
+       For Macs with the Apple Silicon (M1 chip) `sudo echo 'address=/devbox/127.0.0.1' >> /opt/homebrew/etc/dnsmasq.conf`
    3. `sudo mkdir -p /etc/resolver`
    4. `echo 'nameserver 127.0.0.1' | sudo tee /etc/resolver/devbox` to setup DNS for the sites
    5. `sudo brew services restart dnsmasq`
