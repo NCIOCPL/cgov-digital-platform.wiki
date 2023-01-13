@@ -54,14 +54,16 @@ Here's where to start when you get your Mac. (Right now, that is all we support.
            * NOTE: The CGDP with the default content **will fit** in the default image size with a few other docker images.
 6. Install PHP
    1. Run `brew install php@7.4`
-      * NOTE: For Mac devs: The recent upgrade to Monterey removes php.  Run the following:
+      * NOTE: For Mac devs: The recent upgrade to Monterey removes php. Also as of 1/13/2023 brew no longer has php7.4. Run the following:
       ```
-         brew install php@7.4 brew-php-switcher
+         brew tap shivammathur/php
+         brew install shivammathur/php/php@7.4 brew-php-switcher
          brew link php@7.4
       ```
    2. Follow any additional instructions on the screen. Depending on the version of MacOS and whatnot, you may have an older version pre-installed. In these cases brew will not usually replace the version of php, so you may need to add the PHP 7.4 version into your path ahead of everything else.
-   3. Edit `/usr/local/etc/php/7.4/php.ini` and set `memory_limit = -1`
+   3. Edit `/opt/homebrew/etc/php/7.4/php.ini` or `/usr/local/etc/php/7.4/php.ini` and set `memory_limit = -1`
       * This removes any memory limits, which `composer install` usually hits.
+      * `/opt/homebrew` seems to be the location for newer home brew installs.
 7. Install Composer
    1. Run `curl -sS https://getcomposer.org/installer | php -- --install-dir=/usr/local/bin --filename=composer --2`
       * You should have write access to `/usr/local/bin` if you can do brew.
