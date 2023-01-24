@@ -1,9 +1,9 @@
 >**_NOTE:_** ❗❗This is a proposed change to be implemented in [Story: Build NCIDS 3 Feature Card Row](https://github.com/NCIOCPL/cgov-digital-platform/issues/3492). This is not part of the system at this time.❗❗
 
 
-A NCIDS Feature Card Row component, which displays three [NCIDS Feature Cards](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-NCIDS-Feature-Card).
+A NCIDS 3 Feature Card Row component, which displays three [NCIDS Feature Cards](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-NCIDS-Feature-Card).
 
-NCIDS Feature Card Rows are placed inside of the [Landing Page Contents field](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Content-Type-Home-&-Landing-Page#landing-page-contents) of Home and Landing pages with the NCIDS Style.
+NCIDS 3 Feature Card Rows are placed inside of the [Landing Page Contents field](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Content-Type-Home-&-Landing-Page#landing-page-contents) of Home and Landing pages with the NCIDS Style.
 
 ## Properties
 * **Display Name:** NCIDS 3 Feature Card Row
