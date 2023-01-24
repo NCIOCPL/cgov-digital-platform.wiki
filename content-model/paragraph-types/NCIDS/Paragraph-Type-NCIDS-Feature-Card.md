@@ -2,7 +2,7 @@
 
 A NCIDS Feature Card component, which includes an image, title, description. The title of the card is a link to the content.
 
-NCIDS Feature Cards are placed inside of the [Cards field](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Content-Type-Home-&-Landing-Page#landing-page-contents) of NCIDS Feature Card Rows.
+NCIDS Feature Cards are placed inside of the [Cards field](https://github.com/NCIOCPL/cgov-digital-platform/wiki/paragraph-type-ncids-3-feature-card-row#cards) of NCIDS Feature Card Rows.
 
 There are three different types of cards:
 
