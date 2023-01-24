@@ -8,7 +8,7 @@ NCIDS Feature Card Rows are placed inside of the [Landing Page Contents field](h
 ## Properties
 * **Display Name:** NCIDS 3 Feature Card Row
 * **Machine-readable Name:** ncids_3_feature_card_row
-* **Description:** NCIDS Feature Card Row component for Home and Landing Pages
+* **Description:** NCIDS 3 Feature Card Row component for Home and Landing Pages
 
 ### Allowable Contents
 
