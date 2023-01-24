@@ -1,0 +1,42 @@
+@startuml
+class ncids_internal_feature_card {
+  field_override_image_promotional: media reference<cgov_image>
+  field_override_card_title: string
+  field_override_card_description: string
+  field_ncids_featured_item: node reference<Linkable>
+}
+
+class cgov_image {
+  field_media_image: image
+  field_ncids_promo_art_4x3: image
+  field_ncids_promo_art_16x9: image
+}
+
+class Linkable {
+  field_browser_title: string
+  field_card_title: string
+  field_card_description: string
+  field_image_promotional: media reference<cgov_image>
+  field_image_lead: media reference<cgov_image>
+}
+
+class ncids_image_display_featured <<View Mode>> {
+  field_media_image: Image Field Formatter<cgov_featured_16x9>
+  field_media_image: Image Field Formatter<cgov_featured_4x3>
+  field_ncids_promo_art_16x9: Image Field Formatter<cgov_featured_16x9>
+  field_ncids_promo_art_4x3: Image Field Formatter<cgov_featured_4x3>
+}
+
+class ncids_featured_item <<View Mode>> {
+  
+}
+
+ncids_internal_feature_card "1" - "0..1" cgov_image : field_override_image_promotional
+Linkable "1" - "1" ncids_internal_feature_card : ncids_featured_item
+
+(ncids_internal_feature_card, cgov_image) .. ncids_image_display_featured
+(ncids_internal_feature_card, Linkable) .. ncids_featured_item
+
+
+
+@enduml
