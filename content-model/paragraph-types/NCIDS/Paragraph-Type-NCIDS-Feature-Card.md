@@ -1,4 +1,4 @@
->**_NOTE:_** ❗❗This is a proposed change to be implemented in [Story: Build NCIDS Feature Card Row with Three Cards](https://github.com/NCIOCPL/cgov-digital-platform/issues/3492). This is not part of the system at this time.❗❗
+>**_NOTE:_** ❗❗This is a proposed change to be implemented in [Story: Build NCIDS 3 Feature Card Row](https://github.com/NCIOCPL/cgov-digital-platform/issues/3492). This is not part of the system at this time.❗❗
 
 A NCIDS Feature Card component, which includes an image, title, description. The title of the card is a link to the content.
 
