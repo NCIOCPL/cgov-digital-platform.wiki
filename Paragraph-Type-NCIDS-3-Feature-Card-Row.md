@@ -6,8 +6,8 @@ A NCIDS Feature Card Row component, which displays three [NCIDS Feature Cards](h
 NCIDS Feature Card Rows are placed inside of the [Landing Page Contents field](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Content-Type-Home-&-Landing-Page#landing-page-contents) of Home and Landing pages with the NCIDS Style.
 
 ## Properties
-* **Display Name:** NCIDS Feature Card Row
-* **Machine-readable Name:** ncids_feature_card_row
+* **Display Name:** NCIDS 3 Feature Card Row
+* **Machine-readable Name:** ncids_3_feature_card_row
 * **Description:** NCIDS Feature Card Row component for Home and Landing Pages
 
 ### Allowable Contents
