@@ -108,6 +108,20 @@ Here's where to start when you get your Mac. (Right now, that is all we support.
       * YAML (redhat.vscode-yaml)
 
 ## 2. Setup Node and .npmrc
+1. Install NVM --TBD
+2. Check and see if the following works at the command line: `python --version`. Python is used by `node-gyp` and newer MacOS does not include a default python. If it returns file not found then do:
+   1. `brew install pyenv`
+   2. `pyenv install 3.9.6`
+      * This will probably be out of date by the time you see this
+   3. `pyenv global 3.9.6`
+      * The version should match the version you installed.
+   4. Add the following to your login script (.e.g, `~/.profile`)
+      ```
+      if command -v pyenv 1>/dev/null 2>&1; then
+         eval "$(pyenv init -)"
+      fi
+      ```
+   5. Reopen your browser
 1. Certain packages are scoped to the @nciocpl organization so we need to inform npm where those packages reside. Create a .npmrc at the root of your directory with the following contents:
   ```
   @nciocpl:registry=https://npm.pkg.github.com
