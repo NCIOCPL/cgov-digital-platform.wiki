@@ -1,12 +1,12 @@
->**_NOTE:_** ❗❗This is a proposed change to be implemented in [Story: Create NCIDS Audience Guide Card Row](https://github.com/NCIOCPL/cgov-digital-platform/issues/3489). This is not part of the system at this time.❗❗
+>**_NOTE:_** ❗❗This is a proposed change to be implemented in [Story: Create NCIDS Guide Card with Image and Description Row](https://github.com/NCIOCPL/cgov-digital-platform/issues/3489). This is not part of the system at this time.❗❗
 
-A NCIDS Audience Guide Card component, which includes heading, image, description, and list of links.
+A NCIDS Guide Card with Image and Description component, which includes heading, image, description, and list of links.
 
-NCIDS Audience Guide Card can be placed in the [Cards field](https://github.com/NCIOCPL/cgov-digital-platform/wiki/paragraph-type-ncids-audience-guide-card-row#cards) on a NCIDS Audience Guide Card Row.
+NCIDS Guide Card with Image and Description can be placed in the [Cards field](https://github.com/NCIOCPL/cgov-digital-platform/wiki/paragraph-type-ncids-audience-guide-card-row#cards) on a NCIDS Guide Card with Image and Description Row.
 
 ## Properties
-- **Display Name:** NCIDS Audience Guide Card
-- **Machine-readable Name:** ncids_audience_guide_card
+- **Display Name:** NCIDS Guide Card with Image and Description
+- **Machine-readable Name:** ncids__guide_card_image_description
 - **Description:** Feature guide card content on NCIDS Home and Landing Pages. 
 
 ## Local Fields
