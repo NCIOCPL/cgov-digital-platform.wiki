@@ -20,7 +20,7 @@ NCIDS 3 Feature Card Rows are placed inside of the [Landing Page Contents field]
 
 ### Cards
 * **Field Name:** field_feature_cards (reuse field from existing Feature Card Row)
-* **Label:** Cards
+* **Label:** Feature Cards
 * **Type:** Paragraphs
   * Using Asymmetrical Translation Widget
   * **Allowed Types:**
