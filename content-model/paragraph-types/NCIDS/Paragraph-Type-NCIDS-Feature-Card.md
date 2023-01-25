@@ -8,7 +8,7 @@ There are three different types of cards:
 
 - [NCIDS Internal Feature Card](#internal-feature-card)
 - [NCIDS External Feature Card](#external-feature-card)
-- [NCIDS Multimedia Card](#multimedia-card)
+- [NCIDS Multimedia Feature Card](#multimedia-feature-card)
 
 
 ## NCIDS Internal Feature Card
@@ -82,13 +82,13 @@ NOTE: This uses the same override fields as Internal Feature Cards to hopefully 
 - Promotional Image
 
 
-## Multimedia Card
+## Multimedia Feature Card
 
-This is used for the multimedia card.
+This is used for the multimedia feature card.
 
 ### Properties 
-* **Display Name:** NCIDS Multimedia Card
-* **Machine-readable Name:** ncids_card_multimedia
+* **Display Name:** NCIDS Multimedia Feature Card
+* **Machine-readable Name:** ncids_card_feature_multimedia
 * **Description:** Featured media content in an NCIDS feature card display.
 
 ### Common Fields
