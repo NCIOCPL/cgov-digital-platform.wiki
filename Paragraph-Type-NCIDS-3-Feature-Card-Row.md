@@ -14,7 +14,7 @@ NCIDS 3 Feature Card Rows are placed inside of the [Landing Page Contents field]
 
 - [NCIDS Internal Feature Cards (ncids_card_feature_internal)](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-NCIDS-Feature-Card#internal-feature-card)
 - [NCIDS External Feature Cards (ncids_card_feature_external)](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-NCIDS-Feature-Card#external-feature-card)
-- [NCIDS Media Cards (ncids_card_media)](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-NCIDS-Feature-Card#multimedia-card)
+- [NCIDS Multimedia Feature Cards (ncids_card_feature_multimedia)](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-NCIDS-Feature-Card#multimedia-card)
 
 ## Fields
 
@@ -28,7 +28,6 @@ NCIDS 3 Feature Card Rows are placed inside of the [Landing Page Contents field]
 * **Cardinality:** 1
 * **Translatable:** No
 
-
 ### Cards
 * **Field Name:** field_row_cards (reuse field from existing Feature Card Row)
 * **Label:** Feature Cards
@@ -36,9 +35,10 @@ NCIDS 3 Feature Card Rows are placed inside of the [Landing Page Contents field]
   * Using Asymmetrical Translation Widget
   * **Allowed Types:**
     * NCIDS Feature Cards
-      * [NCIDS Internal Feature Cards (ncids_card_feature_internal)](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-NCIDS-Feature-Card#internal-feature-card)
-      * [NCIDS External Feature Cards (ncids_card_feature_external)](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-NCIDS-Feature-Card#external-feature-card)
-      * [NCIDS Media Cards (ncids_card_media)](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-NCIDS-Feature-Card#multimedia-card)
+      * [NCIDS Internal Feature Cards (ncids_card_feature_internal)](https://github.com/NCIOCPL/cgov-digital-platform/wiki/paragraph-type-ncids-feature-card#ncids-internal-feature-card)
+      * [NCIDS External Feature Cards (ncids_card_feature_external)](https://github.com/NCIOCPL/cgov-digital-platform/wiki/paragraph-type-ncids-feature-card#ncids-external-feature-card)
+      * [NCIDS Multimedia Feature Cards (ncids_card_feature_multimedia)](https://github.com/NCIOCPL/cgov-digital-platform/wiki/paragraph-type-ncids-feature-card#ncids-multimedia-feature-card)
+      * [Raw HTML Content](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Block-Type-Raw-HTML-Content-Blocks)
 * **Required:** No
 * **Max characters:** N/A
 * **Tooltip Text:** The NCIDS feature cards for this card container.
