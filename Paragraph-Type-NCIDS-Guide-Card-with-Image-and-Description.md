@@ -7,7 +7,7 @@ NCIDS Guide Card with Image and Description can be placed in the [Cards field](h
 ## Properties
 - **Display Name:** NCIDS Guide Card with Image and Description
 - **Machine-readable Name:** ncids_guide_card_image_description
-- **Description:** Feature guide card content on NCIDS Home and Landing Pages. 
+- **Description:** Feature guide card content with an image and description on NCIDS Home and Landing Pages. 
 
 ## Local Fields
 
@@ -17,18 +17,17 @@ NCIDS Guide Card with Image and Description can be placed in the [Cards field](h
 * **Type:** text plain, string
 * **Required:** No
 * **Character Limit:** ???
-* **Tooltip Text:** Heading for the NCIDS Audience Guide Card.
+* **Tooltip Text:** Heading for the NCIDS Guide Card with Image and Description.
 * **Cardinality:** 1
 * **Translatable:** No
 
-### Audience Guide Card Image
-* **Field Name:** field_image_audience_guide_card
-* **Label:** Audience Guide Card Image
-* **Type:** Entity Reference
+### Guide Card Image
+* **Field Name:** field_image_guide_card
+* **Label:** Guide Card Image
+* **Type:** Media upload
   * Allows media:image
 * **Required**: No
-* Rules: This pulls the "audience guide card" crop from the referenced image for display
-* Tooltip Text: Displays on NCIDS Audience Guide Card components.
+* **Tooltip Text:** Displays on NCIDS Guide Card with Image and Description components.
 * **Cardinality:** 1
 * **Translatable:** Yes
 
@@ -38,7 +37,7 @@ NCIDS Guide Card with Image and Description can be placed in the [Cards field](h
 * **Type:** text plain, string
 * **Required:** Yes
 * **Character Limit:** ???
-* **Tooltip Text:** Description for the NCIDS Audience Guide Card.
+* **Tooltip Text:** Description for the NCIDS Guide Card with Image and Description.
 * **Cardinality:** 1
 * **Translatable:** No
 
