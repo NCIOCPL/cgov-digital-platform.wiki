@@ -2,7 +2,7 @@
 
 A NCIDS Guide Card with Image and Description component, which includes heading, image, description, and list of links.
 
-NCIDS Guide Card with Image and Description can be placed in the [Cards field](https://github.com/NCIOCPL/cgov-digital-platform/wiki/paragraph-type-ncids-audience-guide-card-row#cards) on a NCIDS Guide Card with Image and Description Row.
+NCIDS Guide Card with Image and Description can be placed in the [Cards field](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-NCIDS-Guide-Card-with-Image-and-Description-Row#cards) on a NCIDS Guide Card with Image and Description Row.
 
 ## Properties
 - **Display Name:** NCIDS Guide Card with Image and Description
@@ -21,17 +21,17 @@ NCIDS Guide Card with Image and Description can be placed in the [Cards field](h
 * **Cardinality:** 1
 * **Translatable:** No
 
-### Guide Card Image
+### Image
 * **Field Name:** field_image_guide_card
-* **Label:** Guide Card Image
+* **Label:** Image
 * **Type:** Media upload
   * Allows media:image
 * **Required**: No
-* **Tooltip Text:** Displays on NCIDS Guide Card with Image and Description components.
+* **Tooltip Text:** Displays on NCIDS Guide Card with Image and Description.
 * **Cardinality:** 1
 * **Translatable:** Yes
 
-### Guide Card Description
+### Card Description
 * **Field Name:** field_guide_card_description
 * **Label:** Heading
 * **Type:** text plain, string
@@ -41,9 +41,9 @@ NCIDS Guide Card with Image and Description can be placed in the [Cards field](h
 * **Cardinality:** 1
 * **Translatable:** No
 
-### Guide Card Links
+### Links
   * **Field Name:** field_list_items
-  * **Label:** Guide Card Links
+  * **Label:** Links
   * **Type:** Paragraphs
     * Using Asymmetrical Translation Widget
     * **Allowed Types:**
@@ -52,7 +52,7 @@ NCIDS Guide Card with Image and Description can be placed in the [Cards field](h
       * cgov_media_link
   * **Required:** No
   * **Max characters:** N/A
-  * **Tooltip Text:** The links to display on this Audience Guide Card.
+  * **Tooltip Text:** The links to display on this Guide Card with Image and Description.
   * **Cardinality:** 6
   * **Translatable:** Yes
 
@@ -61,6 +61,6 @@ NOTE: If no override title, pull the card title.
 ### Form Display
 
 - Heading
-- Audience Guide Card Image
+- Image
 - Card Description
-- Guide Card Links
+- Links
