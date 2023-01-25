@@ -6,7 +6,7 @@ NCIDS Guide Card with Image and Description can be placed in the [Cards field](h
 
 ## Properties
 - **Display Name:** NCIDS Guide Card with Image and Description
-- **Machine-readable Name:** ncids__guide_card_image_description
+- **Machine-readable Name:** ncids_guide_card_image_description
 - **Description:** Feature guide card content on NCIDS Home and Landing Pages. 
 
 ## Local Fields
