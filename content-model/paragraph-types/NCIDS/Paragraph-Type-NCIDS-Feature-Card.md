@@ -6,9 +6,9 @@ NCIDS Feature Cards are placed inside of the [Cards field](https://github.com/NC
 
 There are three different types of cards:
 
-- [NCIDS Internal Feature Card](#internal-feature-card)
-- [NCIDS External Feature Card](#external-feature-card)
-- [NCIDS Multimedia Feature Card](#multimedia-feature-card)
+- [NCIDS Internal Feature Card](#ncids-internal-feature-card)
+- [NCIDS External Feature Card](#ncids-external-feature-card)
+- [NCIDS Multimedia Feature Card](#ncids-multimedia-feature-card)
 
 
 ## NCIDS Internal Feature Card
