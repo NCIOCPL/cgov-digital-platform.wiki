@@ -24,7 +24,7 @@ NCIDS 3 Feature Card Rows are placed inside of the [Landing Page Contents field]
 * **Type:** Text
 * **Required:** No
 * **Max characters:** N/A
-* **Tooltip Text:** The text appearing at the top of the display.
+* **Tooltip Text:** Heading to display above feature cards.
 * **Cardinality:** 1
 * **Translatable:** No
 
@@ -41,6 +41,6 @@ NCIDS 3 Feature Card Rows are placed inside of the [Landing Page Contents field]
       * [NCIDS Media Cards (ncids_card_media)](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-NCIDS-Feature-Card#multimedia-card)
 * **Required:** No
 * **Max characters:** N/A
-* **Tooltip Text:** The NCIDS Feature Cards for this card container.
+* **Tooltip Text:** The NCIDS feature cards for this card container.
 * **Cardinality:** 3
 * **Translatable:** No
