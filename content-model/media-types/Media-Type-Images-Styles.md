@@ -76,7 +76,7 @@ _FUTURE: This will be implemented as part of [#3691](https://github.com/NCIOCPL/
 * **Machine Name:** ncids_featured_4x3
 * **Effects:**
   * Manual Crop using *[4x3](Media-Type-Images-Crops#4x3)* crop
-  * Scale width ???
+  * Scale width 700
 
 
 
