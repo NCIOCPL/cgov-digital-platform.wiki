@@ -68,7 +68,7 @@ _FUTURE: This will be implemented as part of [#3690](https://github.com/NCIOCPL/
 * **Machine Name:** ncids_featured_16x9
 * **Effects:**
   * Manual Crop using *[16x9](Media-Type-Images-Crops#16x9)* crop
-  * Scale width ???
+  * Scale width: 1408
 
 ## NCIDS Feature Card 4:3
 _FUTURE: This will be implemented as part of [#3691](https://github.com/NCIOCPL/cgov-digital-platform/issues/3691)._
