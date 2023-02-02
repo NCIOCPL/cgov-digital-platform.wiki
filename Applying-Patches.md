@@ -9,6 +9,7 @@ Note: This is for applying to patches to third-party modules. For our code, just
 To add a patch to drupal module foobar:
 
 1. create a branch from `develop`.
+3. `composer cgov-clean && composer install`
 2. Add the entry to the “patches” section of composer.json
    ```json
    "extra": {
