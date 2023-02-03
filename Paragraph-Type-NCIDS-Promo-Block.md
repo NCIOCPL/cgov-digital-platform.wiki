@@ -1,15 +1,15 @@
->**_NOTE:_** ❗❗This is a proposed change to be implemented in [Story: Build NCIDS Promo Block with Image (Dark)](https://github.com/NCIOCPL/cgov-digital-platform/issues/3490). This is not part of the system at this time.❗❗
+>**_NOTE:_** ❗❗This is a proposed change to be implemented in [Story: Build NCIDS Promo Block (Dark)](https://github.com/NCIOCPL/cgov-digital-platform/issues/3490). This is not part of the system at this time.❗❗
 
-A NCIDS Promo Block with Image component, which includes a link (internal or external), image, title, description, and button text.
+A NCIDS Promo Block <Internal or External> which includes a link (internal or external), image, title, description, button text, and button alt text.
 
-NCIDS Promo Block with Images are placed inside of the [Landing Page Contents field](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Content-Type-Home-&-Landing-Page#landing-page-contents) of Home and Landing pages with the NCIDS Style.
+NCIDS Promo Blocks are placed inside of the [Landing Page Contents field](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Content-Type-Home-&-Landing-Page#landing-page-contents) of Home and Landing pages with the NCIDS Style.
 
 ## Component Properties
 
-There are two types of NCIDS Promo Block with Image:
+There are two types of NCIDS Promo Block:
 
-* [Internal Promo Block with Image](#internal-promo-block-with-image) - internal content and display fields
-* [External Promo Block with Image](#external-promo-block-with-image) - custom URL and display fields
+* [NCIDS Promo Block Internal](#internal-promo-block) - internal content and display fields
+* [NCIDS Promo Block External](#external-promo-block) - custom URL and display fields
 
 Both of these types include a theme, image position, link (internal or external), image override, title override, description override, and button text.
 
@@ -17,21 +17,19 @@ Both of these types include a theme, image position, link (internal or external)
 - Theme: Dark or Light
 - Image Position: Left or Right
 
-## Internal Promo Block with Image
-- **Display Name:** NCIDS Internal Promo Block with Image
-- **Machine-readable Name:** ncids_internal_promo_block_image
-- **Description:** NCIDS Internal Promo Block with Image Component for Home and Landing Pages
+## Internal Promo Block
+- **Display Name:** NCIDS Promo Block Internal
+- **Machine-readable Name:** ncids_promo_block_internal
+- **Description:** NCIDS Promo Block Internal with Image Component for Home and Landing Pages
 
 ### Common Fields
 - [Override Title](Common-Fields#override-title)
 - [Override Description](Common-Fields#override-description)
 - [Override Promotional Image](Common-Fields#override-promotional-image)
-
-### Local Fields
-
-#### Promo Block Theme
-- **Field Name:** field_promo_block_theme
-- **Label:** Promo Block Theme
+- [NCIDS Theme](Common-Fields#) **TO DO**
+#### Theme
+- **Field Name:** field_ncids_theme
+- **Label:** Theme
 - **Type:** Dropdown
     - Dark
     - Light
@@ -40,6 +38,8 @@ Both of these types include a theme, image position, link (internal or external)
 - **Tooltip Text:** Changes the background color of the promo block.
 - **Cardinality:** 1
 - **Translatable:** No
+
+### Local Fields
 
 #### Image Position
 - **Field Name:** field_image_position (_existing field_)
@@ -86,7 +86,7 @@ Both of these types include a theme, image position, link (internal or external)
 - _NOTE:_ Should output "" when no alt text is entered
 
 ### Form Display Order
-* Promo Block Theme
+* Theme
 * Image Position
 * Internal Link
 * Override Title
@@ -97,24 +97,22 @@ Both of these types include a theme, image position, link (internal or external)
 
 
 
-## External Promo Block with Image
-- **Display Name:** NCIDS External Promo Block with Image
-- **Machine-readable Name:** ncids_external_promo_block_image
-- **Description:** NCIDS External Promo Block with Image Component for Home and Landing Pages
+## External Promo Block
+- **Display Name:** NCIDS Promo Block External
+- **Machine-readable Name:** ncids_promo_block_external
+- **Description:** NCIDS External Promo Block Component for Home and Landing Pages
 
 ### Common Fields
-- [Override Title](Common-Fields#override-title)
+- [Title](Common-Fields#override-title)
   - _NOTE:_ This field is required on external items.
-- [Override Description](Common-Fields#override-description)
+- [Description](Common-Fields#override-description)
   - _NOTE:_ This field is optional on external items.
-- [Override Promotional Image](Common-Fields#override-promotional-image)
+- [Promotional Image](Common-Fields#override-promotional-image)
   - _NOTE:_ This field is required on external items.
-
-### Local Fields
-
-#### Promo Block Theme
-- **Field Name:** field_promo_block_theme
-- **Label:** Promo Block Theme
+- [NCIDS Theme](Common-Fields#) **TO DO**
+#### Theme
+- **Field Name:** field_ncids_theme
+- **Label:** Theme
 - **Type:** Dropdown
     - Dark
     - Light
@@ -123,6 +121,8 @@ Both of these types include a theme, image position, link (internal or external)
 - **Tooltip Text:** Changes the background color of the promo block.
 - **Cardinality:** 1
 - **Translatable:** No
+
+### Local Fields
 
 #### Image Position
 - **Field Name:** field_image_position (_existing field_)
@@ -167,11 +167,11 @@ Both of these types include a theme, image position, link (internal or external)
 - _NOTE:_ Should output "" when no alt text is entered
 
 ### Form Display Order
-* Promo Block Theme
+* Theme
 * Image Position
 * External Link
-* Override Title
-* Override Description
-* Override Promotional Image
+* Title
+* Description
+* Promotional Image
 * Button Text
 * Button Alt Text
