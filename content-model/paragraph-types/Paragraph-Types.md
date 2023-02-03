@@ -15,7 +15,7 @@ Content paragraphs go inside container paragraphs. [Blocks](Block-Types) can als
 | [Hero](paragraph-type-ncids-hero) | Dark or Light Theme |
 | [Promo Block](paragraph-type-ncids-promo-block) | Internal or External<br />Image Left, Image Right, No Image<br />Dark or Light Theme |
 | [Call to Action Strip](paragraph-type-ncids-call-to-action-strip) | Dark or Light Theme |
-| [Guide Card with Image and Description Row](paragraph-type-ncids-audience-guide-card-row) | N/A |
+| [Guide Card with Image and Description Row](Paragraph-Type-NCIDS-Guide-Card-with-Image-and-Description-Row) | N/A |
 | [Guide Card Row](paragraph-type-ncids-guide-card-row) | |
 | [3 Feature Card Row](paragraph-type-ncids-3-feature-card-row) | |
 | [Thumbnail Card Row](paragraph-type-ncids-thumbnail-card-row) | |
@@ -29,7 +29,7 @@ Content paragraphs go inside container paragraphs. [Blocks](Block-Types) can als
 | ------ | ---------- |
 | [Call to Action](paragraph-type-ncids-call-to-action) | Internal, External, Media |
 | [Guide Card](paragraph-type-ncids-guide-card) | |
-| [Guide Card with Image and Description](paragraph-type-ncids-guide-card-with-image-and-description) | |
+| [Guide Card with Image and Description](Paragraph-Type-NCIDS-Guide-Card-with-Image-and-Description) | |
 | [Feature Card](paragraph-type-ncids-feature-card) | Internal, External, Media |
 | [Multi-link Feature Card](paragraph-type-ncids-multi-link-feature-card) | Internal, External, Media |
 | [Thumbnail Card](paragraph-type-ncids-feature-card) | Internal, External, Media |
