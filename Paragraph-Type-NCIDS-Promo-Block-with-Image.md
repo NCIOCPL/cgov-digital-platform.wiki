@@ -1,15 +1,15 @@
->**_NOTE:_** ❗❗This is a proposed change to be implemented in [Story: Build NCIDS Alternating Promo Block with Dark Text Box](https://github.com/NCIOCPL/cgov-digital-platform/issues/3490). This is not part of the system at this time.❗❗
+>**_NOTE:_** ❗❗This is a proposed change to be implemented in [Story: Build NCIDS Promo Block with Image (Dark)](https://github.com/NCIOCPL/cgov-digital-platform/issues/3490). This is not part of the system at this time.❗❗
 
-A NCIDS Alternating Promo Block component, which includes a link (internal or external), image, title, description, and button text.
+A NCIDS Promo Block with Image component, which includes a link (internal or external), image, title, description, and button text.
 
-NCIDS Alternating Promo Blocks are placed inside of the [Landing Page Contents field](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Content-Type-Home-&-Landing-Page#landing-page-contents) of Home and Landing pages with the NCIDS Style.
+NCIDS Promo Block with Images are placed inside of the [Landing Page Contents field](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Content-Type-Home-&-Landing-Page#landing-page-contents) of Home and Landing pages with the NCIDS Style.
 
 ## Component Properties
 
-There are two types of NCIDS Alternating Promo Block:
+There are two types of NCIDS Promo Block with Image:
 
-* [Internal Alternating Promo Block](#internal-alternating-promo-block) - internal content and display fields
-* [External Alternating Promo Block](#external-alternating-promo-block) - custom URL and display fields
+* [Internal Promo Block with Image](#internal-promo-block-with-image) - internal content and display fields
+* [External Promo Block with Image](#external-promo-block-with-image) - custom URL and display fields
 
 Both of these types include a theme, image position, link (internal or external), image override, title override, description override, and button text.
 
@@ -17,10 +17,10 @@ Both of these types include a theme, image position, link (internal or external)
 - Theme: Dark or Light
 - Image Position: Left or Right
 
-## Internal Alternating Promo Block
-- **Display Name:** NCIDS Internal Alternating Promo Block
-- **Machine-readable Name:** ncids_internal-alternating_promo_block
-- **Description:** NCIDS Internal Alternating Promo Block Component for Home and Landing Pages
+## Internal Promo Block with Image
+- **Display Name:** NCIDS Internal Promo Block with Image
+- **Machine-readable Name:** ncids_internal_promo_block_image
+- **Description:** NCIDS Internal Promo Block with Image Component for Home and Landing Pages
 
 ### Common Fields
 - [Override Title](Common-Fields#override-title)
@@ -97,10 +97,10 @@ Both of these types include a theme, image position, link (internal or external)
 
 
 
-## External Alternating Promo Block
-- **Display Name:** NCIDS External Alternating Promo Block
-- **Machine-readable Name:** ncids_external-alternating_promo_block
-- **Description:** NCIDS External Alternating Promo Block Component for Home and Landing Pages
+## External Promo Block with Image
+- **Display Name:** NCIDS External Promo Block with Image
+- **Machine-readable Name:** ncids_external_promo_block_image
+- **Description:** NCIDS External Promo Block with Image Component for Home and Landing Pages
 
 ### Common Fields
 - [Override Title](Common-Fields#override-title)
