@@ -39,7 +39,7 @@ Both of these types include a theme, image position, link (internal or external)
     - No Image
 - **Required:** Yes
 - **Max characters:** N/A
-- **Tooltip Text:** Choose if your NCIDS Promo Block image displays on the left or the right of the text.
+- **Tooltip Text:** Select if your NCIDS Promo Block displays an image, and whether that image displays left or right.
 - **Cardinality:** 1
 - **Translatable:** No
 
@@ -123,7 +123,7 @@ Both of these types include a theme, image position, link (internal or external)
     - No Image
 - **Required:** Yes
 - **Max characters:** N/A
-- **Tooltip Text:** Choose if your NCIDS Promo Block image displays on the left or the right of the text.
+- **Tooltip Text:** Select if your NCIDS Promo Block displays an image, and whether that image displays left or right.
 - **Cardinality:** 1
 - **Translatable:** No
 
