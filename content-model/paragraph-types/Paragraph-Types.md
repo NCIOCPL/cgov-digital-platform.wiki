@@ -13,11 +13,9 @@ Content paragraphs go inside container paragraphs. [Blocks](Block-Types) can als
 | Bundle | Variations |
 | ------ | ---------- |
 | [Hero](paragraph-type-ncids-hero) | Dark or Light Theme |
-| [Promo Block with Image](paragraph-type-ncids-promo-block-with-image) | Internal or External<br />Dark or Light Theme |
-| [Full-Width Image Promo Block](paragraph-type-ncids-full-width-image-promo-block) ||
-| [No Image Promo Block](paragraph-type-ncids-no-image-promo-block) ||
+| [Promo Block](paragraph-type-ncids-promo-block) | Internal or External<br />Image Left, Image Right, No Image<br />Dark or Light Theme |
 | [Call to Action Strip](paragraph-type-ncids-call-to-action-strip) | Dark or Light Theme |
-| [Audience Guide Card Row](paragraph-type-ncids-audience-guide-card-row) | N/A |
+| [Guide Card with Image and Description Row](paragraph-type-ncids-audience-guide-card-row) | N/A |
 | [Guide Card Row](paragraph-type-ncids-guide-card-row) | |
 | [3 Feature Card Row](paragraph-type-ncids-3-feature-card-row) | |
 | [Thumbnail Card Row](paragraph-type-ncids-thumbnail-card-row) | |
