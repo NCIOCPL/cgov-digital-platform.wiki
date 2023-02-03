@@ -26,18 +26,7 @@ Both of these types include a theme, image position, link (internal or external)
 - [Override Title](Common-Fields#override-title)
 - [Override Description](Common-Fields#override-description)
 - [Override Promotional Image](Common-Fields#override-promotional-image)
-- [NCIDS Theme](Common-Fields#) **TO DO**
-#### Theme
-- **Field Name:** field_ncids_theme
-- **Label:** Theme
-- **Type:** Dropdown
-    - Dark
-    - Light
-- **Required:** Yes
-- **Max characters:** N/A
-- **Tooltip Text:** Changes the background color of the promo block.
-- **Cardinality:** 1
-- **Translatable:** No
+- [NCIDS Theme](Common-Fields#ncids-theme)
 
 ### Local Fields
 
@@ -47,6 +36,7 @@ Both of these types include a theme, image position, link (internal or external)
 - **Type:** Dropdown
     - Image Left
     - Image Right
+    - No Image
 - **Required:** Yes
 - **Max characters:** N/A
 - **Tooltip Text:** Choose if your NCIDS Promo Block image displays on the left or the right of the text.
@@ -109,7 +99,7 @@ Both of these types include a theme, image position, link (internal or external)
   - _NOTE:_ This field is optional on external items.
 - [Promotional Image](Common-Fields#override-promotional-image)
   - _NOTE:_ This field is required on external items.
-- [NCIDS Theme](Common-Fields#) **TO DO**
+- [NCIDS Theme](Common-Fields#ncids-theme)
 #### Theme
 - **Field Name:** field_ncids_theme
 - **Label:** Theme
@@ -130,6 +120,7 @@ Both of these types include a theme, image position, link (internal or external)
 - **Type:** Dropdown
     - Image Left
     - Image Right
+    - No Image
 - **Required:** Yes
 - **Max characters:** N/A
 - **Tooltip Text:** Choose if your NCIDS Promo Block image displays on the left or the right of the text.
