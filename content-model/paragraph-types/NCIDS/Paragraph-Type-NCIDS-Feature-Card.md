@@ -54,7 +54,7 @@ NOTE: This uses the same override fields as Internal Feature Cards to hopefully 
 * **Description:** Featured external content in an NCIDS feature card display.
 
 ### Common Fields
-- [Promotional Image](Common-Fields#promotional-image)
+- [Override Promotional Image](Common-Fields#override-promotional-image)
   - **Label:** Promotional Image
 - [Override Card Title](Common-Fields#override-card-title)
   - **Label:** Card Title
@@ -90,7 +90,7 @@ This is used for the multimedia feature card.
 * **Description:** Featured media content in an NCIDS feature card display.
 
 ### Common Fields
-- [Promotional Image](Common-Fields#promotional-image) 
+- [Override Promotional Image](Common-Fields#override-promotional-image)
 - [Override Card Title](Common-Fields#override-card-title)
 - [Override Card Description](Common-Fields#override-card-description)
 
