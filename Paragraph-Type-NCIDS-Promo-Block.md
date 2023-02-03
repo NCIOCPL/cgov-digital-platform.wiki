@@ -8,8 +8,8 @@ NCIDS Promo Blocks are placed inside of the [Landing Page Contents field](https:
 
 There are two types of NCIDS Promo Block:
 
-* [NCIDS Promo Block Internal](#internal-promo-block) - internal content and display fields
-* [NCIDS Promo Block External](#external-promo-block) - custom URL and display fields
+* [NCIDS Promo Block Internal](#promo-block-internal) - internal content and display fields
+* [NCIDS Promo Block External](#promo-block-external) - custom URL and display fields
 
 Both of these types include a theme, image position, link (internal or external), image override, title override, description override, and button text.
 
@@ -17,10 +17,10 @@ Both of these types include a theme, image position, link (internal or external)
 - Theme: Dark or Light
 - Image Position: Left or Right
 
-## Internal Promo Block
+## NCIDS Promo Block Internal
 - **Display Name:** NCIDS Promo Block Internal
 - **Machine-readable Name:** ncids_promo_block_internal
-- **Description:** NCIDS Promo Block Internal with Image Component for Home and Landing Pages
+- **Description:** Featured internal content in an NCIDS promo block display.
 
 ### Common Fields
 - [Override Title](Common-Fields#override-title)
@@ -97,10 +97,10 @@ Both of these types include a theme, image position, link (internal or external)
 
 
 
-## External Promo Block
+## NCIDS Promo Block External
 - **Display Name:** NCIDS Promo Block External
 - **Machine-readable Name:** ncids_promo_block_external
-- **Description:** NCIDS External Promo Block Component for Home and Landing Pages
+- **Description:** Featured external content in an NCIDS promo block display.
 
 ### Common Fields
 - [Title](Common-Fields#override-title)
