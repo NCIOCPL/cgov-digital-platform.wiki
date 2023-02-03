@@ -305,7 +305,7 @@ Used with Links in Lists
 * **Translatable:** No
 
 ## NCIDS Fields
-#### Theme
+#### NCIDS Theme
 - **Field Name:** field_ncids_theme
 - **Label:** Theme
 - **Type:** Dropdown
