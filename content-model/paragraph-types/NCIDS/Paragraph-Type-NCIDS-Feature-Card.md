@@ -6,15 +6,15 @@ NCIDS Feature Cards are placed inside of the [Cards field](https://github.com/NC
 
 There are three different types of cards:
 
-- [NCIDS Internal Feature Card](#ncids-internal-feature-card)
-- [NCIDS External Feature Card](#ncids-external-feature-card)
-- [NCIDS Multimedia Feature Card](#ncids-multimedia-feature-card)
+- [NCIDS Feature Card Internal](#ncids-feature-card-internal)
+- [NCIDS Feature Card External](#ncids-feature-card-external)
+- [NCIDS Feature Card Multimedia](#ncids-feature-card-multimedia)
 
 
-## NCIDS Internal Feature Card
+## NCIDS Feature Card Internal
 
 ### Properties
-- **Display Name:** NCIDS Internal Feature Card
+- **Display Name:** NCIDS Feature Card Internal
 - **Machine-readable Name:** ncids_card_feature_internal
 - **Description:** Featured internal content in an NCIDS feature card display. 
 
@@ -44,12 +44,12 @@ There are three different types of cards:
 - Override Promotional Image
 
 
-## NCIDS External Feature Card
+## NCIDS Feature Card External
 
 NOTE: This uses the same override fields as Internal Feature Cards to hopefully simplify templates used for the cards.
 
 ### Properties
-* **Display Name:** NCIDS External Feature Card
+* **Display Name:** NCIDS Feature Card External
 * **Machine-readable Name:** ncids_card_feature_external
 * **Description:** Featured external content in an NCIDS feature card display.
 
@@ -80,12 +80,12 @@ NOTE: This uses the same override fields as Internal Feature Cards to hopefully 
 - Promotional Image
 
 
-## NCIDS Multimedia Feature Card
+## NCIDS Feature Card Multimedia
 
 This is used for the multimedia feature card.
 
 ### Properties 
-* **Display Name:** NCIDS Multimedia Feature Card
+* **Display Name:** NCIDS Feature Card Multimedia
 * **Machine-readable Name:** ncids_card_feature_multimedia
 * **Description:** Featured media content in an NCIDS feature card display.
 
@@ -111,6 +111,6 @@ This is used for the multimedia feature card.
 
 #### Form Display
 - Featured Media
-- Card Title
-- Card Description 
-- Promotional Image
+- Override Card Title
+- Override Card Description 
+- Override Promotional Image
