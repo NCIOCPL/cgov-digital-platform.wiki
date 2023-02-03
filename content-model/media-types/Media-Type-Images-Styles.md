@@ -79,4 +79,11 @@ _FUTURE: This will be implemented as part of [#3691](https://github.com/NCIOCPL/
   * Scale width 700
 
 
+## NCIDS Promo Block 1:1
+_FUTURE: This will be implemented as part of [link to ticket eventually)
+* **Name:** NCIDS Promo Block 1:1
+* **Machine Name:** ncids_promo_1x1
+* **Effects:**
+  * Manual Crop using *[1x1](Media-Type-Images-Crops#4x3)* crop
+  * Scale width 890
 
