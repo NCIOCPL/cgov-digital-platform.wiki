@@ -8,8 +8,8 @@ NCIDS Promo Blocks are placed inside of the [Landing Page Contents field](https:
 
 There are two types of NCIDS Promo Block:
 
-* [NCIDS Promo Block Internal](#promo-block-internal) - internal content and display fields
-* [NCIDS Promo Block External](#promo-block-external) - custom URL and display fields
+* [NCIDS Promo Block Internal](#ncids-promo-block-internal) - internal content and display fields
+* [NCIDS Promo Block External](#ncids-promo-block-external) - custom URL and display fields
 
 Both of these types include a theme, image position, link (internal or external), image override, title override, description override, and button text.
 
@@ -43,9 +43,9 @@ Both of these types include a theme, image position, link (internal or external)
 - **Cardinality:** 1
 - **Translatable:** No
 
-#### Internal Link
-- **Field Name:** field_internal_link (_existing field_)
-- **Label:** Link
+#### Featured Item
+- **Field Name:** field_featured_item (_existing field_)
+- **Label:** Featured Item
 - **Type**: Entity Reference to Content
   - Field Widget: Entity Browser field
 - Selection Display: Rendered Entity using `Entity Browser Selected Entity`
@@ -78,7 +78,7 @@ Both of these types include a theme, image position, link (internal or external)
 ### Form Display Order
 * Theme
 * Image Position
-* Internal Link
+* Featured Item
 * Override Title
 * Override Description
 * Override Promotional Image
@@ -127,14 +127,14 @@ Both of these types include a theme, image position, link (internal or external)
 - **Cardinality:** 1
 - **Translatable:** No
 
-#### External Link
-- **Field Name:** field_external_link (_existing field_)
-- **Label:** Link
+#### Featured Item Url
+- **Field Name:** field_featured_url (_existing field_)
+- **Label:** Featured Item Url
 - **Type**: Text field
 - **Required:** Yes
 - **Tooltip Text:** 
 -  **Cardinality:** 1
-- **Translatable:** :question::question:
+- **Translatable:** No
 
 #### Button Text
 - **Field Name:** field_button_text (_existing field_)
@@ -160,7 +160,7 @@ Both of these types include a theme, image position, link (internal or external)
 ### Form Display Order
 * Theme
 * Image Position
-* External Link
+* Featured Item Url
 * Title
 * Description
 * Promotional Image
