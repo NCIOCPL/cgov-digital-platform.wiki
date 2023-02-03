@@ -8,6 +8,7 @@ When we define display fallback rules below, ensure that you review the specific
 - [Citations](#citations)
 - [Containers](#containers)
 - [Override Fields](#override-fields)
+- [NCIDS Fields](#ncids-fields)
 - [Other Common Fields](#other-common-fields)
 
 
@@ -302,6 +303,19 @@ Used with Links in Lists
 * **Tooltip Text:** None
 * **Cardinality:** 1
 * **Translatable:** No
+
+## NCIDS Fields
+#### Theme
+- **Field Name:** field_ncids_theme
+- **Label:** Theme
+- **Type:** Dropdown
+    - Dark
+    - Light
+- **Required:** Yes
+- **Max characters:** N/A
+- **Tooltip Text:** Selects the background color of the NCIDS component.
+- **Cardinality:** 1
+- **Translatable:** No
 
 ## Other Common Fields
 ### Pretty URL 
