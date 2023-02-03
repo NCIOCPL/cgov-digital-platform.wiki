@@ -13,7 +13,7 @@ Content paragraphs go inside container paragraphs. [Blocks](Block-Types) can als
 | Bundle | Variations |
 | ------ | ---------- |
 | [Hero](paragraph-type-ncids-hero) | Dark or Light Theme |
-| [Alternating Promo Block](paragraph-type-ncids-alternating-promo-block) | Internal, External<br />Dark or Light Theme |
+| [Promo Block with Image](paragraph-type-ncids-promo-block-with-image) | Internal, External<br />Dark or Light Theme |
 | [Full-Width Image Promo Block](paragraph-type-ncids-full-width-image-promo-block) ||
 | [No Image Promo Block](paragraph-type-ncids-no-image-promo-block) ||
 | [Call to Action Strip](paragraph-type-ncids-call-to-action-strip) | Dark or Light Theme |
@@ -31,11 +31,10 @@ Content paragraphs go inside container paragraphs. [Blocks](Block-Types) can als
 | ------ | ---------- |
 | [Call to Action](paragraph-type-ncids-call-to-action) | Internal, External, Media |
 | [Guide Card](paragraph-type-ncids-guide-card) | |
-| [Audience Guide Card](paragraph-type-ncids-audience-guide-card) | |
+| [Guide Card with Image and Description](paragraph-type-ncids-guide-card-with-image-and-description) | |
 | [Feature Card](paragraph-type-ncids-feature-card) | Internal, External, Media |
 | [Multi-link Feature Card](paragraph-type-ncids-multi-link-feature-card) | Internal, External, Media |
 | [Thumbnail Card](paragraph-type-ncids-feature-card) | Internal, External, Media |
-
 
 
 ## Containers
