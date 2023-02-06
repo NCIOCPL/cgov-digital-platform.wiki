@@ -19,7 +19,7 @@ Both of these types include a theme, image position, link (internal or external)
 
 ## NCIDS Promo Block Internal
 - **Display Name:** NCIDS Promo Block Internal
-- **Machine-readable Name:** ncids_promo_block_internal
+- **Machine-readable Name:** ncids_internal_promo_block
 - **Description:** Featured internal content in an NCIDS promo block display.
 
 ### Common Fields
@@ -89,7 +89,7 @@ Both of these types include a theme, image position, link (internal or external)
 
 ## NCIDS Promo Block External
 - **Display Name:** NCIDS Promo Block External
-- **Machine-readable Name:** ncids_promo_block_external
+- **Machine-readable Name:** ncids_external_promo_block
 - **Description:** Featured external content in an NCIDS promo block display.
 
 ### Common Fields
