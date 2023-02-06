@@ -15,7 +15,7 @@ There are three different types of cards:
 
 ### Properties
 - **Display Name:** NCIDS Feature Card Internal
-- **Machine-readable Name:** ncids_card_feature_internal
+- **Machine-readable Name:** ncids_feature_card_internal
 - **Description:** Featured internal content in an NCIDS feature card display. 
 
 ### Common Fields
@@ -50,7 +50,7 @@ NOTE: This uses the same override fields as Internal Feature Cards to hopefully 
 
 ### Properties
 * **Display Name:** NCIDS Feature Card External
-* **Machine-readable Name:** ncids_card_feature_external
+* **Machine-readable Name:** ncids_feature_card_external
 * **Description:** Featured external content in an NCIDS feature card display.
 
 ### Common Fields
@@ -86,7 +86,7 @@ This is used for the multimedia feature card.
 
 ### Properties 
 * **Display Name:** NCIDS Feature Card Multimedia
-* **Machine-readable Name:** ncids_card_feature_multimedia
+* **Machine-readable Name:** ncids_feature_card_multimedia
 * **Description:** Featured media content in an NCIDS feature card display.
 
 ### Common Fields
