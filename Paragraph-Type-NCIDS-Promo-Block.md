@@ -1,4 +1,4 @@
->**_NOTE:_** ❗❗This is a proposed change to be implemented in [Story: Build NCIDS Promo Block (Dark)](https://github.com/NCIOCPL/cgov-digital-platform/issues/3490). This is not part of the system at this time.❗❗
+>**_NOTE:_** ❗❗This is a proposed change to be implemented in [Build NCIDS Promo Block Internal)](https://github.com/NCIOCPL/cgov-digital-platform/issues/3632) and [Build NCIDS Promo Block External)](https://github.com/NCIOCPL/cgov-digital-platform/issues/3633). This is not part of the system at this time.❗❗
 
 A NCIDS Promo Block <Internal or External> which includes a link (internal or external), image, title, description, button text, and button alt text.
 
