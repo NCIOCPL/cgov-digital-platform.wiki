@@ -76,14 +76,22 @@ _FUTURE: This will be implemented as part of [#3691](https://github.com/NCIOCPL/
 * **Machine Name:** ncids_featured_4x3
 * **Effects:**
   * Manual Crop using *[4x3](Media-Type-Images-Crops#4x3)* crop
-  * Scale width 700
+  * Scale width: 700
 
 
 ## NCIDS Promo Block 1:1
-_FUTURE: This will be implemented as part of [link to ticket eventually)
+_FUTURE: This will be implemented as part of [#3758](https://github.com/NCIOCPL/cgov-digital-platform/issues/3758)._
 * **Name:** NCIDS Promo Block 1:1
 * **Machine Name:** ncids_promo_1x1
 * **Effects:**
   * Manual Crop using *[1x1](Media-Type-Images-Crops#4x3)* crop
-  * Scale width 890
+  * Scale width: 890
+
+## NCIDS Promo Block 16:9
+_FUTURE: This will be implemented as part of [#3762](https://github.com/NCIOCPL/cgov-digital-platform/issues/3762)._
+* **Name:** NCIDS Feature Card 16:9
+* **Machine Name:** ncids_promo_16x9
+* **Effects:**
+  * Manual Crop using *[16x9](Media-Type-Images-Crops#16x9)* crop
+  * Scale width: 1280
 
