@@ -1,6 +1,6 @@
 >**_NOTE:_** ❗❗This is a proposed change to be implemented in [Story: Build NCIDS Hero](https://github.com/NCIOCPL/cgov-digital-platform/issues/3488). This is not part of the system at this time.❗❗
 
-A NCIDS Hero component, which displays an image and tagline, and optional primary [NCIDS Call to Action](https://github.com/NCIOCPL/cgov-digital-platform/wiki/paragraph-type-ncids-call-to-action) and secondary [NCIDS Calls to Action Strip](https://github.com/NCIOCPL/cgov-digital-platform/wiki/paragraph-type-ncids-call-to-action-strip).
+A NCIDS Hero component, which displays an image and tagline, and optional primary [NCIDS Call to Action](https://github.com/NCIOCPL/cgov-digital-platform/wiki/paragraph-type-ncids-call-to-action) and secondary [NCIDS Call to Action Strip](https://github.com/NCIOCPL/cgov-digital-platform/wiki/paragraph-type-ncids-call-to-action-strip).
 
 NCIDS Heros are placed inside of the [Landing Page Contents field](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Content-Type-Home-&-Landing-Page#landing-page-contents) of Home and Landing pages with the NCIDS Style.
 
