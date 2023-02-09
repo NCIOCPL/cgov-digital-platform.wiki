@@ -47,9 +47,9 @@ NCIDS Guide Card with Image and Description can be placed in the [Cards field](h
   * **Type:** Paragraphs
     * Using Asymmetrical Translation Widget
     * **Allowed Types:**
-      * cgov_internal_link
-      * cgov_external_link
-      * cgov_media_link
+      * [cgov_internal_link](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-Links#internal-link)
+      * [cgov_external_link](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-Links#external-link)
+      * [cgov_media_link](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-Links#media-link)
   * **Required:** No
   * **Max characters:** N/A
   * **Tooltip Text:** The links to display on this Guide Card with Image and Description.
