@@ -53,15 +53,9 @@ Here's where to start when you get your Mac. (Right now, that is all we support.
          * **Disk image size:** Personally I have ramped up my Disk image size to 128GB just to be on the safe side. Some CGDP site backups are large. Additionally the VM also holds all the Docker images, which can start taking up space as well. Currently I am only using 68GB of 128GB, but that is more than what the default is. 
            * NOTE: The CGDP with the default content **will fit** in the default image size with a few other docker images.
 6. Install PHP
-   1. Run `brew install php@7.4`
-      * NOTE: For Mac devs: The recent upgrade to Monterey removes php. Also as of 1/13/2023 brew no longer has php7.4. Run the following:
-      ```
-         brew tap shivammathur/php
-         brew install shivammathur/php/php@7.4 brew-php-switcher
-         brew link php@7.4
-      ```
-   2. Follow any additional instructions on the screen. Depending on the version of MacOS and whatnot, you may have an older version pre-installed. In these cases brew will not usually replace the version of php, so you may need to add the PHP 7.4 version into your path ahead of everything else.
-   3. Edit `/opt/homebrew/etc/php/7.4/php.ini` or `/usr/local/etc/php/7.4/php.ini` and set `memory_limit = -1`
+   1. Run `brew install php@8.0`
+   2. Follow any additional instructions on the screen. One of this set is adding PHP to your path. Make sure you do that.
+   3. Edit `/opt/homebrew/etc/php/8.0/php.ini` or `/usr/local/etc/php/8.0/php.ini` and set `memory_limit = -1`
       * This removes any memory limits, which `composer install` usually hits.
       * `/opt/homebrew` seems to be the location for newer home brew installs.
 7. Install Composer
