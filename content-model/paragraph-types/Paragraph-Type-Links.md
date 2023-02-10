@@ -30,7 +30,7 @@ There are three types of links:
 
 - **Field Name:** field_internal_link
 - **Label:** Link
-- **Type**: Entity Reference to Content :question::question::question:
+- **Type**: Entity Reference to Content
   - Field Widget: Entity Browser field
 - Selection Display: Rendered Entity using `Entity Browser Selected Entity`
 - **Required:** Yes
