@@ -74,7 +74,7 @@ Here's where to start when you get your Mac. (Right now, that is all we support.
             "*.php",
             "*.phtml"
           ],
-          "intelephense.environment.phpVersion": "7.4.0",
+          "intelephense.environment.phpVersion": "8.0.0",
           "intelephense.maxMemory": 4000,
           "intelephense.files.exclude": [
             "**/.git/**",
