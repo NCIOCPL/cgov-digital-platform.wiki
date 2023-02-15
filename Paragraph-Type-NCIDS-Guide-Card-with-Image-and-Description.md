@@ -1,6 +1,6 @@
 >**_NOTE:_** ❗❗This is a proposed change to be implemented in [Story: Create NCIDS 2 Guide Card Row](https://github.com/NCIOCPL/cgov-digital-platform/issues/3489). This is not part of the system at this time.❗❗
 
-A NCIDS Guide Card with Image and Description component, which includes heading, image, description, and list of links.
+A NCIDS Guide Card with Image and Description component, which includes heading, image, description, and list of [Link Buttons](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-NCIDS-Link-Button).
 
 NCIDS Guide Card with Image and Description can be placed in the [Cards field](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-NCIDS-2-Guide-Card-Row#cards) on a NCIDS Guide Card with Image and Description Row.
 
@@ -17,7 +17,7 @@ NCIDS Guide Card with Image and Description can be placed in the [Cards field](h
 * **Type:** text plain, string
 * **Required:** No
 * **Character Limit:** ???
-* **Tooltip Text:** Heading for the NCIDS Guide Card with Image and Description.
+* **Tooltip Text:** Used to set the card's description.
 * **Cardinality:** 1
 * **Translatable:** No
 
@@ -27,7 +27,7 @@ NCIDS Guide Card with Image and Description can be placed in the [Cards field](h
 * **Type:** Media upload
   * Allows media:image
 * **Required**: No
-* **Tooltip Text:** Displays on NCIDS Guide Card with Image and Description.
+* **Tooltip Text:** Displays below the heading and above the title.
 * **Cardinality:** 1
 * **Translatable:** Yes
 
@@ -37,22 +37,22 @@ NCIDS Guide Card with Image and Description can be placed in the [Cards field](h
 * **Type:** text plain, string
 * **Required:** Yes
 * **Character Limit:** ???
-* **Tooltip Text:** Description for the NCIDS Guide Card with Image and Description.
+* **Tooltip Text:** Used to set the card's description.
 * **Cardinality:** 1
 * **Translatable:** No
 
 ### Links
-  * **Field Name:** field_list_items
+  * **Field Name:** field_link_buttons
   * **Label:** Links
   * **Type:** Paragraphs
     * Using Asymmetrical Translation Widget
     * **Allowed Types:**
-      * [cgov_internal_link](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-Links#internal-link)
-      * [cgov_external_link](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-Links#external-link)
-      * [cgov_media_link](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-Links#media-link)
+      * [ncids_link_button_internal]
+      * [ncids_link_button_external]
+      * [ncids_link_button_media]
   * **Required:** No
   * **Max characters:** N/A
-  * **Tooltip Text:** The links to display on this Guide Card with Image and Description.
+  * **Tooltip Text:** The link buttons to display.
   * **Cardinality:** 6
   * **Translatable:** Yes
 
