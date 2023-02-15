@@ -1,9 +1,9 @@
 >**_NOTE:_** ❗❗This is a proposed change to be implemented in [Story: Build NCIDS Call to Action Strip](https://github.com/NCIOCPL/cgov-digital-platform/issues/3487). This is not part of the system at this time.❗❗
 
-Calls to Action can be placed:
-- in the [Primary Link Button field](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-NCIDS-Hero#primary-call-to-action-link) in NCIDS Hero components
-- in [Call to Action Items field](https://github.com/NCIOCPL/cgov-digital-platform/wiki/paragraph-type-ncids-call-to-action-strip#call-to-action-items) in NCIDS Call to Action Strip components
-- in [NCIDS Alternating Promo Block components](https://github.com/NCIOCPL/cgov-digital-platform/wiki/paragraph-type-ncids-alternating-promo-block).
+NCIDS Link Buttons can be placed:
+- in the [Primary Link field](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-NCIDS-Hero#primary-call-to-action-link) in NCIDS Hero components
+- in [Links field](https://github.com/NCIOCPL/cgov-digital-platform/wiki/paragraph-type-ncids-call-to-action-strip#call-to-action-items) in NCIDS Call to Action Strip components
+- in the [Links field](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-NCIDS-Guide-Card-with-Image-and-Description#links) in NCIDS Guide Card with Image and Description components
 
 (**NOTE**: More will be added here as MVP2 components get requirements).
 
@@ -11,21 +11,21 @@ Calls to Action can be placed:
 
 There are three types of call to action:
 
-* [Internal Call to Action](#internal-call-to-action) - internal content and display fields
-* [External Call to Action](#external-call-to-action) - custom URL and display fields
-* [Media Call to Action](#media-call-to-action) - internal media content (infographics, videos, etc.) and display fields
+* [Link Button Internal](#link-button-internal) - internal content and display fields
+* [Link Button External](#link-button-external) - custom URL and display fields
+* [Link Button Media](#link-button-media) - internal media content (infographics, videos, etc.) and display fields
 
 
-## Internal Call to Action
+## NCIDS Link Button Internal
 
-- **Display Name:** Internal Call to Action
-- **Machine-readable Name:** ncids_internal_call_to_action
-- **Description:** Call to Action link to internal content
+- **Display Name:** NCIDS Link Button Internal
+- **Machine-readable Name:** ncids_link_button_internal
+- **Description:** Button linking to internal content.
 - **Translatable:** No
 
 ### Local Fields
 
-#### Internal Call to Action Link
+#### Internal Link
 - **Field Name:** field_internal_link
 - **Label:** Link
 - **Type**: Entity Reference to Content
@@ -36,48 +36,43 @@ There are three types of call to action:
 - **Cardinality:** 1
 - **Translatable:** No
 
-#### Call to Action Text
-- **Field Name:** field_call_to_action_text
-- **Label:** Call to Action Text
+#### Button Text
+- **Field Name:** field_button_text (_existing field from borderless card_)
+- **Label:** Button Text
 - **Type:** Text (plain)
 - **Required:** Yes
   - Should this be required?
 - **Max characters:** 50
-- **Tooltip Text:** Text of the call to action pointing to the featured content.
+- **Tooltip Text:** Text of the button linking to the featured content.
 - **Cardinality:** 1
 - **Translatable:** No
 
-_NOTE:_ Should we reuse the existing field_button_text field from [Borderless Full Width Card](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-Borderless-Full-Width-Card#button-text)?
-
-#### Call to Action Alt Text
+#### Button Alt Text
 
 Should output "" when no alt text is entered
-- **Field Name:** field_call_to_action_alt
-- **Label:** Call to Action Alt Text
+- **Field Name:** field_button_alt (_existing field from borderless card_)
+- **Label:** Button Alt Text
 - **Type:** Text (plain)
 - **Required:** No
 - **Max characters:** 125
-- **Tooltip Text:** A description of the call to action destination for use by screen readers. Suggest using the title of the destination page.
+- **Tooltip Text:** A description of the link button destination for use by screen readers. Suggest using the title of the destination page.
 - **Cardinality:** 1
 - **Translatable:** No
 
-_NOTE_: Should we reuse the existing field_button_alt field from [Borderless Full Width Card](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-Borderless-Full-Width-Card#button-alt)?
-
 #### Form Display
 - Link
-- Call to Action Text
-- Call to Action Alt
+- Button Text
+- Button Alt Text
 
-## External Call to Action
-- **Display Name:** External Call to Action
-- **Machine-readable Name:** ncids_external_call_to_action
-- **Description:** Call to Action link to external content
+## NCIDS Link Button External
+- **Display Name:** NCIDS Link Button External
+- **Machine-readable Name:** ncids_link_button_external
+- **Description:** Button linking to external content.
 - **Translatable:** No
 
 ### Local Fields
 
-#### External Call to Action Link
-
+#### External Link
 - **Field Name:** field_external_link
 - **Label:** Link
 - **Type**: Text (plain)
@@ -86,23 +81,21 @@ _NOTE_: Should we reuse the existing field_button_alt field from [Borderless Ful
 -  **Cardinality:** 1
 - **Translatable:** :question::question:
 
-#### Call to Action Text
-- **Field Name:** field_call_to_action_text
-- **Label:** Call to Action Text
+#### Button Text
+- **Field Name:** field_button_text (_existing field from borderless card_)
+- **Label:** Button Text
 - **Type:** Text (plain)
 - **Required:** Yes
 - **Max characters:** 50
-- **Tooltip Text:** Text of the call to action pointing to the featured content.
+- **Tooltip Text:** Text of the button linking to the featured content.
 - **Cardinality:** 1
 - **Translatable:** No
 
-_NOTE:_ Should we reuse the existing field_button_text field from [Borderless Full Width Card](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-Borderless-Full-Width-Card#button-text)?
-
-#### Call to Action Alt Text
+#### Button Alt Text
 
 Should output "" when no alt text is entered
-- **Field Name:** field_call_to_action_alt
-- **Label:** Call to Action Alt Text
+- **Field Name:** field_button_alt (_existing field from borderless card_)
+- **Label:** Button Alt Text
 - **Type:** Text (plain)
 - **Required:** No
 - **Max characters:** 125
@@ -110,23 +103,21 @@ Should output "" when no alt text is entered
 - **Cardinality:** 1
 - **Translatable:** No
 
-_NOTE_: Should we reuse the existing field_button_alt field from [Borderless Full Width Card](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-Borderless-Full-Width-Card#button-alt)?
-
 #### Form Display
 - Link
-- Call to Action Text
-- Call to Action Alt
+- Button Text
+- Button Alt
 
-## Media Call to Action
+## NCIDS Link Button Media
 
-- **Display Name:** Media Call to Action
-- **Machine-readable Name:** ncids_media_call_to_action
-- **Description:** Call to Action link to media content
+- **Display Name:** NCIDS Link Button Media
+- **Machine-readable Name:** ncids_link_button_media
+- **Description:** Button linking to media content.
 
 ### Local Fields
 
-#### Media Call to Action Link
-- **Field Name:** field_media_call_to_action_link
+#### Media Link
+- **Field Name:** field_media_link
 - **Label:** Link
 - **Type**: Entity Reference to Media
 - Field Widget: Entity Browser field
@@ -141,9 +132,9 @@ _NOTE_: Should we reuse the existing field_button_alt field from [Borderless Ful
 - **Cardinality:** 1
 - **Translatable:** No
 
-#### Call to Action Text
-- **Field Name:** field_call_to_action_text
-- **Label:** Call to Action Text
+#### Button Text
+- **Field Name:** field_button_text (_existing field from borderless card_)
+- **Label:** Button Text
 - **Type:** Text (plain)
 - **Required:** Yes
   - Should this be required?
@@ -152,13 +143,12 @@ _NOTE_: Should we reuse the existing field_button_alt field from [Borderless Ful
 - **Cardinality:** 1
 - **Translatable:** No
 
-_NOTE:_ Should we reuse the existing field_button_text field from [Borderless Full Width Card](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-Borderless-Full-Width-Card#button-text)?
 
-#### Call to Action Alt Text
+#### Button Alt Text
 
 Should output "" when no alt text is entered
-- **Field Name:** field_call_to_action_alt
-- **Label:** Call to Action Alt Text
+- **Field Name:** field_button_alt (_existing field from borderless card_)
+- **Label:** Button Alt Text
 - **Type:** Text (plain)
 - **Required:** No
 - **Max characters:** 125
@@ -166,9 +156,8 @@ Should output "" when no alt text is entered
 - **Cardinality:** 1
 - **Translatable:** No
 
-_NOTE_: Should we reuse the existing field_button_alt field from [Borderless Full Width Card](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-Borderless-Full-Width-Card#button-alt)?
 
 #### Form Display
 - Link
-- Call to Action Text
-- Call to Action Alt
+- Button Text
+- Button Alt Text
