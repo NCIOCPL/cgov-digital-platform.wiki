@@ -98,7 +98,7 @@ Both of these types include a theme, image position, link (internal or external)
 - [Description](Common-Fields#override-description)
   - _NOTE:_ This field is optional on external items.
 - [Promotional Image](Common-Fields#override-promotional-image)
-  - _NOTE:_ This field is required on external items.
+  - _NOTE:_ This field is optional on external items.
 - [NCIDS Theme](Common-Fields#ncids-theme)
 #### Theme
 - **Field Name:** field_ncids_theme
