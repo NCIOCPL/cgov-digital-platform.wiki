@@ -89,7 +89,7 @@ _FUTURE: This will be implemented as part of [#3758](https://github.com/NCIOCPL/
 
 ## NCIDS Promo Block 16:9
 _FUTURE: This will be implemented as part of [#3762](https://github.com/NCIOCPL/cgov-digital-platform/issues/3762)._
-* **Name:** NCIDS Feature Card 16:9
+* **Name:** NCIDS Promo Block 16:9
 * **Machine Name:** ncids_promo_16x9
 * **Effects:**
   * Manual Crop using *[16x9](Media-Type-Images-Crops#16x9)* crop
