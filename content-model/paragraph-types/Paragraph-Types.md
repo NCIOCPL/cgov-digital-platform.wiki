@@ -27,7 +27,7 @@ Content paragraphs go inside container paragraphs. [Blocks](Block-Types) can als
 ### NCIDS Supporting Contents
 | Bundle | Variations |
 | ------ | ---------- |
-| [Call to Action](paragraph-type-ncids-call-to-action) | Internal, External, Media |
+| [Link Button](paragraph-type-ncids-link-button) | Internal, External, Media |
 | [Guide Card](paragraph-type-ncids-guide-card) | |
 | [Guide Card with Image and Description](Paragraph-Type-NCIDS-Guide-Card-with-Image-and-Description) | |
 | [Feature Card](paragraph-type-ncids-feature-card) | Internal, External, Media |
