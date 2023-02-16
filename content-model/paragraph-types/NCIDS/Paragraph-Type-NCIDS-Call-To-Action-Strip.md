@@ -1,10 +1,10 @@
 >**_NOTE:_** ❗❗This is a proposed change to be implemented in [Build: NCIDS Call to Action Strip](https://github.com/NCIOCPL/cgov-digital-platform/issues/3487). This is not part of the system at this time.❗❗
 
-A NCIDS Call to Action Strip component, which displays three [NCIDS Calls to Action](https://github.com/NCIOCPL/cgov-digital-platform/wiki/paragraph-type-ncids-call-to-action).
+A NCIDS Call to Action Strip component, which displays three [NCIDS Link Buttons](https://github.com/NCIOCPL/cgov-digital-platform/wiki/paragraph-type-ncids-link-buttons).
 
 Call to Action Strip components can be placed:
 - in the [Landing Page Contents field](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Content-Type-Home-&-Landing-Page#landing-page-contents) on Home and Landing Pages with the NCIDS Style
-- in the [Secondary Calls to Action field](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-NCIDS-Hero) on NCIDS Hero components
+- in the [Call to Action Strip](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-NCIDS-Hero) on NCIDS Hero components
 
 ## Properties
 
@@ -13,9 +13,9 @@ Call to Action Strip components can be placed:
 * **Description:** NCIDS Call to Action Strip Component for Home and Landing Pages
 
 ### Call to Action Items Allowed Paragraphs
-* [Internal Call to Action](https://github.com/NCIOCPL/cgov-digital-platform/wiki/paragraph-type-ncids-call-to-action#internal-call-to-action)
-* [External Call to Action](https://github.com/NCIOCPL/cgov-digital-platform/wiki/paragraph-type-ncids-call-to-action#external-call-to-action)
-* [Media Call to Action](https://github.com/NCIOCPL/cgov-digital-platform/wiki/paragraph-type-ncids-call-to-action#media-call-to-action)
+* [Link Button Internal](https://github.com/NCIOCPL/cgov-digital-platform/wiki/paragraph-type-ncids-link-button#ncids-link-button-internal)
+* [Link Button External](https://github.com/NCIOCPL/cgov-digital-platform/wiki/paragraph-type-ncids-link-button#ncids-link-button-external)
+* [Link Button Media](https://github.com/NCIOCPL/cgov-digital-platform/wiki/paragraph-type-ncids-link-button#ncids-link-button-media)
 
 ## Fields
 
