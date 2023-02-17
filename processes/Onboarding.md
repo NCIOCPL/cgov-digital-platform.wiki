@@ -116,7 +116,7 @@ Here's where to start when you get your Mac. (Right now, that is all we support.
       fi
       ```
    5. Reopen your terminal
-1. Certain packages are scoped to the @nciocpl organization so we need to inform npm where those packages reside. Create a .npmrc at the root of your directory with the following contents:
+1. Certain packages are scoped to the @nciocpl organization so we need to inform npm where those packages reside. Create .npmrc directly under your $HOME directory with the following contents:
   ```
   @nciocpl:registry=https://npm.pkg.github.com
   ```
