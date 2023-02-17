@@ -102,7 +102,7 @@ Here's where to start when you get your Mac. (Right now, that is all we support.
       * YAML (redhat.vscode-yaml)
 
 ## 2. Setup Node and .npmrc
-1. Install NVM --TBD
+1. [Install NVM](https://github.com/nvm-sh/nvm) --TBD
 2. Check and see if the following works at the command line: `python --version`. Python is used by `node-gyp` and newer MacOS does not include a default python. If it returns file not found then do:
    1. `brew install pyenv`
    2. `pyenv install 3.9.6`
