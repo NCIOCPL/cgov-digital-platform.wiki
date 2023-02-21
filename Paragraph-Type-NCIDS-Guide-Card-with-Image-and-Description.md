@@ -50,7 +50,7 @@ NCIDS Guide Card with Image and Description can be placed in the [Cards field](h
       * [ncids_link_button_internal](https://github.com/NCIOCPL/cgov-digital-platform/wiki/paragraph-type-ncids-link-button#link-button-internal)
       * [ncids_link_button_external](https://github.com/NCIOCPL/cgov-digital-platform/wiki/paragraph-type-ncids-link-button#link-button-external)
       * [ncids_link_button_multimedia](https://github.com/NCIOCPL/cgov-digital-platform/wiki/paragraph-type-ncids-link-button#link-button-media)
-  * **Required:** No
+  * **Required:** Yes
   * **Max characters:** N/A
   * **Tooltip Text:** The link buttons to display.
   * **Cardinality:** 6
