@@ -95,3 +95,10 @@ _FUTURE: This will be implemented as part of [#3762](https://github.com/NCIOCPL/
   * Manual Crop using *[16x9](Media-Type-Images-Crops#16x9)* crop
   * Scale width: 1280
 
+## NCIDS Guide Card with Image and Description 16:9
+_FUTURE: This will be implemented as part of [#3489](https://github.com/NCIOCPL/cgov-digital-platform/issues/3489)._
+* **Name:** NCIDS Guide Card with Image and Description 16:9
+* **Machine Name:** ncids_guide_card_16x9
+* **Effects:**
+  * Manual Crop using *[16x9](Media-Type-Images-Crops#16x9)* crop
+  * Scale width: 1304
