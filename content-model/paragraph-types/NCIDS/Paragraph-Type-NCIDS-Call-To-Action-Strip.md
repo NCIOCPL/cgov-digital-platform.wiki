@@ -4,49 +4,35 @@ A NCIDS Call to Action Strip component, which displays three [NCIDS Link Buttons
 
 Call to Action Strip components can be placed:
 - in the [Landing Page Contents field](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Content-Type-Home-&-Landing-Page#landing-page-contents) on Home and Landing Pages with the NCIDS Style
-- in the [Call to Action Strip](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-NCIDS-Hero) on NCIDS Hero components
+- in the [Supporting Calls to Action](https://github.com/NCIOCPL/cgov-digital-platform/wiki/paragraph-type-ncids-hero#supporting-calls-to-action) on NCIDS Hero components
 
 ## Properties
 
 * **Display Name:** NCIDS Call to Action Strip
 * **Machine-readable Name:** ncids_call_to_action_strip
-* **Description:** NCIDS Call to Action Strip Component for Home and Landing Pages
+* **Description:** Feature a strip with three calls to action on NCIDS Home and Landing Pages.
 
-### Call to Action Items Allowed Paragraphs
+### Call to Action Links Allowed Paragraphs
 * [Link Button Internal](https://github.com/NCIOCPL/cgov-digital-platform/wiki/paragraph-type-ncids-link-button#ncids-link-button-internal)
 * [Link Button External](https://github.com/NCIOCPL/cgov-digital-platform/wiki/paragraph-type-ncids-link-button#ncids-link-button-external)
 * [Link Button Media](https://github.com/NCIOCPL/cgov-digital-platform/wiki/paragraph-type-ncids-link-button#ncids-link-button-media)
 
 ## Fields
 
-### Call to Action Strip Theme
-
-- **Field Name:** field_call_to_action_strip_theme
-- **Label:** Call to Action Strip Theme
-- **Type:** Dropdown
-    - Dark
-    - Light
-- **Required:** Yes
-- **Max characters:** N/A
-- **Tooltip Text:** Changes the background color of the call to action strip.
-- **Cardinality:** 1
-- **Translatable:** No
-
-### Call to Action Items
-  * **Field Name:** field_call_to_action_items
-  * **Label:** Call to Action Items
+### Call to Action Links
+  * **Field Name:** field_link_buttons (reuse from Guide Card with Image and Description)
+  * **Label:** Call to Action Links
   * **Type:** Paragraphs
     * Using Asymmetrical Translation Widget
     * **Allowed Types:**
-      * ncids_internal_call_to_action
-      * ncids_external_call_to_action
-      * ncids_media_call_to_action
+      * ncids_link_button_internal
+      * ncids_link_button_external
+      * ncids_link_button_media
   * **Required:** Yes
   * **Max characters:** N/A
-  * **Tooltip Text:** Call to action items for the NCIDS Call to Action Strip.
+  * **Tooltip Text:** The link buttons to display.
   * **Cardinality:** 3
   * **Translatable:** Yes
 
 ### Form Display
-- Call to Action Strip Theme
-- Call to Action Items
+- Call to Action Links
