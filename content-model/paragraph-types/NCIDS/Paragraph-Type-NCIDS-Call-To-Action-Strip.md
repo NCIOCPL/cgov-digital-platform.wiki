@@ -15,24 +15,19 @@ Call to Action Strip components can be placed:
 ### Call to Action Links Allowed Paragraphs
 * [Link Button Internal](https://github.com/NCIOCPL/cgov-digital-platform/wiki/paragraph-type-ncids-link-button#ncids-link-button-internal)
 * [Link Button External](https://github.com/NCIOCPL/cgov-digital-platform/wiki/paragraph-type-ncids-link-button#ncids-link-button-external)
-* [Link Button Media](https://github.com/NCIOCPL/cgov-digital-platform/wiki/paragraph-type-ncids-link-button#ncids-link-button-media)
 
 ## Fields
 
-### Call to Action Links
+### Links
   * **Field Name:** field_link_buttons (reuse from Guide Card with Image and Description)
-  * **Label:** Call to Action Links
+  * **Label:** Links
   * **Type:** Paragraphs
     * Using Asymmetrical Translation Widget
     * **Allowed Types:**
       * ncids_link_button_internal
       * ncids_link_button_external
-      * ncids_link_button_media
   * **Required:** Yes
   * **Max characters:** N/A
   * **Tooltip Text:** The link buttons to display.
   * **Cardinality:** 3
   * **Translatable:** Yes
-
-### Form Display
-- Call to Action Links
