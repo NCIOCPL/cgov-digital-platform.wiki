@@ -13,7 +13,6 @@ There are three types of call to action:
 
 * [Link Button Internal](#link-button-internal) - internal content and display fields
 * [Link Button External](#link-button-external) - custom URL and display fields
-* [Link Button Media](#link-button-media) - internal media content (infographics, videos, etc.) and display fields
 
 
 ## NCIDS Link Button Internal
@@ -102,60 +101,6 @@ Should output "" when no alt text is entered
 - **Tooltip Text:** A description of the call to action destination for use by screen readers. Suggest using the title of the destination page.
 - **Cardinality:** 1
 - **Translatable:** No
-
-#### Form Display
-- Link
-- Button Text
-- Button Alt
-
-## NCIDS Link Button Media
-
-- **Display Name:** NCIDS Link Button Media
-- **Machine-readable Name:** ncids_link_button_media
-- **Description:** Button linking to media content.
-
-### Local Fields
-
-#### Media Link
-- **Field Name:** field_media_link
-- **Label:** Link
-- **Type**: Entity Reference to Media
-- Field Widget: Entity Browser field
-  - Use Media Browser (NOTE: Images show for now - just deal with it.)
-  - Selection Display: Rendered Entity using `Entity Browser Selected Entity`
-  - Allowed Bundles:
-    - cgov_video
-    - cgov_file
-    - cgov_infographic
-- **Required:** yes
-- **Tooltip Text:** None
-- **Cardinality:** 1
-- **Translatable:** No
-
-#### Button Text
-- **Field Name:** field_button_text (_existing field from borderless card_)
-- **Label:** Button Text
-- **Type:** Text (plain)
-- **Required:** Yes
-  - Should this be required?
-- **Max characters:** 50
-- **Tooltip Text:** Text of the call to action pointing to the featured content.
-- **Cardinality:** 1
-- **Translatable:** No
-
-
-#### Button Alt Text
-
-Should output "" when no alt text is entered
-- **Field Name:** field_button_alt (_existing field from borderless card_)
-- **Label:** Button Alt Text
-- **Type:** Text (plain)
-- **Required:** No
-- **Max characters:** 125
-- **Tooltip Text:** A description of the call to action destination for use by screen readers. Suggest using the title of the destination page.
-- **Cardinality:** 1
-- **Translatable:** No
-
 
 #### Form Display
 - Link
