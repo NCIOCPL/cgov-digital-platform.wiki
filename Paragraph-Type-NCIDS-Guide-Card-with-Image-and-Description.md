@@ -15,7 +15,7 @@ NCIDS Guide Card with Image and Description can be placed in the [Cards field](h
 * **Field Name:** field_container_heading (_existing field_)
 * **Label:** Heading
 * **Type:** text plain, string
-* **Required:** No
+* **Required:** Yes
 * **Character Limit:** ???
 * **Tooltip Text:** Used to set the card's heading.
 * **Cardinality:** 1
