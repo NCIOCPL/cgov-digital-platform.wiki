@@ -50,6 +50,7 @@ drush ycim cgov_yaml_content
 ```
 drush yci /var/www/docroot/profiles/custom/cgov_site/modules/custom/cgov_yaml_content <WORDS_LEFT_OF_.content.yaml>
 ```
+Do NOT include the ".content.yml" portion.<br>
 e.g. `drush yci /var/www/docroot/profiles/custom/cgov_site/modules/custom/cgov_yaml_content 200_blog-series`
 
 _**Begin Pending Update**_
