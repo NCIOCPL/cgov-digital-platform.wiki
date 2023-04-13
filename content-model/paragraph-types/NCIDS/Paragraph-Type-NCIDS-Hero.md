@@ -72,7 +72,7 @@ _NOTE:_ Should we reuse this existing field_tablet_hero field from [Hero Banner]
 * **Translatable:** No
 
 ### Primary Call to Action Link
-  * **Field Name:** field_primary_call_to_action_link (_existing field, if NCIDS Alternating Promo Block is created first_)
+  * **Field Name:** field_link_button (_existing field, if NCIDS Alternating Promo Block is created first_)
   * **Label:** Primary Call to Action Link
   * **Type:** Paragraph
     * **Allowed Types:**
@@ -86,7 +86,7 @@ _NOTE:_ Should we reuse this existing field_tablet_hero field from [Hero Banner]
   * **Translatable:** Yes
 
 ### Supporting Calls to Action
-  * **Field Name:** field_supporting_calls_to_action
+  * **Field Name:** field_cta_strip
   * **Label:** Supporting Calls to Action
   * **Type:** Paragraph
     * Using Asymmetrical Translation Widget
