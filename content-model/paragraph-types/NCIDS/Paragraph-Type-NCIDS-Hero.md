@@ -18,6 +18,18 @@ NCIDS Heros are placed inside of the [Landing Page Contents field](https://githu
 
 ## Fields
 
+### NCIDS Widescreen Hero Image
+* **Field Name:** field_widescreen_hero
+* **Label:** Widescreen Hero Image
+* **Type:** image
+  * Allow alt field
+  * Disable Title field
+  * Display should just be original image
+* **Required:** Yes
+* **Tooltip Text:** The widescreen image for the NCIDS Hero component
+* **Cardinality:** 1
+* **Translatable:** No
+
 ### NCIDS Desktop Hero Image
 * **Field Name:** field_desktop_hero
 * **Label:** Desktop Hero Image
@@ -30,7 +42,29 @@ NCIDS Heros are placed inside of the [Landing Page Contents field](https://githu
 * **Cardinality:** 1
 * **Translatable:** No
 
-_NOTE:_ Should we reuse this existing field_desktop_hero field from [Hero Banner](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-Hero-Banner#desktop-banner)?
+### NCIDS Tablet Large Hero Image
+* **Field Name:** field_tablet_large_hero
+* **Label:** Tablet Large Hero Image
+* **Type:** image
+  * Allow alt field
+  * Disable Title field
+  * Display should just be original image
+* **Required:** Yes
+* **Tooltip Text:** The tablet large image for the NCIDS Hero component
+* **Cardinality:** 1
+* **Translatable:** No
+
+### NCIDS Tablet/Mobile Large Hero Image
+* **Field Name:** field_tablet_mobile_large_hero
+* **Label:** Tablet/Mobile Large Hero Image
+* **Type:** image
+  * Allow alt field
+  * Disable Title field
+  * Display should just be original image
+* **Required:** Yes
+* **Tooltip Text:** The tablet/mobile large image for the NCIDS Hero component
+* **Cardinality:** 1
+* **Translatable:** No
 
 ### NCIDS Mobile Hero Image
 * **Field Name:** field_mobile_hero
@@ -39,26 +73,10 @@ _NOTE:_ Should we reuse this existing field_desktop_hero field from [Hero Banner
   * Allow alt field
   * Disable Title field
   * Display should just be original image
-* **Required:** no
-* **Tooltip Text:** The tablet image for the NCIDS Hero component
-* **Cardinality:** 1
-* **Translatable:** No
-
-_NOTE:_ Should we reuse this existing field_mobile_hero field from [Hero Banner](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-Hero-Banner#mobile-banner)?
-
-### NCIDS Tablet Hero Image
-* **Field Name:** field_tablet_hero
-* **Label:** Tablet Hero Image
-* **Type:** image
-  * Allow alt field
-  * Disable Title field
-  * Display should just be original image
 * **Required:** Yes
-* **Tooltip Text:** The tablet image for the NCIDS Hero component
+* **Tooltip Text:** The mobile image for the NCIDS Hero component
 * **Cardinality:** 1
 * **Translatable:** No
-
-_NOTE:_ Should we reuse this existing field_tablet_hero field from [Hero Banner](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-Hero-Banner#tablet-banner)?
 
 ### Tagline
 
@@ -94,7 +112,7 @@ _NOTE:_ Should we reuse this existing field_tablet_hero field from [Hero Banner]
   * **Required:** No
   * **Max characters:** N/A
   * **Tooltip Text:** The supporting calls to action to display.
-  * **Cardinality:** 3
+  * **Cardinality:** 1
   * **Translatable:** Yes
 
 ### Form Display Order
