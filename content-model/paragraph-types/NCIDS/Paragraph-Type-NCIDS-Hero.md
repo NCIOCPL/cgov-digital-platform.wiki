@@ -76,13 +76,12 @@ _NOTE:_ Should we reuse this existing field_tablet_hero field from [Hero Banner]
   * **Label:** Primary Call to Action Link
   * **Type:** Paragraph
     * **Allowed Types:**
-      * ncids_internal_call_to_action
-      * ncids_external_call_to_action
-      * ncids_media_call_to_action
+      * ncids_link_button_internal
+      * ncids_link_button_external
   * **Required:** No
   * **Max characters:** N/A
   * **Tooltip Text:** The primary call to action link to display.
-  * **Cardinality:** Unlimited
+  * **Cardinality:** 1
   * **Translatable:** Yes
 
 ### Supporting Calls to Action
