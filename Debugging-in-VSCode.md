@@ -28,7 +28,7 @@
 1. Run `phpdismod -s cli xdebug` to stop xdebug when done.
 
 # Configure VSCode
-1. open Visual Studio Code and install PHP Debug (the one created by Felix Becker)
+1. open Visual Studio Code and install PHP Debug (the one from xdebug.org)
 1. click on the debug symbol in the left sidebar (⇧⌘D)
 1. click on "Show all automatic debug configurations" 
    1. click on "Add Configuration"
@@ -42,8 +42,8 @@
    1. set `pathMappings` so that it maps `"/var/www/docroot"` to the location of `docroot` on your host machine
       ```
       "pathMappings": {
-        "/var/www/docroot": "${workspaceRoot}/docroot",
-        "/var/www/vendor": "${workspaceRoot}/vendor"
+        "/var/www/docroot": "${workspaceFolder}/docroot",
+        "/var/www/vendor": "${workspaceFolder}/vendor"
       }
       ```
 
