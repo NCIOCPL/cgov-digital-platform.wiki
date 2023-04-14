@@ -54,15 +54,27 @@ NCIDS Heros are placed inside of the [Landing Page Contents field](https://githu
 * **Cardinality:** 1
 * **Translatable:** No
 
-### NCIDS Tablet/Mobile Large Hero Image
-* **Field Name:** field_tablet_mobile_large_hero
-* **Label:** Tablet/Mobile Large Hero Image
+### NCIDS Tablet Hero Image
+* **Field Name:** field_tablet_hero
+* **Label:** Tablet Hero Image
 * **Type:** image
   * Allow alt field
   * Disable Title field
   * Display should just be original image
 * **Required:** Yes
-* **Tooltip Text:** The tablet/mobile large hero image [1280 x 720 px]
+* **Tooltip Text:** The tablet hero image [1280 x 720 px]
+* **Cardinality:** 1
+* **Translatable:** No
+
+### NCIDS Mobile Large Hero Image
+* **Field Name:** field_mobile_large_hero
+* **Label:** Mobile Large Hero Image
+* **Type:** image
+    * Allow alt field
+    * Disable Title field
+    * Display should just be original image
+* **Required:** Yes
+* **Tooltip Text:** The mobile large hero image [960 x 540 px]
 * **Cardinality:** 1
 * **Translatable:** No
 
@@ -119,7 +131,8 @@ NCIDS Heros are placed inside of the [Landing Page Contents field](https://githu
 * Widescreen Hero Image
 * Desktop Hero Image
 * Tablet Large Hero Image
-* Tablet/Mobile Large Hero Image
+* Tablet Hero Image
+* Mobile Large Hero Image
 * Mobile Hero Image
 * Tagline
 * Primary Call to Action
