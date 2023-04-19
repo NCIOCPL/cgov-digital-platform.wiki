@@ -26,6 +26,6 @@ NCIDS 2 Guide Card Rows are placed inside of the [Landing Page Contents field](h
     * Raw HTML Content
 * **Required:** No
 * **Max characters:** N/A
-* **Tooltip Text:** The NCIDS Guide Cards with Image and Description for this card container.
+* **Tooltip Text:** N/A
 * **Cardinality:** 2
 * **Translatable:** No
