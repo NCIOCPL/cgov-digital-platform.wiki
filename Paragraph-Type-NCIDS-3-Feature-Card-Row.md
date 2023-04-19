@@ -25,7 +25,7 @@ NCIDS 3 Feature Card Rows are placed inside of the [Landing Page Contents field]
 * **Type:** Text
 * **Required:** Yes
 * **Max characters:** N/A
-* **Tooltip Text:** Heading to display above feature cards.
+* **Tooltip Text:** Heading displays above the row of cards. Used to concisely describe the featured content.
 * **Cardinality:** 1
 * **Translatable:** No
 
