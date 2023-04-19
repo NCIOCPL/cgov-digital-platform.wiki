@@ -23,6 +23,7 @@ NCIDS 2 Guide Card Rows are placed inside of the [Landing Page Contents field](h
   * Using Asymmetrical Translation Widget
   * **Allowed Types:**
     * [NCIDS Guide with Image and Description (ncids_guide_card_image_description)](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-NCIDS-Guide-Card-with-Image-and-Description)
+    * Raw HTML Content
 * **Required:** No
 * **Max characters:** N/A
 * **Tooltip Text:** The NCIDS Guide Cards with Image and Description for this card container.
