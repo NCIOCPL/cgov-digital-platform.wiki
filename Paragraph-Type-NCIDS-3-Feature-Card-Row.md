@@ -42,6 +42,6 @@ NCIDS 3 Feature Card Rows are placed inside of the [Landing Page Contents field]
       * [Raw HTML Content](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Block-Type-Raw-HTML-Content-Blocks)
 * **Required:** No
 * **Max characters:** N/A
-* **Tooltip Text:**
+* **Tooltip Text:** N/A
 * **Cardinality:** 3
 * **Translatable:** No
