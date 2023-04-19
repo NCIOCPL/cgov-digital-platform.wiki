@@ -17,7 +17,7 @@ NCIDS Guide Card with Image and Description can be placed in the [Cards field](h
 * **Type:** text plain, string
 * **Required:** Yes
 * **Character Limit:** ???
-* **Tooltip Text:** Used to set the card's heading.
+* **Tooltip Text:** Displays above the guide card. Used to concisely describe the featured content.
 * **Cardinality:** 1
 * **Translatable:** No
 
@@ -51,11 +51,9 @@ NCIDS Guide Card with Image and Description can be placed in the [Cards field](h
       * [ncids_link_button_external](https://github.com/NCIOCPL/cgov-digital-platform/wiki/paragraph-type-ncids-link-button#link-button-external)
   * **Required:** Yes
   * **Max characters:** N/A
-  * **Tooltip Text:** The link buttons to display.
+  * **Tooltip Text:** The link buttons to display. Minimum of two, maximum of 6.
   * **Cardinality:** 6
   * **Translatable:** Yes
-
-NOTE: If no override title, pull the card title.
 
 ### Form Display
 
