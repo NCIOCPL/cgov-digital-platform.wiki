@@ -33,7 +33,7 @@ There are three different types of cards:
     * Nodes - If we limit the types, then we will have issues with sub-profiles needing to control what is allowed. So we should NOT limit the Node type - then it will allow whatever types exist in the profile.
 * **Required:** Yes
 * **Max characters:** N/A
-* **Tooltip Text:**
+* **Tooltip Text:** N/A
 * **Cardinality:** 1
 * **Translatable:** No
 
@@ -105,7 +105,7 @@ This is used for the multimedia feature card.
   * Media - This should only be the core media types that have pages.
 * **Required:** Yes
 * **Max characters:** N/A
-* **Tooltip Text:** 
+* **Tooltip Text:** N/A
 * **Cardinality:** 1
 * **Translatable:** No
 
