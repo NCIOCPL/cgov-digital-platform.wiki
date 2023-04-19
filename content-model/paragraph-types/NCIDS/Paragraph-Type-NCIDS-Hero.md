@@ -128,12 +128,12 @@ NCIDS Heros are placed inside of the [Landing Page Contents field](https://githu
   * **Translatable:** Yes
 
 ### Form Display Order
+* Tagline
+* Primary Call to Action
+* Supporting Calls to Action
 * Widescreen Hero Image
 * Desktop Hero Image
 * Tablet Large Hero Image
 * Tablet Hero Image
 * Mobile Large Hero Image
 * Mobile Hero Image
-* Tagline
-* Primary Call to Action
-* Supporting Calls to Action
