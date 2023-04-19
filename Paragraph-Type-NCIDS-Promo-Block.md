@@ -132,7 +132,7 @@ Both of these types include a theme, image position, link (internal or external)
 - **Label:** Featured Item Url
 - **Type**: Text field
 - **Required:** Yes
-- **Tooltip Text:** 
+- **Tooltip Text:** Enter the full URL starting with https://
 -  **Cardinality:** 1
 - **Translatable:** No
 
@@ -142,7 +142,7 @@ Both of these types include a theme, image position, link (internal or external)
 - **Type:** Text (plain)
 - **Required:** Yes
 - **Max characters:** 50
-- **Tooltip Text:** Text of the button pointing to the featured content.
+- **Tooltip Text:** Text of the button pointing to the featured content. (Update to the same as internal promo block)
 - **Cardinality:** 1
 - **Translatable:** No
 
@@ -152,7 +152,7 @@ Both of these types include a theme, image position, link (internal or external)
 - **Type:** Text (plain)
 - **Required:** No
 - **Max characters:** 255
-- **Tooltip Text:** A description of the link destination for use by screen readers. Suggest using the title of the destination page.
+- **Tooltip Text:** A description of the link destination for use by screen readers. Suggest using the title of the destination page. (Update to the same as internal promo block)
 - **Cardinality:** 1
 - **Translatable:** No
 - _NOTE:_ Should output "" when no alt text is entered
