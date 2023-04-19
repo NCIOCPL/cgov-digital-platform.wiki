@@ -26,7 +26,7 @@ NCIDS Heros are placed inside of the [Landing Page Contents field](https://githu
   * Disable Title field
   * Display should just be original image
 * **Required:** Yes
-* **Tooltip Text:** The widescreen hero image [2800 x 854 px]
+* **Tooltip Text:** N/A
 * **Cardinality:** 1
 * **Translatable:** No
 
@@ -38,7 +38,7 @@ NCIDS Heros are placed inside of the [Landing Page Contents field](https://githu
   * Disable Title field
   * Display should just be original image
 * **Required:** Yes
-* **Tooltip Text:** The desktop hero image [2048 x 854 px]
+* **Tooltip Text:** N/A
 * **Cardinality:** 1
 * **Translatable:** No
 
@@ -50,7 +50,7 @@ NCIDS Heros are placed inside of the [Landing Page Contents field](https://githu
   * Disable Title field
   * Display should just be original image
 * **Required:** Yes
-* **Tooltip Text:** The tablet large hero image [1760 x 854 px]
+* **Tooltip Text:** N/A
 * **Cardinality:** 1
 * **Translatable:** No
 
@@ -62,7 +62,7 @@ NCIDS Heros are placed inside of the [Landing Page Contents field](https://githu
   * Disable Title field
   * Display should just be original image
 * **Required:** Yes
-* **Tooltip Text:** The tablet hero image [1280 x 720 px]
+* **Tooltip Text:** N/A
 * **Cardinality:** 1
 * **Translatable:** No
 
@@ -74,7 +74,7 @@ NCIDS Heros are placed inside of the [Landing Page Contents field](https://githu
     * Disable Title field
     * Display should just be original image
 * **Required:** Yes
-* **Tooltip Text:** The mobile large hero image [960 x 540 px]
+* **Tooltip Text:** N/A
 * **Cardinality:** 1
 * **Translatable:** No
 
@@ -86,7 +86,7 @@ NCIDS Heros are placed inside of the [Landing Page Contents field](https://githu
   * Disable Title field
   * Display should just be original image
 * **Required:** Yes
-* **Tooltip Text:** The mobile hero image [640 x 640 px]
+* **Tooltip Text:** N/A
 * **Cardinality:** 1
 * **Translatable:** No
 
