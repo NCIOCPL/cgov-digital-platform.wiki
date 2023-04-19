@@ -28,6 +28,6 @@ Call to Action Strip components can be placed:
       * ncids_link_button_external
   * **Required:** Yes
   * **Max characters:** N/A
-  * **Tooltip Text:** The link buttons to display.
+  * **Tooltip Text:** N/A
   * **Cardinality:** 3
   * **Translatable:** Yes
