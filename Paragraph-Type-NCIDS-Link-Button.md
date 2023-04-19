@@ -42,7 +42,7 @@ There are three types of call to action:
 - **Required:** Yes
   - Should this be required?
 - **Max characters:** 50
-- **Tooltip Text:** Text of the button linking to the featured content.
+- **Tooltip Text:** Text of the button linking to the featured content. (Update to the same as Promo Block)
 - **Cardinality:** 1
 - **Translatable:** No
 
@@ -54,7 +54,7 @@ Should output "" when no alt text is entered
 - **Type:** Text (plain)
 - **Required:** No
 - **Max characters:** 125
-- **Tooltip Text:** A description of the link button destination for use by screen readers. Suggest using the title of the destination page.
+- **Tooltip Text:** A description of the link button destination for use by screen readers. Suggest using the title of the destination page. (Update to the same as Promo Block)
 - **Cardinality:** 1
 - **Translatable:** No
 
