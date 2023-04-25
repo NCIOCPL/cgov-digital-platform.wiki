@@ -39,7 +39,7 @@ Both of these types include a theme, image position, link (internal or external)
     - No Image
 - **Required:** Yes
 - **Max characters:** N/A
-- **Tooltip Text:** Select if your NCIDS Promo Block displays an image, and whether that image displays left or right.
+- **Tooltip Text:** Select if the Promo Block should display an image. If you choose to display an image, select whether it displays on the left or right. When adding multiple Promo Blocks, recommend alternating the image display and adding no more than 2-3 blocks together.
 - **Cardinality:** 1
 - **Translatable:** No
 
