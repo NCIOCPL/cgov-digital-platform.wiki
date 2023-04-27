@@ -1,5 +1,7 @@
+# FactBook Developer Documentation
+
 ### Overview
-Highcharts driven charts for FactBook are populated by data contained within JSON formatted files.
+Highchart driven charts for FactBook are populated by data contained within JSON formatted files.
 These files reside in Drupal CMS, and the data file(s) in Drupal get retrieved with a call to the
 location where they reside in the CMS by the page containing the corresponding chart(s).
 
@@ -46,7 +48,7 @@ HTML container block sample:
 ```html
 <div id="NCI-Chart__aids-funding" data-chart-revision="20230314_1"></div>
 ```
-Request sample:
+Data file request sample:
 https://test-site.gov/about-nci/budget/fact-book/aids-funding.json?t=20230314_1
 
 To retrieve updated data for chart on the [AIDS Funding History](https://www.cancer.gov/about-nci/budget/fact-book/historical-trends/aids-funding) page
@@ -57,5 +59,17 @@ To retrieve updated data for chart on the [AIDS Funding History](https://www.can
 5. Visit the [AIDS Funding History](https://www.cancer.gov/about-nci/budget/fact-book/historical-trends/aids-funding) page containing chart data just updated to see your changes
 
 
+### CDEConfig
+The Frontend Globals Config holds the chart data configuration for FactBook. It holds information for the base URL (where all related chart data files are located), and data type (which only currently supports `json` data types).
 
+A snippet of the config showing FactBook's setup is below
+```json
+   "chartData": {
+    "factBook": {
+      "baseUrl": "/about-nci/budget/fact-book",
+      "dataType": "json"
+    }
+   ```
 
+To view the configuration
+In Drupal CMS menu, hover over the Configuration > System, and click on Frontend Globals Config Editor
