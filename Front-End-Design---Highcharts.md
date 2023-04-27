@@ -27,6 +27,21 @@ pages, and their corresponding charts are below.
 | Program Structure                                        | https://www.cancer.gov/about-nci/budget/fact-book/data/program-structure                      | Program Structure                                                              | NCI-Chart__program-structure    | program-structure     | YES    |
 | Extramural vs Intramural & RMS Funding                   | https://www.cancer.gov/about-nci/budget/fact-book/historical-trends/extramural-intramural-rms | Extramural vs Intramural and RMS Funding                                       | NCI-Chart__rms-funding          | rms-funding           | YES    |
 
+## CDEConfig
+The Frontend Globals Config holds the chart data configuration for FactBook. It holds information for the base URL (where all related chart data files are located), and data type (which only currently supports `json` data types).
+
+A snippet of the config showing FactBook's setup is below
+```json
+   "chartData": {
+    "factBook": {
+      "baseUrl": "/about-nci/budget/fact-book",
+      "dataType": "json"
+    }
+   ```
+
+To view the configuration
+In Drupal CMS menu, hover over the Configuration > System, and click on Frontend Globals Config Editor
+
 ## Updating Chart Data
 In order to update the associated data on the [AIDS Funding History](https://www.cancer.gov/about-nci/budget/fact-book/historical-trends/aids-funding) page for example. You will need to follow the steps below.
 
@@ -57,19 +72,3 @@ To retrieve updated data for chart on the [AIDS Funding History](https://www.can
 3. For "aids-funding" under the "Operations" column, click on the "Edit" button
 4. In the "Body" field, look for the HTML div block that contains the attribute "data-chart-revision", and update its value to match existing format "YYYYMMDD_revision-number" (e.g 20230314_1, 20230314_2, ...), and click on the "Save" button
 5. Visit the [AIDS Funding History](https://www.cancer.gov/about-nci/budget/fact-book/historical-trends/aids-funding) page containing chart data just updated to see your changes
-
-
-### CDEConfig
-The Frontend Globals Config holds the chart data configuration for FactBook. It holds information for the base URL (where all related chart data files are located), and data type (which only currently supports `json` data types).
-
-A snippet of the config showing FactBook's setup is below
-```json
-   "chartData": {
-    "factBook": {
-      "baseUrl": "/about-nci/budget/fact-book",
-      "dataType": "json"
-    }
-   ```
-
-To view the configuration
-In Drupal CMS menu, hover over the Configuration > System, and click on Frontend Globals Config Editor
