@@ -43,7 +43,7 @@ NCIDS Guide Card with Image and Description can be placed in the [Cards field](h
 
 ### Links
   * **Field Name:** field_link_buttons
-  * **Label:** Links
+  * **Label:** Links for Guide Card Buttons
   * **Type:** Paragraphs
     * Using Asymmetrical Translation Widget
     * **Allowed Types:**
