@@ -30,7 +30,7 @@ pages, and their corresponding charts are below.
 ## CDEConfig
 The Frontend Globals Config holds the chart data configuration for FactBook. It holds information for the base URL (where all related chart data files are located), and data type (which only currently supports `json` data types).
 
-A snippet of the config showing FactBook's setup is below
+A snippet of the config for FactBook's setup is shown below
 ```json
    "chartData": {
     "factBook": {
@@ -39,7 +39,7 @@ A snippet of the config showing FactBook's setup is below
     }
    ```
 
-To view the configuration
+To view the Frontend Globals configuration
 In Drupal CMS menu, hover over the Configuration > System, and click on Frontend Globals Config Editor
 
 ## Updating Chart Data
