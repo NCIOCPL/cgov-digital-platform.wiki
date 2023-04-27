@@ -64,7 +64,7 @@ HTML container block sample:
 <div id="NCI-Chart__aids-funding" data-chart-revision="20230314_1"></div>
 ```
 Data file request sample:
-https://test-site.gov/about-nci/budget/fact-book/aids-funding.json?t=20230314_1
+https://www.cancer.gov/about-nci/budget/fact-book/aids-funding.json?t=20230314_1
 
 To retrieve updated data for chart on the [AIDS Funding History](https://www.cancer.gov/about-nci/budget/fact-book/historical-trends/aids-funding) page
 1. In Drupal CMS menu, hover over the Structure > Block Layout, and click on Custom block library
