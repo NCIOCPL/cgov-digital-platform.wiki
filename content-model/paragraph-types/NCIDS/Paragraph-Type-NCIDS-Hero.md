@@ -24,7 +24,7 @@ NCIDS Heros are placed inside of the [Landing Page Contents field](https://githu
   - _NOTE:_ Custom tooltip text for NCIDS Hero (provided below)
 
 ### Theme
-* **Field Name:** 
+* **Field Name:** field_ncids_theme
 * **Label:** Theme
 * **Type:** Dropdown
   * Light
