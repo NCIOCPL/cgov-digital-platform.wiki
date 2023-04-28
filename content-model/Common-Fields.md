@@ -318,6 +318,19 @@ Used with Links in Lists
 - **Translatable:** No
 
 ## Other Common Fields
+
+### Tagline
+Appears on top of the hero image for home and landing pages. Used to communicate high-level overview of the content of the website (or section of the site for landing pages).
+* **Field Name:** field_tagline (_existing field_)
+* **Label:** Tagline
+* **Type:** text (plain)
+* **Required:** yes
+* **Max Characters:** 255 
+* **Tooltip Text:** Appears on top of the hero image for Home and Landing pages using the Standard template
+* **Cardinality:** 1
+* **Translatable:** No
+
+
 ### Pretty URL 
 Used as the "tail" of the URL. When building URL aliases for the page, the parent section's pretty URL path is pre-pended to this. If empty, then the page inherits the parent section's pretty URL path as its alias.
 * **Field Name:** field_pretty_url
