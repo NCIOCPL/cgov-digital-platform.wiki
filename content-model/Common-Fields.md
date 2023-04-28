@@ -309,8 +309,8 @@ Used with Links in Lists
 - **Field Name:** field_ncids_theme
 - **Label:** Theme
 - **Type:** Dropdown
-    - Dark
     - Light
+    - Dark
 - **Required:** Yes
 - **Max characters:** N/A
 - **Tooltip Text:** Selects the background color of the NCIDS component.
