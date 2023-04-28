@@ -12,11 +12,67 @@ NCIDS Heros are placed inside of the [Landing Page Contents field](https://githu
 
 ### NCIDS Hero Component Styles
 
-- Hero with Tagline
-- Hero with Primary Call to Action 
-- Hero with Primary and Secondary Calls to Action
+- Hero with Tagline (Light or Dark)
+- Hero with Primary Call to Action (Light or Dark)
+- Hero with Primary and Secondary Calls to Action (CTA Strip) (Light or Dark)
+- Hero with Tagline and Secondary Calls to Action (CTA Strip) (Light or Dark)
 
-## Fields
+## Common Fields
+- [NCIDS Theme](Common-Fields#ncids-theme)
+  - _NOTE:_ Custom tooltip text for NCIDS Hero (provided below)
+- [Tagline](Common-Fields#tagline)
+  - _NOTE:_ Custom tooltip text for NCIDS Hero (provided below)
+
+### Theme
+* **Field Name:** 
+* **Label:** Theme
+* **Type:** Dropdown
+  * Light
+  * Dark 
+* **Required:** yes
+* **Max Characters:** N/A
+* **Tooltip Text:** Changes the background color of the tagline box. Consider color contrast with hero background image.
+* **Cardinality:** 1
+* **Translatable:** No
+
+### Tagline
+
+* **Field Name:** field_tagline (_existing field_)
+* **Label:** Tagline
+* **Type:** text (plain)
+* **Required:** yes
+* **Max Characters:** 255 
+* **Tooltip Text:** Tagline to communicate high-level overview for the website or landing page. Displays in box overlay on hero image.
+* **Cardinality:** 1
+* **Translatable:** No
+
+## Local Fields
+
+### Primary Call to Action Link
+  * **Field Name:** field_link_button (_existing field, if NCIDS Alternating Promo Block is created first_)
+  * **Label:** Primary Call to Action Link
+  * **Type:** Paragraph
+    * **Allowed Types:**
+      * ncids_link_button_internal
+      * ncids_link_button_external
+  * **Required:** No
+  * **Max characters:** N/A
+  * **Tooltip Text:** Use when there's a primary call to action (CTA), or most important "next step" for users to take from the home or landing page.
+  * **Cardinality:** 1
+  * **Translatable:** Yes
+
+### CTA Strip (Supporting Calls to Action)
+  * **Field Name:** field_cta_strip
+  * **Label:** CTA Strip
+  * **Type:** Paragraph
+    * Using Asymmetrical Translation Widget
+    * **Allowed Types:**
+      * ncids_call_to_action_strip
+  * **Required:** No
+  * **Max characters:** N/A
+  * **Tooltip Text:** Use when there is a need to display multiple CTAs at the top of the page. Must display minimum of 2 and no more than 3.
+  * **Cardinality:** 1
+  * **Translatable:** Yes
 
 ### NCIDS Widescreen Hero Image
 * **Field Name:** field_widescreen_hero
@@ -90,47 +146,12 @@ NCIDS Heros are placed inside of the [Landing Page Contents field](https://githu
 * **Cardinality:** 1
 * **Translatable:** No
 
-### Tagline
 
-* **Field Name:** field_tagline (_existing field_)
-* **Label:** Tagline
-* **Type:** text (plain)
-* **Required:** yes
-* **Max Characters:** 255 
-* **Tooltip Text:** The tagline
-* **Cardinality:** 1
-* **Translatable:** No
-
-### Primary Call to Action Link
-  * **Field Name:** field_link_button (_existing field, if NCIDS Alternating Promo Block is created first_)
-  * **Label:** Primary Call to Action Link
-  * **Type:** Paragraph
-    * **Allowed Types:**
-      * ncids_link_button_internal
-      * ncids_link_button_external
-  * **Required:** No
-  * **Max characters:** N/A
-  * **Tooltip Text:** The primary call to action link to display.
-  * **Cardinality:** 1
-  * **Translatable:** Yes
-
-### Supporting Calls to Action
-  * **Field Name:** field_cta_strip
-  * **Label:** Supporting Calls to Action
-  * **Type:** Paragraph
-    * Using Asymmetrical Translation Widget
-    * **Allowed Types:**
-      * ncids_call_to_action_strip
-  * **Required:** No
-  * **Max characters:** N/A
-  * **Tooltip Text:** The supporting calls to action to display.
-  * **Cardinality:** 1
-  * **Translatable:** Yes
-
-### Form Display Order
+## Form Display Order
+* Theme
 * Tagline
 * Primary Call to Action
-* Supporting Calls to Action
+* CTA Strip
 * Widescreen Hero Image
 * Desktop Hero Image
 * Tablet Large Hero Image
