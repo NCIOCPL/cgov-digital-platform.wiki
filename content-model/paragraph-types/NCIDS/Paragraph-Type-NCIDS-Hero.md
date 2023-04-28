@@ -67,7 +67,7 @@ NCIDS Heros are placed inside of the [Landing Page Contents field](https://githu
   * **Type:** Paragraph
     * Using Asymmetrical Translation Widget
     * **Allowed Types:**
-      * ncids_call_to_action_strip
+      * [ncids_call_to_action_strip](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-NCIDS-Call-To-Action-Strip)
   * **Required:** No
   * **Max characters:** N/A
   * **Tooltip Text:** Use when there is a need to display multiple CTAs at the top of the page. Must display minimum of 2 and no more than 3.
