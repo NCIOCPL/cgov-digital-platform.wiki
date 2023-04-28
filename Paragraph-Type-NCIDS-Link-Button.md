@@ -39,7 +39,7 @@ There are three types of call to action:
 - **Field Name:** field_button_text (_existing field from borderless card_)
 - **Label:** Button Text
 - **Type:** Text (plain)
-- **Required:** Yes
+- **Required:** No
   - Should this be required?
 - **Max characters:** 50
 - **Tooltip Text:** Text of the button linking to the featured content. (Update to the same as Promo Block)
