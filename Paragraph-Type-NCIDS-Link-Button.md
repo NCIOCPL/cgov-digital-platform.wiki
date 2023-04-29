@@ -26,14 +26,16 @@ There are three types of call to action:
 
 #### Internal Link
 - **Field Name:** field_internal_link
-- **Label:** Link
+- **Label:** Internal Link
 - **Type**: Entity Reference to Content
   - Field Widget: Entity Browser field
 - Selection Display: Rendered Entity using `Entity Browser Selected Entity`
 - **Required:** Yes
 - **Tooltip Text:** None
 - **Cardinality:** 1
-- **Translatable:** No
+- **Translatable:** 
+
+### **4/28: WANT TO VERIFY THAT BUTTON TEXT SHOULD BE DELETED AFTER FRIDAY 4/28 CONVERSATIONS. TOP OF PAGE HAS BEEN UPDATED TO INDICATE THIS IS FOR CTAS AND GUIDE CARDS, NO LONGER PROMO BLOCKS.**
 
 #### Button Text
 - **Field Name:** field_button_text (_existing field from borderless card_)
@@ -46,6 +48,18 @@ There are three types of call to action:
 - **Cardinality:** 1
 - **Translatable:** No
 
+### **4/28: INSTEAD OF BUTTON TEXT, WE SHOULD HAVE OVERRIDE LINK BUTTON TITLE, CORRECT?**
+
+#### Override Link Button Title
+- **Field Name:** field_override_card_title ([_existing common field_](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Common-Fields#override-title))
+- **Label:** Override Link Button Title
+- **Type:** Text (plain)
+- **Required:** No
+- **Max characters:** 100
+- **Tooltip Text:** If left blank, pages' card title will display. If no card title, pages' browser title will display instead.
+- **Cardinality:** 1
+- **Translatable:** No
+
 #### Button Alt Text
 
 Should output "" when no alt text is entered
@@ -54,7 +68,7 @@ Should output "" when no alt text is entered
 - **Type:** Text (plain)
 - **Required:** No
 - **Max characters:** 125
-- **Tooltip Text:** A description of the link button destination for use by screen readers. Suggest using the title of the destination page. (Update to the same as Promo Block)
+- **Tooltip Text:** A description of the link button destination for use by screen readers. Suggest using the title of the destination page.
 - **Cardinality:** 1
 - **Translatable:** No
 
@@ -78,7 +92,10 @@ Should output "" when no alt text is entered
 - **Required:** Yes
 - **Tooltip Text:** Enter the full URL starting with https://
 -  **Cardinality:** 1
-- **Translatable:** :question::question:
+- **Translatable:** No
+
+
+### **4/28: WANT TO VERIFY THAT BUTTON TEXT SHOULD BE DELETED AFTER FRIDAY 4/28 CONVERSATIONS. TOP OF PAGE HAS BEEN UPDATED TO INDICATE THIS IS FOR CTAS AND GUIDE CARDS, NO LONGER PROMO BLOCKS.**
 
 #### Button Text
 - **Field Name:** field_button_text (_existing field from borderless card_)
@@ -90,6 +107,18 @@ Should output "" when no alt text is entered
 - **Cardinality:** 1
 - **Translatable:** No
 
+### **4/28: INSTEAD OF BUTTON TEXT, WE SHOULD HAVE LINK BUTTON TITLE, CORRECT?**
+
+#### Link Button Title
+- **Field Name:** 
+- **Label:** Link Button Title
+- **Type:** Text (plain)
+- **Required:** Yes
+- **Max characters:t** 50
+- **Tooltip Text:** Title of link destination.
+- **Cardinality:** 1
+- **Translatable:** No
+
 #### Button Alt Text
 
 Should output "" when no alt text is entered
@@ -98,7 +127,7 @@ Should output "" when no alt text is entered
 - **Type:** Text (plain)
 - **Required:** No
 - **Max characters:** 125
-- **Tooltip Text:** A description of the call to action destination for use by screen readers. Suggest using the title of the destination page. (Update to the same as Promo Block)
+- **Tooltip Text:** A description of the call to action destination for use by screen readers. Suggest using the title of the destination page.
 - **Cardinality:** 1
 - **Translatable:** No
 
