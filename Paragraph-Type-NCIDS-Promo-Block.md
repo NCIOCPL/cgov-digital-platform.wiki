@@ -39,7 +39,7 @@ Both of these types include a theme, image position, link (internal or external)
     - No Image
 - **Required:** Yes
 - **Max characters:** N/A
-- **Tooltip Text:** Select if the Promo Block should display an image. If you choose to display an image, select whether it displays on the left or right. When adding multiple Promo Blocks, recommend alternating the image display and adding no more than 2-3 blocks together.
+- **Tooltip Text:** Select whether to display an image left or right, or no image. When adding multiple Promo Blocks, recommend alternating the image display and adding no more than 2-3 blocks together.
 - **Cardinality:** 1
 - **Translatable:** No
 
@@ -60,7 +60,7 @@ Both of these types include a theme, image position, link (internal or external)
 - **Type:** Text (plain)
 - **Required:** Yes
 - **Max characters:** 50
-- **Tooltip Text:** Text of the button pointing to the featured content.
+- **Tooltip Text:** Text to be displayed on button. Should guide users to take desired call to action.
 - **Cardinality:** 1
 - **Translatable:** No
 
@@ -123,7 +123,7 @@ Both of these types include a theme, image position, link (internal or external)
     - No Image
 - **Required:** Yes
 - **Max characters:** N/A
-- **Tooltip Text:** Select if the Promo Block should display an image. If you choose to display an image, select whether it displays on the left or right. When adding multiple Promo Blocks, recommend alternating the image display and adding no more than 2-3 blocks together.
+- **Tooltip Text:** Select whether to display an image left or right, or no image. When adding multiple Promo Blocks, recommend alternating the image display and adding no more than 2-3 blocks together.
 - **Cardinality:** 1
 - **Translatable:** No
 
@@ -136,13 +136,31 @@ Both of these types include a theme, image position, link (internal or external)
 -  **Cardinality:** 1
 - **Translatable:** No
 
+#### Title
+- **Field Name:**
+- **Label:** Title
+- **Type**: Text field
+- **Required:** Yes
+- **Tooltip Text:** Title of promotional content. Can be action-oriented or the page title
+-  **Cardinality:** 1
+- **Translatable:** No
+
+#### Description
+- **Field Name:**
+- **Label:** Description 
+- **Type**: Text field
+- **Required:** No
+- **Tooltip Text:** Add description of promotional content.
+-  **Cardinality:** 1
+- **Translatable:** No
+
 #### Button Text
 - **Field Name:** field_button_text (_existing field_)
 - **Label:** Button Text
 - **Type:** Text (plain)
 - **Required:** Yes
 - **Max characters:** 50
-- **Tooltip Text:** Text of the button pointing to the featured content. (Update to the same as internal promo block)
+- **Tooltip Text:** Text to be displayed on button. Should guide users to take desired call to action.
 - **Cardinality:** 1
 - **Translatable:** No
 
