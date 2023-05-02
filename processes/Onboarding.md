@@ -41,7 +41,7 @@ Here's where to start when you get your Mac. (Right now, that is all we support.
    6. When prompted, you do **not** want to allow dnsmasq to accept incoming network connections. (This would allow your laptop to be used as a DNS server by other computers.)
 5. Install Docker for Mac
    1. Go to https://docs.docker.com/desktop/mac/install/
-   2. Select the right binary for your Mac's architecture. (As of 10/2021 I have not heard anyone getting Apple Silicon yet from IT)
+   2. Select the right binary for your Mac's architecture.
    3. Follow the instructions to install. (You may need to create an account. As of 10/2021, you know, just do that)
    4. Once installed you most likely want to increase the memory and cores of the Linux virtual machine Docker for Mac creates.
       1. Find the docker icon in the system tray at the top right of your window
