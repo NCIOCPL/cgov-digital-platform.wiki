@@ -1,6 +1,6 @@
 # FactBook Developer Documentation
 
-### Overview
+## Overview
 Highchart driven charts for FactBook are populated by data contained within JSON formatted files.
 These files reside in Drupal CMS, and the data file(s) in Drupal get retrieved with a call to the
 location where they reside in the CMS by the page containing the corresponding chart(s).
@@ -27,7 +27,47 @@ pages, and their corresponding charts are below.
 | Program Structure                                        | https://www.cancer.gov/about-nci/budget/fact-book/data/program-structure                      | Program Structure                                                              | NCI-Chart__program-structure    | program-structure     | YES    |
 | Extramural vs Intramural & RMS Funding                   | https://www.cancer.gov/about-nci/budget/fact-book/historical-trends/extramural-intramural-rms | Extramural vs Intramural and RMS Funding                                       | NCI-Chart__rms-funding          | rms-funding           | YES    |
 
-## CDEConfig
+## Adding a chart
+To add a chart to a new or existing page (existing pages include any of listed ones in the table above), it requires a code update, as well as a Drupal content update.
+
+### Code Update
+When a user hits a FactBook url ("https://www.cancer.gov/about-nci/budget/fact-book/"), the current url pathname is retrieved, and validated to see if it matches
+a set of rules. Once pathname matches rule set (`/about-nci/budget/fact-book/`), then the DOM is checked for a div container (added to the page by Drupal)
+with an element id which matches a unique id that's already defined within a javascript chart file in the code. If the requested DOM element is found,
+the chart data is retrieved, chart is initiated with data, and DOM element is populated with results from chart call.
+
+So in order to add a new chart, a javascript chart file will have to be added to the codebase that contains the following
+1. A defined data file name (File Name) - Name of the file which will hold the json data for the chart that will be uploaded into Drupal.
+2. Unique chart id (Chart Id) - Unique name that follows naming convention for `Chart Id` column listed in the table above.
+3. Chart init function - Javascript function that initiates the chart.
+A working example can be seen [here](https://github.com/NCIOCPL/cgov-digital-platform/blob/develop/docroot/profiles/custom/cgov_site/themes/custom/cgov/cgov_common/src/libraries/charts/library/aids-funding.js) for the Aids History chart.
+
+### Content Update
+Once code is in place, Drupal content update needs to be made.
+
+#### Add JSON data file
+1. Log in to Drupal CMS for the target environment
+2. Hover over the Content > Media > Add media, and click on File
+3. Click on the "SITE SECTION" link
+4. In the "SITE SECTION" block, click on the "Select Site Section" button
+5. In the "Search by Path" field, enter "/about-nci/budget/fact-book", and click on "Apply" to list matching paths
+6. Select the checkbox next to the "/about-nci/budget/fact-book" path from the results
+7. Click on "Select Site Section" button at the bottom of the page
+8. In the "Pretty URL" field, enter the "File Name" that was set in the javascript chart file
+9. In the "Name" field, enter "factbook-" followed by the file name provided in the previous step
+10. In the "Browser Title" field, enter the same value entered in step 9 above "factbook-{file-name}"
+11. In the "Save as" field, click on the dropdown, and select "Publish"
+12. Click "Save"
+
+#### Add custom block
+1. In Drupal CMS, hover over the Structure > Block layout, and click on Add custom block
+2. From the options provided, click on "Raw HTML Block"
+3. In the "Block description" field, enter the file name set in the javascript chart file
+4. In the "Body" field, enter
+
+
+
+### Frontend Globals
 The Frontend Globals Config holds the chart data configuration for FactBook. It holds information for the base URL (where all related chart data files are located), and data type (which only currently supports `json` data types).
 
 A snippet of the config for FactBook's setup is shown below
@@ -42,7 +82,7 @@ A snippet of the config for FactBook's setup is shown below
 To view the Frontend Globals configuration
 In Drupal CMS menu, hover over the Configuration > System, and click on Frontend Globals Config Editor
 
-## Updating Chart Data
+## Updating Existing Chart
 In order to update the associated data on the [AIDS Funding History](https://www.cancer.gov/about-nci/budget/fact-book/historical-trends/aids-funding) page for example. You will need to follow the steps below.
 
 1. Once logged in to Drupal CMS for the target environment, hover over the Content menu, and click on the Media sub-menu
