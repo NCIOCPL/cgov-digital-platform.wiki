@@ -30,6 +30,7 @@ Here's where to start when you get your Mac. (Right now, that is all we support.
       ```
       /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
       ```
+   2. Be certain to execute the two "follow up" commands the script presents.  These are necessary in order to put brew on your file path. (You may need to open a new terminal window in order for it to become available.)
 4. Install dnsmasq. This will allow http://*.devbox to resolve to your docker container.
    1. `brew install dnsmasq`
    2. `sudo echo 'address=/devbox/127.0.0.1' >> /usr/local/etc/dnsmasq.conf`
