@@ -34,12 +34,13 @@ To add a chart to a new or existing page (existing pages include any of listed o
 When a user hits a FactBook url ("https://www.cancer.gov/about-nci/budget/fact-book/"), the current url pathname is retrieved, and validated to see if it matches
 a set of rules. Once pathname matches rule set (`/about-nci/budget/fact-book/`), then the DOM is checked for a div container (added to the page by Drupal)
 with an element id which matches a unique id that's already defined within a javascript chart file in the code. If the requested DOM element is found,
-the chart data is retrieved, chart is initiated with data, and DOM element is populated with results from chart call.
+the chart data is retrieved, chart is initiated with data, and DOM element is populated with chart.
 
 So in order to add a new chart, a javascript chart file will have to be added to the codebase that contains the following
 1. A defined data file name (File Name) - Name of the file which will hold the json data for the chart that will be uploaded into Drupal.
 2. Unique chart id (Chart Id) - Unique name that follows naming convention for `Chart Id` column listed in the table above.
 3. Chart init function - Javascript function that initiates the chart.
+
 A working example can be seen [here](https://github.com/NCIOCPL/cgov-digital-platform/blob/develop/docroot/profiles/custom/cgov_site/themes/custom/cgov/cgov_common/src/libraries/charts/library/aids-funding.js) for the Aids History chart.
 
 ### Content Update
@@ -63,8 +64,42 @@ Once code is in place, Drupal content update needs to be made.
 1. In Drupal CMS, hover over the Structure > Block layout, and click on Add custom block
 2. From the options provided, click on "Raw HTML Block"
 3. In the "Block description" field, enter the file name set in the javascript chart file
-4. In the "Body" field, enter
+4. In the "Body" field, enter the chart container block element with and id attribute matching the id defined in the javascript chart file created
+   similar to what's shown below
+    ```html
+    <div id="NCI-Chart__{chart-id}" data-chart-revision="{YYYYMMDD_revisionNumber}"></div>
+    ```
+5. Confirm the "Save as" field has "Published" selected from the dropdown
+6. Click on the "Save" button
 
+#### Add chart to page new page
+1. In Drupal CMS, hover over the Content > Add content, and click on Article
+2. Fill in all the necessary fields for creating the page
+3. In the "BODY" section, for the "Content" WYSIWYG editor, click on the icon to Insert Block Content
+4. In the "Name" field, enter the block description name (file name), you entered in step 3 for the Add custom block above
+5. Click on the "Apply" button
+6. Select the checkbox next to the entry
+7. Click on the "Select block" button
+8. In the resulting modal, select "Full" from the dropdown for the 'Display as' field and click the "Embed" button
+9. In the "Save as" field, from the dropdown, select "Published"
+10. Click on the "Save" button at the bottom of the page
+11. Visit page to see included chart
+
+#### Add chart to an existing page
+1. In Drupal CMS, click on the Content menu
+2. Select the "Article" option from the "Content type" dropdown field
+3. In the "Title" field, enter the page name you wish to add chart, and click on the "Filter" button
+4. Click on the "Edit" button in the "OPERATIONS" column for the filtered result
+5. In the "BODY" section, for the "Content" WYSIWYG editor, place your cursor anywhere within the content where you
+   want your chart located and click on the icon to Insert Block Content
+6. In the "Name" field, enter the block description name (file name), you entered in step 3 for the Add custom block above
+7. Click on the "Apply" button
+8. Select the checkbox next to the entry
+9. Click on the "Select block" button
+10. In the resulting modal, select "Full" from the dropdown for the 'Display as' field and click the "Embed" button
+11. In the "Save as" field, from the dropdown, select "Published"
+12. Click on the "Save" button at the bottom of the page
+13. Visit page to see included chart
 
 
 ### Frontend Globals
