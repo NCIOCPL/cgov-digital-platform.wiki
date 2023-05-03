@@ -51,12 +51,12 @@ There are three types of call to action:
 ### **4/28: INSTEAD OF BUTTON TEXT, WE SHOULD HAVE OVERRIDE LINK BUTTON TITLE, CORRECT?**
 
 #### Override Link Button Title
-- **Field Name:** field_override_card_title ([_existing common field_](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Common-Fields#override-title))
+- **Field Name:** field_button_text (_existing field from borderless card_)
 - **Label:** Override Link Button Title
 - **Type:** Text (plain)
 - **Required:** No
-- **Max characters:** 100
-- **Tooltip Text:** If left blank, pages' card title will display. If no card title, pages' browser title will display instead.
+- **Max characters:** 50
+- **Tooltip Text:** Text of the button linking to the featured content. (Update to the same as Promo Block)
 - **Cardinality:** 1
 - **Translatable:** No
 
@@ -64,7 +64,7 @@ There are three types of call to action:
 
 Should output "" when no alt text is entered
 - **Field Name:** field_button_alt (_existing field from borderless card_)
-- **Label:** Button Alt Text
+- **Label:** Link Button Alt Text
 - **Type:** Text (plain)
 - **Required:** No
 - **Max characters:** 125
@@ -74,8 +74,8 @@ Should output "" when no alt text is entered
 
 #### Form Display
 - Link
-- Button Text
-- Button Alt Text
+- Link Button Title
+- Link Button Alt Text
 
 ## NCIDS Link Button External
 - **Display Name:** NCIDS Link Button External
@@ -110,12 +110,12 @@ Should output "" when no alt text is entered
 ### **4/28: INSTEAD OF BUTTON TEXT, WE SHOULD HAVE LINK BUTTON TITLE, CORRECT?**
 
 #### Link Button Title
-- **Field Name:** 
+- **Field Name:** field_button_text (_existing field from borderless card_)
 - **Label:** Link Button Title
 - **Type:** Text (plain)
 - **Required:** Yes
 - **Max characters:t** 50
-- **Tooltip Text:** Title of link destination.
+- **Tooltip Text:** Text of the button linking to the featured content. (Update to the same as Promo Block)
 - **Cardinality:** 1
 - **Translatable:** No
 
@@ -123,7 +123,7 @@ Should output "" when no alt text is entered
 
 Should output "" when no alt text is entered
 - **Field Name:** field_button_alt (_existing field from borderless card_)
-- **Label:** Button Alt Text
+- **Label:** Link Button Alt Text
 - **Type:** Text (plain)
 - **Required:** No
 - **Max characters:** 125
@@ -133,5 +133,5 @@ Should output "" when no alt text is entered
 
 #### Form Display
 - Link
-- Button Text
-- Button Alt Text
+- Link Button Title
+- Link Button Alt Text
