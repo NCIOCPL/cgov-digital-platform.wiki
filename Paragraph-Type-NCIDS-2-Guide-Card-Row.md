@@ -17,7 +17,7 @@ NCIDS 2 Guide Card Rows are placed inside of the [Landing Page Contents field](h
 
 ### Cards
 
-* **Field Name:** field_image_description_guide_cards
+* **Field Name:** field_image_desc_guide_cards
 * **Label:** Cards
 * **Type:** Paragraphs
   * Using Asymmetrical Translation Widget
