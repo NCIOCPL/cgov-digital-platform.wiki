@@ -30,9 +30,11 @@ pages, and their corresponding charts are below.
 ## Adding a chart
 To add a chart to a new or existing page (existing pages include any of listed ones in the table above), it requires a code update, as well as a Drupal content update.
 
+The FactBook code repository resides [here](https://github.com/NCIOCPL/cgov-digital-platform/tree/develop/docroot/profiles/custom/cgov_site/themes/custom/cgov/cgov_common/src/libraries/charts)
+
 ### Code Update
-When a user hits a FactBook url ("https://www.cancer.gov/about-nci/budget/fact-book/"), the current url pathname is retrieved, and validated to see if it matches
-a set of rules. Once pathname matches rule set (`/about-nci/budget/fact-book/`), then the DOM is checked for a div container (added to the page by Drupal)
+When a user hits a FactBook url ("https://www.cancer.gov/about-nci/budget/fact-book/"),  url pathname is retrieved and [`getShouldLoadChartWrapper()`](https://github.com/NCIOCPL/cgov-digital-platform/blob/develop/docroot/profiles/custom/cgov_site/themes/custom/cgov/cgov_common/src/libraries/charts/index.js#L24)
+validates to see if it matches a set of rules. Once pathname matches [rule set](https://github.com/NCIOCPL/cgov-digital-platform/tree/develop/docroot/profiles/custom/cgov_site/themes/custom/cgov/cgov_common/src/libraries/charts/rules.js) (`/about-nci/budget/fact-book/`), then the DOM is checked for a div container (added to the page by Drupal)
 with an element id which matches a unique id that's already defined within a javascript chart file in the code. If the requested DOM element is found,
 the chart data is retrieved, chart is initiated with data, and DOM element is populated with chart.
 
