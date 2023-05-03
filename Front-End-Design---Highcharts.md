@@ -33,12 +33,12 @@ To add a chart to a new or existing page (existing pages include any of listed o
 The FactBook code repository resides [here](https://github.com/NCIOCPL/cgov-digital-platform/tree/develop/docroot/profiles/custom/cgov_site/themes/custom/cgov/cgov_common/src/libraries/charts)
 
 ### Code Update
-When a user hits a FactBook url ("https://www.cancer.gov/about-nci/budget/fact-book/"),  url pathname is retrieved and [`getShouldLoadChartWrapper()`](https://github.com/NCIOCPL/cgov-digital-platform/blob/develop/docroot/profiles/custom/cgov_site/themes/custom/cgov/cgov_common/src/libraries/charts/index.js#L24)
+When a user hits a FactBook url ("https://www.cancer.gov/about-nci/budget/fact-book/"), the url pathname is retrieved and [`getShouldLoadChartWrapper()`](https://github.com/NCIOCPL/cgov-digital-platform/blob/develop/docroot/profiles/custom/cgov_site/themes/custom/cgov/cgov_common/src/libraries/charts/index.js#L24)
 validates to see if it matches a set of rules. Once pathname matches [rule set](https://github.com/NCIOCPL/cgov-digital-platform/tree/develop/docroot/profiles/custom/cgov_site/themes/custom/cgov/cgov_common/src/libraries/charts/rules.js) (`/about-nci/budget/fact-book/`), then the DOM is checked for a div container (added to the page by Drupal)
 with an element id which matches a unique id that's already defined within a javascript chart file in the code. If the requested DOM element is found,
 the chart data is retrieved, chart is initiated with data, and DOM element is populated with chart.
 
-In order to add a new chart, a javascript chart file will have to be added to the codebase that contains the following
+In order to add a new chart, a javascript chart file will have to be added to the codebase in the [library](https://github.com/NCIOCPL/cgov-digital-platform/tree/develop/docroot/profiles/custom/cgov_site/themes/custom/cgov/cgov_common/src/libraries/charts/library) folder that contains the following
 1. A defined data file name (File Name) - Name of the file which will hold the json data for the chart that will be uploaded into Drupal.
 2. Unique chart id (Chart Id) - Unique name that follows naming convention for `Chart Id` column listed in the table above.
 3. Chart init function - Javascript function that initiates the chart.
