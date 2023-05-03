@@ -36,7 +36,7 @@ a set of rules. Once pathname matches rule set (`/about-nci/budget/fact-book/`),
 with an element id which matches a unique id that's already defined within a javascript chart file in the code. If the requested DOM element is found,
 the chart data is retrieved, chart is initiated with data, and DOM element is populated with chart.
 
-So in order to add a new chart, a javascript chart file will have to be added to the codebase that contains the following
+In order to add a new chart, a javascript chart file will have to be added to the codebase that contains the following
 1. A defined data file name (File Name) - Name of the file which will hold the json data for the chart that will be uploaded into Drupal.
 2. Unique chart id (Chart Id) - Unique name that follows naming convention for `Chart Id` column listed in the table above.
 3. Chart init function - Javascript function that initiates the chart.
