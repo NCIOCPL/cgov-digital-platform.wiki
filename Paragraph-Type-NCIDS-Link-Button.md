@@ -35,8 +35,6 @@ There are three types of call to action:
 - **Cardinality:** 1
 - **Translatable:** 
 
-### **4/28: WANT TO VERIFY THAT BUTTON TEXT SHOULD BE DELETED AFTER FRIDAY 4/28 CONVERSATIONS. TOP OF PAGE HAS BEEN UPDATED TO INDICATE THIS IS FOR CTAS AND GUIDE CARDS, NO LONGER PROMO BLOCKS.**
-
 #### Button Text
 - **Field Name:** field_button_text (_existing field from borderless card_)
 - **Label:** Button Text
@@ -48,15 +46,13 @@ There are three types of call to action:
 - **Cardinality:** 1
 - **Translatable:** No
 
-### **4/28: INSTEAD OF BUTTON TEXT, WE SHOULD HAVE OVERRIDE LINK BUTTON TITLE, CORRECT?**
-
 #### Override Link Button Title
-- **Field Name:** field_button_text (_existing field from borderless card_)
+- **Field Name:** field_button_text (_existing field from borderless card_ - reuses an existing field; easier for developers to identify the correct field; has the correct character limit)
 - **Label:** Override Link Button Title
 - **Type:** Text (plain)
 - **Required:** No
-- **Max characters:** 50
-- **Tooltip Text:** Text of the button linking to the featured content. (Update to the same as Promo Block)
+- **Max characters:** 100
+- **Tooltip Text:** If left blank, pages' card title will display. If no card title, pages' browser title will display instead.
 - **Cardinality:** 1
 - **Translatable:** No
 
@@ -74,7 +70,7 @@ Should output "" when no alt text is entered
 
 #### Form Display
 - Link
-- Link Button Title
+- Override Link Button Title
 - Link Button Alt Text
 
 ## NCIDS Link Button External
@@ -95,27 +91,13 @@ Should output "" when no alt text is entered
 - **Translatable:** No
 
 
-### **4/28: WANT TO VERIFY THAT BUTTON TEXT SHOULD BE DELETED AFTER FRIDAY 4/28 CONVERSATIONS. TOP OF PAGE HAS BEEN UPDATED TO INDICATE THIS IS FOR CTAS AND GUIDE CARDS, NO LONGER PROMO BLOCKS.**
-
-#### Button Text
-- **Field Name:** field_button_text (_existing field from borderless card_)
-- **Label:** Button Text
-- **Type:** Text (plain)
-- **Required:** Yes
-- **Max characters:** 50
-- **Tooltip Text:** Text of the button linking to the featured content. (Update to the same as Promo Block)
-- **Cardinality:** 1
-- **Translatable:** No
-
-### **4/28: INSTEAD OF BUTTON TEXT, WE SHOULD HAVE LINK BUTTON TITLE, CORRECT?**
-
 #### Link Button Title
-- **Field Name:** field_button_text (_existing field from borderless card_)
+- **Field Name:** field_button_text (_existing field from borderless card_ - reuses an existing field; easier for developers to identify the correct field; has the correct character limit)
 - **Label:** Link Button Title
 - **Type:** Text (plain)
 - **Required:** Yes
 - **Max characters:t** 50
-- **Tooltip Text:** Text of the button linking to the featured content. (Update to the same as Promo Block)
+- **Tooltip Text:** Title of link destination.
 - **Cardinality:** 1
 - **Translatable:** No
 
@@ -123,7 +105,7 @@ Should output "" when no alt text is entered
 
 Should output "" when no alt text is entered
 - **Field Name:** field_button_alt (_existing field from borderless card_)
-- **Label:** Link Button Alt Text
+- **Label:** Button Alt Text
 - **Type:** Text (plain)
 - **Required:** No
 - **Max characters:** 125
