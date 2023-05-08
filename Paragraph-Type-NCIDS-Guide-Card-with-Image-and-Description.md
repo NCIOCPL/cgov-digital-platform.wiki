@@ -27,7 +27,7 @@ NCIDS Guide Card with Image and Description can be placed in the [Cards field](h
 * **Type:** Media upload
   * Allows media:image
 * **Required**: No
-* **Tooltip Text:** Displays below the heading and above the title.
+* **Tooltip Text:** Displays below the heading and above the description. Keep 16:9 aspect ratio.
 * **Cardinality:** 1
 * **Translatable:** Yes
 
