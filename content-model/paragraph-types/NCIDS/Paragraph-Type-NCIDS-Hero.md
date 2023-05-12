@@ -61,9 +61,9 @@ NCIDS Heros are placed inside of the [Landing Page Contents field](https://githu
   * **Cardinality:** 1
   * **Translatable:** Yes
 
-### CTA Strip (Supporting Calls to Action)
+### Call To Action Strip (Supporting Calls to Action)
   * **Field Name:** field_cta_strip
-  * **Label:** CTA Strip
+  * **Label:** Call to Action Strip
   * **Type:** Paragraph
     * Using Asymmetrical Translation Widget
     * **Allowed Types:**
