@@ -13,7 +13,7 @@
 
 * **Field Name:** field_featured_video
 * **Label:** Featured Video
-* **Type:**  Entity Reference
+* **Type:**  Entity Reference Media Item
   * Use Content Browser
   * **Allowed Types:**
     * cgov_video
