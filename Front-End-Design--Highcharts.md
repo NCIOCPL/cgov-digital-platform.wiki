@@ -1,14 +1,14 @@
-# FactBook Developer Documentation
+# Developer Documentation
 
 ## Overview
-Highchart driven charts for FactBook are populated by data contained within JSON formatted files.
-These files reside in Drupal CMS, and the data file(s) in Drupal get retrieved with a call to the
-location where they reside in the CMS by the page containing the corresponding chart(s).
+There are a small number of interactive charts on the [NCI Budget Fact Book sub-site](https://www.cancer.gov/about-nci/budget/fact-book). These charts are implemented via the [HighCharts](https://www.highcharts.com/) library.
+
+The charts are populated by data contained within JSON formatted files which reside in the Drupal CMS, and the data file(s) in Drupal. The data files are retrieved via JavaScript code on the page containing the corresponding chart(s).
 
 There are <strong>16 charts</strong> in total, with <strong>14</strong> of them currently active, and displayed in FactBook. List of
-pages, and their corresponding charts are below.
+pages, and their corresponding charts are:
 
-| Page                                                     | URL                                                                                           | Chart Title                                                                    | Chart Id                        | File Name             | Active |
+| Page                                                     | URL                                                                                           | Chart Title                                                                    | Chart Unique Id                        | File Name             | Active |
 |----------------------------------------------------------|-----------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------|---------------------------------|-----------------------|--------|
 | AIDS Funding History                                     | https://www.cancer.gov/about-nci/budget/fact-book/historical-trends/aids-funding              | AIDS Funding History                                                           | NCI-Chart__aids-funding         | aids-funding          | YES    |
 | Professional Judgment and Appropriations                 | https://www.cancer.gov/about-nci/budget/fact-book/historical-trends/bypass-appropriations     | Historical Budget Comparison                                                   | NCI-Chart__appropriations       | bypass-appropriations | YES    |
@@ -27,10 +27,22 @@ pages, and their corresponding charts are below.
 | Program Structure                                        | https://www.cancer.gov/about-nci/budget/fact-book/data/program-structure                      | Program Structure                                                              | NCI-Chart__program-structure    | program-structure     | YES    |
 | Extramural vs Intramural & RMS Funding                   | https://www.cancer.gov/about-nci/budget/fact-book/historical-trends/extramural-intramural-rms | Extramural vs Intramural and RMS Funding                                       | NCI-Chart__rms-funding          | rms-funding           | YES    |
 
-## Adding a chart
+## Adding or Editing a chart
 To add a chart to a new or existing page (existing pages include any of listed ones in the table above), it requires a code update, as well as a Drupal content update.
 
-The FactBook code repository resides [here](https://github.com/NCIOCPL/cgov-digital-platform/tree/develop/docroot/profiles/custom/cgov_site/themes/custom/cgov/cgov_common/src/libraries/charts)
+The code controlling charts resides in the [cgov-digital-platform repository](https://github.com/NCIOCPL/cgov-digital-platform) in the  [docroot/profiles/custom/cgov_site/themes/custom/cgov/cgov_common/src/libraries/charts](https://github.com/NCIOCPL/cgov-digital-platform/tree/develop/docroot/profiles/custom/cgov_site/themes/custom/cgov/cgov_common/src/libraries/charts) directory.
+
+**Key Points:**
+* Charts are restricted to appear on only certain paths, controlled by the `rules.js` file.
+* Each chart must have a unique identifier (see above).
+* Each chart also has an "edition" of the form `YYYYMMDD_REVISION` (e.g. `20230329_2`).  See the "[Cache Busting](#cache-busting)" topic below.
+* Each chart has a Raw HTML block in the CMS' custom blocks library. This block contains both the unique identifier and the "Edition" and has the form:
+  ```html
+  <div style="min-width: 310px; height: 400px; margin: 0 auto;" id="UNIQUE_IDENTIFIER" data-chart-revision="EDITION"></div>
+  ```
+  The block is inserted into the page where the chart is to appear.
+* Each style of chart has a separate JavaScript file in the library which is responsible for providing an `initChart` function which returns an object containing the chart's ID as well as the data to populate the chart.
+
 
 ### Code Update
 When a user hits a FactBook url ("https://www.cancer.gov/about-nci/budget/fact-book/"), the url pathname is retrieved and [`getShouldLoadChartWrapper()`](https://github.com/NCIOCPL/cgov-digital-platform/blob/develop/docroot/profiles/custom/cgov_site/themes/custom/cgov/cgov_common/src/libraries/charts/index.js#L24)
