@@ -35,17 +35,6 @@ There are three types of call to action:
 - **Cardinality:** 1
 - **Translatable:** 
 
-#### Button Text
-- **Field Name:** field_button_text (_existing field from borderless card_)
-- **Label:** Button Text
-- **Type:** Text (plain)
-- **Required:** No
-  - Should this be required?
-- **Max characters:** 50
-- **Tooltip Text:** Text of the button linking to the featured content. (Update to the same as Promo Block)
-- **Cardinality:** 1
-- **Translatable:** No
-
 #### Override Link Button Title
 - **Field Name:** field_button_text (_existing field from borderless card_ - reuses an existing field; easier for developers to identify the correct field; has the correct character limit)
 - **Label:** Override Link Button Title
