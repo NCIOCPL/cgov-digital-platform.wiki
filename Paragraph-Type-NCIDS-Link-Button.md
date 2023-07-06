@@ -85,7 +85,7 @@ Should output "" when no alt text is entered
 - **Label:** Link Button Title
 - **Type:** Text (plain)
 - **Required:** Yes
-- **Max characters:t** 50
+- **Max characters:t** 100
 - **Tooltip Text:** Title of link destination.
 - **Cardinality:** 1
 - **Translatable:** No
