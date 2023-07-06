@@ -94,6 +94,7 @@ Here's where to start when you get your Mac. (Right now, that is all we support.
            "**/pediatric-adult-rare-tumor/**",
            "**/automation-installed/**",
            "**/automation-refreshed/**",
+           "**/ccg/**",
            "**/connect-prevention-study/**"
           ],
           ```
