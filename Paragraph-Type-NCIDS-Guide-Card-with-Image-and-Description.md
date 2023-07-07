@@ -1,4 +1,4 @@
->**_NOTE:_** ❗❗This is a proposed change to be implemented in [Story: Create NCIDS Guide Card with Image and Description](https://github.com/NCIOCPL/cgov-digital-platform/issues/3743). This is not part of the system at this time.❗❗
+>**_NOTE:_** ❗❗This is a proposed change to be implemented in [Task: Build NCIDS Guide Card with Image and Description](https://github.com/NCIOCPL/cgov-digital-platform/issues/3743). This is not part of the system at this time.❗❗
 
 A NCIDS Guide Card with Image and Description component, which includes heading, image, description, and list of [Link Buttons](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-NCIDS-Link-Button).
 
