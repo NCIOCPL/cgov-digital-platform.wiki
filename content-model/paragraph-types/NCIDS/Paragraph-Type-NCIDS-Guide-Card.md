@@ -23,7 +23,7 @@ NCIDS Guide Card can be placed in the [Cards field](https://github.com/NCIOCPL/c
 
 ### Links
   * **Field Name:** field_link_buttons
-  * **Label:** Links
+  * **Label:** Links for Guide Card Buttons
   * **Type:** Paragraphs
     * Using Asymmetrical Translation Widget
     * **Allowed Types:**
