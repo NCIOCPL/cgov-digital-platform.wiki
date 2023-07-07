@@ -1,4 +1,4 @@
->**_NOTE:_** ❗❗This is a proposed change to be implemented in https://github.com/NCIOCPL/cgov-digital-platform/issues/3943. This is not part of the system at this time.❗❗
+>**_NOTE:_** ❗❗This is a proposed change to be implemented in [Story: Build NCIDS 3 Guide Card Row](https://github.com/NCIOCPL/cgov-digital-platform/issues/3943). This is not part of the system at this time.❗❗
 
 
 A NCIDS 3 Guide Card Row component, which displays three [NCIDS Guide Cards](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-NCIDS-Guide-Card).
