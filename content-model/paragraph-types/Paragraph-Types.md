@@ -18,18 +18,18 @@ Content paragraphs go inside container paragraphs. [Blocks](Block-Types) can als
 | [2 Guide Card Row](Paragraph-Type-NCIDS-2-Guide-Card-Row) | N/A |
 | [3 Guide Card Row](paragraph-type-ncids-3-Guide-Card-Row) | N/A |
 | [3 Feature Card Row](paragraph-type-ncids-3-feature-card-row) | N/A |
-| [Thumbnail Card Row](paragraph-type-ncids-thumbnail-card-row) | |
+| [Thumbnail Card Row](paragraph-type-ncids-thumbnail-card-row) | N/A |
 | [Inline Video](paragraph-type-ncids-inline-video)| N/A |
-| [Factoid](paragraph-type-ncids-factoid)| |
-| [Quote](paragraph-type-ncids-quote)| |
-| [Content Grid](paragraph-type-ncids-content-grid)| |
+| [Factoid](paragraph-type-ncids-factoid)| N/A |
+| [Quote](paragraph-type-ncids-quote)| N/A |
+| [Content Grid](paragraph-type-ncids-content-grid)| N/A |
 
 ### NCIDS Supporting Contents
 | Bundle | Variations |
 | ------ | ---------- |
 | [Link Button](paragraph-type-ncids-link-button) | Internal, External, Media |
-| [Guide Card](paragraph-type-ncids-guide-card) | |
-| [Guide Card with Image and Description](Paragraph-Type-NCIDS-Guide-Card-with-Image-and-Description) | |
+| [Guide Card](paragraph-type-ncids-guide-card) | N/A |
+| [Guide Card with Image and Description](Paragraph-Type-NCIDS-Guide-Card-with-Image-and-Description) | N/A |
 | [Feature Card](paragraph-type-ncids-feature-card) | Internal, External, Media |
 | [Multi-link Feature Card](paragraph-type-ncids-multi-link-feature-card) | Internal, External, Media |
 | [Thumbnail Card](paragraph-type-ncids-fthumbnail-card) | Internal, External, Media |
