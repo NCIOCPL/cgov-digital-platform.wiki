@@ -16,6 +16,16 @@ NCIDS 3 Guide Card Rows are placed inside of the [Landing Page Contents field](h
 
 ## Fields
 
+### Heading
+* **Field Name:** field_container_heading (should exist already)
+* **Label:** Heading
+* **Type:** Text
+* **Required:** Yes
+* **Max characters:** N/A
+* **Tooltip Text:** Displays above the row of cards. Used to concisely describe the guide card content.
+* **Cardinality:** 1
+* **Translatable:** No
+
 ### Cards
 
 * **Field Name:** field_guide_cards
