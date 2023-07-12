@@ -102,7 +102,9 @@ This is used for the multimedia feature card.
 * **Type:**  Entity Reference
 * Use Content Browser
 * **Allowed Types:**
-  * Media - This should only be the core media types that have pages.
+  * Media:
+    * cgov_infographic
+    * cgov_file
 * **Required:** Yes
 * **Max characters:** N/A
 * **Tooltip Text:** N/A
