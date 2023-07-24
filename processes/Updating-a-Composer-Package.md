@@ -14,7 +14,6 @@
 1. Make sure the package that you are updating does not have any patches defined in our composer.json.
    * If it does, abort and document how to re-roll the patch...
 1. Checkout your develop branch
-2. Make sure your develop branch is up to date (`fetch upstream && merge upstream/develop`)
 3. `composer cgov-clean` to remove current packages
 4. `composer install` to install a fresh set
 5. Checkout a new branch e.g `git checkout -b ticket/123-update-pkg-name`
