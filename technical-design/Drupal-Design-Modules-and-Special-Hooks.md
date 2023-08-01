@@ -320,13 +320,12 @@ This is used to fulfill a requirement for the Public Reuse Notice that appears a
 ### Views Reference Field (viewsreference) 
 * **Machine Name:** viewsreference 
 * **Version:** 8.x-2.0-beta2 
- 
+This allows us to use a view in an Entity Reference Field. We use it to make the `cgov_dynamic_list` paragraph that features blog posts and press releases on various Landing & Mini-landing pages.
 
 ### Yaml Content (yaml_content) 
 * **Machine Name:** yaml_content 
 * **Version:** 8.x-1.0-alpha7 
- 
-
+This is the key module that allows us to load in the sample content we use locally and on ACE environments. 
 
 
 ## Special Hooks
