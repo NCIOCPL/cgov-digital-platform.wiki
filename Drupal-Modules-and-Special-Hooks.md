@@ -5,12 +5,10 @@ This page covers our third-party module usage, and the reason we use them, as we
  ### Acquia Connector (acquia_connector) 
  * **Machine Name:** acquia_connector 
  * **Version:** 4.0.3 
- * **Purpose:** 
 
  ### Acquia Purge (acquia_purge) 
  * **Machine Name:** acquia_purge 
  * **Version:** 8.x-1.1 
- * **Purpose:** 
 
  ### ACSF Connector (acsf) 
  * **Machine Name:** acsf 
