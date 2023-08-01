@@ -10,11 +10,13 @@ This page covers our third-party module usage, and the reason we use them, as we
 ### Acquia Purge (acquia_purge) 
 * **Machine Name:** acquia_purge 
 * **Version:** 8.x-1.1 
+
 Acquia Purge is a purge plugin for clearing Varnish caches in an Acquia environment.
 
 ### ACSF Connector (acsf) 
 * **Machine Name:** acsf 
-* **Version:** 8.x-2.73 
+* **Version:** 8.x-2.73
+
 Acquia Cloud Site Factory connector is for verifying and handling updates to ACSF configuration.
 
 ### ACSF Duplication (acsf_duplication) 
@@ -35,11 +37,13 @@ Acquia Cloud Site Factory connector is for verifying and handling updates to ACS
 ### Address (address) 
 * **Machine Name:** address 
 * **Version:** 8.x-1.11 
+
 The address module is used by `cgov_cancer_center` to store/display the address of the cancer centers.
 
 ### Admin Toolbar (admin_toolbar) 
 * **Machine Name:** admin_toolbar 
 * **Version:** 3.0.3 
+
 Normally the Drupal admin toolbar does not have fly-out menus, it only displays links to the top level admin pages. This module displays the entire admin menu structure as nested menus allowing editors and admins to quickly jump to the desired page.
 
 ### Admin Toolbar Links Access Filter (admin_toolbar_links_access_filter) 
@@ -61,6 +65,7 @@ OOTB the admin toolbar displays all links regardless of the access of the user. 
 ### Akamai (akamai) 
 * **Machine Name:** akamai 
 * **Version:** None 
+
 This module handles:
 * adding Akamai cache tags to the page response header (not using the Purge module framework)
 * purging cache tags using a purge plugin
@@ -69,6 +74,7 @@ This module handles:
 ### Automated Logout (autologout) 
 * **Machine Name:** autologout 
 * **Version:** 8.x-1.4 
+
 This module automatically destroys a user session (i.e. logs them out) after a certain amount of inactivity. 
 
 ### Custom Permissions (config_perms) 
@@ -84,6 +90,7 @@ This module automatically destroys a user session (i.e. logs them out) after a c
 ### Crop API (crop) 
 * **Machine Name:** crop 
 * **Version:** 8.x-2.1 
+
 This provides the underlying framework for image cropping. It is used by the cropping tool (image_widget_crop) to allow users to set the crops for an image. It also provides an image style affect that does the actual cropping of the image.
 
 ### Chaos Tools (ctools) 
@@ -94,16 +101,19 @@ This provides the underlying framework for image cropping. It is used by the cro
 ### Embed (embed) 
 * **Machine Name:** embed 
 * **Version:** 8.x-1.6 
+
 This provides the underlying framework for the embedding of items into the WYSIWYG. It is a requirement of `entity_embed`. 
 
 ### Entity Browser (entity_browser) 
 * **Machine Name:** entity_browser 
 * **Version:** 8.x-2.8 
+
 This provides a mechanism for a better way to find entities for an entity reference field. Almost every place a user can add related content and need to find other items in the system, entity_browser is used. This is also used by `entity_embed` to select the content for embedding. 
 
 ### Entity Embed (entity_embed) 
 * **Machine Name:** entity_embed 
 * **Version:** 8.x-1.2 
+
 This module is how we allow content editors to embed the following in the WYSIWYG:
 * Internal Feature Cards
 * Block content such as: External Feature Cards, Carousels, 
@@ -113,6 +123,7 @@ This module is how we allow content editors to embed the following in the WYSIWY
 ### Entity Reference Revisions (entity_reference_revisions) 
 * **Machine Name:** entity_reference_revisions 
 * **Version:** 8.x-1.10 
+
 This is the data structure that is used by the Paragraphs module.
 
 ### External Authentication (externalauth) 
@@ -123,6 +134,7 @@ This is the data structure that is used by the Paragraphs module.
 ### Features (features) 
 * **Machine Name:** features 
 * **Version:** 8.x-3.12 
+
 This is how we package up our configurations. See [Drupal Design: Configuration Management](Drupal-Design-Configuration-Management) for more information.
 
 ### Features UI (features_ui) 
@@ -143,21 +155,25 @@ This is how we package up our configurations. See [Drupal Design: Configuration 
 ### ImageWidgetCrop (image_widget_crop) 
 * **Machine Name:** image_widget_crop 
 * **Version:** 8.x-2.3 
+
 This is the Field Widget that provides the UX for creating image crops. See [Media Type Images Crops](Media-Type-Images-Crops) for the crops we have defined.
 
 ### ImageMagick (imagemagick) 
 * **Machine Name:** imagemagick 
 * **Version:** 8.x-3.2 
+
 This is the image manipulation framework that replaces the problematic Drupal solution.
 
 ### Linkit (linkit) 
 * **Machine Name:** linkit 
 * **Version:** 8.x-5.0-beta13 
+
 This allows users to find & link to other pages of content in the CMS within the WYSIWYG. This also ensures that pages display the correct URL.
 
 ### Metatag (metatag) 
 * **Machine Name:** metatag 
 * **Version:** 8.x-1.16 
+
 The metatag module provides a framework for defining & displaying the metadata that should render on the page for the various entities.
 
 ### Metatag: Dublin Core (metatag_dc) 
@@ -288,6 +304,7 @@ The metatag module provides a framework for defining & displaying the metadata t
 ### Token Filter (token_filter) 
 * **Machine Name:** token_filter 
 * **Version:** 8.x-1.3 
+
 This is used to fulfill a requirement for the Public Reuse Notice that appears at the bottom of content pages. The contents of the notice should be editable in the CMS (as a `block_content` entity), but also display the title of the current page in the attribution directions. This module allows us to reference any Drupal token within the content, and upon rendering it is displayed.
 
 ### Twig Field Value (twig_field_value) 
