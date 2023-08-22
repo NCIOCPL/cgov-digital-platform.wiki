@@ -18,33 +18,36 @@ NCIDS Heros are placed inside of the [Landing Page Contents field](https://githu
 - Hero with Tagline and Secondary Calls to Action (CTA Strip) (Light or Dark)
 
 ## Common Fields
-- [NCIDS Theme](Common-Fields#ncids-theme)
+- [NCIDS Theme](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Common-Fields#ncids-theme)
   - _NOTE:_ Custom tooltip text for NCIDS Hero (provided below)
 - [Tagline](Common-Fields#tagline)
   - _NOTE:_ Custom tooltip text for NCIDS Hero (provided below)
 
 ### Theme
-* **Field Name:** field_ncids_theme
-* **Label:** Theme
-* **Type:** Dropdown
-  * Light
-  * Dark 
-* **Required:** yes
-* **Max Characters:** N/A
-* **Tooltip Text:** Changes the background color of the tagline box. Consider color contrast with hero background image.
-* **Cardinality:** 1
-* **Translatable:** No
+| Property | Value |
+| -------- | ------- |
+| Field Name | field_ncids_theme |
+| Label | Theme |
+| Type | Dropdown <br />- Light<br />- Dark |
+| Required | Yes |
+| Max Characters | N/A |
+| Tooltip Text | Changes the background color of the tagline box. Consider color contrast with hero background image. |
+| Cardinality | 1 |
+| Translatable | No |
 
 ### Tagline
 
-* **Field Name:** field_tagline (_existing field_)
-* **Label:** Tagline
-* **Type:** text (plain)
-* **Required:** yes
-* **Max Characters:** 255 
-* **Tooltip Text:** Tagline to communicate high-level overview for the website or landing page. Displays in box overlay on hero image.
-* **Cardinality:** 1
-* **Translatable:** No
+| Property | Value |
+| -------- | ------- |
+| Field Name | field_tagline |
+| Label | Tagline |
+| Type | Text (plain) |
+| Required | Yes |
+| Max Characters | 255 |
+| Tooltip Text | Tagline to communicate high-level overview for the website or landing page. Displays in box overlay on hero image. |
+| Cardinality | 1 |
+| Translatable | No |
+
 
 ## Local Fields
 
