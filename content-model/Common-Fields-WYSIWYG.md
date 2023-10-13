@@ -82,7 +82,6 @@
       * Templates:
          * Feature Card: Image
          * Feature Card: No Image 
-
 * Not allowed:
   * Script tags
   * Form tags
