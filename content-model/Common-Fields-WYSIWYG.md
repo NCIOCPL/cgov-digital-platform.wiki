@@ -29,26 +29,60 @@
   * Bulleted list
   * Ordered list
   * Tables
-* Embedded node:
-  * Inline feature card
-    * Feature card left, with image
-    * Feature card left, without image
-    * Feature card right, with image
-    * Feature card right, without image
-* Embedded media:
-  * [Video player](Media-Type-Video)
-  * Infographic
-  * [Images](Media-Type-Images)
-  * Audio/podcast (OUT OF SCOPE for migration)
-* Embedded things:
+* Special HTML supported:
   * Call out box -- can we use another wysiwyg (streamlined version) for content authors to put in the content?
   * Sortable tables
   * Normal tables
   * Glossification
-  * Raw HTML Block
   * Links:
     * Managed links
     * External links
+* Embedding Content
+   * Insert Image
+      * Allows:
+         * `cgov_image`
+         * `cgov_contextual_image`
+      * Templates:
+         * Image Display: Article: Full
+         * Image Display: Article: Large
+         * Image Display: Article: Medium
+         * Image Display: Article: Small
+         * Image Display: Inline
+   * Insert Infographic
+      * Allows:
+         * `cgov_infographic`
+      * Templates:
+         * Infographic Display: Article: Large
+         * Infographic Display: Article: Medium
+   * Insert Video
+      * Allows:
+         * `cgov_video`
+      * Templates:
+         * Video Display: Large: No Title
+         * Video Display: Large: Title
+         * Video Display: Medium: No Title
+         * Video Display: Medium: Title
+         * Video Display: Small: No Title
+         * Video Display: Small: Title
+   * Insert Block Content
+      * Allows
+         * `content_block`
+         * `cgov_external_link_block`
+         * `cgov_image_carousel`
+         * `ncids_mega_menu_content`
+         * `raw_html_block`
+         * `cgov_video_carousel`
+      * Templates
+         * Feature Card: Image
+         * Feature Card: No Image
+         * Full
+   * Insert Featured Content
+      * Allows:
+         * All Node Content
+      * Templates:
+         * Feature Card: Image
+         * Feature Card: No Image 
+
 * Not allowed:
   * Script tags
   * Form tags
