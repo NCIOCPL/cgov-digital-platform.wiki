@@ -37,6 +37,7 @@
   * Links:
     * Managed links
     * External links
+  * ...
 * Embedding Content
    * Insert Image
       * Allows:
