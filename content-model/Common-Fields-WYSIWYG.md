@@ -28,16 +28,16 @@
   * Headings
   * Bulleted list
   * Ordered list
-  * Tables
-* Special HTML supported:
-  * Call out box -- can we use another wysiwyg (streamlined version) for content authors to put in the content?
+  * Normal Tables
+* Linking features
+  * Managed links
+  * External links
+  * Glossary links
+* Special HTML supported through source view:
+  * Call out boxes
+  * Pull quotes
   * Sortable tables
-  * Normal tables
-  * Glossification
-  * Links:
-    * Managed links
-    * External links
-  * ...
+  * ... many other things
 * Embedding Content
    * Insert Image
       * Allows:
