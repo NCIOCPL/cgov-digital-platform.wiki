@@ -1,0 +1,1 @@
+A NCIDS 2 Column Layout, which displays an [NCIDS Dynamic List](paragraph-type-ncids-dynamic-list) in the first column and Raw HTML Content in the second column.
