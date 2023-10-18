@@ -20,7 +20,7 @@ Content paragraphs go inside container paragraphs. [Blocks](Block-Types) can als
 | [3 Feature Card Row](paragraph-type-ncids-3-feature-card-row) | N/A |
 | [Thumbnail Card Row](paragraph-type-ncids-thumbnail-card-row) | N/A |
 | [Inline Video](paragraph-type-ncids-inline-video)| N/A |
-| [Two-Column Layout](paragraph-type-ncids-2-column-layout) | N/A |
+| [2 Column Layout](Paragraph-Type-NCIDS-2-Column-Layout) | N/A |
 | [Factoid](paragraph-type-ncids-factoid)| N/A |
 | [Quote](paragraph-type-ncids-quote)| N/A |
 | [Content Grid](paragraph-type-ncids-content-grid)| N/A |
