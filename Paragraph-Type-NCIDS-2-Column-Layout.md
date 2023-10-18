@@ -36,8 +36,6 @@ This is for use at bottom part of the News & Events Landing Page.
   * **Allowed Types:** (order matters)
     * [Raw HTML (cgov_card_raw_html)](Block-Type-Raw-HTML-Content-Blocks)
     * [Content Block](Block-Type-Content-Blocks)
-    * NCIDS List
-      * **NOTE:** We may or may not include this depending on Lindsay's success in making it die.
 * **Required:** No
 * **Max characters:** N/A
 * **Tooltip Text:** The secondary contents of this container.
