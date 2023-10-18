@@ -7,6 +7,7 @@ Dynamic list of items based on a Drupal view.
 
 **A dynamic list can be placed in:**
 * 2 Column Layout - first column
+  * **NOTE:** this list will expand, but for now, we are only including it in the 2-column container.
 
 
 ## Fields
