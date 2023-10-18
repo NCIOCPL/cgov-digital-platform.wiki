@@ -2,14 +2,14 @@
 
 Dynamic list of items based on a Drupal view.
 
+**An NCIDS Dynamic List can be placed in:**
+* [NCIDS 2 Column Container](Paragraph-Type-NCIDS-2-Column-Layout) - first column
+  * **NOTE:** this list will expand, but for now, we are only including it in the 2-column container.
+
 ## Properties
 
 * **Display Name:** NCIDS Dynamic List
 * **Machine-readable Name:** ncids_dynamic_list
-
-**A dynamic list can be placed in:**
-* 2 Column Layout - first column
-  * **NOTE:** this list will expand, but for now, we are only including it in the 2-column container.
 
 
 ## Fields
@@ -31,12 +31,12 @@ Dynamic list of items based on a Drupal view.
   * 5
   * 10
   * 15
-  * 20
 * **Required:** Yes
 * **Max characters:** N/A
 * **Tooltip Text:** Select how many items to display in the list.
 * **Cardinality:** 1
 * **Translatable:** No
+* **Default option:** 10
 
 ### Source View
 * **Field Name:** :question::question::question:
