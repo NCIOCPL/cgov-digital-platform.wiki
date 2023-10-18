@@ -27,16 +27,17 @@ Dynamic list of items based on a Drupal view.
 ### Number of Items to Display
 * **Field Name:** field_num_display_items
 * **Label:** Number of Items to Display
-* ** Type:** Dropdown
-  * 5
-  * 10
-  * 15
+* ** Type:** Text input
+  * Only allows integers
+  * Minimum: 3
+  * Maximum: 25
+  * Default: 5
 * **Required:** Yes
 * **Max characters:** N/A
 * **Tooltip Text:** Select how many items to display in the list.
+  * Remember to include guidance for which values to use based on page.
 * **Cardinality:** 1
 * **Translatable:** No
-* **Default option:** 5
 
 ### Source View
 * **Field Name:** :question::question::question:
@@ -48,8 +49,10 @@ Dynamic list of items based on a Drupal view.
 * **Cardinality:** 1
 * **Translatable:** No
 
+### Display
+* Update this with default Drupal fields
+
 ### View More Text
-**NOTE:** Can we even set this here, or is this part of the view?
 * **Field Name:** field_view_more_text _(existing field)_
 * **Label:** Title
 * **Type:** Text (plain)
@@ -60,7 +63,6 @@ Dynamic list of items based on a Drupal view.
 * **Translatable:** Yes
 
 ### View More Link
-**NOTE:** Can we even set this here, or is this part of the view?
 * **Field Name:** field_view_more_link _(existing field)_
 * **Label:** View More Link
 * **Type:** Entity Reference to Content
@@ -74,9 +76,10 @@ Dynamic list of items based on a Drupal view.
 ## Form Display Order
 
 * List Title
-* Number of Items to Display
 * Source View
   * Depending on chosen source, other options will display
+* Display
+  * Other stuff that comes with Display
 * View More Text
 * View More Link
 
