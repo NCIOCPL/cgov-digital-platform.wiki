@@ -32,7 +32,8 @@ Content paragraphs go inside container paragraphs. [Blocks](Block-Types) can als
 | [Guide Card with Image and Description](Paragraph-Type-NCIDS-Guide-Card-with-Image-and-Description) | N/A |
 | [Feature Card](paragraph-type-ncids-feature-card) | Internal, External, Media |
 | [Multi-link Feature Card](paragraph-type-ncids-multi-link-feature-card) | Internal, External, Media |
-| [Thumbnail Card](paragraph-type-ncids-fthumbnail-card) | Internal, External, Media |
+| [Thumbnail Card](paragraph-type-ncids-thumbnail-card) | Internal, External, Media |
+| [Dynamic List](paragraph-type-ncids-dynamic-list) | N/A |
 
 
 ## Containers
