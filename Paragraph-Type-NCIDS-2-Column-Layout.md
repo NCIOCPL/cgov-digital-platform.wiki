@@ -16,16 +16,15 @@ This is for use at bottom part of the News & Events Landing Page.
 * **Label:** Main Contents
 * **Type:** Paragraphs
   * Using Asymmetrical Translation Widget
-  * **Allowed Types:**
+  * **Allowed Types:** (order matters!)
+    * [NCIDS Dynamic List](Paragraph-Type-NCIDS-Dynamic-List)
     * [Raw HTML (cgov_card_raw_html)](Block-Type-Raw-HTML-Content-Blocks)
     * [Content Block](Block-Type-Content-Blocks)
-    * [NCIDS Dynamic List](Paragraph-Type-NCIDS-Dynamic-List)
 * **Required:** No
 * **Max characters:** N/A
 * **Tooltip Text:** The main contents of this container.
 * **Cardinality:** Unlimited
 * **Translatable:** No
-* **Default:** NCIDS Dynamic List
 
 
 ### Secondary Contents
@@ -34,16 +33,16 @@ This is for use at bottom part of the News & Events Landing Page.
 * **Label:** Secondary Contents
 * **Type:** Paragraphs
   * Using Asymmetrical Translation Widget
-  * **Allowed Types:**
+  * **Allowed Types:** (order matters)
     * [Raw HTML (cgov_card_raw_html)](Block-Type-Raw-HTML-Content-Blocks)
     * [Content Block](Block-Type-Content-Blocks)
-    * [NCIDS Dynamic List](Paragraph-Type-NCIDS-Dynamic-List)
+    * NCIDS List
+      * **NOTE:** We may or may not include this depending on Lindsay's success in making it die.
 * **Required:** No
 * **Max characters:** N/A
 * **Tooltip Text:** The secondary contents of this container.
 * **Cardinality:** Unlimited
 * **Translatable:** No
-* **Default:** Raw HTML Block
 
 ### Form Display Order
 
