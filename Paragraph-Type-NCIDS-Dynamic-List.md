@@ -36,7 +36,7 @@ Dynamic list of items based on a Drupal view.
 * **Tooltip Text:** Select how many items to display in the list.
 * **Cardinality:** 1
 * **Translatable:** No
-* **Default option:** 10
+* **Default option:** 5
 
 ### Source View
 * **Field Name:** :question::question::question:
