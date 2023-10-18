@@ -46,6 +46,7 @@ Dynamic list of items based on a Drupal view.
 * **Translatable:** No
 
 ### View More Text
+**NOTE:** Can we even set this here, or is this part of the view?
 * **Field Name:** field_view_more_text _(existing field)_
 * **Label:** Title
 * **Type:** Text (plain)
@@ -56,6 +57,7 @@ Dynamic list of items based on a Drupal view.
 * **Translatable:** Yes
 
 ### View More Link
+**NOTE:** Can we even set this here, or is this part of the view?
 * **Field Name:** field_view_more_link _(existing field)_
 * **Label:** View More Link
 * **Type:** Entity Reference to Content
@@ -69,6 +71,7 @@ Dynamic list of items based on a Drupal view.
 ## Form Display Order
 
 * List Title
+* Number of Items to Display
 * Source View
   * Depending on chosen source, other options will display
 * View More Text
