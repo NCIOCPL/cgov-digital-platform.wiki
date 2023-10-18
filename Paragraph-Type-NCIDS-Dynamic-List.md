@@ -1,3 +1,5 @@
+>**_NOTE:_** ❗❗This is a proposed change to be implemented in [Create NCIDS Dynamic List](https://github.com/NCIOCPL/cgov-digital-platform/issues/4070). This is not part of the system at this time.❗❗
+
 Dynamic list of items based on a Drupal view.
 
 ## Properties
