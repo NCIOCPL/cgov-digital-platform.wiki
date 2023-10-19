@@ -108,7 +108,20 @@
   * Noting here that we should not expect that any managed links or embedded content would automatically pulled in the spanish version of that link or embedded content (even if it exists).
 
 ### Copying from Word Docs
-* Copying text displays the content exactly how it looks in the Word Doc using specific HTML styling needed
+#### Streamlined WYSIWYG
+* Copied text is converted to our WYSIWYG styling
+  * Headings are `<h>` tags without additional styling attributes
+  * Paragraphs are `<p>` tags without additional styling attributes
+  * Bold and italics are `<strong>` and `<em>` tags without additional styling attributes
+  * Superscript and subscript are `<sup>` and `<sub>` tags without additional styling attributes
+  * Unordered and ordered lists are the expected tags without additional styling attributes
+  * Empty `<p>` tags for double enter
+  * Links are the expected tags without additional styling attributes
+  * Tables are each of the individual cells in `<p>` tags
+  * Images and comments don't copy
+
+#### Full WYSIWYG
+* Copied text displays the content exactly how it looks in the Word Doc using specific HTML styling needed
   * Headings and paragraph text have the exact font size and family
     * These are wrapped in a lot of `<span>` tags that have the attributes
   * Empty `<p>` tags for double enters
