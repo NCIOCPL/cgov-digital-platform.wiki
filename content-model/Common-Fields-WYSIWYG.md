@@ -106,3 +106,14 @@
   * When a piece of content is translated, the wysiwyg content is automatically pulling in the html from the original language (e.g. the English content will appear in the Spanish translation). 
   * Users will typically just clear out the wysiwyg and add in the Spanish content. 
   * Noting here that we should not expect that any managed links or embedded content would automatically pulled in the spanish version of that link or embedded content (even if it exists).
+
+### Copying from Word Docs
+* Copying text displays the content exactly how it looks in the Word Doc using specific HTML styling needed
+  * Headings and paragraph text have the exact font size and family
+    * These are wrapped in a lot of `<span>` tags that have the attributes
+  * Empty `<p>` tags for double enters
+  * Unordered and ordered lists have the exact margins
+  * *All text* will have the exact color (if anything other than black)
+  * Hyperlinks have underline and color of unvisited links
+  * Tables will have exact border styles, padding and margin, width, alignment
+  * If you value your ability to read, do not copy images or comments
