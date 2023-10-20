@@ -4,14 +4,12 @@ We use Okta to provide the Identity Provider (IDP) for our Single Sign-On (SSO) 
 
 These will change in the future to be easier, but for now...
 
-- Perform the normal local development setup instructions
-- Choose one of the lower tier environments that you want to impersonate with your local environment
-- Download the `saml.zip` from the Microsoft Teams site sensitive scripts folder
-- Run `unzip saml.zip` to create a `saml` folder
-- Get your `web-1` container ID from Docker Desktop
-- Run `docker cp /path/to/saml <container-id>:/var/` to copy the folder into your docker container
-- In your web browser navigate to [www-cms.devbox](http://www-cms.devbox) and you should be forced to log in via SAML
-- Because of HSTS you may get a certificate warning with no bypass available. In a Chrome-based browser you can type (literally just start typing, there's no box to enter into) the phrase `thisisunsafe` and it will let you pass
+1. Perform the normal local development setup instructions
+1. Download the `saml.zip` from the Microsoft Teams site sensitive scripts folder
+1. Run `unzip saml.zip` to create a `saml` folder
+1. Move the contents of the saml folder into `docker/web/runtime/saml` 
+1. In your web browser navigate to [www-cms.devbox](http://www-cms.devbox) and you should be forced to log in via SAML
+1. Because of HSTS you may get a certificate warning with no bypass available. In a Chrome-based browser you can type (literally just start typing, there's no box to enter into) the phrase `thisisunsafe` and it will let you pass
 
 ## SAML Convert Script
 
