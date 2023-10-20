@@ -6,7 +6,8 @@ These will change in the future to be easier, but for now...
 
 - Perform the normal local development setup instructions
 - Choose one of the lower tier environments that you want to impersonate with your local environment
-- Download the `saml` folder from the Microsoft Teams site
+- Download the `saml.zip` from the Microsoft Teams site sensitive scripts folder
+- Run `unzip saml.zip` to create a `saml` folder
 - Get your `web-1` container ID from Docker Desktop
 - Run `docker cp /path/to/saml <container-id>:/var/` to copy the folder into your docker container
 - In your web browser navigate to [www-cms.devbox](http://www-cms.devbox) and you should be forced to log in via SAML
