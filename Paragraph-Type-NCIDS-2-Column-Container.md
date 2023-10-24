@@ -1,8 +1,8 @@
->**_NOTE:_** ❗❗This is a proposed change to be implemented in [Build NCIDS 2 Column Container)](https://github.com/NCIOCPL/cgov-digital-platform/issues/4013). This is not part of the system at this time.❗❗
+>**_NOTE:_** ❗❗This is a proposed change to be implemented in [Build NCIDS 2 Column Container](https://github.com/NCIOCPL/cgov-digital-platform/issues/4013). This is not part of the system at this time.❗❗
 
 An NCIDS 2 Column Container, which displays:
-* Main Contents (column 1): an [NCIDS Dynamic List](paragraph-type-ncids-dynamic-list), Raw HTML Content, Content Block
-* Secondary Contents (column 2): Raw HTML Content, Content Block
+* Main Contents (column 1): an [NCIDS Dynamic List](paragraph-type-ncids-dynamic-list), [Raw HTML Content](Block-Type-Raw-HTML-Content-Blocks), [Content Block](Block-Type-Content-Blocks)
+* Secondary Contents (column 2): [Raw HTML Content](Block-Type-Raw-HTML-Content-Blocks), [Content Block](Block-Type-Content-Blocks)
 
 This is for use at bottom part of the News & Events Landing Page.
 
