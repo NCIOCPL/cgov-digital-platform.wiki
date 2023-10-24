@@ -1,5 +1,3 @@
->**_NOTE:_** ❗❗This is a proposed change to be implemented in [Story: Build NCIDS Inline Video](https://github.com/NCIOCPL/cgov-digital-platform/issues/3491). This is not part of the system at this time.❗❗
-
 ## NCIDS Inline Video
 
 ### Properties* 
