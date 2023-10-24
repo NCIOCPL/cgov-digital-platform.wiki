@@ -1,7 +1,4 @@
->**_NOTE:_** ❗❗This is a proposed change to be implemented in [Story: Build NCIDS 3 Guide Card Row](https://github.com/NCIOCPL/cgov-digital-platform/issues/3943). This is not part of the system at this time.❗❗
-
-
-A NCIDS 3 Guide Card Row component, which displays three [NCIDS Guide Cards](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-NCIDS-Guide-Card).
+An [NCIDS 3 Guide Card Row](https://github.com/NCIOCPL/cgov-digital-platform/issues/3943) component, which displays three [NCIDS Guide Cards](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-NCIDS-Guide-Card).
 
 NCIDS 3 Guide Card Rows are placed inside of the [Landing Page Contents field](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Content-Type-Home-&-Landing-Page#landing-page-contents) of Home and Landing pages with the NCIDS with/without Title styles.
 
