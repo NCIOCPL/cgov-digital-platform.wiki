@@ -24,33 +24,67 @@ Dynamic list of items based on a Drupal view.
 * **Cardinality:** 1
 * **Translatable:** Yes
 
-### Number of Items to Display
-* **Field Name:** field_num_display_items
-* **Label:** Number of Items to Display
-* ** Type:** Text input
-  * Only allows integers
-  * Minimum: 3
-  * Maximum: 25
-  * Default: 5
-* **Required:** Yes
-* **Max characters:** N/A
-* **Tooltip Text:** Select how many items to display in the list.
-  * Remember to include guidance for which values to use based on page.
-* **Cardinality:** 1
-* **Translatable:** No
-
 ### Source View
 * **Field Name:** :question::question::question:
 * **Label:** Source View
 * **Type:** Dropdown
 * **Required**: No
-* **Max Characters:** 255
+* **Max Characters:** N/A
 * **Tooltip Text:** The source Drupal View for the items to display.
 * **Cardinality:** 1
 * **Translatable:** No
 
 ### Display
-* Update this with default Drupal fields
+_NOTE:_ This field only displays once you have chosen a Source View.
+* **Type:** Dropdown
+  * **Options:** Home List Block, Archive Block
+* **Required**: Yes
+* **Max Characters:** N/A
+* **Tooltip Text:** N/A
+* **Cardinality:** 1
+* **Translatable:** Yes
+
+### Options
+_NOTE:_ These fields only display once you have chosen a Source View.
+#### Include View Title
+* **Label:** Include View Title
+* **Type:** Checkbox
+* **Required**: No
+* **Max Characters:** N/A
+* **Tooltip Text:** N/A
+* **Cardinality:** 1
+* **Translatable:** Yes
+
+#### Items Per Page
+* **Label:** Items Per Page
+* **Type:** Text input (plain)
+* **Required**: No
+* **Max Characters:** N/A
+* **Tooltip Text:** N/A
+* **Cardinality:** 1
+* **Translatable:** Yes
+
+#### Pagination
+* **Type:** Dropdown
+  * Default Settings
+  * Full Pager
+  * Mini Pager
+  * Hide Pager (display a fixed number of items)
+  * Hide Pager (display all items)
+* **Required**: No
+* **Max Characters:** N/A
+* **Tooltip Text:** N/A
+* **Cardinality:** 1
+* **Translatable:** Yes
+
+#### Argument
+* **Label:** Include View Title
+* **Type:** Text input (plain)
+* **Required**: No
+* **Max Characters:** N/A
+* **Tooltip Text:** N/A
+* **Cardinality:** 1
+* **Translatable:** Yes
 
 ### View More Text
 * **Field Name:** field_view_more_text _(existing field)_
@@ -62,11 +96,12 @@ Dynamic list of items based on a Drupal view.
 * **Cardinality:** 1
 * **Translatable:** Yes
 
+
 ### View More Link
 * **Field Name:** field_view_more_link _(existing field)_
 * **Label:** View More Link
 * **Type:** Entity Reference to Content
-* **Field Widget:** Entity Browser field
+  * **Field Widget:** Entity Browser field
 * **Selection Display:** Rendered Entity using Entity Browser Selected Entity
 * **Required:** Yes
 * **Tooltip Text:** None
