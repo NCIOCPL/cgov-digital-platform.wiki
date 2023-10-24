@@ -1,6 +1,4 @@
->**_NOTE:_** ❗❗This is a proposed change to be implemented in [Task: Build NCIDS Guide Card with Image and Description](https://github.com/NCIOCPL/cgov-digital-platform/issues/3743). This is not part of the system at this time.❗❗
-
-A NCIDS Guide Card with Image and Description component, which includes heading, image, description, and list of [Link Buttons](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-NCIDS-Link-Button).
+An NCIDS Guide Card with Image and Description component, which includes heading, image, description, and list of [Link Buttons](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-NCIDS-Link-Button).
 
 NCIDS Guide Card with Image and Description can be placed in the [Cards field](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-NCIDS-2-Guide-Card-Row#cards) on a NCIDS Guide Card with Image and Description Row.
 
