@@ -1,5 +1,3 @@
->**_NOTE:_** ❗❗This is a proposed change to be implemented in [Story: Build NCIDS Call to Action Strip](https://github.com/NCIOCPL/cgov-digital-platform/issues/3487). This is not part of the system at this time.❗❗
-
 NCIDS Link Buttons can be placed:
 - in the [Primary Link field](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-NCIDS-Hero#primary-call-to-action-link) in NCIDS Hero components
 - in [Links field](https://github.com/NCIOCPL/cgov-digital-platform/wiki/paragraph-type-ncids-call-to-action-strip#call-to-action-items) in NCIDS Call to Action Strip components
