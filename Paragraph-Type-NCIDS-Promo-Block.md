@@ -1,4 +1,4 @@
-A NCIDS Promo Block <Internal or External> which includes a link (internal or external), image, title, description, button text, and button alt text.
+An NCIDS Promo Block <Internal or External> which includes a link (internal or external), image, title, description, button text, and button alt text.
 
 NCIDS Promo Blocks are placed inside of the [Landing Page Contents field](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Content-Type-Home-&-Landing-Page#landing-page-contents) of Home and Landing pages with the NCIDS Style.
 
