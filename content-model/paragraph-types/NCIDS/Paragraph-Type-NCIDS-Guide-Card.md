@@ -1,5 +1,3 @@
->**_NOTE:_** ❗❗This is a proposed change to be implemented in [Story: Build NCIDS Guide Card](https://github.com/NCIOCPL/cgov-digital-platform/issues/3942). This is not part of the system at this time.❗❗
-
 An NCIDS Guide Card component, which includes heading and list of [Link Buttons](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-NCIDS-Link-Button).
 
 NCIDS Guide Card can be placed in the [Cards field](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-NCIDS-3-Guide-Card-Row#cards) on a NCIDS 3 Guide Card Row.
