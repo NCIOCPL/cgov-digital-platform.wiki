@@ -112,9 +112,12 @@ _NOTE:_ These fields only display once you have chosen a Source View.
 
 * List Title
 * Source View
-  * Depending on chosen source, other options will display
-* Display
-  * Other stuff that comes with Display
+* Display (once Source View is chosen)
+* Options (once Source View is chosen)
+  * Include View Title
+  * Items per page
+  * Pagination
+  * Argument
 * View More Text
 * View More Link
 
