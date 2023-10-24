@@ -4,7 +4,7 @@ Dynamic list of items based on a Drupal view.
 
 **An NCIDS Dynamic List can be placed in:**
 * [NCIDS 2 Column Container](Paragraph-Type-NCIDS-2-Column-Layout) - first column
-* **NOTE:** this list will expand, but for now, we are only including it in the 2-column container.
+* **NOTE:** this list will expand, but for now, we are only including it in the 2 Column Container.
 
 ## Properties
 
