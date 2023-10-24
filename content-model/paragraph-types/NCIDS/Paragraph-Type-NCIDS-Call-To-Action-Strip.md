@@ -1,4 +1,4 @@
-An [NCIDS Call to Action Strip](https://github.com/NCIOCPL/cgov-digital-platform/issues/3487) component, which displays three [NCIDS Link Buttons](https://github.com/NCIOCPL/cgov-digital-platform/wiki/paragraph-type-ncids-link-buttons).
+An NCIDS Call to Action Strip component, which displays three [NCIDS Link Buttons](https://github.com/NCIOCPL/cgov-digital-platform/wiki/paragraph-type-ncids-link-buttons).
 
 Call to Action Strip components can be placed:
 - in the [Landing Page Contents field](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Content-Type-Home-&-Landing-Page#landing-page-contents) on Home and Landing Pages with the NCIDS Style
