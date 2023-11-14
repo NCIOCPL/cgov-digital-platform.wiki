@@ -137,6 +137,18 @@ NOTES:
    1. Outside the container run the following commands:
       1. `composer cgov-init`
          * This sets up some commit hooks and some other things for Docker
+      2. Create a `<repo_root>/docker/web/runtime/licenses/licenses.php` file with:
+         ```
+         <?php
+
+         $cgdp_license_keys =
+           [
+             'ckeditor_lts' => [
+             'default' => '<SEE #digital_platform_dev channel comment>',
+           ],
+         ];
+
+         ```
       2. `composer install`
          * If you have a slow internet connection (e.g. satellite) you may need to run this as:
            ```
