@@ -1,6 +1,6 @@
 >**_NOTE:_** ❗❗This is a proposed change to be implemented in [Create NCIDS Dynamic List](https://github.com/NCIOCPL/cgov-digital-platform/issues/4070). This is not part of the system at this time.❗❗
 
-Dynamic list of items based on a Drupal view.
+ The NCIDS Dynamic list is a reflexive list of items that can be added to the Cancer Types Landing Page. It includes a title, source view, options that display when source view is complete, view more text, and a view more link. 
 
 **An NCIDS Dynamic List can be placed in:**
 * [NCIDS 2 Column Container](Paragraph-Type-NCIDS-2-Column-Layout) - Main Contents
