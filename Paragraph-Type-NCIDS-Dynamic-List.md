@@ -20,7 +20,7 @@
 * **Type:** Text (plain)
 * **Required**: No
 * **Max Characters:** 255
-* **Tooltip Text:** 
+* **Tooltip Text:** The title of the list added to the NCIDS Dynamic list.
 * **Cardinality:** 1
 * **Translatable:** Yes
 
@@ -92,7 +92,7 @@ _NOTE:_ These fields only display once you have chosen a Source View.
 * **Type:** Text (plain)
 * **Required**: No
 * **Max Characters:** 50
-* **Tooltip Text:** 
+* **Tooltip Text:** Text for button linking to all content within the dynamic list.
 * **Cardinality:** 1
 * **Translatable:** Yes
 
