@@ -29,7 +29,7 @@
 * **Label:** Source View
 * **Type:** Dropdown
 * **Required**: No
-* **Max Characters:** N/A
+* **Max Characters:** 255
 * **Tooltip Text:** The source Drupal View for the items to display.
 * **Cardinality:** 1
 * **Translatable:** No
