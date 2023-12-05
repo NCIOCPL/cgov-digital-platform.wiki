@@ -25,7 +25,7 @@
 * **Translatable:** Yes
 
 ### Source View
-* **Field Name:** :question::question::question:
+* **Field Name:** field_source_view
 * **Label:** Source View
 * **Type:** Dropdown
 * **Required**: No
