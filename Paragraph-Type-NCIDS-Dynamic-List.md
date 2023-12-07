@@ -90,7 +90,7 @@ _NOTE:_ These fields only display once you have chosen a Source View.
 * **Field Name:** field_view_more_text _(existing field)_
 * **Label:** Title
 * **Type:** Text (plain)
-* **Required**: No
+* **Required**: Yes
 * **Max Characters:** 50
 * **Tooltip Text:** Text for button linking to all content within the dynamic list.
 * **Cardinality:** 1
