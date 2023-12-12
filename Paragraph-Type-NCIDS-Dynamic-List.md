@@ -28,7 +28,7 @@ The NCIDS Dynamic List allows advanced editors or site admins to display a Drupa
 * **Field Name:** field_source_view
 * **Label:** Source View
 * **Type:** Dropdown
-* **Required**: Yes
+* **Required**: No
 * **Max Characters:** 255
 * **Tooltip Text:** The source Drupal View for the items to display.
 * **Cardinality:** 1
@@ -90,7 +90,7 @@ _NOTE:_ These fields only display once you have chosen a Source View.
 * **Field Name:** field_view_more_text _(existing field)_
 * **Label:** Title
 * **Type:** Text (plain)
-* **Required**: Yes
+* **Required**: No
 * **Max Characters:** 50
 * **Tooltip Text:** Text for button linking to all content within the dynamic list.
 * **Cardinality:** 1
@@ -103,7 +103,7 @@ _NOTE:_ These fields only display once you have chosen a Source View.
 * **Type:** Entity Reference to Content
   * **Field Widget:** Entity Browser field
 * **Selection Display:** Rendered Entity using Entity Browser Selected Entity
-* **Required:** Yes
+* **Required:** No
 * **Tooltip Text:** None
 * **Cardinality:** 1
 * **Translatable:** No
