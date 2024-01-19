@@ -105,6 +105,7 @@ Here's where to start when you get your Mac. (Right now, that is all we support.
       * YAML (redhat.vscode-yaml)
 
 ## 2. Setup Node and .npmrc
+### Setup Node
 1. [Install NVM](https://github.com/nvm-sh/nvm) --TBD
 2. Check and see if the following works at the command line: `python --version`. Python is used by `node-gyp` and newer MacOS does not include a default python. If it returns file not found then do:
    1. `brew install pyenv`
@@ -119,10 +120,12 @@ Here's where to start when you get your Mac. (Right now, that is all we support.
       fi
       ```
    5. Reopen your terminal
+
+### Setup up your npmrc auth token
 1. Certain packages are scoped to the @nciocpl organization so we need to inform npm where those packages reside. Create .npmrc directly under your $HOME directory with the following contents:
-  ```
-  @nciocpl:registry=https://npm.pkg.github.com
-  ```
+   ```
+   @nciocpl:registry=https://npm.pkg.github.com
+   ```
 2. You will also need to `npm login` 
    1. Generate a Personal Access Token(PAT) for use as your password for logging in.  Follow github's documentation for [creating a personal access token](https://docs.github.com/en/enterprise-server@3.4/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token).  Create your PAT with the **repo** scope checked. (If you work on other projects you may need other permissions which you should add at this time, such as  **write:packages** + **read:packages** if you will be publishing packages)
    2. Login using `npm login --scope=@NCIOCPL --registry=https://npm.pkg.github.com/`.  Use your PAT as the password and enter the email associated with your github account to complete login.
