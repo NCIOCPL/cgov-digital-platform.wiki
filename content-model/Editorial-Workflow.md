@@ -34,10 +34,6 @@
   * Add users
   * Remove users
   * View error logs
-* Super Admin (6 people max) - inherits perms from site admin
-  * Delete content at any state
-  * 
-
 
 ## Validations on Transition 
 * If a content item is in review by an editor, and the author then edits and submits a new revision, the content editor should not be able to send the older revision to publish (error message with outdated revision)
