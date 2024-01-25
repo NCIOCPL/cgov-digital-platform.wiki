@@ -26,7 +26,7 @@ NCIDS Heros are placed inside of the [Landing Page Contents field](https://githu
 | -------- | ------- |
 | Field Name | field_ncids_theme |
 | Label | Theme |
-| Type | Dropdown <br />- Light<br />- Dark |
+| Type | Dropdown <br />- Light (default)<br />- Dark |
 | Required | Yes |
 | Max Characters | N/A |
 | Tooltip Text | Changes the background color of the tagline box. Consider color contrast with hero background image. |
