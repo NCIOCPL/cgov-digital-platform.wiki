@@ -322,10 +322,11 @@ Used with Links in Lists
 ### Additional Drupal Library
 Used to add additional JS/CSS to a page
 * **Field Name:** field_additional_library
-* **Label:** Additional Drupal Library
+* **Label:** Additional Front End Library
 * **Type:** Dropdown
   * None (default)
-  * <Pull from available Drupal Libraries for the Active Theme>
+  * <Pull from available Drupal Libraries with names that begin with 'addl_' for the Active Theme>
+    * Note: Drupal only has machine names
 * **Required**: Yes
 * **Tooltip Text:** To be updated by IA (possible option: "use to add additional JS/CSS to a page. Do not do this unless you are a Drupal Admin.")
 * **Cardinality:** 1
