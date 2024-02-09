@@ -319,10 +319,10 @@ Used with Links in Lists
 
 ## Other Common Fields
 
-### Additional Drupal Library
+### Additional Front-End Library
 Used to add additional JS/CSS to a page
 * **Field Name:** field_additional_library
-* **Label:** Additional Front End Library
+* **Label:** Additional Front-End Library
 * **Type:** Dropdown
   * None (default)
   * <Pull from available Drupal Libraries with names that begin with 'addl_' for the Active Theme>
