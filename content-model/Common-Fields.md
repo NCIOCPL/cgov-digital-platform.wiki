@@ -319,6 +319,18 @@ Used with Links in Lists
 
 ## Other Common Fields
 
+### Additional Drupal Library
+Used to add additional JS/CSS to a page
+* **Field Name:** field_additional_library
+* **Label:** Additional Drupal Library
+* **Type:** Dropdown
+  * None (default)
+  * <Pull from available Drupal Libraries for the Active Theme>
+* **Required**: Yes
+* **Tooltip Text:** To be updated by IA (possible option: "use to add additional JS/CSS to a page. Do not do this unless you are a Drupal Admin.")
+* **Cardinality:** 1
+* **Translatable:** Yes
+
 ### Tagline
 Appears on top of the hero image for home and landing pages. Used to communicate high-level overview of the content of the website (or section of the site for landing pages).
 * **Field Name:** field_tagline (_existing field_)
