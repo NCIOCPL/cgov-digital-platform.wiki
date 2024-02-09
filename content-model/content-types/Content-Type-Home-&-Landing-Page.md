@@ -26,6 +26,7 @@ The Special Report template will be used starting with the FY 2022 Annual Plan
 * [Feature Card Description](Common-Fields#Feature-Card-Description)
 * [Promotional Image](Common-Fields#Promotional-Image)
 * [Search Engine Restrictions](Common-Fields#Search-Engine-Restrictions)
+* [Additional Front-End Library](Common-Fields#Additional-Front-End-Library)
 
 ## Local Fields
 
