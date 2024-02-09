@@ -199,6 +199,10 @@ dcterms.type | cgvHomeLanding
 * Reviewed Date
 * Date Display Mode
 * Search Engine Restrictions
+* Page Style
+* Additional Front-End Library
+  * Would like this to go into the right hand accordion set of boxes, the section title should be "Display Options", and under that is this item
+  * If this cannot be put on the right hand accordion, put it under Page Style
 
 # Example URLs:
 * Landing Page with Raw HTML: https://www.cancer.gov/types
