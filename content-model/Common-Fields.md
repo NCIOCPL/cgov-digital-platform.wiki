@@ -38,6 +38,30 @@ Used as a part of the <title>
 * **Cardinality:** 1
 * **Translatable:** Yes
 
+### Browser Title Site Name Display Option
+Used as part of the <title>
+* **Field Name:** field_browser_title_site_name_display_option
+* **Label:** Browser Title Site Name Display Option
+* **Type:** Multi-Select
+  * NCI (Default)
+  * No Title
+  * Custom Title
+* Optional
+* **Tooltip Text:** Option to select branding title to follow browser title. Default is for "NCI" to be the tagged title. To be used on platform sites that do not want to have the NCI title tagged on their browser titles.
+* **Cardinality:** 1
+* **Translatable:** Yes
+
+### Custom Site Title
+Used as part of the <title>
+* **Field Name:** field_custom_site_title
+* **Label:** Custom Site Title
+* **Type:** Text Input
+* Optional
+* **Max Characters:** 100
+* **Tooltip Text:** When selecting the "Custom Title" option from the Browser Title Site Name Display Option field, enter the custom title text into this field to populate the branding title to follow the browser title.
+* **Cardinality:** 1
+* **Translatable:** Yes
+
 ### Card Title
 Used in feature and thumbnail cards
 * **Field Name:** field_card_title
