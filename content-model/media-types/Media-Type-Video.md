@@ -38,6 +38,16 @@ See [Media Type Images](Media-Type-Images#Common-Media-Fields)
   * **Tooltip Text:** The full URL to the Youtube video.
   * **Translatable:** yes
 
+#### Override Thumbnail Image
+  * **Field Name:** field_override_img_thumbnail_video
+  * **Label:** Override Thumbnail Image
+  * **Type:** Media Upload
+    * Allows media:image
+  * **Required:** No
+  * **Tooltip Text:** Overrides the YouTube thumbnail image to be displayed for videos. Keep aspect ratio of 4:3. The minimum size of the image must be 2672px x 2004px.
+  * **Cardinality:** 1
+  * Translatable:** Yes
+
 ## Meta Data
 ### Common Metadata
 TBD
@@ -49,7 +59,8 @@ TBD
 ### Form Display Order 
 How the fields should display on the form
 * Language Dropdown
-* Site Sections
+* YouTube Video URL
+* Site Section
 * Pretty URL
 * Page Title
 * Browser Title
@@ -57,7 +68,6 @@ How the fields should display on the form
 * Meta Description
 * List Description
 * Feature Card Description
-* YouTube Video URL
 * Body
 * Caption
 * Posted Date
