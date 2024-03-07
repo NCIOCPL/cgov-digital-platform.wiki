@@ -79,7 +79,6 @@ How the fields should display on the form
 
 ## Display View Modes
 Most of the general content type view modes do not apply to videos, as well as there a multiple custom display modes. Below is the list of display modes that should be configured for Video. 
-* Full - The full.
 * Video Display: Small: No Title
   * **Name:** `Video Display: Small: No Title`
   * **Machine Name:** video_display_small_no_title
