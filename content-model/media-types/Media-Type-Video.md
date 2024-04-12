@@ -68,6 +68,7 @@ How the fields should display on the form
 * Meta Description
 * List Description
 * Feature Card Description
+* Override Thumbnail Image
 * Body
 * Caption
 * Posted Date
