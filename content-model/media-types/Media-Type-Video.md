@@ -46,7 +46,25 @@ See [Media Type Images](Media-Type-Images#Common-Media-Fields)
   * **Required:** No
   * **Tooltip Text:** Overrides the YouTube thumbnail image to be displayed for videos. Keep aspect ratio of 4:3. The minimum size of the image must be 2672px x 2004px.
   * **Cardinality:** 1
-  * Translatable:** Yes
+  * **Translatable:** Yes
+
+#### Audio-Described File Link
+  * **Field Name:** field_audio_described_file
+  * **Label:** Audio-Described File Link
+  * **Type:** Text (plain)
+  * **Required:** No
+  * **Tooltip Text:** Link to the Audio-Described file for the video.
+  * **Cardinality:** 1
+  * **Translatable:** Yes
+
+#### Transcript Link
+  * **Field Name:** field_transcript
+  * **Label:** Transcript Link
+  * **Type:** Text (plain)
+  * **Required:** No
+  * **Tooltip Text:** Link to the transcript file for the video.
+  * **Cardinality:** 1
+  * **Translatable:** Yes
 
 ## Meta Data
 ### Common Metadata
@@ -71,6 +89,8 @@ How the fields should display on the form
 * Override Thumbnail Image
 * Body
 * Caption
+* Audio-Described File Link
+* Transcript Link
 * Posted Date
 * Updated Date
 * Reviewed Date
