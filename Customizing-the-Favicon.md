@@ -10,6 +10,8 @@ The generator site creates more icons than we need.
 
 The icon files we need are:
 
+| | |
+|-|-|
 | 32 x 32   | favicon.ico |
 | n/a       | .svg file   |
 | 180 x 180 | Apple-touch PNG file |
