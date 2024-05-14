@@ -80,3 +80,96 @@ flowchart LR
     requestPath-->drugDictionary
 
 ```
+
+# Prerendering
+
+```mermaid
+flowchart LR
+
+    start((Request))
+    crawlerDetect{ Is GoogleBing? }
+    start-->crawlerDetect
+
+    standardUser([ Use standard<br> user workflow ])
+    crawlerDetect--No-->standardUser
+
+
+    prerenderBot[ Is a Prerender Bot ]
+    crawlerDetect--Yes-->prerenderBot
+
+    detectDictionaries{ Is this a dictionary URL? }
+    prerenderBot-->detectDictionaries
+
+    notDictionary([ Drupal request ])
+    detectDictionaries--No-->notDictionary
+
+    routeDetect{ What route? }
+    detectDictionaries--Yes-->routeDetect
+
+    invalidRoutes[ Invalid Routes ]
+    searchRoutes[ /search route ]
+    renderableRoutes[ Preender eligible  ]
+
+    routeDetect-->invalidRoutes
+    routeDetect-->searchRoutes
+    routeDetect-->renderableRoutes
+
+    subgraph invalid [ Invalid routes ]
+        drugDoct404[ Rewrite path to <br> /publications/dictionaries/cancer-drug/404 ]
+        spanishGenetic404[ Rewrite path to <br> /espanol/publicaciones/diccionarios/diccionario-genetica/404 ]
+        englishGenetic404[ Rewrite path to <br> /publications/dictionaries/genetics-dictionary/404 ]
+        spanishDoct404[ Rewrite path to <br> /espanol/publicaciones/diccionarios/diccionario-cancer/404 ]
+        englishDoct404[ Rewrite path to <br> /publications/dictionaries/cancer-terms/404 ]
+    end
+
+
+    subgraph search [ /search route ]
+        drugDictionary[ Rewrite path to <br> /publications/dictionaries/cancer-drug ]
+        spanishGenetic[ Rewrite path to <br> /espanol/publicaciones/diccionarios/diccionario-genetica ]
+        englishGenetic[ Rewrite path to <br> /publications/dictionaries/genetics-dictionary ]
+        spanishDoct[ Rewrite path to <br> /espanol/publicaciones/diccionarios/diccionario-cancer ]
+        englishDoct[ Rewrite path to <br> /publications/dictionaries/cancer-terms ]
+    end
+
+
+    subgraph prerender [ Forward to prerender.io ]
+        renderRoute["
+            /publications/dictionaries/cancer-terms
+            /publications/dictionaries/cancer-terms/def/*
+            /publications/dictionaries/cancer-terms/expand/*
+            /publications/dictionaries/cancer-terms/ampliar/*
+            /espanol/publicaciones/diccionarios/diccionario-cancer
+            /espanol/publicaciones/diccionarios/diccionario-cancer/def/*
+            /espanol/publicaciones/diccionarios/diccionario-cancer/expand/*
+            /espanol/publicaciones/diccionarios/diccionario-cancer/ampliar/*
+            /publications/dictionaries/genetics-dictionary
+            /publications/dictionaries/genetics-dictionary/def/*
+            /publications/dictionaries/genetics-dictionary/expand/*
+            /publications/dictionaries/genetics-dictionary/ampliar/*
+            /espanol/publicaciones/diccionarios/diccionario-genetica
+            /espanol/publicaciones/diccionarios/diccionario-genetica/def/*
+            /espanol/publicaciones/diccionarios/diccionario-genetica/expand/*
+            /espanol/publicaciones/diccionarios/diccionario-genetica/ampliar/*
+            /publications/dictionaries/cancer-drug
+            /publications/dictionaries/cancer-drug/def/*
+            /publications/dictionaries/cancer-drug/expand/*
+        "]
+        doPrerender[ Forward to Prerender ]
+        renderRoute-->doPrerender
+    end
+
+    renderableRoutes-->renderRoute
+
+    searchRoutes-- /publications/dictionaries/cancer-drug/search -->drugDictionary
+    searchRoutes-- /espanol/publicaciones/diccionarios/diccionario-genetica/search -->spanishGenetic
+    searchRoutes-- /publications/dictionaries/genetics-dictionary/search -->englishGenetic
+    searchRoutes-- /espanol/publicaciones/diccionarios/diccionario-cancer/search -->spanishDoct
+    searchRoutes-- /publications/dictionaries/cancer-terms/search -->englishDoct
+
+    invalidRoutes-- Invalid drug dictionary route  -->drugDoct404
+    invalidRoutes-- Invalid Spanish Genetics route -->spanishGenetic404
+    invalidRoutes-- Invalid Genetics route -->englishGenetic404
+    invalidRoutes-- Invalid Spanish Dictionary route -->spanishDoct404
+    invalidRoutes-- Invalid English dictionary route -->englishDoct404
+
+```
