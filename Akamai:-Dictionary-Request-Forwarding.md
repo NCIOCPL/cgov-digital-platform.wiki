@@ -85,6 +85,13 @@ flowchart LR
 
 When dictionary pages are requested by a user identified as Googlebot or Bingbot (or other presently unspecified crawler), the request is forwarded according to the specific route, relative to the application's root path.
 
+- The `/` (application root, not site), `/def/*`, `/expand/*`, and `/ampliar/*` routes are forwarded to the prerender service.
+- The `/search` route is forwarded to the application root on Drupal.
+- All other paths are routed to the same "Not found" path as non-prerendered requests.
+  - Notably, this set of paths  includes `/def`, `/expand`, and `/ampliar` when they are the final path segments.
+  - Additionally, the drug dictionary has no `/ampliar` or `/ampliar/*` route.
+
+
 ```mermaid
 flowchart LR
 
