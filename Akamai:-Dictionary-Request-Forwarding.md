@@ -83,6 +83,8 @@ flowchart LR
 
 # Prerendering
 
+When dictionary pages are requested by a user identified as Googlebot or Bingbot (or other presently unspecified crawler), the request is forwarded according to the specific route, relative to the application's root path.
+
 ```mermaid
 flowchart LR
 
