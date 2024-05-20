@@ -23,11 +23,9 @@ sequenceDiagram
   Akamai2-->>+Drupal: (forward)
   Drupal-->>-Akamai2: Application page
   Akamai2-->>-Prerender: (return)
-  Prerender-->Prerender: Generate HTML
+  Prerender-->Prerender: Execute Application
   Prerender-->>-Akamai1: Static HTML
   Akamai1-->>-GoogleBing: (return)
-
-
 ```
 
 
@@ -42,6 +40,29 @@ sequenceDiagram
 1. The prerender service detects the tag and returns a 404 status to Akamai.
 1. Akamai detects the 404 status and triggers the "Fancy 404" rule.
 1. The bot receives a 404 status in response to the original request.
+
+```mermaid
+
+sequenceDiagram
+
+  participant GoogleBing
+  participant Akamai1 as Akamai
+  participant Prerender
+  participant Akamai2 as Akamai
+  participant Drupal
+
+  GoogleBing-->>+Akamai1: Request as GoogleBing
+  Akamai1-->>+Prerender: (forward)
+  Prerender-->>+Akamai2:  Request as standard user
+  Akamai2-->>+Drupal: (forward)
+  Drupal-->>-Akamai2: Application page
+  Akamai2-->>-Prerender: (return)
+  Prerender-->Prerender: Execute Application
+  Prerender-->Prerender: prerender-status-code set to 404
+  Prerender-->>-Akamai1: 404 status code
+  Akamai1-->Akamai1: Fancy 404 message
+  Akamai1-->>-GoogleBing: (return)
+```
 
 ## Related
 
