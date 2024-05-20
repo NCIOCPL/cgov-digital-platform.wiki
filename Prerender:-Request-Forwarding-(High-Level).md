@@ -7,6 +7,29 @@
 1. The prerender service executes the page logic and returns the generated HTML to Akamai.
 1. The bot receives the generated HTML in response to the original request.
 
+```mermaid
+
+sequenceDiagram
+
+  participant GoogleBing
+  participant Akamai1 as Akamai
+  participant Prerender
+  participant Akamai2 as Akamai
+  participant Drupal
+
+  GoogleBing-->>+Akamai1: Request as GoogleBing
+  Akamai1-->>+Prerender: (forward)
+  Prerender-->>+Akamai2:  Request as standard user
+  Akamai2-->>+Drupal: (forward)
+  Drupal-->>-Akamai2: Application page
+  Akamai2-->>-Prerender: (return)
+  Prerender-->Prerender: Generate HTML
+  Prerender-->>-Akamai1: Static HTML
+  Akamai1-->>-GoogleBing: (return)
+
+
+```
+
 
 ## Error Handling
 
