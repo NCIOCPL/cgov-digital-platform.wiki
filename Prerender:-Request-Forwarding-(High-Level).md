@@ -33,7 +33,7 @@ sequenceDiagram
 
 ### Page Not Found
 
-1. A bot requests an application page which does not exist (e.g. a definition for "[Qwertyum](https://www.cancer.gov/publications/dictionaries/cancer-terms/def/qwertyum)")
+1. A bot requests an application page which does not exist (e.g. a definition for "[Qwertium](https://www.cancer.gov/publications/dictionaries/cancer-terms/def/qwertium)")
 1. An Akamai rule detects that the path is generally eligible for prerendering and forwards the request to the prerender service.
 1. The prerender service makes a new request for the page, appearing as a standard user.
 1. The application (e.g. the glossary application) determines the page should not exist and outputs the tag `<meta name="prerender-status-code" content="404" data-react-helmet="true">`.
