@@ -11,34 +11,33 @@
 6. Click the "Download you package" button.
 7. Save the `favicon_package.zip` file.
 
-## Discard excess files.
+## Create the new favicon package.
 
 The generator site creates more icons than we need.
 
 1. Unzip the `favicon_package.zip` file.
-2. Discard everything except these files:
-   - apple-touch-icon.png
-   - safari-pinned-tab.svg
-   - android-chrome-192x192.png
-   - android-chrome-512x512.png
+2. Copy these files to a new directory
+   - `favicon.ico`
+   - `apple-touch-icon.png`
+   - `android-chrome-192x192.png`
+   - `android-chrome-512x512.png`
+3. Rename these files:
+   - `android-chrome-192x192.png` to `favicon-192.png`
+   - `android-chrome-512x512.png` to `favicon-512.png`
+4. - Copy the original “generic” .svg as `favicon.svg`
 
-The icon files we need are:
+## Create the web app manifest file
 
-| | |
-|-|-|
-| 32 x 32   | favicon.ico |
-| n/a       | .svg file   |
-| 180 x 180 | Apple-touch PNG file |
-| 192 x 192 | PNG |
-| 512 x 512 | PNG |
+Create `manifest.webmanifest` with the content
 
-Additionally, we need the generated manifest.webmanifest file.  This will take the form
+>**NOTE**
+Still working on the path
 
 ```json
 {
   "icons": [
-    {"src": "/icon-192.png", "type": "image/png", "sizes": "192x192"},
-    {"src": "/icon-512.png", "type": "image/png", "sizes": "512x512"}
+    {"type": "image/png", "sizes": "192x192", "src": "/profiles/custom/cgov_site/themes/custom/cgov/static/images/design-elements/icons/favicons/favicon-192.png"},
+    {"type": "image/png", "sizes": "512x512", "src": "/profiles/custom/cgov_site/themes/custom/cgov/static/images/design-elements/icons/favicons/favicon-512.png"}
   ]
 }
 ```
