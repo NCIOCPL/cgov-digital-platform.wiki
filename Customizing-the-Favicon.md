@@ -1,10 +1,18 @@
-At a high-level, the steps for creating a microsite’s favicon are:
+# Customizing a Site's Favicon
 
-- Create the “generic” .svg version of the favicon
-- Upload to https://realfavicongenerator.net/
-- Make any required changes to the settings
-- Generate and download the favicons
+## Create the favicon variations
 
+- Create the “generic” .svg version of the favicon.
+  - The image needs to be at least 70x70, preferably 260x260 or larger.
+  - Must have a 1:1 aspect ratio.
+- Upload to https://realfavicongenerator.net/.
+- Make any required changes to the settings.
+- Click the "Generate your Favicons and HTML code" button.
+- Wait for the site to finish processing.
+- Click the "Download you package" button.
+- Save the `favicon_package.zip` file.
+
+## Discard excess files.
 
 The generator site creates more icons than we need.
 
