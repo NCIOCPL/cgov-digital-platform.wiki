@@ -5,6 +5,7 @@
    - Must have a 1:1 aspect ratio.
 2. Upload to https://realfavicongenerator.net/.
 3. Make any required changes to the settings.
+   - In the "Favicon for iOS - Web Clip" section, it is recommended to add padding and a background color. (The generator site will default to black.)
 4. Click the "Generate your Favicons and HTML code" button.
 5. Wait for the site to finish processing.
 6. Click the "Download you package" button.
