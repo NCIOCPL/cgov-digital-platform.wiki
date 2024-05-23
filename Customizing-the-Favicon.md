@@ -1,20 +1,25 @@
-# Customizing a Site's Favicon
-
 ## Create the favicon variations
 
-- Create the “generic” .svg version of the favicon.
-  - The image needs to be at least 70x70, preferably 260x260 or larger.
-  - Must have a 1:1 aspect ratio.
-- Upload to https://realfavicongenerator.net/.
-- Make any required changes to the settings.
-- Click the "Generate your Favicons and HTML code" button.
-- Wait for the site to finish processing.
-- Click the "Download you package" button.
-- Save the `favicon_package.zip` file.
+1. Create the “generic” .svg version of the favicon.
+   - The image needs to be at least 70x70, preferably 260x260 or larger.
+   - Must have a 1:1 aspect ratio.
+2. Upload to https://realfavicongenerator.net/.
+3. Make any required changes to the settings.
+4. Click the "Generate your Favicons and HTML code" button.
+5. Wait for the site to finish processing.
+6. Click the "Download you package" button.
+7. Save the `favicon_package.zip` file.
 
 ## Discard excess files.
 
 The generator site creates more icons than we need.
+
+1. Unzip the `favicon_package.zip` file.
+2. Discard everything except these files:
+   - apple-touch-icon.png
+   - safari-pinned-tab.svg
+   - android-chrome-192x192.png
+   - android-chrome-512x512.png
 
 The icon files we need are:
 
