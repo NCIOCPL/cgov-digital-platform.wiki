@@ -28,19 +28,20 @@ The generator site creates more icons than we need.
 
 ## Create the web app manifest file
 
-Create `manifest.webmanifest` with the content
+Create `manifest.webmanifest` with this content.
 
->**NOTE**
-Still working on the path
+**NOTE:** You'll need to replace `<<SITE_ID>>` with the actual site ID number.
 
 ```json
 {
   "icons": [
-    {"type": "image/png", "sizes": "192x192", "src": "/profiles/custom/cgov_site/themes/custom/cgov/static/images/design-elements/icons/favicons/favicon-192.png"},
-    {"type": "image/png", "sizes": "512x512", "src": "/profiles/custom/cgov_site/themes/custom/cgov/static/images/design-elements/icons/favicons/favicon-512.png"}
+    {"type": "image/png", "sizes": "192x192", "src": "/sites/g/files/xnrzdm<<SITE_ID>>/files/favicons/favicon-192.png"},
+    {"type": "image/png", "sizes": "512x512", "src": "/sites/g/files/xnrzdm<<SITE_ID>>/files/favicons/favicon-512.png"}
   ]
 }
 ```
+
+
 
 The links uploaded to the responsive_favicons settings page should take this form, though with different filenames (except for favicon.ico) and the microsite’s upload directory.
 
