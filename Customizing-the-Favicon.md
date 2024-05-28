@@ -27,7 +27,7 @@ The generator site creates more icons than we need.
    - Copy the original “generic” .svg as `favicon.svg`
 4. Create `manifest.webmanifest` with this content:
 
-   **NOTE:** You'll need to replace `<<SITE_ID>>` with the actual site ID number.  e.g. `...files/xnrzdm281/files/...`
+   **NOTE:** Replace `<<SITE_ID>>` with the actual site ID number.  e.g. `...files/xnrzdm281/files/...`
 
     ```json
     {
@@ -54,8 +54,12 @@ The generator site creates more icons than we need.
 5. For "Favicon tags", enter
 
    ```html
+   <link rel="icon" href="/sites/g/files/xnrzdm<<SITE_ID>>/files/favicons/favicon.ico" sizes="32x32">
+   <link rel="icon" href="/sites/g/files/xnrzdm<<SITE_ID>>/files/favicons/icon.svg" type="image/svg+xml">
+   <link rel="apple-touch-icon" href="/sites/g/files/xnrzdm<<SITE_ID>>/files/favicons/apple-touch-icon.png">
+   <link rel="manifest" href="/sites/g/files/xnrzdm<<SITE_ID>>/files/favicons/site.webmanifest">
    ```
-
+   **NOTE:** Replace `<<SITE_ID>>` with the actual site ID number.  e.g. `...files/xnrzdm281/files/...`
 
 
 The links uploaded to the responsive_favicons settings page should take this form, though with different filenames (except for favicon.ico) and the microsite’s upload directory.
