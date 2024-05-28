@@ -24,22 +24,37 @@ The generator site creates more icons than we need.
 3. Rename these files:
    - `android-chrome-192x192.png` to `favicon-192.png`
    - `android-chrome-512x512.png` to `favicon-512.png`
-4. - Copy the original “generic” .svg as `favicon.svg`
+   - Copy the original “generic” .svg as `favicon.svg`
+4. Create `manifest.webmanifest` with this content:
 
-## Create the web app manifest file
+   **NOTE:** You'll need to replace `<<SITE_ID>>` with the actual site ID number.  e.g. `...files/xnrzdm281/files/...`
 
-Create `manifest.webmanifest` with this content.
+    ```json
+    {
+      "icons": [
+        {"type": "image/png", "sizes": "192x192", "src": "/sites/g/files/xnrzdm<<SITE_ID>>/files/favicons/favicon-192.png"},
+        {"type": "image/png", "sizes": "512x512", "src": "/sites/g/files/xnrzdm<<SITE_ID>>/files/favicons/favicon-512.png"}
+      ]
+    }
+    ```
+5. Create a new `favicon.zip` containing:
+   - `favicon.ico`
+   - `apple-touch-icon.png`
+   - `favicon-192.png`
+   - `favicon-512.png`
+   - `manifest.webmanifest`
 
-**NOTE:** You'll need to replace `<<SITE_ID>>` with the actual site ID number.  e.g. `...files/xnrzdm281/files/...`
 
-```json
-{
-  "icons": [
-    {"type": "image/png", "sizes": "192x192", "src": "/sites/g/files/xnrzdm<<SITE_ID>>/files/favicons/favicon-192.png"},
-    {"type": "image/png", "sizes": "512x512", "src": "/sites/g/files/xnrzdm<<SITE_ID>>/files/favicons/favicon-512.png"}
-  ]
-}
-```
+## Upload the new Favicon package
+
+1. Login to the CMS site with an account having the `site_admin` role.
+2. In the admin interface, navigate to `Configuration` > `User interface` > `Responsive favicons` (`/admin/config/user-interface/responsive_favicons`)
+3. For "Favicons location", select "Upload zip file".
+4. For "Path to responsive favicon files", enter "favicons" (**Note:** No leading or trailing spaces).
+5. For "Favicon tags", enter
+
+   ```html
+   ```
 
 
 
