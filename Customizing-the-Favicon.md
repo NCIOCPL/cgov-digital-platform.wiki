@@ -51,13 +51,13 @@ The generator site creates more icons than we need.
 2. In the admin interface, navigate to `Configuration` > `User interface` > `Responsive favicons` (`/admin/config/user-interface/responsive_favicons`)
 3. For "Favicons location", select "Upload zip file".
 4. For "Path to responsive favicon files", enter `favicons` (**Note:** No leading or trailing spaces).
-5. For "Favicon tags", enter the below (paths are relative to the `.zip` file).
+5. For "Favicon tags", enter the below (paths are relative to the `.zip` file):
 
    ```html
    <link rel="icon" href="/favicon.ico" sizes="32x32">
    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-   <link rel="manifest" href="/site.webmanifest">
+   <link rel="manifest" href="/manifest.webmanifest">
    ```
    **NOTE:** Replace `<<SITE_ID>>` with the actual site ID number.  e.g. `...files/xnrzdm281/files/...`
 6. Verify that 'Remove default favicon from Drupal' is selected (this removes the reference to the built-in Drupal favicon).
@@ -70,9 +70,9 @@ The generator site creates more icons than we need.
 The links uploaded to the responsive_favicons settings page should take this form, though with different filenames (except for favicon.ico) and the microsite’s upload directory.
 
 <link rel="icon" href="/favicon.ico" sizes="32x32">
-<link rel="icon" href="/icon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png"><!-- 180×180 -->
-<link rel="manifest" href="/site.webmanifest">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
 
 
 
