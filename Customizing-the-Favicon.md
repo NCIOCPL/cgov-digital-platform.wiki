@@ -30,7 +30,7 @@ The generator site creates more icons than we need.
 
 Create `manifest.webmanifest` with this content.
 
-**NOTE:** You'll need to replace `<<SITE_ID>>` with the actual site ID number.
+**NOTE:** You'll need to replace `<<SITE_ID>>` with the actual site ID number.  e.g. `...files/xnrzdm281/files/...`
 
 ```json
 {
