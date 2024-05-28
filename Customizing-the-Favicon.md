@@ -50,7 +50,7 @@ The generator site creates more icons than we need.
 1. Login to the CMS site with an account having the `site_admin` role.
 2. In the admin interface, navigate to `Configuration` > `User interface` > `Responsive favicons` (`/admin/config/user-interface/responsive_favicons`)
 3. For "Favicons location", select "Upload zip file".
-4. For "Path to responsive favicon files", enter "favicons" (**Note:** No leading or trailing spaces).
+4. For "Path to responsive favicon files", enter `favicons` (**Note:** No leading or trailing spaces).
 5. For "Favicon tags", enter
 
    ```html
@@ -60,6 +60,11 @@ The generator site creates more icons than we need.
    <link rel="manifest" href="/sites/g/files/xnrzdm<<SITE_ID>>/files/favicons/site.webmanifest">
    ```
    **NOTE:** Replace `<<SITE_ID>>` with the actual site ID number.  e.g. `...files/xnrzdm281/files/...`
+6. Verify that 'Remove default favicon from Drupal' is selected (this removes the reference to the built-in Drupal favicon).
+7. Click the upload button to select your `favicon.zip` from the previous section.
+8. Click the "Save configuration" button.
+
+
 
 
 The links uploaded to the responsive_favicons settings page should take this form, though with different filenames (except for favicon.ico) and the microsite’s upload directory.
