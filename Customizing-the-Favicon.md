@@ -59,7 +59,6 @@ The generator site creates more icons than we need.
    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
    <link rel="manifest" href="/manifest.webmanifest">
    ```
-   **NOTE:** Replace `<<SITE_ID>>` with the actual site ID number.  e.g. `...files/xnrzdm281/files/...`
 6. Verify that 'Remove default favicon from Drupal' is selected (this removes the reference to the built-in Drupal favicon).
 7. Click the upload button to select your `favicon.zip` from the previous section.
 8. Click the "Save configuration" button.
