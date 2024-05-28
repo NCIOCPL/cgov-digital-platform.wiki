@@ -64,15 +64,9 @@ The generator site creates more icons than we need.
 7. Click the upload button to select your `favicon.zip` from the previous section.
 8. Click the "Save configuration" button.
 
+Changes will go into effect after the Drupal and Varnish caches have been cleared, plus Akamai.
 
 
-
-The links uploaded to the responsive_favicons settings page should take this form, though with different filenames (except for favicon.ico) and the microsite’s upload directory.
-
-<link rel="icon" href="/favicon.ico" sizes="32x32">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="manifest" href="/manifest.webmanifest">
 
 
 
