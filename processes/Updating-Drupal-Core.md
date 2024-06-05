@@ -3,9 +3,8 @@
 
 ## Steps to Update Drupal Core
 
-There are four packages which are meant to be in sync with each other:
+There are three packages which are meant to be in sync with each other:
 
-- drupal/core
 - drupal/core-composer-scaffold
 - drupal/core-recommended
 - drupal/core-dev  (This is development dependency)
@@ -46,15 +45,63 @@ There are four packages which are meant to be in sync with each other:
    4. `composer require drupal/core-dev:~x.y.z  --dev --update-with-dependencies --no-update`
       * where `x.y.z` is the full version number (e.g. `9.2.9`)
    5. `composer update` to actually download and update the packages.
-   > [!WARNING]
-   > This is now when things will break. This will most likely be do to a patch that can't be applied.
-   > If things break see [Dealing with Bad Patches](#dealing-with-bad-patches)
+      > [!WARNING]
+      > This is now when things will break. This will most likely be do to a patch that can't be applied.
+      > If things break see [Dealing with Bad Patches](#dealing-with-bad-patches)
 3. In a new comment on the upgrade ticket, copy the information composer outputted for the upgrade, see https://github.com/NCIOCPL/cgov-digital-platform/issues/3769#issuecomment-1821561918 for an example of the output to look for. THIS IS IMPORTANT FOR TROUBLESHOOTING. If you miss this go back to the beginning.
-4. Run `git status` to find out what files were changed other than `composer.lock`. 
+4. [Outside Container] Run `git status` to find out what files were changed other than `composer.json` and `composer.lock`. 
    * For example, the types of changes could be to .htaccess. If the file was going to not work correctly, then our patches should have failed , and you would have had to fix our patches. However, there could be files we had modified that Drupal is overwriting that would remove our changes, and that would be bad.
 
+> [!INFORMATION]
+> At the end of this step all you have is the ability to successfully run `composer cgov-clean && composer install`. This does not mean an install will work, nor that you can even upgrade.
+
 ## Step 4. Update Drupal and Configs
-4. [Inside Container] `drush updb`
+> [!WARNING]
+> You probably want to take a backup of your database right now so you can easily restore.
+> `drush updb` can break. Features exports can go wrong. It is easier to restore your DB
+> than to start over by re-installing the development branch.
+
+1. [Inside Container] `drush updb`
+   * This all is assuming that `drush updb` works -- the update hooks **can** fail. If it fails you need to reinstall from the develop branch, and switch back to your upgrade branch. Go make a backup instead before starting.
+2. Copy the list of update hooks that have been applied as a separate comment on the upgrade ticket. This is helpful for both debugging and also understanding which tickets had changes to the system and understanding what those changes are.
+3. [Inside Container] `drush features:list:packages` to view which installed modules do not match the features configuration.
+4. [Outside Container] Foreach module marked as changed:
+   1. `drush features:export <module>`
+   2. review the changes that were exported to ensure they make sense. (e.g., you did not just get a bunch of configs for other modules)
+      * This is very important because many of those update hooks are adding important things to the configs that we do not want to lose.
+   3. Commit the changes. (Yes, commit for each module for sanity)
+5. [Inside Container] Run `blt drupal:update --no-interaction` to make sure that you can apply the features changes. This does not mean an upgrade can work on an existing instance, but it gets close.
+6. Take a quick look at your local site to see if it works.
+
+> [!INFORMATION]
+> At the end of this step all you have is the ability to (possibly) successfully run `blt drupal:update` to an existing site. You don't even know if the site code worked.
+
+## Step 5. Local Testing
+> [!INFORMATION]
+> The laziest way is to push your current code to GitHub/PR and see if it passes the build. If it passes, happy, happy, joy, joy.
+> You are probably really lucky, go buy a lottery ticket. If this is a major upgrade, put everything on 00.
+
+**All Commands are run INSIDE the container**
+1. Validate the code:
+   1. Edit `phpstan.neon` and remove all the excludePaths under the comment `## The following paths should be removed as each module is remediated`
+   2. `blt validate` - This will check coding standards.
+      * This will throw errors for all of the code that had been excluded. So you will need to figure out what NEW items have come about.
+      * This usually amounts to newly added code deprecations for the next major Drupal version. These are annoying because the code works today, but if we wait until the next major upgrade we will have lots of work. Addressing these will be on a case by case basis. Addressing is either:
+        * Fix the code
+        * Add to an ignore list.
+   3. Restore the `phpstan.neon` file.
+2. Run unit tests:
+   1. `blt test:phpunit` - This runs unit tests (in sequential order so you can see errors). 
+      * Errors here means something broke. You must fix and re-test.
+      * You may see deprecations here as well that you saw in the validate step.
+3. Test installation
+   1. `blt cgov:reinstall --no-interaction`
+      * This will break in a myriad of ways. Configs, bad permissions, etc. You will need to address these.
+   2. Look at the local site.
+3. Test code regressions - by this point, you really should be able to push the code through the workflow. This is doing a `blt setup` and running cypress, the detailed instructions are TBD.
+
+## Step 6. Real Testing
+1. Put on an ODE and run the regression suite. By the time you get here it should be in a good place.
 
 ## Dealing with Bad Patches
 You will need to re-roll the patch to get it to work, which means, you need to make the patch.
@@ -72,11 +119,4 @@ There are roughly two types of patch types:
       * TBD on the exact command.
       * For the `.htaccess` patches we made individual patches that must be applied on top of each other. We did this to keep track of WHY the specific files were being patched. This may or may not be needed. Based on experience though, diffing a diff in GitHub is near impossible.
 
-
------------------------
-### OLD HERE
-8. Check the commits between the old version and the patch just applied to determine if modifications have been made to configs we override. If configs have changed, then evaluate what changes need to be applied to our configs. Make new tickets for each config for traceability.
-8. Run the test suite (if any tests fail, figure out why and fix the problems).
-9. Create a commit and a PR.
-10. Update the [core upgrade log](Drupal-Core-Update-Log).
 
