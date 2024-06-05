@@ -61,11 +61,17 @@ You will need to re-roll the patch to get it to work, which means, you need to m
 
 There are roughly two types of patch types:
 1. Patches under composer.json "patches" - These are patches for vendor php packages, e.g., modules, core. When these fail, you need to go find a new patch to apply. Since you probably reviewed all patches before attempting the update, this means there is currently no working patch. So you must re-roll the patch. This means:
-   1. Getting a clean copy of Drupal code
+   1. Getting a clean copy of Drupal code (this would be a the drupal core, or a module)
    2. Applying the code changes by hand
    3. Submit the patch onto the original ticket and make sure testing passes. (If it does not pass, then your patch is bad)
       * This all assumes that Drupal has good tests for the code you are changing, and well, that is not always the case.
-2. Patches under `post-drupal-scaffold-cmd`
+2. Patches under `post-drupal-scaffold-cmd` - These are patches that get applied to [Drupal scaffolding](https://www.drupal.org/docs/develop/using-composer/using-drupals-composer-scaffold) items. These are files that are always copied from Drupal core into the local project folder. (e.g., the root `.gitattributes` or `docroot/.htaccess`) These files must be patched after they are copied. So they are not a `drupal/core` patch, it is actually handled by drupal scaffold. Re-rolling is pretty similar to the "patches" section. The easiest way is:
+   1. Remove the patch commands from `post-drupal-scaffold-cmd` related to this file.
+   2. Modify the file in question
+   3. Regenerate the patches.
+      * TBD on the exact command.
+      * For the `.htaccess` patches we made individual patches that must be applied on top of each other. We did this to keep track of WHY the specific files were being patched. This may or may not be needed. Based on experience though, diffing a diff in GitHub is near impossible.
+
 
 -----------------------
 ### OLD HERE
