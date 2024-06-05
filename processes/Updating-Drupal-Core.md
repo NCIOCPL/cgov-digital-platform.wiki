@@ -72,6 +72,9 @@ There are three packages which are meant to be in sync with each other:
    3. Commit the changes. (Yes, commit for each module for sanity)
 5. [Inside Container] Run `blt drupal:update --no-interaction` to make sure that you can apply the features changes. This does not mean an upgrade can work on an existing instance, but it gets close.
 6. Take a quick look at your local site to see if it works.
+7. Review each ticket/code block of the update hooks that were executed. You want to be looking for code that is adding data to the site because of other data, BUT WOULD NOT ON A NEW SITE.
+   * An example would be an update hook that adds permissions to a role based on existing role permissions. In this example you need to review our .install file that added the original permission and add the new permission to the update hook.
+   * Another example would be REMOVING permission because of reasons. Same thing -- you need to modify the install hook to not do that. (However, if you miss this here you WILL encounter it doing installation testing... 😃 ) 
 
 > [!IMPORTANT]
 > At the end of this step all you have is the ability to (possibly) successfully run `blt drupal:update` to an existing site. You don't even know if the site code worked.
@@ -98,10 +101,12 @@ There are three packages which are meant to be in sync with each other:
    1. `blt cgov:reinstall --no-interaction`
       * This will break in a myriad of ways. Configs, bad permissions, etc. You will need to address these.
    2. Look at the local site.
+
 3. Test code regressions - by this point, you really should be able to push the code through the workflow. This is doing a `blt setup` and running cypress, the detailed instructions are TBD.
 
 ## Step 6. Real Testing
-1. Put on an ODE and run the regression suite. By the time you get here it should be in a good place.
+
+You can test on an ODE, but real testing must be on ACSF. It is SUPER important that you evaluate the admin interfaces of a new site against an upgraded site.
 
 ## Dealing with Bad Patches
 You will need to re-roll the patch to get it to work, which means, you need to make the patch.
