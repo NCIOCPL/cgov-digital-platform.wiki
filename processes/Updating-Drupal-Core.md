@@ -52,7 +52,7 @@ There are three packages which are meant to be in sync with each other:
 4. [Outside Container] Run `git status` to find out what files were changed other than `composer.json` and `composer.lock`. 
    * For example, the types of changes could be to .htaccess. If the file was going to not work correctly, then our patches should have failed , and you would have had to fix our patches. However, there could be files we had modified that Drupal is overwriting that would remove our changes, and that would be bad.
 
-> [!INFORMATION]
+> [!IMPORTANT]
 > At the end of this step all you have is the ability to successfully run `composer cgov-clean && composer install`. This does not mean an install will work, nor that you can even upgrade.
 
 ## Step 4. Update Drupal and Configs
@@ -73,11 +73,11 @@ There are three packages which are meant to be in sync with each other:
 5. [Inside Container] Run `blt drupal:update --no-interaction` to make sure that you can apply the features changes. This does not mean an upgrade can work on an existing instance, but it gets close.
 6. Take a quick look at your local site to see if it works.
 
-> [!INFORMATION]
+> [!IMPORTANT]
 > At the end of this step all you have is the ability to (possibly) successfully run `blt drupal:update` to an existing site. You don't even know if the site code worked.
 
 ## Step 5. Local Testing
-> [!INFORMATION]
+> [!TIP]
 > The laziest way is to push your current code to GitHub/PR and see if it passes the build. If it passes, happy, happy, joy, joy.
 > You are probably really lucky, go buy a lottery ticket. If this is a major upgrade, put everything on 00.
 
