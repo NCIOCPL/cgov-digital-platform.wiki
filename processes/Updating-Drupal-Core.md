@@ -12,9 +12,24 @@ There are four packages which are meant to be in sync with each other:
 - drupal/core-recommended
 - drupal/core-dev  (This is development dependency)
 
-1. Checkout a new branch
-3. `composer cgov-clean && composer install` to install a fresh set of composer packages.
-6. `composer require drupal/core:~x.y.z drupal/core-composer-scaffold:~x.y.z drupal/core-recommended:~x.y.z  --update-with-dependencies`<br>
+## Step 1. Install Existing Develop
+1. [Outside Container] Checkout develop
+2. [Outside Container] `composer cgov-clean && composer install`
+3. [Inside Container] `blt cgov:reinstall`
+
+## Step 2. Pre-upgrade tasks
+1. [Outside Container] Checkout a new branch
+2. [Inside Container] `drush features:list:packages` to view which installed modules do not match the features configuration.
+3. [Outside Container] Foreach module marked as changed:
+   1. `drush features:export <module>`
+   2. review the changes that were exported to ensure they make sense. (e.g., you did not just get a bunch of configs for other modules)
+   3. Commit the changes. (Yes, commit for each package for sanity)
+
+## Step 3. Upgrading
+1. Review drupal.org issues for each of the patches for core, listed in the composer.json file. Do the following:
+   1. If the issue is marked as fixed in the version you are upgrading to: remove the patch from composer.json
+   2. If the comments mention that the patch did not work and someone made a new patch for the version you are upgrading to: update the patch url in the composer.json file to use the new patch.
+2. `composer require drupal/core:~x.y.z drupal/core-composer-scaffold:~x.y.z drupal/core-recommended:~x.y.z  --update-with-dependencies`<br>
    `composer require drupal/core-dev:~x.y.z  --dev --update-with-dependencies`
    * where `x.y.z` is the full version number (e.g. `9.2.9`)
    * if you see `The package has modified files:` answer *y* to discard the changes. These were most likely files that patched after the last update. (I assume you did not edit your core by hand...)
