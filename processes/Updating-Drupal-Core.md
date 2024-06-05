@@ -38,10 +38,10 @@ There are four packages which are meant to be in sync with each other:
    1. If the issue is marked as fixed in the **same major version** we have used you are upgrading to: remove the patch from composer.json
       * Say we are using 3.2.1 of a module and the issue is marked as fixed in 4.0.2, then an update of the module would not bump us to 4.0.2, and thus we still would need the patch.
    2. If the comments mention that the patch did not work, in a new feature/fix to the **same major version** we use, and someone made a new patch for the version you are upgrading to: update the patch url in the composer.json file to use the new patch.
-2. Upgrade Composer Packages
+2. [Outside Container] Upgrade Composer Packages
    1. Revert any pending git changes (`git status` should say there are no changes)
    2. `composer cgov-clean && composer install`
-   3. `composer require drupal/core:~x.y.z drupal/core-composer-scaffold:~x.y.z drupal/core-recommended:~x.y.z  --update-with-dependencies --no-update`
+   3. `composer require drupal/core-composer-scaffold:~x.y.z drupal/core-recommended:~x.y.z  --update-with-dependencies --no-update`
       * where `x.y.z` is the full version number (e.g. `9.2.9`)
    4. `composer require drupal/core-dev:~x.y.z  --dev --update-with-dependencies --no-update`
       * where `x.y.z` is the full version number (e.g. `9.2.9`)
@@ -52,13 +52,14 @@ There are four packages which are meant to be in sync with each other:
 3. In a new comment on the upgrade ticket, copy the information composer outputted for the upgrade, see https://github.com/NCIOCPL/cgov-digital-platform/issues/3769#issuecomment-1821561918 for an example of the output to look for. THIS IS IMPORTANT FOR TROUBLESHOOTING. If you miss this go back to the beginning.
 
 
+## Dealing with Bad Patches
+You will need to re-roll the patch to get it to work, which means, you need to make the patch. More details to come someday.
 
-
+-----------------------
+### OLD HERE
 7. Run `git status` to find out what files were changed other than `composer.lock`. Determine what should be done (keep, discard, some other action) for each of those changes. For example, there are two lines which we have added to .htaccess for allowing access to `apc_rebuild.php`, and those lines will need to be restored.
 8. Check the commits between the old version and the patch just applied to determine if modifications have been made to configs we override. If configs have changed, then evaluate what changes need to be applied to our configs. Make new tickets for each config for traceability.
 8. Run the test suite (if any tests fail, figure out why and fix the problems).
 9. Create a commit and a PR.
 10. Update the [core upgrade log](Drupal-Core-Update-Log).
 
-## Dealing with Bad Patches
-You will need to re-roll the patch to get it to work, which means, you need to make the patch. More details to come someday.
