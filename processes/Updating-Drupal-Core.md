@@ -50,14 +50,25 @@ There are four packages which are meant to be in sync with each other:
    > This is now when things will break. This will most likely be do to a patch that can't be applied.
    > If things break see [Dealing with Bad Patches](#dealing-with-bad-patches)
 3. In a new comment on the upgrade ticket, copy the information composer outputted for the upgrade, see https://github.com/NCIOCPL/cgov-digital-platform/issues/3769#issuecomment-1821561918 for an example of the output to look for. THIS IS IMPORTANT FOR TROUBLESHOOTING. If you miss this go back to the beginning.
+4. Run `git status` to find out what files were changed other than `composer.lock`. 
+   * For example, the types of changes could be to .htaccess. If the file was going to not work correctly, then our patches should have failed , and you would have had to fix our patches. However, there could be files we had modified that Drupal is overwriting that would remove our changes, and that would be bad.
 
+## Step 4. Update Drupal and Configs
+4. [Inside Container] `drush updb`
 
 ## Dealing with Bad Patches
-You will need to re-roll the patch to get it to work, which means, you need to make the patch. More details to come someday.
+You will need to re-roll the patch to get it to work, which means, you need to make the patch.
+
+There are roughly two types of patch types:
+1. Patches under composer.json "patches" - These are patches for vendor php packages, e.g., modules, core. When these fail, you need to go find a new patch to apply. Since you probably reviewed all patches before attempting the update, this means there is currently no working patch. So you must re-roll the patch. This means:
+   1. Getting a clean copy of Drupal code
+   2. Applying the code changes by hand
+   3. Submit the patch onto the original ticket and make sure testing passes. (If it does not pass, then your patch is bad)
+      * This all assumes that Drupal has good tests for the code you are changing, and well, that is not always the case.
+2. Patches under `post-drupal-scaffold-cmd`
 
 -----------------------
 ### OLD HERE
-7. Run `git status` to find out what files were changed other than `composer.lock`. Determine what should be done (keep, discard, some other action) for each of those changes. For example, there are two lines which we have added to .htaccess for allowing access to `apc_rebuild.php`, and those lines will need to be restored.
 8. Check the commits between the old version and the patch just applied to determine if modifications have been made to configs we override. If configs have changed, then evaluate what changes need to be applied to our configs. Make new tickets for each config for traceability.
 8. Run the test suite (if any tests fail, figure out why and fix the problems).
 9. Create a commit and a PR.
