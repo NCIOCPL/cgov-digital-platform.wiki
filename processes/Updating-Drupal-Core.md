@@ -1,7 +1,5 @@
-```diff
-- ¡¡¡¡¡NEVER RUN `composer update` EVER!!!!!
-- ¡¡¡¡¡NEVER try to update a composer package without having done an install first!!!!!
-```
+> [!CAUTION]
+> NEVER try to update a composer package without having done an install first!!!!!
 
 ## Steps to Update Drupal Core
 
