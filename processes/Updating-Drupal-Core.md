@@ -104,7 +104,23 @@ There are three packages which are meant to be in sync with each other:
 
 3. Test code regressions - by this point, you really should be able to push the code through the workflow. This is doing a `blt setup` and running cypress, the detailed instructions are TBD.
 
-## Step 6. Real Testing
+## Step 6. Update Translations
+>[!WARNING]
+> This step is a bit wonky because we need to work around a bug in Drupal as well as work around some other things that don't make sense.
+
+1. Remove `<repo_root>/docroot/sites/default/files/translations` if it exists.
+2. Comment out the following two lines from `<repo_root>/docroot/sites/settings/cgov_core.php`:
+   ```
+   $config['locale.settings']['translation']['use_source'] = 'local';
+   $config['locale.settings']['translation']['path'] = DRUPAL_ROOT . '/translations';
+   ```
+3. Run `blt cgov:reinstall --no-interaction`
+4. Delete all `.po` files from `<repo_root>/docroot/translations`
+5. Copy all `.po` files from `<repo_root>/docroot/sites/default/files/translations` to `<repo_root>/docroot/translations`
+6. Uncomment out the above two lines from `<repo_root>/docroot/sites/settings/cgov_core.php`.
+7. Remove `<repo_root>/docroot/sites/default/files/translations` if it exists.
+
+## Step 7. Real Testing
 
 You can test on an ODE, but real testing must be on ACSF. It is SUPER important that you evaluate the admin interfaces of a new site against an upgraded site.
 
