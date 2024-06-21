@@ -270,6 +270,7 @@ Background
   - [ ]  Developer Approval
   - [ ] IA Approval
 - [ ] Acceptance Criteria Drafted
+  - [ ] Analytics Acceptance Criteria Drafted (As applicable)
 - [ ] Scenarios created for YAML
 - [ ] Acceptance Criteria Reviewed
   - [ ] Developer Review
