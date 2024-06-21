@@ -270,7 +270,7 @@ Background
   - [ ]  Developer Approval
   - [ ] IA Approval
 - [ ] Acceptance Criteria Drafted
-- [ ] Scenarios added as YAML
+- [ ] Scenarios created for YAML
 - [ ] Acceptance Criteria Reviewed
   - [ ] Developer Review
   - [ ] IA Review
