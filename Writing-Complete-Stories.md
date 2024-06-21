@@ -258,3 +258,28 @@ Background
   Given that language is set to “ES”
 ```
 
+### Utilities
+
+#### DoR Tasks
+
+- [ ] Content Model Drafted
+- [ ] Content Model Reviewed
+  - [ ] Developer Review
+  - [ ] IA Review
+- [ ] Content Model Approved
+  - [ ]  Developer Approval
+  - [ ] IA Approval
+- [ ] Acceptance Criteria Drafted
+- [ ] Scenarios added as YAML
+- [ ] Acceptance Criteria Reviewed
+  - [ ] Developer Review
+  - [ ] IA Review
+- [ ] Acceptance Criteria Approved
+  - [ ] Developer Approval
+  - [ ] IA Approval
+
+#### DoD Tasks
+
+- [ ] Governance Drafted
+- [ ] PR Review (see PR for review and comments)
+- [ ] Client Review with Demo
