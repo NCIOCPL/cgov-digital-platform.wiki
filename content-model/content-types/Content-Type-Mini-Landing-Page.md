@@ -23,6 +23,18 @@ Landing page for lower-level content, which helps users navigate to child sectio
 * [Promotional Image](Common-Fields#Promotional-Image)
 * [Search Engine Restrictions](Common-Fields#Search-Engine-Restrictions)
 
+### Page Style
+- **Field Name:** field_mlp_page_style
+- **Label:** Mini Landing Page Style
+- **Type**: Dropdown
+  - Standard (Default)
+  - NCIDS
+- **Required:** Yes
+- **Max characters:** N/A
+- **Tooltip Text:** Select a template for the page
+- **Cardinality:** 1
+- **Translatable:** No
+
 # Paragraph Types (reuse from home and landing pages?)
 
 #### Banner Image Size
