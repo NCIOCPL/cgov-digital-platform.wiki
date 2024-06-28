@@ -25,6 +25,11 @@ Content paragraphs go inside container paragraphs. [Blocks](Block-Types) can als
 | [Quote](paragraph-type-ncids-quote)| N/A |
 | [Content Grid](paragraph-type-ncids-content-grid)| N/A |
 
+## NCIDS Mini Landing Page Components
+| Bundle | Variations |
+| ------ | ---------- |
+| NCIDS Page Title Block | N/A |
+
 ### NCIDS Supporting Contents
 | Bundle | Variations |
 | ------ | ---------- |
