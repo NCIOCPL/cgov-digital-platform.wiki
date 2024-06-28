@@ -28,7 +28,7 @@ Content paragraphs go inside container paragraphs. [Blocks](Block-Types) can als
 ## NCIDS Mini Landing Page Components
 | Bundle | Variations |
 | ------ | ---------- |
-| NCIDS Page Title Block | N/A |
+| [NCIDS Page Title Block](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-NCIDS-Page-Title-Block) | N/A |
 
 ### NCIDS Supporting Contents
 | Bundle | Variations |
