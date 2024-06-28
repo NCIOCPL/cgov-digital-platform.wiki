@@ -6,7 +6,7 @@ NCIDS Page Title Blocks are placed inside of the Landing Page Contents field of 
 
 - **Display Name**: NCIDS Page Title Block
 - **Machine-readable Name**: ncids_page_title_block
-- **Description**: NCIDS paragraph block for the page title for Mini Landing Pages
+- **Description**: NCIDS paragraph block for the page title for Mini Landing Pages, which pulls directly from the page's Page Title field.
 
 ## NCIDS Page Title Block Component Styles
 
