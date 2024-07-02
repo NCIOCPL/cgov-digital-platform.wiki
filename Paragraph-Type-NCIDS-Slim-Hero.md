@@ -26,6 +26,11 @@ NCIDS Slim Hero's are placed inside the Contents field of Mini Landing Pages wit
   - Allow alt field
   - Disable Title field
   - Display should be the original image
+  - One file only
+  - 256MB limit
+  - Allowed types: png gif jpg jpeg
+  - Images must be at least 1988px x 460px
+  - Image aspect ratio must be maintained as 497:115
 - **Required**: Yes
 - **Tooltip Text**: N/A
 - **Cardinality**: 1
