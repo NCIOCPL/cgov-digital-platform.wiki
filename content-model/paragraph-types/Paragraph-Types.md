@@ -31,6 +31,7 @@ Content paragraphs go inside container paragraphs. [Blocks](Block-Types) can als
 | [NCIDS Page Title Block](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-NCIDS-Page-Title-Block) | N/A |
 | [NCIDS Content Block](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Block-Type-NCIDS-Content-Block) | N/A |
 | [NCIDS Slim Hero](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-NCIDS-Slim-Hero) | N/A |
+| [3 Feature Card Row](paragraph-type-ncids-3-feature-card-row) | N/A |
 
 ### NCIDS Supporting Contents
 | Bundle | Variations |
