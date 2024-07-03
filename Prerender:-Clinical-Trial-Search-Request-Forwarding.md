@@ -27,7 +27,6 @@ flowchart LR
     helpAndSearch{Request for help/* or steps/*?}
 
     normalRequest[ Drupal Content ]
-    helpAndSearch-- Yes -->normalRequest
     requestPath-->helpAndSearch
 
     subgraph ctsPaths [ Clinical Trial Search App ]
@@ -40,12 +39,13 @@ flowchart LR
         doPrerender[ Forward to Prerender ]
 
         isTrialDetails-- Yes -->isPrerender
-        isTrialDetails-- No --> rewrite
-        isPrerender-- Yes --> doPrerender
-        isPrerender-- No --> rewrite2
+        isTrialDetails-- No -->rewrite
+        isPrerender-- Yes -->doPrerender
+        isPrerender-- No -->rewrite2
 
     end
 
+    helpAndSearch-- Yes -->normalRequest
     helpAndSearch-- No -->isTrialDetails
 
 
