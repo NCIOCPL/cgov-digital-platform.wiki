@@ -1,6 +1,6 @@
 An NCIDS 3 Feature Card Row component, which displays three [NCIDS Feature Cards](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-NCIDS-Feature-Card).
 
-NCIDS 3 Feature Card Rows are placed inside of the [Landing Page Contents field](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Content-Type-Home-&-Landing-Page#landing-page-contents) of Home and Landing pages with the NCIDS with/without Title styles.
+NCIDS 3 Feature Card Rows are placed inside of the [Landing Page Contents field](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Content-Type-Home-&-Landing-Page#landing-page-contents) of Home and Landing pages with the NCIDS with/without Title styles. It can also be placed inside the page contents field of Mini Landing Pages with the NCIDS style.
 
 ## Properties
 * **Display Name:** NCIDS 3 Feature Card Row
