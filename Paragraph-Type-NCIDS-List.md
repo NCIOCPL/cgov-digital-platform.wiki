@@ -43,9 +43,9 @@ NCIDS Lists are placed inside of the [Contents field](https://github.com/NCIOCPL
   * **Type:** Paragraphs
     * Using Asymmetrical Translation Widget
     * **Allowed Types:**
-      * cgov_internal_link
-      * cgov_external_link
-      * cgov_media_link
+      * [cgov_internal_link](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-Links#internal-link)
+      * [cgov_external_link](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-Links#external-link)
+      * [cgov_media_link](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-Links#media-link)
   * **Required:** No
   * **Max characters:** N/A
   * **Tooltip Text:** The list items for this list.
