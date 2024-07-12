@@ -42,16 +42,21 @@ There are also [Dynamic Lists](paragraph-type-dynamic-list).
 - **Field Name:** field_list_item_style
 - **Label:** List Item Style
 - **Type**: Dropdown
-  - Compact (value: `list_item_title`)
-  - Title and Description (value: `list_item_title_desc`)
-  - Title, Description, and Image (value: `list_item_title_desc_image`)
-  - Alternating Image (value `list_item_alternating`)
-  * NOTE: This comes from `cgov_list_allowed_values_function` defined in `cgov_list.module`
+  - Standard
+    - Compact (value: `list_item_title`)
+    - Title and Description (value: `list_item_title_desc`)
+    - Title, Description, and Image (value: `list_item_title_desc_image`)
+    - Alternating Image (value `list_item_alternating`)
+    * NOTE: This comes from `cgov_list_allowed_values_function` defined in `cgov_list.module`
+  - NCIDS
+    - Title and Description (value: `ncids_list_item_title_desc`)
+    - Title, Description, and Image (value: `ncids_list_item_title_desc_image`)
 - **Required:** Yes
 - **Max characters:** N/A
 - **Tooltip Text:** Select the styling for each list item.
 - **Cardinality:** 1
 - **Translatable:** No
+
 
 ### List Items
 
