@@ -30,7 +30,7 @@ NCIDS Optional Heading 3 Feature Card Row are placed inside the Landing Page Con
 
 ### Heading Visibility
 
-- **Field Name**: field_feature_card_heading_visibility
+- **Field Name**: field_heading_visibility
 - **Label**: Heading Visibility
 - **Type**: Dropdown
   - Visible (Default)
