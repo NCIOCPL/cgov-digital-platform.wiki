@@ -24,7 +24,7 @@ NCIDS Optional Heading 3 Feature Card Row are placed inside the Landing Page Con
 - **Type**: Text
 - **Required**: Yes
 - **Max Characters**: N/A
-- **Tooltip Text**: Displays above the row of cards. Used to concisely describe the featured content
+- **Tooltip Text**: Displays above the row of cards. Used to concisely describe the featured content.
 - **Cardinality**: 1
 - **Translatable**: No
 
