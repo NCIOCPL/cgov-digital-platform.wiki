@@ -1,10 +1,10 @@
-An NCIDS 3 Feature Card Row Optional Heading Display component, which displays three [NCIDS Feature Cards](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-NCIDS-Feature-Card) and has a required row heading with an option to hide the display of the row heading.
+An NCIDS Optional Heading 3 Feature Card Row component, which displays three [NCIDS Feature Cards](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-NCIDS-Feature-Card) and has a required row heading with an option to hide the display of the row heading.
 
-NCIDS 3 Feature Card Row Optional Heading Displays are placed inside the Landing Page Contents field of Mini Landing Pages with the NCIDS style.
+NCIDS Optional Heading 3 Feature Card Row are placed inside the Landing Page Contents field of Mini Landing Pages with the NCIDS style.
 
 ## Properties
 
-- **Display Name**: NCIDS 3 Feature Card Row Optional Heading Display
+- **Display Name**: NCIDS Optional Heading 3 Feature Card Row 
 - **Machine-readable Name**: ncids_3_feature_card_row_opt_head
 - **Description**: Container for displaying a row of 3 NCIDS feature cards with an option to not display the row heading
 
