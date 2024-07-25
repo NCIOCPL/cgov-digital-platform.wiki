@@ -21,23 +21,23 @@ NCIDS Two-Column Containers are placed inside the Contents field of Mini Landing
 ## Fields
 
 ###
-### 2-Column Container Style
+### 2-Column Container Display
 
-* **Field Name:** field_two_column_style
-* **Label:** 2-Column Container Style
+* **Field Name:** field_two_column_container_display
+* **Label:** 2-Column Container Display
 * **Type**: Dropdown
   * 50/50 (value: `two_column_container_50_50`)
   * 66/33 (value: `two_column_container_66_33`)
 * **Required:** Yes
 * **Max characters:** N/A
-* **Tooltip Text:** Select the styling for the 2-column container.
+* **Tooltip Text:** Sets the display for two columns, in either a 50/50 split or 2/3 on the left and 1/3 on the right (66/33 option).
 * **Cardinality:** 1
 * **Translatable:** No
 
-### Contents 1
+### Left Container
 
-* **Field Name:** field_???
-* **Label:** ???
+* **Field Name:** field_left_container
+* **Label:** Left Container
 * **Type:** Paragraphs
   * Using Asymmetrical Translation Widget
   * **Allowed Types:**
@@ -50,12 +50,12 @@ NCIDS Two-Column Containers are placed inside the Contents field of Mini Landing
     * [Raw HTML Content](Block-Type-Raw-HTML-Content-Blocks)
 * **Required:** No
 * **Max characters:** N/A
-* **Tooltip Text:** The main contents of this container.
+* **Tooltip Text:** The left container within the 2-column container.
 * **Cardinality:** 1
 * **Translatable:** No
 
 
-### Contents 2
+### Right Container
 
 * **Field Name:** field_???
 * **Label:** ???
@@ -70,12 +70,12 @@ NCIDS Two-Column Containers are placed inside the Contents field of Mini Landing
     * [Raw HTML Content](Block-Type-Raw-HTML-Content-Blocks)
 * **Required:** No
 * **Max characters:** N/A
-* **Tooltip Text:** The secondary contents of this container.
+* **Tooltip Text:** The right container within the 2-column container.
 * **Cardinality:** 1
 * **Translatable:** No
 
 ### Form Display Order
 
-* 2-Column Container Style
-* Contents 1
-* Contents 2
+* 2-Column Container Display
+* Left Container
+* Right Container
