@@ -18,12 +18,8 @@ Content paragraphs go inside container paragraphs. [Blocks](Block-Types) can als
 | [2 Guide Card Row](Paragraph-Type-NCIDS-2-Guide-Card-Row) | N/A |
 | [3 Guide Card Row](paragraph-type-ncids-3-Guide-Card-Row) | N/A |
 | [3 Feature Card Row](paragraph-type-ncids-3-feature-card-row) | N/A |
-| [Thumbnail Card Row](paragraph-type-ncids-thumbnail-card-row) | N/A |
 | [Inline Video](paragraph-type-ncids-inline-video)| N/A |
 | [2 Column Container](Paragraph-Type-NCIDS-2-Column-Container) | N/A |
-| [Factoid](paragraph-type-ncids-factoid)| N/A |
-| [Quote](paragraph-type-ncids-quote)| N/A |
-| [Content Grid](paragraph-type-ncids-content-grid)| N/A |
 
 ## NCIDS Mini Landing Page Components
 | Bundle | Variations |
