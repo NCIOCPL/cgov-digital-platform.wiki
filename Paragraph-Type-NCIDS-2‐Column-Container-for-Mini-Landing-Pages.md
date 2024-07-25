@@ -34,10 +34,10 @@ NCIDS Two-Column Containers are placed inside the Contents field of Mini Landing
 * **Cardinality:** 1
 * **Translatable:** No
 
-### Left Container
+### Left Content
 
-* **Field Name:** field_left_container
-* **Label:** Left Container
+* **Field Name:** field_left_content
+* **Label:** Left Content
 * **Type:** Paragraphs
   * Using Asymmetrical Translation Widget
   * **Allowed Types:**
@@ -50,15 +50,15 @@ NCIDS Two-Column Containers are placed inside the Contents field of Mini Landing
     * [Raw HTML Content](Block-Type-Raw-HTML-Content-Blocks)
 * **Required:** No
 * **Max characters:** N/A
-* **Tooltip Text:** The left container within the 2-column container.
+* **Tooltip Text:** The left content of this container.
 * **Cardinality:** 1
 * **Translatable:** No
 
 
-### Right Container
+### Right Content
 
-* **Field Name:** field_???
-* **Label:** ???
+* **Field Name:** field_right_content
+* **Label:** Right Content
 * **Type:** Paragraphs
   * Using Asymmetrical Translation Widget
     * [NCIDS Content Block](block-type-ncids-content-block)
@@ -70,12 +70,12 @@ NCIDS Two-Column Containers are placed inside the Contents field of Mini Landing
     * [Raw HTML Content](Block-Type-Raw-HTML-Content-Blocks)
 * **Required:** No
 * **Max characters:** N/A
-* **Tooltip Text:** The right container within the 2-column container.
+* **Tooltip Text:** The right content of this container.
 * **Cardinality:** 1
 * **Translatable:** No
 
 ### Form Display Order
 
 * 2-Column Container Display
-* Left Container
-* Right Container
+* Left Content
+* Right Content
