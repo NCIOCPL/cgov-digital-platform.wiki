@@ -1,14 +1,14 @@
-An NCIDS Flag Card Row component is a card for featuring content on an NCIDS Mini Landing Page which moves the image to the side to improve user scroll depth, it uses familiar patterns to highlight important content while reducing ad-blindness, and they incorporate images to break up content which improves users' ability to scan the page.
+An NCIDS Flag Card Group component is a card for featuring content on an NCIDS Mini Landing Page which moves the image to the side to improve user scroll depth, it uses familiar patterns to highlight important content while reducing ad-blindness, and they incorporate images to break up content which improves users' ability to scan the page.
 
-NCIDS Flag Card Rows are placed inside the Contents field of Mini Landing Pages with the NCIDS style.
+NCIDS Flag Card Groups are placed inside the Contents field of Mini Landing Pages with the NCIDS style.
 
 ## Properties
 
-- **Display Name**: NCIDS Flag Card Row
-- **Machine-readable Name**: ncids_flag_card_row
-- **Description**: NCIDS Flag Card Row Component for Mini Landing Pages
+- **Display Name**: NCIDS Flag Card Group
+- **Machine-readable Name**: ncids_flag_card_group
+- **Description**: NCIDS Flag Card Group Component for Mini Landing Pages
 
-### NCIDS Flag Card Row Component Styles
+### NCIDS Flag Card Group Component Styles
 - None
 
 ### Allowable Contents
