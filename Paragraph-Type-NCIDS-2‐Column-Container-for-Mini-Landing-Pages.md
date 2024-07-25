@@ -30,7 +30,7 @@ NCIDS Two-Column Containers are placed inside the Contents field of Mini Landing
   * 66/33 (value: `two_column_container_66_33`)
 * **Required:** Yes
 * **Max characters:** N/A
-* **Tooltip Text:** Sets the display for two columns, in either a 50/50 split or 2/3 on the left and 1/3 on the right (66/33 option).
+* **Tooltip Text:** Sets the display for two columns, in either a 50/50 or 66/33 split (2/3 on the left and 1/3 on the right).
 * **Cardinality:** 1
 * **Translatable:** No
 
