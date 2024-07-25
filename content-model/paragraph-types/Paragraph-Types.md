@@ -30,6 +30,7 @@ Content paragraphs go inside container paragraphs. [Blocks](Block-Types) can als
 | [NCIDS Optional Heading 3 Feature Card Row](paragraph-type-ncids-optional-heading-3-feature-card-row) | N/A |
 | [List](paragraph-type-list) (existing paragraph)| N/A |
 | [NCIDS Summary Box](paragraph-type-ncids-summary-box) | N/A |
+| [NCIDS 2-Column Container](Paragraph-Type-NCIDS-2‐Column-Container-for-Mini-Landing-Pages) | N/A |
 | [NCIDS Flag Card Group](Paragraph-Type-NCIDS-Flag-Card-Group) | N/A |
 
 ### NCIDS Supporting Contents
