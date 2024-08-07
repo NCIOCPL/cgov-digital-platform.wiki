@@ -54,7 +54,7 @@ NCIDS Flag Card Groups are placed inside the Contents field of Mini Landing Page
       - [NCIDS Flag Card Multimedia (ncids_card_feature_multimedia)](https://github.com/NCIOCPL/cgov-digital-platform/wiki/paragraph-type-ncids-feature-card#ncids-feature-card-multimedia)
 - **Required**: Yes
 - **Max Characters**: N/A
-- **Tooltip Text**: N/A
+- **Tooltip Text**: There is no maximum number of Flag Cards to be added to the Group.
 - **Cardinality**: 2
 - **Translatable**: No
 
