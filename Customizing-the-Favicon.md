@@ -21,13 +21,13 @@ The generator site creates more icons than we need.
    - `apple-touch-icon.png`
    - `android-chrome-192x192.png`
    - `android-chrome-512x512.png`
-3. Rename these files:
+3. Copy these files, changing the names as follows:
    - `android-chrome-192x192.png` to `favicon-192.png`
    - `android-chrome-512x512.png` to `favicon-512.png`
    - Copy the original “generic” .svg as `favicon.svg`
 4. Create `manifest.webmanifest` with this content:
 
-   **NOTE:** Replace `<<SITE_ID>>` with the actual site ID number.  e.g. `...files/xnrzdm281/files/...`
+   **NOTE:** Replace `<<SITE_ID>>`* with the actual site ID number.  e.g. `...files/xnrzdm281/files/...`
 
     ```json
     {
@@ -39,11 +39,13 @@ The generator site creates more icons than we need.
     ```
 5. Create a new `favicon.zip` containing:
    - `favicon.ico`
+   - `favicon.svg`
    - `apple-touch-icon.png`
    - `favicon-192.png`
    - `favicon-512.png`
    - `manifest.webmanifest`
 
+\* A given site's `<<SITE_ID>>` value can be identified by examining the URL of any uploaded file (as opposed to one that's part of the code base).  Uploaded files will have a segment similar to `.../g/files/xnrzdm211/files/...`, in this case the `211` is the site ID for CancerGov.
 
 ## Upload the new Favicon package
 
