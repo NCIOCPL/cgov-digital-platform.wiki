@@ -19,6 +19,29 @@ NCIDS Flag Card Groups are placed inside the Contents field of Mini Landing Page
 
 ## Fields
 
+### Heading
+
+- **Field Name**: field_feature_card_heading (reuse field from existing Feature Card Row)
+- **Label**: Heading
+- **Type**: Text
+- **Required**: Yes
+- **Max Characters**: N/A
+- **Tooltip Text**: Displays above the group of cards. Used to concisely describe the featured content.
+- **Cardinality**: 1
+- **Translatable**: No
+
+### Heading Visibility
+
+- **Field Name**: field_heading_visibility (reuse field from existing Feature Card Row)
+- **Label**: Heading Visibility
+- **Type**: Dropdown
+  - Visible (Default)
+  - Screen Reader Only
+- **Required**: Yes
+- **Tooltip Text**: Display heading on page, or use only for screen readers.
+- **Cardinality**: 1
+- **Translatable**: No
+
 ### Cards
 - **Field Name**: field_row_cards (reuse field from existing Feature Card Row)
 - **Label**: Flag Cards
@@ -34,3 +57,9 @@ NCIDS Flag Card Groups are placed inside the Contents field of Mini Landing Page
 - **Tooltip Text**: N/A
 - **Cardinality**: 2
 - **Translatable**: No
+
+## Form Display Order
+
+- Heading
+- Heading Visibility
+- Flag Cards
