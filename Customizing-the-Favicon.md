@@ -67,8 +67,10 @@ The generator site creates more icons than we need.
 
 Changes will go into effect after the Drupal and Varnish caches have been cleared, plus Akamai.
 
-
-
-
-
 Based on "[How to Favicon in 2024: Six Files that meet most needs](https://evilmartians.com/chronicles/how-to-favicon-in-2021-six-files-that-fit-most-needs)", [Evil Martians](https://evilmartians.com)
+
+---
+
+The time it takes to update the displayed icon image on a given search engine is dependent on the particular search engine.
+
+In the specific case of Google, [their favicon documentation](https://developers.google.com/search/docs/appearance/favicon-in-search#:~:text=Google%20looks%20for%20and%20updates,to%20appear%20in%20search%20results.) states that they update the favicon when they reindex the home page, and that reindexing can be requested via the Google Search Console (even then however, the time frame is uncertain).
