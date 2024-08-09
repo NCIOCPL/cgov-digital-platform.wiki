@@ -32,14 +32,15 @@ drush urol administrator [my_user_name]
 ```
 
 ## Reinstall Drupal
+### To install with "ODE" content
+```
+blt cgov:reinstall
+```
+### To install an empty instance (this is rare, you probably should not do this)
 ```
 blt drupal:install # To skip the database prompt, include --no-interaction
 blt drupal:toggle:modules
 drush uli
-```
-or
-```
-blt cgov:reinstall
 ```
 
 ## Import dummy content
