@@ -36,6 +36,18 @@ drush urol administrator [my_user_name]
 blt cgov:reinstall --no-interaction
 ```
 
+## Rebuild the front-end CSS/JS for both `cgov_common` and `ncids_trans` themes
+```
+blt cgov:rebuild-feq --no-interaction
+```
+
+### Rebuild the front-end for the `ncids_trans`
+The can save time from the above if you don't need to make sure cgov_common builds too.
+```
+cd /var/www/docroot/profiles/custom/cgov_site/themes/custom/ncids_trans/front-end
+npm ci
+npm run build:prod
+```
 
 ## Import dummy content
 ```
