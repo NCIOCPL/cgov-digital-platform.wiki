@@ -42,10 +42,6 @@ NCIDS Two-Column Containers are placed inside the Contents field of Mini Landing
   * Using Asymmetrical Translation Widget
   * **Allowed Types:**
     * [NCIDS Content Block](block-type-ncids-content-block)
-    * [NCIDS Feature Cards](paragraph-type-ncids-feature-card)
-      * [NCIDS Feature Card Internal](paragraph-type-ncids-feature-card#ncids-feature-card-internal)
-      * [NCIDS Feature Card External](paragraph-type-ncids-feature-card#ncids-feature-card-external)
-      * [NCIDS Feature Card Multimedia](paragraph-type-ncids-feature-card#ncids-feature-card-media)
     * [NCIDS Summary Box](paragraph-type-ncids-summary-box)
     * [Raw HTML Content](Block-Type-Raw-HTML-Content-Blocks)
 * **Required:** No
