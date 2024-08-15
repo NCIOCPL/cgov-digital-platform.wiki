@@ -52,6 +52,7 @@
 * [Development](Development)
   * [Drupaly Things](Drupaly-Things)
   * [Coding Standards](Coding-Standards)
+  * [Creating Content Types](SOP-Creating-Content-Types)
   * [Creating Shared Fields](Creating-Shared-Fields)
   * [Tools](Development-Tools)
   * [Debugging in VSCode](Debugging-in-VSCode)
