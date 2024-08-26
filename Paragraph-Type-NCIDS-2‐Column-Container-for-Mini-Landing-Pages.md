@@ -30,7 +30,7 @@ NCIDS Two-Column Containers are placed inside the Contents field of Mini Landing
   * 66/33 (value: `two_column_container_66_33`)
 * **Required:** Yes
 * **Max characters:** N/A
-* **Tooltip Text:** Sets the display for two columns, in either a 50/50 or 66/33 split (2/3 on the left and 1/3 on the right).
+* **Tooltip Text:** Sets the display for two columns, in either a 50/50 or 66/33 split (content on the left takes up 2/3 of your page and content on the right takes up 1/3).
 * **Cardinality:** 1
 * **Translatable:** No
 
@@ -44,7 +44,7 @@ NCIDS Two-Column Containers are placed inside the Contents field of Mini Landing
     * [NCIDS Content Block](block-type-ncids-content-block)
     * [NCIDS Summary Box](paragraph-type-ncids-summary-box)
     * [Raw HTML Content](Block-Type-Raw-HTML-Content-Blocks)
-* **Required:** No
+* **Required:** Yes
 * **Max characters:** N/A
 * **Tooltip Text:** The left content of this container.
 * **Cardinality:** 1
@@ -64,7 +64,7 @@ NCIDS Two-Column Containers are placed inside the Contents field of Mini Landing
       * [NCIDS Feature Card Multimedia](paragraph-type-ncids-feature-card#ncids-feature-card-media)
     * [NCIDS Summary Box](paragraph-type-ncids-summary-box)
     * [Raw HTML Content](Block-Type-Raw-HTML-Content-Blocks)
-* **Required:** No
+* **Required:** Yes
 * **Max characters:** N/A
 * **Tooltip Text:** The right content of this container.
 * **Cardinality:** 1
