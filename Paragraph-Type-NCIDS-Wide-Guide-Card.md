@@ -27,7 +27,7 @@ NCIDS Wide Guide Cards are placed inside the Contents field of Mini Landing Page
 * **Type**: Text
 * **Required**: No
 * **Max Characters**: N/A
-* **Tooltip Text**: Displays above the body text and CTA buttons. Used to concisely describe the featured content.
+* **Tooltip Text**: Displays above the body text and call-to-action buttons. Used to concisely describe the featured content.
 * **Cardinality**: 1
 * **Translatable**: No
 
@@ -37,7 +37,7 @@ NCIDS Wide Guide Cards are placed inside the Contents field of Mini Landing Page
 * **Type**: Media upload
   * **Allows Media**:image
 * **Required**: No
-* **Tooltip Text**: Displays to the right of the content and CTA buttons. Keep 1:1 aspect ratio.
+* **Tooltip Text**: Displays to the right of the content and call-to-action buttons. Keep 1:1 aspect ratio.
 * **Cardinality**: 1
 * **Translatable**: Yes
 
@@ -48,7 +48,7 @@ NCIDS Wide Guide Cards are placed inside the Contents field of Mini Landing Page
 * **Type**: text plain, string
 * **Required**: Yes
 * **Character Limit**: ???
-* **Tooltip Text**: Displays in the box to the left of the image. Should provide context for the card's cta buttons.
+* **Tooltip Text**: Displays in the box to the left of the image. Should provide context for the card's call-to-action buttons.
 * **Cardinality**: 1
 * **Translatable**: No
 
@@ -62,7 +62,7 @@ NCIDS Wide Guide Cards are placed inside the Contents field of Mini Landing Page
     * [ncids_link_button_external](https://github.com/NCIOCPL/cgov-digital-platform/wiki/paragraph-type-ncids-link-button#link-button-external)
 * **Required**: Yes
 * **Max characters**: N/A
-* **Tooltip Text**: The link buttons to display. Minimum of two (2), maximum of three (3).
+* **Tooltip Text**: The call-to-action buttons to display. Minimum of two (2), maximum of three (3).
 * **Cardinality**: 3
 * **Translatable**: Yes
 
