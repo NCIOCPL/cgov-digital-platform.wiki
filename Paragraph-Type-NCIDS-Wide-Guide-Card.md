@@ -45,7 +45,7 @@ NCIDS Wide Guide Cards are placed inside the Contents field of Mini Landing Page
 ### Card Description
 * **Field Name**: field_guide_card_description (reuse from Guide Cards)
 * **Label**: Description
-* **Type**: text plain, string
+* **Type**: Simple WYSIWYG (text input with bold and italics)
 * **Required**: Yes
 * **Character Limit**: ???
 * **Tooltip Text**: Displays in the box to the left of the image. Should provide context for the card's call-to-action buttons.
