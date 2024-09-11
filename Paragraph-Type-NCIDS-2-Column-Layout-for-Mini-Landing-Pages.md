@@ -1,12 +1,12 @@
-An NCIDS Two-Column Container component is a section for featuring content on an NCIDS Mini Landing Page which aligns two different content items horizontally to relate content and improve user scroll depth.
+An NCIDS 2 Column Layout component is a section for featuring content on an NCIDS Mini Landing Page which aligns two different content items horizontally to relate content and improve user scroll depth.
 
-NCIDS Two-Column Containers are placed inside the Contents field of Mini Landing Pages with the NCIDS style.
+An NCIDS 2 Column Layout is placed inside the Contents field of Mini Landing Pages with the NCIDS style.
 
 ## Properties
 
-* **Display Name**: NCIDS 2-Column Container
-* **Machine-readable Name**: ncids_mlp_two_column_container
-* **Description**: NCIDS 2-Column Container Component for Mini Landing Pages
+* **Display Name**: NCIDS 2 Column Layout
+* **Machine-readable Name**: ncids_mlp_two_column_layout
+* **Description**: NCIDS 2 Column Layout Component for Mini Landing Pages
 
 ### Allowable Contents
 
@@ -21,13 +21,13 @@ NCIDS Two-Column Containers are placed inside the Contents field of Mini Landing
 ## Fields
 
 ###
-### 2-Column Container Display
+### 2 Column Layout Display
 
-* **Field Name:** field_two_column_container_display
-* **Label:** 2-Column Container Display
+* **Field Name:** field_two_column_layout_display
+* **Label:** 2 Column Layout Display
 * **Type**: Dropdown
-  * 50/50 (value: `two_column_container_50_50`)
-  * 66/33 (value: `two_column_container_66_33`)
+  * 50/50 (value: `two_column_layout_50_50`)
+  * 66/33 (value: `two_column_layout_66_33`)
 * **Required:** Yes
 * **Max characters:** N/A
 * **Tooltip Text:** Sets the display for two columns, in either a 50/50 or 66/33 split (content on the left takes up 2/3 of your page and content on the right takes up 1/3).
@@ -46,7 +46,7 @@ NCIDS Two-Column Containers are placed inside the Contents field of Mini Landing
     * [Raw HTML Content](Block-Type-Raw-HTML-Content-Blocks)
 * **Required:** Yes
 * **Max characters:** N/A
-* **Tooltip Text:** The left content of this container.
+* **Tooltip Text:** The left content of this layout.
 * **Cardinality:** 1
 * **Translatable:** No
 
@@ -66,12 +66,12 @@ NCIDS Two-Column Containers are placed inside the Contents field of Mini Landing
     * [Raw HTML Content](Block-Type-Raw-HTML-Content-Blocks)
 * **Required:** Yes
 * **Max characters:** N/A
-* **Tooltip Text:** The right content of this container.
+* **Tooltip Text:** The right content of this layout.
 * **Cardinality:** 1
 * **Translatable:** No
 
 ### Form Display Order
 
-* 2-Column Container Display
+* 2 Column Layout Display
 * Left Content
 * Right Content
