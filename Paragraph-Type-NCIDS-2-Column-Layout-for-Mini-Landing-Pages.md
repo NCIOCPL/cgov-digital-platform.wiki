@@ -36,7 +36,7 @@ An NCIDS 2 Column Layout is placed inside the Contents field of Mini Landing Pag
 
 ### Left Content
 
-* **Field Name:** field_left_content
+* **Field Name:** field_main_contents _(reuse from [2 Column Container](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-NCIDS-2-Column-Container) for H&L pages)_
 * **Label:** Left Content
 * **Type:** Paragraphs
   * Using Asymmetrical Translation Widget
@@ -53,7 +53,7 @@ An NCIDS 2 Column Layout is placed inside the Contents field of Mini Landing Pag
 
 ### Right Content
 
-* **Field Name:** field_right_content
+* **Field Name:** field_secondary_contents _(reuse from [2 Column Container](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-NCIDS-2-Column-Container) for H&L pages)_
 * **Label:** Right Content
 * **Type:** Paragraphs
   * Using Asymmetrical Translation Widget
