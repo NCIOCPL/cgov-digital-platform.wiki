@@ -43,7 +43,7 @@ NCIDS Flag Card Groups are placed inside the Contents field of Mini Landing Page
 - **Translatable**: No
 
 ### Cards
-- **Field Name**: field_row_cards (reuse field from existing Feature Card Row)
+- **Field Name**: field_row_cards_unlimited
 - **Label**: Flag Cards
 - **Type**: Paragraphs
   - Using Asymmetrical Translation Widget
@@ -55,7 +55,7 @@ NCIDS Flag Card Groups are placed inside the Contents field of Mini Landing Page
 - **Required**: Yes
 - **Max Characters**: N/A
 - **Tooltip Text**: There is no maximum number of Flag Cards to be added to the Group.
-- **Cardinality**: 2
+- **Cardinality**: -1 (unlimited)
 - **Translatable**: No
 
 ## Form Display Order
