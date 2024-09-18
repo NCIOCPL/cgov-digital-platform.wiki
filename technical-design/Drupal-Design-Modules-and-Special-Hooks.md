@@ -2,6 +2,7 @@ This page covers our third-party module usage, and the reason we use them, as we
 
 ## Drupal Modules
 > **Note:** All modules are current as of 8/1/2023
+
 | Display Name | Module Name | Version | Description |
 | ------------ | ----------- | ------- | ----------- |
 | [Acquia Connector](https://www.drupal.org/project/acquia_connector) | acquia_connector | 4.0.8 |  |
