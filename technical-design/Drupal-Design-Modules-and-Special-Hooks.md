@@ -1,6 +1,6 @@
 This page covers our third-party module usage, and the reason we use them, as well as any abnormal hooks our modules implement.
 
-## Drupal Modules
+## Drupal Third-Party Modules
 > **Note:** All modules are current as of 8/1/2023
 
 | Display Name | Module Name | Version | Description |
