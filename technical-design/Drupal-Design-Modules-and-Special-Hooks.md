@@ -3,7 +3,7 @@ This page covers our third-party module usage, and the reason we use them, as we
 ## Drupal Modules
 > **Note:** All modules are current as of 8/1/2023
 | Display Name | Module Name | Version | Description |
-|--------------|-------------|---------|-------------|
+| ------------ | ----------- | ------- | ----------- |
 | [Acquia Connector](https://www.drupal.org/project/acquia_connector) | acquia_connector | 4.0.8 |  |
 | [Acquia Purge](https://www.drupal.org/project/acquia_purge) | acquia_purge | 8.x-1.5 | Acquia Purge is a purge plugin for clearing Varnish caches in an Acquia environment. |
 | [ACSF Connector](https://www.drupal.org/project/acsf) | acsf | 8.x-2.79 | Acquia Cloud Site Factory connector is for verifying and handling updates to ACSF configuration. |
