@@ -13,7 +13,6 @@ This page covers our third-party module usage, and the reason we use them, as we
 | [ACSF Variables](https://www.drupal.org/project/acsf) | acsf_variables | 8.x-2.79 |  |
 | [Address](https://www.drupal.org/project/address) | address | 8.x-1.11 | The address module is used by `cgov_cancer_center` to store/display the address of the cancer centers. |
 | [Admin Toolbar](https://www.drupal.org/project/admin_toolbar) | admin_toolbar | 3.5.0 | Normally the Drupal admin toolbar does not have fly-out menus, it only displays links to the top level admin pages. This module displays the entire admin menu structure as nested menus allowing editors and admins to quickly jump to the desired page. |
-
 | [Admin Toolbar Links Access Filter](https://www.drupal.org/project/admin_toolbar) | admin_toolbar_links_access_filter | 3.5.0 | OOTB the admin toolbar displays all links regardless of the access of the user. This module removes those items the user cannot access. |
 | [Admin Toolbar Search](https://www.drupal.org/project/admin_toolbar) | admin_toolbar_search | 3.5.0 |  |
 | [Admin Toolbar Extra Tools](https://www.drupal.org/project/admin_toolbar) | admin_toolbar_tools | 3.5.0 |  |
