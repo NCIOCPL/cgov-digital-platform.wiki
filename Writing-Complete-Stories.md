@@ -263,6 +263,7 @@ Background
 #### DoR Tasks
 
 - [ ] Content Model Drafted
+- [ ] Images attached to ticket (Design)
 - [ ] Content Model Reviewed
   - [ ] Developer Review
   - [ ] IA Review
