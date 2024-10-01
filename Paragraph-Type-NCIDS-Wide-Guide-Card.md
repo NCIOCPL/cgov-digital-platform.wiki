@@ -53,7 +53,7 @@ NCIDS Wide Guide Cards are placed inside the Contents field of Mini Landing Page
 * **Translatable**: No
 
 ### Links
-* **Field Name**: field_link_buttons (reuse from Guide Cards)
+* **Field Name**: field_three_link_buttons
 * **Label**: Links for Wide Guide Card Buttons
 * **Type**: Paragraphs
   * Using Asymmetrical Translation Widget
