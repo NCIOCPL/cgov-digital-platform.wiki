@@ -17,6 +17,8 @@ An NCIDS 2 Column Layout is placed inside the Contents field of Mini Landing Pag
   * [NCIDS Feature Card Multimedia](paragraph-type-ncids-feature-card#ncids-feature-card-media)
 * [NCIDS Summary Box](paragraph-type-ncids-summary-box)
 * [Raw HTML Content](Block-Type-Raw-HTML-Content-Blocks)
+* NCIDS Image
+* NCIDS Video
 
 ## Fields
 
@@ -64,6 +66,8 @@ An NCIDS 2 Column Layout is placed inside the Contents field of Mini Landing Pag
       * [NCIDS Feature Card Multimedia](paragraph-type-ncids-feature-card#ncids-feature-card-media)
     * [NCIDS Summary Box](paragraph-type-ncids-summary-box)
     * [Raw HTML Content](Block-Type-Raw-HTML-Content-Blocks)
+  * NCIDS Image
+  * NCIDS Video
 * **Required:** Yes
 * **Max characters:** N/A
 * **Tooltip Text:** The right content of this layout.
