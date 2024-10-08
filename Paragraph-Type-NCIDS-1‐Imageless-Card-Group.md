@@ -1,4 +1,4 @@
-An NCIDS 1-Imageless Card Group component displays an unlimited number of NCIDS Imageless Cards in a one column layout. 
+An NCIDS 1-Imageless Card Group component displays an unlimited number of [NCIDS Imageless Cards](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-NCIDS-Imageless-Card) in a one column layout. 
 
 NCIDS 1-Imageless Card Groups are placed inside the Contents field of Mini Landing Pages with the NCIDS style.
 
@@ -10,7 +10,7 @@ NCIDS 1-Imageless Card Groups are placed inside the Contents field of Mini Landi
 
 ### Allowable Contents
 
-- NCIDS Imageless Card
+- [NCIDS Imageless Card](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-NCIDS-Imageless-Card)
 
 ## Fields
 
@@ -44,10 +44,10 @@ NCIDS 1-Imageless Card Groups are placed inside the Contents field of Mini Landi
 - **Type**: Paragraphs
   - Using Asymmetrical Translation Widget
   - **Allowed Types**:
-    - NCIDS Imageless Cards
-      - NCIDS Imageless Card Internal
-      - NCIDS Imageless Card External
-      - NCIDS Imageless Card Multimedia
+    - [NCIDS Imageless Cards](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-NCIDS-Imageless-Card)
+      - [NCIDS Imageless Card Internal](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-NCIDS-Imageless-Card#ncids-imageless-card-internal)
+      - [NCIDS Imageless Card External](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-NCIDS-Imageless-Card#ncids-imageless-card-external)
+      - [NCIDS Imageless Card Multimedia](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-NCIDS-Imageless-Card#ncids-imageless-card-multimedia)
 - **Required**: Yes
 - **Max Characters**: N/A
 - **Tooltip Text**: There is no maximum number of Imageless Cards to be added to the Group.
@@ -59,7 +59,3 @@ NCIDS 1-Imageless Card Groups are placed inside the Contents field of Mini Landi
 - Heading
 - Heading Visibility
 - Imageless Cards
-
-
-
-is a card for featuring content on an NCIDS Mini Landing Page without an image to allow content editors to display featured content without needing a visual as well as improving user scroll depth. It uses familiar patterns to highlight important content while reducing ad-blindness.
