@@ -16,7 +16,7 @@ NCIDS Imageless Card Groups are placed inside the Contents field of Mini Landing
 
 ### Heading
 
-- **Field Name**: field_imageless_card_heading (Or should we reuse the optional heading from Feature Card Row?)
+- **Field Name**: field_container_heading (reuse field)
 - **Label**: Heading
 - **Type**: Text
 - **Required**: Yes
@@ -52,7 +52,7 @@ NCIDS Imageless Card Groups are placed inside the Contents field of Mini Landing
 
 ### Cards
 
-- **Field Name**: field_imageless_cards_unlimited
+- **Field Name**: field_row_cards_unlimited (reuse field)
 - **Label**: Imageless Cards
 - **Type**: Paragraphs
   - Using Asymmetrical Translation Widget
