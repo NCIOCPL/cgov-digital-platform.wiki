@@ -1,12 +1,12 @@
-An NCIDS 1-Imageless Card Group component displays an unlimited number of [NCIDS Imageless Cards](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-NCIDS-Imageless-Card) in a one column layout. 
+An NCIDS Imageless Card Group component displays an unlimited number of [NCIDS Imageless Cards](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-NCIDS-Imageless-Card) in a one, two, or three column layout. 
 
-NCIDS 1-Imageless Card Groups are placed inside the Contents field of Mini Landing Pages with the NCIDS style.
+NCIDS Imageless Card Groups are placed inside the Contents field of Mini Landing Pages with the NCIDS style.
 
 ## Properties
 
-- **Display Name**: NCIDS 1 Imageless Card Group
-- **Machine-readable Name**: ncids_1_imageless_card_group
-- **Description**: NCIDS 1-Imageless Card Group Component for Mini Landing Pages
+- **Display Name**: NCIDS Imageless Card Group
+- **Machine-readable Name**: ncids_imageless_card_group
+- **Description**: NCIDS Imageless Card Group Component for Mini Landing Pages
 
 ### Allowable Contents
 
@@ -37,6 +37,19 @@ NCIDS 1-Imageless Card Groups are placed inside the Contents field of Mini Landi
 - **Cardinality**: 1
 - **Translatable**: No
 
+### Card Layout Display
+
+- **Field Name**: field_card_layout_display
+- **Label**: Card Layout Display
+- **Type**: Dropdown
+  - 1 Column
+  - 2 Column
+  - 3 Column (Default)
+- **Required**: Yes
+- **Tooltip Text**: Select the number of columns for the cards to be displayed.
+- **Cardinality**: 1
+- **Translatable**: No
+
 ### Cards
 
 - **Field Name**: field_imageless_cards_unlimited
@@ -58,4 +71,5 @@ NCIDS 1-Imageless Card Groups are placed inside the Contents field of Mini Landi
 
 - Heading
 - Heading Visibility
+- Card Layout Display
 - Imageless Cards
