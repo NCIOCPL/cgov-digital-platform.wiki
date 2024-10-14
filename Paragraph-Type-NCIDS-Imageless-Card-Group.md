@@ -46,7 +46,7 @@ NCIDS Imageless Card Groups are placed inside the Contents field of Mini Landing
   - 2 Column
   - 3 Column (Default)
 - **Required**: Yes
-- **Tooltip Text**: Select the number of columns for the cards to be displayed.
+- **Tooltip Text**: Sets the number of cards to display in a row, in either a 1, 2, or 3-card layout per row.
 - **Cardinality**: 1
 - **Translatable**: No
 
