@@ -1,0 +1,11 @@
+## Purpose
+This page is to define the checklist of steps required when conducting reviews of design solutions prior to beginning development.
+
+### Required Review Checklist
+
+- Are all spaces between components, text, images, etc. clearly identified?
+- Are all spaces using token sizes from NCIDS?
+- Are all text sizes and styles identifiable and using tokens from NCIDS?
+- Are all breakpoints shown?
+- Are all breakpoints displayed at the lowest width per the breakpoint?
+- Are designs created mobile-first?
