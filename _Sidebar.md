@@ -71,3 +71,4 @@
   * [Setting up a Microsite](Setting-up-a-Microsite---IA-and-Content-Tasks)  
 * Product
   * [Writing Complete Stories](Writing-Complete-Stories)
+  * [Reviewing Design Solutions](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Product-Review-of-Design-Solutions)
