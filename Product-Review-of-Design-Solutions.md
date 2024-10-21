@@ -10,3 +10,4 @@ This page is to define the checklist of steps required when conducting reviews o
 - Are all breakpoints shown?
 - Are all breakpoints displayed at the lowest width per the breakpoint?
 - Are designs created mobile-first?
+- How are designs/functional annotations handling Spanish/translations
