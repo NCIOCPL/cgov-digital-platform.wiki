@@ -39,7 +39,7 @@ NCIDS Imageless Card Groups are placed inside the Contents field of Mini Landing
 
 ### Card Layout Display
 
-- **Field Name**: field_card_layout_display
+- **Field Name**: field_imgless_crd_grp_display
 - **Label**: Card Layout Display
 - **Type**: Dropdown
   - 1 Column
