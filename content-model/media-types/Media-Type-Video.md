@@ -57,15 +57,6 @@ See [Media Type Images](Media-Type-Images#Common-Media-Fields)
   * **Cardinality:** 1
   * **Translatable:** Yes
 
-#### Transcript Link
-  * **Field Name:** field_transcript
-  * **Label:** Transcript Link
-  * **Type:** Text (plain)
-  * **Required:** No
-  * **Tooltip Text:** Link to the transcript file for the video.
-  * **Cardinality:** 1
-  * **Translatable:** Yes
-
 ## Meta Data
 ### Common Metadata
 TBD
@@ -90,7 +81,6 @@ How the fields should display on the form
 * Body
 * Caption
 * Audio-Described File Link
-* Transcript Link
 * Posted Date
 * Updated Date
 * Reviewed Date
