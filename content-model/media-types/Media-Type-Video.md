@@ -48,12 +48,12 @@ See [Media Type Images](Media-Type-Images#Common-Media-Fields)
   * **Cardinality:** 1
   * **Translatable:** Yes
 
-#### Audio-Described File Link
-  * **Field Name:** field_audio_described_file
-  * **Label:** Audio-Described File Link
+#### Audio-Described Video Link
+  * **Field Name:** field_external_link (reuse)
+  * **Label:** Audio-Described Video Link
   * **Type:** Text (plain)
   * **Required:** No
-  * **Tooltip Text:** Link to the Audio-Described file for the video.
+  * **Tooltip Text:** Enter the full URL starting with https://
   * **Cardinality:** 1
   * **Translatable:** Yes
 
@@ -80,7 +80,7 @@ How the fields should display on the form
 * Override Thumbnail Image
 * Body
 * Caption
-* Audio-Described File Link
+* Audio-Described Video Link
 * Posted Date
 * Updated Date
 * Reviewed Date
