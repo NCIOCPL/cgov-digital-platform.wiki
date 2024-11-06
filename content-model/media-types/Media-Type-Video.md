@@ -53,7 +53,7 @@ See [Media Type Images](Media-Type-Images#Common-Media-Fields)
   * **Label:** Audio-Described Video Link
   * **Type:** Text (plain)
   * **Required:** No
-  * **Tooltip Text:** Enter the full URL starting with https://
+  * **Tooltip Text:** Used to provide a link to the audio-described file. Enter the full URL starting with https://
   * **Cardinality:** 1
   * **Translatable:** Yes
 
