@@ -17,7 +17,7 @@ There are three packages which are meant to be in sync with each other:
 ## Step 2. Pre-upgrade tasks
 1. [Outside Container] Checkout a new branch
 2. [Inside Container] `drush features:list:packages` to view which installed modules do not match the features configuration.
-3. [Outside Container] Foreach module marked as changed:
+3. [Inside Container] Foreach module marked as changed:
    1. `drush features:export <module>`
    2. review the changes that were exported to ensure they make sense. (e.g., you did not just get a bunch of configs for other modules)
    3. Commit the changes. (Yes, commit for each package for sanity)
