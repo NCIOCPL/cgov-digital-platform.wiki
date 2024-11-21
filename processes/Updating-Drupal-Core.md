@@ -60,6 +60,7 @@ There are three packages which are meant to be in sync with each other:
 > You probably want to take a backup of your database right now so you can easily restore.
 > `drush updb` can break. Features exports can go wrong. It is easier to restore your DB
 > than to start over by re-installing the development branch.
+> `drush sql:dump --result-file=auto`
 
 1. [Inside Container] `drush updb`
    * This all is assuming that `drush updb` works -- the update hooks **can** fail. If it fails you need to reinstall from the develop branch, and switch back to your upgrade branch. Go make a backup instead before starting.
