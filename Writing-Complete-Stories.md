@@ -258,9 +258,47 @@ Background
   Given that language is set to “ES”
 ```
 
-### Utilities
+## Utilities
 
-#### DoR Tasks
+**DS Story**
+
+### DoR Tasks
+
+- [ ] Comps Created
+- [ ] Comps Reviewed using [Checklist](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Product-Review-of-Design-Solutions)
+  - [ ] Developer Review
+  - [ ] IA Review
+  - [ ] Product Review
+- [ ] Comps Approved
+  - [ ] Developer Approval
+  - [ ] IA Approval
+  - [ ] Product Approval
+- [ ] Scenarios Created
+- [ ] Scenarios Reviewed
+  - [ ] Designer Review
+  - [ ] Developer Review
+  - [ ] IA Review
+- [ ] Scenarios Approved
+  - [ ] Designer Approval
+  - [ ] Developer Approval
+  - [ ] IA Approval
+- [ ] Acceptance Criteria Drafted
+- [ ] Acceptance Criteria Reviewed
+  - [ ] Developer Review
+  - [ ] IA Review
+- [ ] Acceptance Criteria Approved
+  - [ ] Developer Approval
+  - [ ] IA Approval
+
+### DoD Tasks
+
+- [ ] Governance Drafted
+- [ ] PR Review (see PR for review and comments)
+- [ ] Client review with demo
+
+**Digital Platform Ticket**
+
+### DoR Tasks
 
 - [ ] Content Model Drafted
 - [ ] Images attached to ticket (Design)
@@ -280,7 +318,7 @@ Background
   - [ ] Developer Approval
   - [ ] IA Approval
 
-#### DoD Tasks
+### DoD Tasks
 
 - [ ] Governance Drafted
 - [ ] PR Review (see PR for review and comments)
