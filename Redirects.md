@@ -44,3 +44,10 @@ What types of redirects do we need?
 There is a known issue [(#3248)](https://github.com/NCIOCPL/cgov-digital-platform/issues/3248) where redirects fail because a page still exists at the old URL, but in the "Archived" state. To work around this, edit the page, change its pretty-url field to end with `-old`, and move it back to the "Archived" state.
 
 To find the page, go the URL which is failing to redirect and change the browser's address field to the CMS URL.  (i.e. If `www.cancer.gov/old-url` is failing to redirect, go to that page and change the address field to `www-cms.cancer.gov/old-url`.) This will reveal the existing page.
+
+### Site Sections - for archived and deleted pages
+* If you archive a page(s), keep the related site section(s) so the page URL can still be viewed within the CMS
+* If you delete a page from the CMS, 
+  1. edit the site section, removing the page to be deleted as the site section landing page 
+  2. delete the page
+  3. delete the site section
