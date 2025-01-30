@@ -63,6 +63,12 @@ Here's where to start when you get your Mac. (Right now, that is all we support.
 7. Install Composer
    1. Run `curl -sS https://getcomposer.org/installer | php -- --install-dir=/usr/local/bin --filename=composer --2`
       * You should have write access to `/usr/local/bin` if you can do brew.
+8. Authenticate Composer to NCIOCPL Github
+   1. Create a classic token with "no-scope". (Don't check any checkboxes)
+   2. Authenticate token with SSO for NCIOCPL
+   3. Make sure that `~/.composer` is owned by your user. (Mine was owned by `root`)
+      * If not `sudo chown -R <your_user> ~/.composer` should fix it
+   2. Run `composer config --global github-oauth.github.com <TOKEN>`
 8. Install Visual Studio Code (the suggested IDE): https://code.visualstudio.com/download
    1. Install the necessary VS Code plugins for development as well:
       * PHP Debug (felixfbecker.php-pack)
