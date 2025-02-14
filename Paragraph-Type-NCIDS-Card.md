@@ -83,10 +83,11 @@ NOTE: This uses the same override fields as Internal Cards to hopefully simplify
 
 ### Form Display
 - Featured Item URL
+- External Link Display
 - Card Title
 - Card Description 
 - Promotional Image
-- External Link Display
+
 
 
 ## NCIDS Card Multimedia
