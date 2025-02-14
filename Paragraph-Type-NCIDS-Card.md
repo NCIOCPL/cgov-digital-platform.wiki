@@ -4,9 +4,9 @@ NCIDS Cards are placed inside of the [Cards field](https://github.com/NCIOCPL/cg
 
 There are three different types of cards:
 
-- [NCIDS Card Internal](#ncids-feature-card-internal)
-- [NCIDS Card External](#ncids-feature-card-external)
-- [NCIDS Card Multimedia](#ncids-feature-card-multimedia)
+- [NCIDS Card Internal](#ncids-card-internal)
+- [NCIDS Card External](#ncids-card-external)
+- [NCIDS Card Multimedia](#ncids-card-multimedia)
 
 
 ## NCIDS Card Internal
