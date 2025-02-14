@@ -1,20 +1,20 @@
-An NCIDS Feature Card component, which includes an image, title, description. The title of the card is a link to the content.
+An NCIDS Card component, which includes an image, title, description. The title of the card is a link to the content.
 
-NCIDS Feature Cards are placed inside of the [Cards field](https://github.com/NCIOCPL/cgov-digital-platform/wiki/paragraph-type-ncids-3-feature-card-row#cards) of NCIDS Feature Card Rows.
+NCIDS Cards are placed inside of the [Cards field](https://github.com/NCIOCPL/cgov-digital-platform/wiki/paragraph-type-ncids-3-feature-card-row#cards) of NCIDS Feature Card Rows.
 
 There are three different types of cards:
 
-- [NCIDS Feature Card Internal](#ncids-feature-card-internal)
-- [NCIDS Feature Card External](#ncids-feature-card-external)
-- [NCIDS Feature Card Multimedia](#ncids-feature-card-multimedia)
+- [NCIDS Card Internal](#ncids-feature-card-internal)
+- [NCIDS Card External](#ncids-feature-card-external)
+- [NCIDS Card Multimedia](#ncids-feature-card-multimedia)
 
 
-## NCIDS Feature Card Internal
+## NCIDS Card Internal
 
 ### Properties
-- **Display Name:** NCIDS Feature Card Internal
-- **Machine-readable Name:** ncids_feature_card_internal
-- **Description:** Featured internal content in an NCIDS feature card display. 
+- **Display Name:** NCIDS Card Internal
+- **Machine-readable Name:** ncids_card_internal
+- **Description:** Featured internal content in an NCIDS card display. 
 
 ### Common Fields
 - [Override Card Title](Common-Fields#override-card-title)
@@ -42,13 +42,13 @@ There are three different types of cards:
 - Override Promotional Image
 
 
-## NCIDS Feature Card External
+## NCIDS Card External
 
-NOTE: This uses the same override fields as Internal Feature Cards to hopefully simplify templates used for the cards.
+NOTE: This uses the same override fields as Internal Cards to hopefully simplify templates used for the cards.
 
 ### Properties
-* **Display Name:** NCIDS Feature Card External
-* **Machine-readable Name:** ncids_feature_card_external
+* **Display Name:** NCIDS Card External
+* **Machine-readable Name:** ncids_card_external
 * **Description:** Featured external content in an NCIDS feature card display.
 
 ### Common Fields
@@ -71,20 +71,31 @@ NOTE: This uses the same override fields as Internal Feature Cards to hopefully 
 * **Cardinality:** 1
 * **Translatable:** No
 
+#### External Link Display
+* **Field Name:** field_ext_link_display
+* **Label:** External Link Display
+* **Type:** Dropdown
+  * **Options:** "Display External Link" (default) and "Do Not Display External Link"
+* **Required:** Yes
+* **Tooltip Text:** "Option for displaying the external link icon. DO NOT change the selection unless the external link is a government owned site."
+* **Cardinality:** 1
+* **Translatable"** No
+
 ### Form Display
 - Featured Item URL
 - Card Title
 - Card Description 
 - Promotional Image
+- External Link Display
 
 
-## NCIDS Feature Card Multimedia
+## NCIDS Card Multimedia
 
 This is used for the multimedia feature card.
 
 ### Properties 
-* **Display Name:** NCIDS Feature Card Multimedia
-* **Machine-readable Name:** ncids_feature_card_multimedia
+* **Display Name:** NCIDS Card Multimedia
+* **Machine-readable Name:** ncids_card_multimedia
 * **Description:** Featured media content in an NCIDS feature card display.
 
 ### Common Fields
