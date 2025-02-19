@@ -79,7 +79,7 @@ NOTE: This uses the same override fields as Internal Cards to hopefully simplify
 * **Required:** No
 * **Tooltip Text:** "Option for displaying the external link icon. DO NOT change the selection unless the external link is a government owned site."
 * **Cardinality:** 1
-* **Translatable"** No
+* **Translatable:** No
 
 ### Form Display
 - Featured Item URL
