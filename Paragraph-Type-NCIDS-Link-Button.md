@@ -77,6 +77,16 @@ Should output "" when no alt text is entered
 -  **Cardinality:** 1
 - **Translatable:** No
 
+#### External Link Display
+* **Field Name:** field_ext_link_display (reuse from NCIDS Card External)
+* **Label:** External Link Display
+* **Type:** Dropdown
+  * **Options:** "Display External Link" (default) and "Do Not Display External Link"
+* **Required:** No
+* **Tooltip Text:** "Option for displaying the external link icon. DO NOT change the selection unless the external link is a government owned site."
+* **Cardinality:** 1
+* **Translatable:** No
+
 
 #### Link Button Title
 - **Field Name:** field_button_text (_existing field from borderless card_ - reuses an existing field; easier for developers to identify the correct field; has the correct character limit)
@@ -102,5 +112,6 @@ Should output "" when no alt text is entered
 
 #### Form Display
 - Link
+- External Link Display
 - Link Button Title
 - Link Button Alt Text
