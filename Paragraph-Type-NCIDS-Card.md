@@ -75,7 +75,7 @@ NOTE: This uses the same override fields as Internal Cards to hopefully simplify
 * **Field Name:** field_ext_link_display
 * **Label:** External Link Display
 * **Type:** Dropdown
-  * **Options:** "Display External Link" (default) and "Do Not Display External Link"
+  * **Options:** "Default" (default), "Force Display External Link Icon", and "Do Not Display External Link Icon"
 * **Required:** No
 * **Tooltip Text:** "Option for displaying the external link icon. DO NOT change the selection unless the external link is a government owned site."
 * **Cardinality:** 1
