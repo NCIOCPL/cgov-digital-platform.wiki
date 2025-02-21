@@ -59,6 +59,8 @@ NOTE: This uses the same override fields as Internal Cards to hopefully simplify
   - **Required:** Yes 
 - [Override Card Description](Common-Fields#override-card-description)
   - **Label:** Card Description
+- [External Link Display](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Common-Fields#external-link-display)
+  - **Label:** External Link Display
 
 ### Local Fields
 #### Featured Item Url
@@ -68,16 +70,6 @@ NOTE: This uses the same override fields as Internal Cards to hopefully simplify
 * **Required:** Yes
 * **Max characters:** N/A
 * **Tooltip Text:** Enter the full URL starting with https://
-* **Cardinality:** 1
-* **Translatable:** No
-
-#### External Link Display
-* **Field Name:** field_ext_link_display
-* **Label:** External Link Display
-* **Type:** Dropdown
-  * **Options:** "Default" (default), "Force Display External Link Icon", and "Do Not Display External Link Icon"
-* **Required:** No
-* **Tooltip Text:** "Option for displaying the external link icon. DO NOT change the selection unless the external link is a government owned site."
 * **Cardinality:** 1
 * **Translatable:** No
 
