@@ -66,6 +66,10 @@ Should output "" when no alt text is entered
 - **Description:** Button linking to external content.
 - **Translatable:** No
 
+### Common Fields
+- [External Link Display](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Common-Fields#external-link-display)
+  - **Label:** External Link Display
+
 ### Local Fields
 
 #### External Link
@@ -76,16 +80,6 @@ Should output "" when no alt text is entered
 - **Tooltip Text:** Enter the full URL starting with https://
 -  **Cardinality:** 1
 - **Translatable:** No
-
-#### External Link Display
-* **Field Name:** field_ext_link_display (reuse from NCIDS Card External)
-* **Label:** External Link Display
-* **Type:** Dropdown
-  * **Options:** "Default" (default), "Force Display External Link Icon", and "Do Not Display External Link Icon"
-* **Required:** No
-* **Tooltip Text:** "Option for displaying the external link icon. DO NOT change the selection unless the external link is a government owned site."
-* **Cardinality:** 1
-* **Translatable:** No
 
 
 #### Link Button Title
