@@ -98,6 +98,8 @@ Both of these types include a theme, image position, link (internal or external)
 - [Promotional Image](Common-Fields#override-promotional-image)
   - _NOTE:_ This field is optional on external items.
 - [NCIDS Theme](Common-Fields#ncids-theme)
+- [External Link Display](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Common-Fields#external-link-display)
+  - Label: External Link Display
 #### Theme
 - **Field Name:** field_ncids_theme
 - **Label:** Theme
@@ -177,6 +179,7 @@ Both of these types include a theme, image position, link (internal or external)
 * Theme
 * Image Position
 * Featured Item Url
+* External Link Display
 * Title
 * Description
 * Promotional Image
