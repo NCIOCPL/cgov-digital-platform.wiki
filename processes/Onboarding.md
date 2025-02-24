@@ -165,10 +165,10 @@ NOTES:
            ```
       3. **IF ON NIH VPN LOG OFF!**
          * Some of the packages in our Dockerfile are blocked by the NIH network.
-      3. `docker-compose -f ./docker/docker-compose.yml up -d`
+      3. `docker compose -f ./docker/docker-compose.yml up -d`
          * **DO NOT HAVE ANYTHING RUNNING ON PORT 80 or 3306!!!!!**
          * This starts your container
-      4. `docker-compose -f ./docker/docker-compose.yml exec web bash`
+      4. `docker compose -f ./docker/docker-compose.yml exec web bash`
          * This enters your container.        
    2. Inside the container run the following commands
       1. `blt setup --no-interaction`
