@@ -57,6 +57,8 @@ There are three types of links:
 - [Override Title](Common-Fields#override-title)
 - [Override Description](Common-Fields#override-description)
 - [Override Promotional Image](Common-Fields#override-promotional-image)
+- [External Link Display](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Common-Fields#external-link-display)
+  - Label: External Link Display
 
 ### Local Fields
 
@@ -71,6 +73,7 @@ There are three types of links:
 
 ### Form Display
 - Link
+- External Link Display
 - Title 
 - List Description 
 - Promotional Image
