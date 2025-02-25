@@ -420,6 +420,6 @@ Used to display whether the information on the page is considered to be for publ
 * **Type:** Dropdown
   * **Options:** "Default" (default), "Force Display External Link Icon", and "Do Not Display External Link Icon"
 * **Required:** No
-* **Tooltip Text:** "Option for displaying the external link icon. DO NOT change the selection unless the external link is a government owned site."
+* **Tooltip Text:** "The external link icon automatically displays for a hyperlink that isn't a .gov. Use this option to override the external link icon display rules."
 * **Cardinality:** 1
 * **Translatable:** No
