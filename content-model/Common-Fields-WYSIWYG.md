@@ -21,6 +21,29 @@
 * Allowed elements:
   * `<a href hreflang> <em> <strong> <cite>  <code> <ul type> <li> <dl> <dt> <dd> <h2 id> <h3 id> <h4 id> <h5 id> <h6 id> <p>`
 
+### NCIDS Streamlined without Headings (Used on Mini Landing Page's NCIDS Summary Box Body field)
+* WYSIWYG Features
+  * Bold
+  * Italicize
+  * Strikethrough
+  * Subscript
+  * Superscript
+  * Ordered List
+  * Unordered List
+  * Links (internal and external)
+
+### NCIDS Streamlined with Headings (Used on Mini Landing Page's NCIDS Content Block)
+* WYSIWYG Features
+  * Headings
+  * Bold
+  * Italicize
+  * Strikethrough
+  * Subscript
+  * Superscript
+  * Ordered List
+  * Unordered List
+  * Links (internal and external)
+
 ### Full HTML (Used for body content)
 * WYSIWYG Features (Formatting)
   * Bold
