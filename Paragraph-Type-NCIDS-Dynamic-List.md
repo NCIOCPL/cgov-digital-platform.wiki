@@ -1,7 +1,7 @@
 The NCIDS Dynamic List allows advanced editors or site admins to display a Drupal View within a page
 
 **An NCIDS Dynamic List can be placed in:**
-* [NCIDS 2 Column Container](Paragraph-Type-NCIDS-2-Column-Container) - Main Contents
+* [NCIDS 2 Column Container on Home & Landing Pages](Paragraph-Type-NCIDS-2-Column-Container) - Main Contents
 * Mini Landing Pages
 
 ## Properties
