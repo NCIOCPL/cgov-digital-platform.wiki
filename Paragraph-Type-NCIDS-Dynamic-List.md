@@ -57,7 +57,7 @@ The NCIDS Dynamic List allows advanced editors or site admins to display a Drupa
     * People
     * Who's new
     * Who's online block
-* **Required**: No
+* **Required**: Yes
 * **Max Characters:** 255
 * **Tooltip Text:** The source Drupal View for the items to display.
 * **Cardinality:** 1
