@@ -35,7 +35,9 @@ The NCIDS Dynamic List allows advanced editors or site admins to display a Drupa
 ### Display
 _NOTE:_ This field only displays once you have chosen a Source View.
 * **Type:** Dropdown
-  * **Options:** Home List Block, Archive Block
+  * **Options:** 
+    * If Source View = Press Release then Options: "Home List Block", "Archive Block"
+    * If Source View = Events then Options: "Upcoming Events", "Previous Events"
 * **Required**: Yes
 * **Max Characters:** N/A
 * **Tooltip Text:** N/A
