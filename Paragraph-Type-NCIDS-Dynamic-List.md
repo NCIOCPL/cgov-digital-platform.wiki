@@ -134,7 +134,7 @@ _NOTE:_ These fields only display once you have chosen a Source View.
 * **Type:** Text (plain)
 * **Required**: No
 * **Max Characters:** 50
-* **Tooltip Text:** Text for button linking to all content within the dynamic list.
+* **Tooltip Text:** Used only on Press Releases. Text for button linking to all content within the dynamic list.
 * **Cardinality:** 1
 * **Translatable:** Yes
 
@@ -146,7 +146,7 @@ _NOTE:_ These fields only display once you have chosen a Source View.
   * **Field Widget:** Entity Browser field
 * **Selection Display:** Rendered Entity using Entity Browser Selected Entity
 * **Required:** No
-* **Tooltip Text:** None
+* **Tooltip Text:** Used only on Press Releases. 
 * **Cardinality:** 1
 * **Translatable:** No
 
