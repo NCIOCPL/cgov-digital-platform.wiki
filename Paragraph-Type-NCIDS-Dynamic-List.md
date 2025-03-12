@@ -26,6 +26,37 @@ The NCIDS Dynamic List allows advanced editors or site admins to display a Drupa
 * **Field Name:** field_source_view
 * **Label:** Source View
 * **Type:** Dropdown
+  * **Options**: (set from the Views)
+    * Archive
+    * External authentication links
+    * Content blocks
+    * Block Content Browser
+    * Blog RSS
+    * Blog Posts
+    * Blog Browser
+    * Events
+    * Image Media Browser
+    * Infographic Media Browser
+    * Media Browser
+    * Video Browser
+    * Content
+    * Recent content
+    * Files
+    * Frontpage
+    * Glossary
+    * Media
+    * Moderated content
+    * Moderated media
+    * PDQ CIS Browser
+    * Press Releases
+    * Press Release RSS
+    * Redirect
+    * SAML Authentication Links
+    * Site Section Browser
+    * Taxonomy Term
+    * People
+    * Who's new
+    * Who's online block
 * **Required**: No
 * **Max Characters:** 255
 * **Tooltip Text:** The source Drupal View for the items to display.
@@ -35,9 +66,20 @@ The NCIDS Dynamic List allows advanced editors or site admins to display a Drupa
 ### Display
 _NOTE:_ This field only displays once you have chosen a Source View.
 * **Type:** Dropdown
-  * **Options:** 
-    * If Source View = Press Release then Options: "Home List Block", "Archive Block"
-    * If Source View = Events then Options: "Upcoming Events", "Previous Events"
+  * **Options:** see table. Only Views that have Display options are listed. If the View is not listed, it does not have any display options.
+
+| Source View | Display Options |
+| ----------- | ------- |
+| Archive | Block |
+| Blog RSS | "Debug All", "Debug Series Filter", "Debug Series Topic Filter", "Debug Topic Filter" |
+| Blog Posts | "List-Thumb", "List-No-Thumb" |
+| Events | "Upcoming Events", "Previous Events" |
+| Recent content | "Block" |
+| Press Release | "Home List Block", "Archive Block", "NCIDS Collection Media" |
+| Press Release RSS | "Block" |
+| Who's new | "Who's new" |
+| Who's online block | "Who's online" |
+
 * **Required**: Yes
 * **Max Characters:** N/A
 * **Tooltip Text:** N/A
