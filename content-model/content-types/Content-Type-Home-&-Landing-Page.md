@@ -1,3 +1,5 @@
+### [NCIDS Home & Landing Page Components](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Types#ncids-home--landing-page-components). The rest of this page is likely outdated as of 2024.
+
 The starting point of the website. Home and landing pages utilize card containers to create a visually engaging page that helps users navigate to content of interest and content that meets their needs.
 
 This content type has two templates:
