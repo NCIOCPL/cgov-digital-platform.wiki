@@ -1,4 +1,4 @@
-##[NCIDS Mini Landing Page Components](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Types#ncids-mini-landing-page-components). The rest of this page may be outdated as of 2025.
+## [NCIDS Mini Landing Page Components](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Types#ncids-mini-landing-page-components). The rest of this page may be outdated as of 2025.
 
 ## Things to Discuss
 * Thumbnail card row/block – in removing lists, DCEG needs to migrate content to a mini landing page that does not display a thumbnail image crop. Can we have two options for this thumbnail card block (one that displays the image and one that does not)?
