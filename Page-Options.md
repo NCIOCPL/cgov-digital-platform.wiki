@@ -1,4 +1,6 @@
-The page options bar shows up at the top of the page across many content types. It is aligned right and level with the page breadcrumb on the page. The user has the option to:
+The page options bar shows up at the top of the page across many content types aligned right and level with the page breadcrumb on the page. When page options are shown, they also appear at the bottom of the page aligned to the left to provide the users the additional option to use this functionality at the end of the page. 
+
+The user has the option to:
 * Print the page -- this opens the browser's print menu
 * Email the page -- this uses mailto: and the computer's selected mail client to create a new email with a link to the page.
 
