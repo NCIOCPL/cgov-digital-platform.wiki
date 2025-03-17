@@ -75,7 +75,7 @@ _NOTE:_ This field only displays once you have chosen a Source View.
 | Blog Posts | "List-Thumb", "List-No-Thumb" |
 | Events | "Upcoming Events", "Previous Events" |
 | Recent content | "Block" |
-| Press Release | "Home List Block", "Archive Block", "NCIDS Collection Media" |
+| Press Release | "NCIDS Collection Condensed", "Home List Block", "Archive Block", "NCIDS Collection Media" |
 | Press Release RSS | "Block" |
 | Who's new | "Who's new" |
 | Who's online block | "Who's online" |
