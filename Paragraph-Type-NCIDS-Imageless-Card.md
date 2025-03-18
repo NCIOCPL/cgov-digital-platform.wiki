@@ -60,6 +60,8 @@ NOTE: This uses the same override fields as Imageless Cards Internal to simplify
   - **Required**: Yes
 - Override Card Description
   - **Label**: Card Description
+- [External Link Display](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Common-Fields#external-link-display)
+  - **Label:** External Link Display
 
 ### Local Fields
 
@@ -77,6 +79,7 @@ NOTE: This uses the same override fields as Imageless Cards Internal to simplify
 ### Form Display
 
 - Featured Item URL
+- External Link Display
 - Card Title
 - Card Description
 
