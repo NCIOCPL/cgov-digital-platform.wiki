@@ -34,6 +34,7 @@ Content paragraphs go inside container paragraphs. [Blocks](Block-Types) can als
 | [NCIDS Flag Card Group](Paragraph-Type-NCIDS-Flag-Card-Group) | N/A |
 | [NCIDS Wide Guide Card](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-NCIDS-Wide-Guide-Card) | N/A |
 | [NCIDS Imageless Card Group](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-NCIDS-Imageless-Card-Group) | N/A |
+| [NCIDS Dynamic List](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-NCIDS-Dynamic-List) | N/A |
 
 ### NCIDS Supporting Contents
 | Bundle | Variations |
