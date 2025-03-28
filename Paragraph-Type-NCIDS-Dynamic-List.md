@@ -2,7 +2,8 @@ The NCIDS Dynamic List allows advanced editors or site admins to display a Drupa
 
 **An NCIDS Dynamic List can be placed in:**
 * [NCIDS 2 Column Container on Home & Landing Pages](Paragraph-Type-NCIDS-2-Column-Container) - Main Contents
-* Mini Landing Pages
+* [Mini Landing Pages](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Types#ncids-mini-landing-page-components)
+  * [Instructions for filtering Event Series](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Instructions-for-Filtering-Event-Series-in-an-NCIDS-Dynamic-List)
 
 ## Properties
 
