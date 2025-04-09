@@ -110,7 +110,7 @@ There are three packages which are meant to be in sync with each other:
 > This step is a bit wonky because we need to work around a bug in Drupal as well as work around some other things that don't make sense.
 
 1. Remove `<repo_root>/docroot/sites/default/files/translations` if it exists.
-2. Comment out the following two lines from `<repo_root>/docroot/sites/settings/cgov_core.php`:
+2. Comment out the following two lines from `<repo_root>/docroot/sites/settings/cgov_core.settings.php`:
    ```
    $config['locale.settings']['translation']['use_source'] = 'local';
    $config['locale.settings']['translation']['path'] = DRUPAL_ROOT . '/translations';
