@@ -118,7 +118,7 @@ There are three packages which are meant to be in sync with each other:
 3. Run `blt cgov:reinstall --no-interaction`
 4. Delete all `.po` files from `<repo_root>/docroot/translations`
 5. Copy all `.po` files from `<repo_root>/docroot/sites/default/files/translations` to `<repo_root>/docroot/translations`
-6. Uncomment out the above two lines from `<repo_root>/docroot/sites/settings/cgov_core.php`.
+6. Uncomment out the above two lines from `<repo_root>/docroot/sites/settings/cgov_core.settings.php`.
 7. Remove `<repo_root>/docroot/sites/default/files/translations` if it exists.
 8. Run `blt cgov:reinstall --no-interaction`
 9. Verify translations work as well as they are going to work in Spanish. (e.g., no worse than before)
