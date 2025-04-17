@@ -104,45 +104,54 @@
 
 ## Columns
 
-Columns are built on a 12-column grid. These 12 can be split between any number of columns - 6 and 6, for two even, 2 and 10 for one narrow and one wide, etc. Large means the columns will begin stacking on top of each other at the mobile breakpoint. If "large" is replaced in the code below with "medium" then the columns will start stacking on at the tablet landscape breakpoint and lower. If "small" is used in the code below, the columns will never stack on top of each other.
+Columns are built on a 12-column grid. These 12 can be split between any number of columns - 6 and 6, for two even, 2 and 10 for one narrow and one wide, etc. 
 
-```html
-<div class="row collapse-edges">
-   <div class="large-6 columns">   [first-column-content-here]  </div>
-   <div class="large-6 columns">   [second-column-content-here]  </div>
-</div>
-```
+NCIDS uses USWDS' flexible layout grid system. The grid is mobile-first, powered by flexbox, and based on a 12-column system. See how it works, including code examples: https://designsystem.digital.gov/utilities/layout-grid/
 
-### Example
-
+### Example (basic two column list of names)
 
 
 ```html
-<div class="row collapse-edges">
-   <div class="large-2 columns">9:00 – 9:30</div>
-   <div class="large-10 columns"><strong>Emily L. Harris</strong>
-     <br />Accelerating Research Progress: Implementing NIH Data-sharing Policies</div>
+<div class="grid-row">
+<div class="tablet:grid-col">
+<p><strong>Ruth C. Carlos, M.D.</strong><br />
+University of Michigan<br />
+Ann Arbor, MI</p>
+
+<p><strong>Kathleen Castro, M.S., RN, AOCN</strong><br />
+National Cancer Institute<br />
+Bethesda, MD</p>
+
+<p><strong>Ronald C. Chen, M.D., M.P.H.</strong><br />
+University of Kansas Medical Center<br />
+Kansas City, KS</p>
+
+<p><strong>Mary E. Cooley, Ph.D., RN, FAAN</strong><br />
+Dana-Farber Cancer Institute<br />
+Boston, MA</p>
 </div>
 
-<div class="row collapse-edges">
-   <div class="large-2 columns">9:30 – 10:00</div>
-   <div class="large-10 columns"><strong>Nicole E. McNeil Ford, Abigail Soyombo</strong>
-     <br />Tips and Strategies to Improve a Diversity Fellowship or Diversity Career Award Application</div>
+<div class="tablet:grid-col">
+<p><strong>Heather B. Neuman, M.D., M.S., FACS</strong><br />
+University of Wisconsin<br />
+Madison, WI</p>
+
+<p><strong>Chandylen Nightingale, Ph.D., M.P.H.</strong><br />
+Wake Forest University School of Medicine<br />
+Winston-Salem, NC</p>
+
+<p><strong>Elyse R. Park, Ph.D.</strong><br />
+Massachusetts General Hospital<br />
+Boston, MA</p>
+
+<p><strong>Susan K. Parsons, M.D., M.R.P.</strong><br />
+Tufts University Medical Center<br />
+Boston, MA</p>
 </div>
-<div class="row collapse-edges">
-   <div class="large-2 columns">10:00 – 10:30</div>
-   <div class="large-10 columns"><strong>Norbert Tavares</strong>
-     <br />NCI's Provocative Questions Initiative</div>
-</div>
-<div class="row collapse-edges">
-   <div class="large-2 columns">10:30 – 11:00</div>
-   <div class="large-10 columns"><strong>John D. Hewes</strong>
-     <br />Licensing and Co-development of NCI Intramural Research</div>
 </div>
 
 ```
-
-![Columns example](https://github.com/NCIOCPL/cgov-digital-platform/wiki/images/examples/columns/agenda.png)
+<img width="827" alt="Screenshot 2025-04-17 at 4 01 37 PM" src="https://github.com/user-attachments/assets/dd3bbff1-4bf4-4727-a16b-eb78def21228" />
 
 ## Tables
 
