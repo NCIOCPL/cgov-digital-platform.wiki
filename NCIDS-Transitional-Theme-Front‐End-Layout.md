@@ -67,6 +67,16 @@ TBD
   * lib - This is the code and styles for new stuff. ncids-js and ncids-css should carry over most of the styles, but this is for cgdp overrides, implementation specific js (e.g. analytics) and other stuff.
     * core - this is for general utility type functions/libraries. I don't think any styles would go in here.
     * components - There should be a component folder for each NCIDS component we are using. This will include any analytics JavaScript or other things needed. See [Consuming a NCIDS Component](#consuming-a-ncids-component) **NOTE:** Custom CGDP components which would not be globally usable for NCIDS should also be placed in this folder. These should be pretty rare, but could happen.
+      * wysiwyg - Contains all styles and analytics related to the WYSIWYG editors. Is separated by a common embedded entities folder and the text editor stylesheets themselves.
+        * common - Holds common/shared styles and analytics for WYSIWYG embed buttons.
+
+## Naming Conventions
+* WYSIWYG
+  * For embedded media and nodes used within the WYSIWYG editor, we aim to import only the minimal css necessary for that specific embed. To ensure clarity, styles related to these embeds should be placed in folders with the following naming convention: `cgdp-embed-<media-type or node-type>`
+    * Current examples - `cgdp-embed-image`, `cgdp-embed-video`, `cgdp-embed-infographic`
+* Node field
+  * In the cases that a node's field requires additional styles not already found within the node's entrypoint or ncids-minal (for non-legacy pages), those styles should be placed in a folder with the following naming convention: `cgdp-<field-name`
+    * Current examples - `cgdp-field-image-article`
 
 
 ## Config Files
