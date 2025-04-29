@@ -77,6 +77,9 @@ TBD
 * Node field
   * In the cases that a node's field requires additional styles not already found within the node's entrypoint or ncids-minal (for non-legacy pages), those styles should be placed in a folder with the following naming convention: `cgdp-<field-name`
     * Current examples - `cgdp-field-image-article`
+* Entity Embed Container
+  * The twig suggestions to override the default twig template for embedded entities is `entity-embed-container--media.<view_mode>.html.twig`. This twig suggestion doesn't follow our standard naming convention for twig templates so we've added a `hook_theme_suggestions_HOOK_alter()` to add in the suggested name of our choice. As we can have embedded images, infographic, videos, and feature cards, we can create templates with the following naming convention: `entity-embed-container--media--<media_bundle>.html.twig`
+    * Current examples - `entity-embed-container--media--cgov-image.html.twig`
 
 
 ## Config Files
