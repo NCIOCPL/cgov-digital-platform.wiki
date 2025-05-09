@@ -51,3 +51,16 @@ To find the page, go the URL which is failing to redirect and change the browser
   1. edit the site section, removing the page to be deleted as the site section landing page 
   2. delete the page
   3. delete the site section
+
+### Other considerations
+
+#### Site wide search
+
+Removing a page from the site does NOT remove it from the site wide search.  The search crawler will assume that a previously "known" page is only temporarily available and will make multiple attempts to retrieve it again. These attempts may take place over a span of weeks, in the meantime, the "last known" information about the page will be retained.
+
+Removed pages should also be manually removed from site wide search.
+
+#### Drupal redirect vs. Akamai
+
+Redirects count as requests against the Drupal server.  Pages with low traffic volumes (10s of visits per month) should be redirected in Drupal.  Pages  with high traffic volumes (1000s of visits per month) should be redirected in Akamai instead.  The cutoff between the two is a judgement call.
+
