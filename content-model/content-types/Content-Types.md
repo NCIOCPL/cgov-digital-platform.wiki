@@ -12,7 +12,7 @@
 | [Press Release](Content-Type-Press-Release) | Content Type |
 | [Cancer Center](Content-Type-Cancer-Center) | Content Type |
 | [Biography](Content-Type-Biography) | Content Type |
-| [Event](Content-Type-Event) (new!) | Content Type |
+| [Event](Content-Type-Event) | Content Type |
 | [PDQ Cancer Info Summary](Content-Type-PDQ-Cancer-Information-Summary) (we will not be migrating the piloted split on PDQ Summaries - general/treatment split) | Content Type |
 | [PDQ Drug Info Summary](Content-Type-PDQ-Drug-Info-Summary) | Content Type |
 | [Cancer Research](Content-Type-Cancer-Research-Page) (mix of navigational and content pages) | Special Content Type |
