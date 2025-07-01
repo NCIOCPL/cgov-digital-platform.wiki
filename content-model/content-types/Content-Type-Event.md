@@ -125,6 +125,7 @@ TBD
 * Meta Description
 * List Description
 * Feature Card Description
+* Event Group
 * Event Series
 * Event Start Date & Time
 * Event End Date & Time
