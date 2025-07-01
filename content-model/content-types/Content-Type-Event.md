@@ -25,8 +25,17 @@ Common Fields:
 * [Search Engine Restrictions](Common-Fields#Search-Engine-Restrictions) - default to include in search
 
 ### Local Fields
+#### Event Group 
+This field is not displayed on the front end. It is displayed as a meta data value in the head section of the page, which is then used in analytics.
+* **Field Name:** field_event_group
+* **Label:** Event Group
+* **Type:** Structured Taxonomy by Microsite, dropdown list that displays available options within the Event Group taxonomy structure.
+* **Required:** Yes
+* **Tooltip Text:** Select the event groups for which your event is associated.
+* **Cardinality:** 1
+* **Translatable:** Yes
 #### Event Series 
-This should be an h4. If nothing is in this field, do not display (and adjust spacing accordingly). 
+This should be an h4. If nothing is in this field, do not display (and adjust spacing accordingly). It is also displayed as a meta data value in the head section of the page, which is then used in analytics.
 * **Field Name:** field_event_series
 * **Label:** Event Series
 * **Type:** Free Form Taxonomy by Microsite, autosuggest drop down (this is not an "official" taxonomy, but stores terms that are added; when a user begins typing letters of a stored term, autosuggest will kick in)
