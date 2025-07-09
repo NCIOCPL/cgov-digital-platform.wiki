@@ -18,8 +18,6 @@ Fields which are unique to the content type (e.g. Summary Type) are defined in t
 
 When testing from your local environment, in addition to the unit tests, the PDQ endpoints may be exercised via curl.
 
-All PDQ API endpoints use basic authentication, e.g. 
-
 **Create a summary**
 >[!NOTE]
 When creating a summary document, the English version must be created before the Spanish version.
@@ -27,7 +25,7 @@ When creating a summary document, the English version must be created before the
 If successful, this command will return a JSON object containing a `"nid"` key and the document's node ID and an HTTP status of 201.
 
 ```bash
-curl -XPOST 'http://pdq:p@www.devbox/pdq/api/cis' \
+curl -XPOST 'http://PDQ_USER:PDQ_PASS@www.devbox/pdq/api/cis' \
      -H 'Content-type: application/json' \
      -w '\nHTTP status: %{http_code}\n'  \
      --data '{
