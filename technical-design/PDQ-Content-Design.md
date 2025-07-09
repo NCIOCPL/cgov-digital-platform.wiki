@@ -16,6 +16,10 @@ Fields which are unique to the content type (e.g. Summary Type) are defined in t
 
 ### Testing
 
+When testing from your local environment, in addition to the unit tests, the PDQ endpoints may be exercised via curl.
+
+All PDQ API endpoints use basic authentication, e.g. 
+
 **Create a summary**
 >[!NOTE]
 When creating a summary document, the English version must be created before the Spanish version.
