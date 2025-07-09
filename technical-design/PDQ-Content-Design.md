@@ -51,6 +51,29 @@ curl -XPOST 'http://PDQ_USER:PDQ_PASS@www.devbox/pdq/api/cis' \
              }'
 ```
 
+**Retrieve the summary**
+
+If successful, returns a JSON document and HTTP status of 200.
+
+```bash
+curl -XGET http://PDQ_USER:PDQ_PASS@www.devbox/pdq/api/cis/NODE_ID
+```
+
+**Publish the summary**
+
+If successful, returns a JSON object containing an `"errors"` key to an empty array of errors, and an HTTP 200 status.
+
+```
+curl   -XPOST http://PDQ_USER:PDQ_PASS@www.devbox/pdq/api  \
+       -H 'Content-type: application/json'  \
+       -w '\n%{http_code}\n'
+       --data '[
+          [NODE_ID_1, LANGUAGE_CODE_1],
+          [NODE_ID_2, LANGUAGE_CODE_2],
+             :
+          [NODE_ID_N, LANGUAGE_CODE_N]
+       ]'
+```
 
 ## pdq_drug_information_summary
 
