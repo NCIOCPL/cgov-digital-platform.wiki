@@ -1,0 +1,152 @@
+{
+    "node:cgov_application_page": [
+        {
+            "workflowId": "editorial_workflow",
+            "workflowLabel": "Editorial Workflow"
+        }
+    ],
+    "node:cgov_article": [
+        {
+            "workflowId": "editorial_workflow",
+            "workflowLabel": "Editorial Workflow"
+        }
+    ],
+    "node:cgov_biography": [
+        {
+            "workflowId": "editorial_workflow",
+            "workflowLabel": "Editorial Workflow"
+        }
+    ],
+    "node:cgov_blog_post": [
+        {
+            "workflowId": "editorial_workflow",
+            "workflowLabel": "Editorial Workflow"
+        }
+    ],
+    "node:cgov_blog_series": [
+        {
+            "workflowId": "editorial_workflow",
+            "workflowLabel": "Editorial Workflow"
+        }
+    ],
+    "node:cgov_cancer_center": [
+        {
+            "workflowId": "editorial_workflow",
+            "workflowLabel": "Editorial Workflow"
+        }
+    ],
+    "node:cgov_cancer_research": [
+        {
+            "workflowId": "editorial_workflow",
+            "workflowLabel": "Editorial Workflow"
+        }
+    ],
+    "node:cgov_cthp": [
+        {
+            "workflowId": "editorial_workflow",
+            "workflowLabel": "Editorial Workflow"
+        }
+    ],
+    "node:cgov_event": [
+        {
+            "workflowId": "editorial_workflow",
+            "workflowLabel": "Editorial Workflow"
+        }
+    ],
+    "node:cgov_home_landing": [
+        {
+            "workflowId": "editorial_workflow",
+            "workflowLabel": "Editorial Workflow"
+        }
+    ],
+    "node:cgov_mini_landing": [
+        {
+            "workflowId": "editorial_workflow",
+            "workflowLabel": "Editorial Workflow"
+        }
+    ],
+    "node:cgov_press_release": [
+        {
+            "workflowId": "editorial_workflow",
+            "workflowLabel": "Editorial Workflow"
+        }
+    ],
+    "media:cgov_file": [
+        {
+            "workflowId": "editorial_workflow",
+            "workflowLabel": "Editorial Workflow"
+        }
+    ],
+    "media:cgov_infographic": [
+        {
+            "workflowId": "editorial_workflow",
+            "workflowLabel": "Editorial Workflow"
+        }
+    ],
+    "media:cgov_video": [
+        {
+            "workflowId": "editorial_workflow",
+            "workflowLabel": "Editorial Workflow"
+        }
+    ],
+    "node:pdq_cancer_information_summary": [
+        {
+            "workflowId": "pdq_workflow",
+            "workflowLabel": "PDQ Workflow"
+        }
+    ],
+    "node:pdq_drug_information_summary": [
+        {
+            "workflowId": "pdq_workflow",
+            "workflowLabel": "PDQ Workflow"
+        }
+    ],
+    "block_content:cgov_external_link_block": [
+        {
+            "workflowId": "simple_workflow",
+            "workflowLabel": "Simple Workflow"
+        }
+    ],
+    "block_content:cgov_image_carousel": [
+        {
+            "workflowId": "simple_workflow",
+            "workflowLabel": "Simple Workflow"
+        }
+    ],
+    "block_content:cgov_video_carousel": [
+        {
+            "workflowId": "simple_workflow",
+            "workflowLabel": "Simple Workflow"
+        }
+    ],
+    "block_content:content_block": [
+        {
+            "workflowId": "simple_workflow",
+            "workflowLabel": "Simple Workflow"
+        }
+    ],
+    "block_content:ncids_mega_menu_content": [
+        {
+            "workflowId": "simple_workflow",
+            "workflowLabel": "Simple Workflow"
+        }
+    ],
+    "block_content:raw_html_block": [
+        {
+            "workflowId": "simple_workflow",
+            "workflowLabel": "Simple Workflow"
+        }
+    ],
+    "media:cgov_contextual_image": [
+        {
+            "workflowId": "simple_workflow",
+            "workflowLabel": "Simple Workflow"
+        }
+    ],
+    "media:cgov_image": [
+        {
+            "workflowId": "simple_workflow",
+            "workflowLabel": "Simple Workflow"
+        }
+    ]
+}

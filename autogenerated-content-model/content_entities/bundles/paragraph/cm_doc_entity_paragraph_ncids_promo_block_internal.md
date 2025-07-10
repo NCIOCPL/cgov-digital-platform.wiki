@@ -1,0 +1,117 @@
+# NCIDS Promo Block Internal Bundle
+
+[Back to entity type](cm_doc_content_entity_paragraph.md)
+
+## Basic Information
+
+* **Bundle ID:** `ncids_promo_block_internal`
+* **Label:** NCIDS Promo Block Internal
+* **Description:** No description available
+
+## Fields
+
+* parent_id
+  * **Display Label:** Parent ID
+  * **Type:** string
+  * **Description:** The ID of the parent entity of which this entity is referenced.
+  * **Required:** No
+  * **Cardinality:** 1
+  * **Translatable:** No
+
+* parent_type
+  * **Display Label:** Parent type
+  * **Type:** string
+  * **Description:** The entity parent type to which this entity is referenced.
+  * **Required:** No
+  * **Cardinality:** 1
+  * **Translatable:** No
+
+* parent_field_name
+  * **Display Label:** Parent field name
+  * **Type:** string
+  * **Description:** The entity parent field name to which this entity is referenced.
+  * **Required:** No
+  * **Cardinality:** 1
+  * **Translatable:** No
+
+* behavior_settings
+  * **Display Label:** Behavior settings
+  * **Type:** string_long
+  * **Description:** The behavior plugin settings
+  * **Required:** No
+  * **Cardinality:** 1
+  * **Translatable:** No
+
+* field_button_alt
+  * **Display Label:** Button Alt Text
+  * **Type:** string
+  * **Description:** A description of the link destination for use by screen readers. Suggest using the title of the destination page. Include the text of the button.
+  * **Required:** No
+  * **Cardinality:** 1
+  * **Translatable:** No
+
+* field_button_text
+  * **Display Label:** Button Text
+  * **Type:** string
+  * **Description:** Text to be displayed on button. Should guide users to take desired call to action.
+  * **Required:** Yes
+  * **Cardinality:** 1
+  * **Translatable:** No
+
+* field_featured_item
+  * **Display Label:** Featured Item
+  * **Type:** entity_reference
+  * **Description:** No description
+  * **Required:** Yes
+  * **Allowed node Types:**
+    * All types allowed.
+  * **Cardinality:** 1
+  * **Translatable:** Yes
+
+* field_image_position_promo
+  * **Display Label:** Image Position
+  * **Type:** list_string
+  * **Description:** Select whether to display an image left or right, or no image. When adding multiple Promo Blocks, recommend alternating the image display and adding no more than 2-3 blocks together.
+  * **Required:** Yes
+  * **Cardinality:** 1
+  * **Translatable:** No
+
+* field_ncids_theme
+  * **Display Label:** Theme
+  * **Type:** list_string
+  * **Description:** Changes the background color of the promo block.
+  * **Required:** Yes
+  * **Cardinality:** 1
+  * **Translatable:** No
+
+* field_override_description
+  * **Display Label:** Override Description
+  * **Type:** string
+  * **Description:** If left blank, pages' feature card description will display. If no feature card description, pages' list description will display instead.
+  * **Required:** No
+  * **Cardinality:** 1
+  * **Translatable:** No
+
+* field_override_image_promotional
+  * **Display Label:** Promotional Image
+  * **Type:** entity_reference
+  * **Description:** No description
+  * **Required:** No
+  * **Allowed media Types:**
+    * [cgov_image](cm_doc_entity_media_cgov_image.md)
+  * **Cardinality:** 1
+  * **Translatable:** Yes
+
+* field_override_title
+  * **Display Label:** Override Title
+  * **Type:** string
+  * **Description:** If left blank, pages' card title will display. If no card title, pages' browser title will display instead.
+  * **Required:** No
+  * **Cardinality:** 1
+  * **Translatable:** Yes
+
+
+
+---
+
+*Generated on: 2025-07-10 09:37:38 EDT*
