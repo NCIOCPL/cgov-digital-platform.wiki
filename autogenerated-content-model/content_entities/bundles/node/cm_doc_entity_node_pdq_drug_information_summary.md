@@ -1,13 +1,12 @@
 # PDQ Drug Information Summary Bundle
 
-[Back to entity type](cm_doc_content_entity_node.md)
+[Back to entity type](cm_doc_content_entity_node)
 
 ## Basic Information
 
 * **Bundle ID:** `pdq_drug_information_summary`
 * **Label:** PDQ Drug Information Summary
 * **Description:** No description available
-* **Workflow:** [PDQ Workflow](cm_doc_workflow_pdq_workflow.md) (content_moderation, 2 states)
 
 ## Fields
 
@@ -119,4 +118,4 @@
 
 ---
 
-*Generated on: 2025-07-10 09:37:38 EDT*
+*Generated on: 2025-07-10 10:02:40 EDT*

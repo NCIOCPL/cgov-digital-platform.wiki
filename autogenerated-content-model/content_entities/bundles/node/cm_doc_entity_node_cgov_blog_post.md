@@ -1,13 +1,12 @@
 # Blog Post Bundle
 
-[Back to entity type](cm_doc_content_entity_node.md)
+[Back to entity type](cm_doc_content_entity_node)
 
 ## Basic Information
 
 * **Bundle ID:** `cgov_blog_post`
 * **Label:** Blog Post
 * **Description:** No description available
-* **Workflow:** [Editorial Workflow](cm_doc_workflow_editorial_workflow.md) (content_moderation, 7 states)
 
 ## Fields
 
@@ -41,7 +40,7 @@
   * **Description:** Select the Blog to which this Post will belong.
   * **Required:** Yes
   * **Allowed node Types:**
-    * [cgov_blog_series](cm_doc_entity_node_cgov_blog_series.md)
+    * [cgov_blog_series](cm_doc_entity_node_cgov_blog_series)
   * **Cardinality:** 1
   * **Translatable:** Yes
 
@@ -51,7 +50,7 @@
   * **Description:** No description
   * **Required:** No
   * **Allowed taxonomy_term Types:**
-    * [cgov_blog_topics](cm_doc_entity_taxonomy_term_cgov_blog_topics.md)
+    * [cgov_blog_topics](cm_doc_entity_taxonomy_term_cgov_blog_topics)
   * **Cardinality:** 4
   * **Translatable:** Yes
 
@@ -77,7 +76,7 @@
   * **Description:** No description
   * **Required:** No
   * **Allowed Paragraph Types:**
-    * [cgov_citation](cm_doc_entity_paragraph_cgov_citation.md)
+    * [cgov_citation](cm_doc_entity_paragraph_cgov_citation)
   * **Cardinality:** Unlimited
   * **Translatable:** Yes
 
@@ -103,7 +102,7 @@
   * **Description:** Displays in top right position on the page. Used for lists, cards, and social media sharing, unless Promotional Image is selected.
   * **Required:** No
   * **Allowed media Types:**
-    * [cgov_image](cm_doc_entity_media_cgov_image.md)
+    * [cgov_image](cm_doc_entity_media_cgov_image)
   * **Cardinality:** 1
   * **Translatable:** Yes
 
@@ -113,7 +112,7 @@
   * **Description:** Overrides Lead Image for promotional use cases (lists, cards, social media sharing)
   * **Required:** No
   * **Allowed media Types:**
-    * [cgov_image](cm_doc_entity_media_cgov_image.md)
+    * [cgov_image](cm_doc_entity_media_cgov_image)
   * **Cardinality:** 1
   * **Translatable:** Yes
 
@@ -171,8 +170,8 @@
   * **Description:** No description
   * **Required:** No
   * **Allowed Paragraph Types:**
-    * [cgov_card_internal](cm_doc_entity_paragraph_cgov_card_internal.md)
-    * [cgov_card_external](cm_doc_entity_paragraph_cgov_card_external.md)
+    * [cgov_card_internal](cm_doc_entity_paragraph_cgov_card_internal)
+    * [cgov_card_external](cm_doc_entity_paragraph_cgov_card_external)
   * **Cardinality:** Unlimited
   * **Translatable:** Yes
 
@@ -182,9 +181,9 @@
   * **Description:** No description
   * **Required:** No
   * **Allowed Paragraph Types:**
-    * [cgov_external_link](cm_doc_entity_paragraph_cgov_external_link.md)
-    * [cgov_internal_link](cm_doc_entity_paragraph_cgov_internal_link.md)
-    * [cgov_media_link](cm_doc_entity_paragraph_cgov_media_link.md)
+    * [cgov_external_link](cm_doc_entity_paragraph_cgov_external_link)
+    * [cgov_internal_link](cm_doc_entity_paragraph_cgov_internal_link)
+    * [cgov_media_link](cm_doc_entity_paragraph_cgov_media_link)
   * **Cardinality:** Unlimited
   * **Translatable:** Yes
 
@@ -200,4 +199,4 @@
 
 ---
 
-*Generated on: 2025-07-10 09:37:38 EDT*
+*Generated on: 2025-07-10 10:02:40 EDT*

@@ -1,13 +1,12 @@
 # File Bundle
 
-[Back to entity type](cm_doc_content_entity_media.md)
+[Back to entity type](cm_doc_content_entity_media)
 
 ## Basic Information
 
 * **Bundle ID:** `cgov_file`
 * **Label:** File
 * **Description:** No description available
-* **Workflow:** [Editorial Workflow](cm_doc_workflow_editorial_workflow.md) (content_moderation, 7 states)
 
 ## Fields
 
@@ -97,7 +96,7 @@
   * **Description:** Used for lists, cards, and social media sharing.
   * **Required:** No
   * **Allowed media Types:**
-    * [cgov_image](cm_doc_entity_media_cgov_image.md)
+    * [cgov_image](cm_doc_entity_media_cgov_image)
   * **Cardinality:** 1
   * **Translatable:** Yes
 
@@ -139,7 +138,7 @@
   * **Description:** The section of the site in which this content should live. This will inform the URL.
   * **Required:** Yes
   * **Allowed taxonomy_term Types:**
-    * [cgov_site_sections](cm_doc_entity_taxonomy_term_cgov_site_sections.md)
+    * [cgov_site_sections](cm_doc_entity_taxonomy_term_cgov_site_sections)
   * **Cardinality:** 1
   * **Translatable:** Yes
 
@@ -147,4 +146,4 @@
 
 ---
 
-*Generated on: 2025-07-10 09:37:38 EDT*
+*Generated on: 2025-07-10 10:02:40 EDT*

@@ -1,6 +1,6 @@
 # External Feature Card Bundle
 
-[Back to entity type](cm_doc_content_entity_paragraph.md)
+[Back to entity type](cm_doc_content_entity_paragraph)
 
 ## Basic Information
 
@@ -72,7 +72,7 @@
   * **Description:** No description
   * **Required:** No
   * **Allowed media Types:**
-    * [cgov_image](cm_doc_entity_media_cgov_image.md)
+    * [cgov_image](cm_doc_entity_media_cgov_image)
   * **Cardinality:** 1
   * **Translatable:** No
 
@@ -80,4 +80,4 @@
 
 ---
 
-*Generated on: 2025-07-10 09:37:38 EDT*
+*Generated on: 2025-07-10 10:02:40 EDT*

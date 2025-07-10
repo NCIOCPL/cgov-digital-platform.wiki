@@ -1,6 +1,6 @@
 # Site Sections Bundle
 
-[Back to entity type](cm_doc_content_entity_taxonomy_term.md)
+[Back to entity type](cm_doc_content_entity_taxonomy_term)
 
 ## Basic Information
 
@@ -40,7 +40,7 @@
   * **Description:** The parents of this term.
   * **Required:** No
   * **Allowed taxonomy_term Types:**
-    * [cgov_site_sections](cm_doc_entity_taxonomy_term_cgov_site_sections.md)
+    * [cgov_site_sections](cm_doc_entity_taxonomy_term_cgov_site_sections)
   * **Cardinality:** Unlimited
   * **Translatable:** No
 
@@ -108,7 +108,7 @@
   * **Description:** A content block containing the contents of a mega menu item.
   * **Required:** No
   * **Allowed block_content Types:**
-    * [raw_html_block](cm_doc_entity_block_content_raw_html_block.md)
+    * [raw_html_block](cm_doc_entity_block_content_raw_html_block)
   * **Cardinality:** 1
   * **Translatable:** No
 
@@ -134,7 +134,7 @@
   * **Description:** No description
   * **Required:** No
   * **Allowed block_content Types:**
-    * [ncids_mega_menu_content](cm_doc_entity_block_content_ncids_mega_menu_content.md)
+    * [ncids_mega_menu_content](cm_doc_entity_block_content_ncids_mega_menu_content)
   * **Cardinality:** 1
   * **Translatable:** No
 
@@ -158,4 +158,4 @@
 
 ---
 
-*Generated on: 2025-07-10 09:37:38 EDT*
+*Generated on: 2025-07-10 10:02:40 EDT*

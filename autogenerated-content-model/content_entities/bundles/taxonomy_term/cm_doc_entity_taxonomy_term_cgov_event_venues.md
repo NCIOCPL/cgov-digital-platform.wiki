@@ -1,6 +1,6 @@
 # Event Venues Bundle
 
-[Back to entity type](cm_doc_content_entity_taxonomy_term.md)
+[Back to entity type](cm_doc_content_entity_taxonomy_term)
 
 ## Basic Information
 
@@ -40,7 +40,7 @@
   * **Description:** The parents of this term.
   * **Required:** No
   * **Allowed taxonomy_term Types:**
-    * [cgov_event_venues](cm_doc_entity_taxonomy_term_cgov_event_venues.md)
+    * [cgov_event_venues](cm_doc_entity_taxonomy_term_cgov_event_venues)
   * **Cardinality:** Unlimited
   * **Translatable:** No
 
@@ -48,4 +48,4 @@
 
 ---
 
-*Generated on: 2025-07-10 09:37:38 EDT*
+*Generated on: 2025-07-10 10:02:40 EDT*

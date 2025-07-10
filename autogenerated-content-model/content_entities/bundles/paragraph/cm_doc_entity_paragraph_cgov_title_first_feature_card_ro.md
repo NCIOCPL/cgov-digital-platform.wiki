@@ -1,6 +1,6 @@
 # Title First Feature Card Row Bundle
 
-[Back to entity type](cm_doc_content_entity_paragraph.md)
+[Back to entity type](cm_doc_content_entity_paragraph)
 
 ## Basic Information
 
@@ -48,8 +48,8 @@
   * **Description:** No description
   * **Required:** No
   * **Allowed Paragraph Types:**
-    * [cgov_card_external](cm_doc_entity_paragraph_cgov_card_external.md)
-    * [cgov_card_internal](cm_doc_entity_paragraph_cgov_card_internal.md)
+    * [cgov_card_external](cm_doc_entity_paragraph_cgov_card_external)
+    * [cgov_card_internal](cm_doc_entity_paragraph_cgov_card_internal)
   * **Cardinality:** 1
   * **Translatable:** No
 
@@ -59,8 +59,8 @@
   * **Description:** No description
   * **Required:** No
   * **Allowed Paragraph Types:**
-    * [cgov_card_external](cm_doc_entity_paragraph_cgov_card_external.md)
-    * [cgov_card_internal](cm_doc_entity_paragraph_cgov_card_internal.md)
+    * [cgov_card_external](cm_doc_entity_paragraph_cgov_card_external)
+    * [cgov_card_internal](cm_doc_entity_paragraph_cgov_card_internal)
   * **Cardinality:** 1
   * **Translatable:** No
 
@@ -68,4 +68,4 @@
 
 ---
 
-*Generated on: 2025-07-10 09:37:38 EDT*
+*Generated on: 2025-07-10 10:02:40 EDT*

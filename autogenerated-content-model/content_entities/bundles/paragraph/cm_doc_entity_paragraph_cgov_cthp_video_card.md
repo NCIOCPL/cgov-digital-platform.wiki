@@ -1,6 +1,6 @@
 # CTHP Video Card Bundle
 
-[Back to entity type](cm_doc_content_entity_paragraph.md)
+[Back to entity type](cm_doc_content_entity_paragraph)
 
 ## Basic Information
 
@@ -72,9 +72,9 @@
   * **Description:** No description
   * **Required:** No
   * **Allowed Paragraph Types:**
-    * [cgov_external_link](cm_doc_entity_paragraph_cgov_external_link.md)
-    * [cgov_internal_link](cm_doc_entity_paragraph_cgov_internal_link.md)
-    * [cgov_media_link](cm_doc_entity_paragraph_cgov_media_link.md)
+    * [cgov_external_link](cm_doc_entity_paragraph_cgov_external_link)
+    * [cgov_internal_link](cm_doc_entity_paragraph_cgov_internal_link)
+    * [cgov_media_link](cm_doc_entity_paragraph_cgov_media_link)
   * **Cardinality:** 1
   * **Translatable:** Yes
 
@@ -84,7 +84,7 @@
   * **Description:** No description
   * **Required:** No
   * **Allowed media Types:**
-    * [cgov_video](cm_doc_entity_media_cgov_video.md)
+    * [cgov_video](cm_doc_entity_media_cgov_video)
   * **Cardinality:** 1
   * **Translatable:** Yes
 
@@ -92,4 +92,4 @@
 
 ---
 
-*Generated on: 2025-07-10 09:37:38 EDT*
+*Generated on: 2025-07-10 10:02:40 EDT*

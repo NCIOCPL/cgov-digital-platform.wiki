@@ -1,13 +1,12 @@
 # Cancer Type Homepage Bundle
 
-[Back to entity type](cm_doc_content_entity_node.md)
+[Back to entity type](cm_doc_content_entity_node)
 
 ## Basic Information
 
 * **Bundle ID:** `cgov_cthp`
 * **Label:** Cancer Type Homepage
 * **Description:** No description available
-* **Workflow:** [Editorial Workflow](cm_doc_workflow_editorial_workflow.md) (content_moderation, 7 states)
 
 ## Fields
 
@@ -33,7 +32,7 @@
   * **Description:** Select the Cancer Type Home Page to which the current page should toggle.
   * **Required:** No
   * **Allowed node Types:**
-    * [cgov_cthp](cm_doc_entity_node_cgov_cthp.md)
+    * [cgov_cthp](cm_doc_entity_node_cgov_cthp)
   * **Cardinality:** 1
   * **Translatable:** Yes
 
@@ -59,14 +58,14 @@
   * **Description:** No description
   * **Required:** No
   * **Allowed Paragraph Types:**
-    * [cgov_cthp_block_card](cm_doc_entity_paragraph_cgov_cthp_block_card.md)
-    * [cgov_cthp_feature_card_external](cm_doc_entity_paragraph_cgov_cthp_feature_card_external.md)
-    * [cgov_cthp_feature_card_internal](cm_doc_entity_paragraph_cgov_cthp_feature_card_internal.md)
-    * [cgov_cthp_guide_card](cm_doc_entity_paragraph_cgov_cthp_guide_card.md)
-    * [cgov_cthp_overview_card](cm_doc_entity_paragraph_cgov_cthp_overview_card.md)
-    * [cgov_cthp_raw_html_card](cm_doc_entity_paragraph_cgov_cthp_raw_html_card.md)
-    * [cgov_cthp_research_card](cm_doc_entity_paragraph_cgov_cthp_research_card.md)
-    * [cgov_cthp_video_card](cm_doc_entity_paragraph_cgov_cthp_video_card.md)
+    * [cgov_cthp_block_card](cm_doc_entity_paragraph_cgov_cthp_block_card)
+    * [cgov_cthp_feature_card_external](cm_doc_entity_paragraph_cgov_cthp_feature_card_external)
+    * [cgov_cthp_feature_card_internal](cm_doc_entity_paragraph_cgov_cthp_feature_card_internal)
+    * [cgov_cthp_guide_card](cm_doc_entity_paragraph_cgov_cthp_guide_card)
+    * [cgov_cthp_overview_card](cm_doc_entity_paragraph_cgov_cthp_overview_card)
+    * [cgov_cthp_raw_html_card](cm_doc_entity_paragraph_cgov_cthp_raw_html_card)
+    * [cgov_cthp_research_card](cm_doc_entity_paragraph_cgov_cthp_research_card)
+    * [cgov_cthp_video_card](cm_doc_entity_paragraph_cgov_cthp_video_card)
   * **Cardinality:** Unlimited
   * **Translatable:** Yes
 
@@ -84,7 +83,7 @@
   * **Description:** Overrides Lead Image for promotional use cases (lists, cards, social media sharing)
   * **Required:** No
   * **Allowed media Types:**
-    * [cgov_image](cm_doc_entity_media_cgov_image.md)
+    * [cgov_image](cm_doc_entity_media_cgov_image)
   * **Cardinality:** 1
   * **Translatable:** Yes
 
@@ -134,7 +133,7 @@
   * **Description:** The section of the site in which this content should live. This will inform the URL.
   * **Required:** Yes
   * **Allowed taxonomy_term Types:**
-    * [cgov_site_sections](cm_doc_entity_taxonomy_term_cgov_site_sections.md)
+    * [cgov_site_sections](cm_doc_entity_taxonomy_term_cgov_site_sections)
   * **Cardinality:** 1
   * **Translatable:** Yes
 
@@ -142,4 +141,4 @@
 
 ---
 
-*Generated on: 2025-07-10 09:37:38 EDT*
+*Generated on: 2025-07-10 10:02:40 EDT*

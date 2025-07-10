@@ -1,13 +1,12 @@
 # Mini Landing Page Bundle
 
-[Back to entity type](cm_doc_content_entity_node.md)
+[Back to entity type](cm_doc_content_entity_node)
 
 ## Basic Information
 
 * **Bundle ID:** `cgov_mini_landing`
 * **Label:** Mini Landing Page
 * **Description:** No description available
-* **Workflow:** [Editorial Workflow](cm_doc_workflow_editorial_workflow.md) (content_moderation, 7 states)
 
 ## Fields
 
@@ -89,7 +88,7 @@
   * **Description:** Used for lists, cards, and social media sharing.
   * **Required:** No
   * **Allowed media Types:**
-    * [cgov_image](cm_doc_entity_media_cgov_image.md)
+    * [cgov_image](cm_doc_entity_media_cgov_image)
   * **Cardinality:** 1
   * **Translatable:** Yes
 
@@ -99,21 +98,21 @@
   * **Description:** Contents of the Landing Page.
   * **Required:** No
   * **Allowed Paragraph Types:**
-    * [cgov_content_block](cm_doc_entity_paragraph_cgov_content_block.md)
-    * [cgov_two_item_feature_row](cm_doc_entity_paragraph_cgov_two_item_feature_row.md)
-    * [cgov_list](cm_doc_entity_paragraph_cgov_list.md)
-    * [cgov_card_borderless](cm_doc_entity_paragraph_cgov_card_borderless.md)
-    * [cgov_card_raw_html](cm_doc_entity_paragraph_cgov_card_raw_html.md)
-    * [cgov_dynamic_list](cm_doc_entity_paragraph_cgov_dynamic_list.md)
-    * [ncids_slim_hero](cm_doc_entity_paragraph_ncids_slim_hero.md)
-    * [ncids_3_feature_row_opt_head](cm_doc_entity_paragraph_ncids_3_feature_row_opt_head.md)
-    * [ncids_content_block](cm_doc_entity_paragraph_ncids_content_block.md)
-    * [ncids_dynamic_list](cm_doc_entity_paragraph_ncids_dynamic_list.md)
-    * [ncids_flag_card_group](cm_doc_entity_paragraph_ncids_flag_card_group.md)
-    * [ncids_mlp_two_column_layout](cm_doc_entity_paragraph_ncids_mlp_two_column_layout.md)
-    * [ncids_summary_box](cm_doc_entity_paragraph_ncids_summary_box.md)
-    * [ncids_imageless_card_group](cm_doc_entity_paragraph_ncids_imageless_card_group.md)
-    * [ncids_wide_guide_card](cm_doc_entity_paragraph_ncids_wide_guide_card.md)
+    * [cgov_content_block](cm_doc_entity_paragraph_cgov_content_block)
+    * [cgov_two_item_feature_row](cm_doc_entity_paragraph_cgov_two_item_feature_row)
+    * [cgov_list](cm_doc_entity_paragraph_cgov_list)
+    * [cgov_card_borderless](cm_doc_entity_paragraph_cgov_card_borderless)
+    * [cgov_card_raw_html](cm_doc_entity_paragraph_cgov_card_raw_html)
+    * [cgov_dynamic_list](cm_doc_entity_paragraph_cgov_dynamic_list)
+    * [ncids_slim_hero](cm_doc_entity_paragraph_ncids_slim_hero)
+    * [ncids_3_feature_row_opt_head](cm_doc_entity_paragraph_ncids_3_feature_row_opt_head)
+    * [ncids_content_block](cm_doc_entity_paragraph_ncids_content_block)
+    * [ncids_dynamic_list](cm_doc_entity_paragraph_ncids_dynamic_list)
+    * [ncids_flag_card_group](cm_doc_entity_paragraph_ncids_flag_card_group)
+    * [ncids_mlp_two_column_layout](cm_doc_entity_paragraph_ncids_mlp_two_column_layout)
+    * [ncids_summary_box](cm_doc_entity_paragraph_ncids_summary_box)
+    * [ncids_imageless_card_group](cm_doc_entity_paragraph_ncids_imageless_card_group)
+    * [ncids_wide_guide_card](cm_doc_entity_paragraph_ncids_wide_guide_card)
   * **Cardinality:** Unlimited
   * **Translatable:** Yes
 
@@ -171,7 +170,7 @@
   * **Description:** The section of the site in which this content should live. This will inform the URL.
   * **Required:** Yes
   * **Allowed taxonomy_term Types:**
-    * [cgov_site_sections](cm_doc_entity_taxonomy_term_cgov_site_sections.md)
+    * [cgov_site_sections](cm_doc_entity_taxonomy_term_cgov_site_sections)
   * **Cardinality:** 1
   * **Translatable:** Yes
 
@@ -179,4 +178,4 @@
 
 ---
 
-*Generated on: 2025-07-10 09:37:38 EDT*
+*Generated on: 2025-07-10 10:02:40 EDT*

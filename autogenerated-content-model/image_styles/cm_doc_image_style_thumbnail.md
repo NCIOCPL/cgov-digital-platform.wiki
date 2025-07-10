@@ -1,6 +1,6 @@
 # Thumbnail (100×100) Image Style
 
-[Back to index](cm_doc_image_styles_index.md)
+[Back to index](cm_doc_image_styles_index)
 
 * **ID:** thumbnail
 * **Effects Count:** 1
@@ -26,4 +26,4 @@ array (
 
 ---
 
-*Generated on: 2025-07-10 09:37:38 EDT*
+*Generated on: 2025-07-10 10:02:40 EDT*

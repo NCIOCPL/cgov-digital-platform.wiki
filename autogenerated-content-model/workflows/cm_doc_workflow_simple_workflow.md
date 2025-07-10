@@ -1,6 +1,6 @@
 # Simple Workflow Workflow
 
-[Back to index](cm_doc_workflows_index.md)
+[Back to index](cm_doc_workflows_index)
 
 * **ID:** simple_workflow
 * **Type:** content_moderation
@@ -46,14 +46,14 @@ stateDiagram-v2
 
 | Entity Type | Bundle |
 |------------|--------|
-| block_content | [cgov_external_link_block](../content_entities/bundles/block_content/cgov_external_link_block.md) |
-| block_content | [cgov_image_carousel](../content_entities/bundles/block_content/cgov_image_carousel.md) |
-| block_content | [cgov_video_carousel](../content_entities/bundles/block_content/cgov_video_carousel.md) |
-| block_content | [content_block](../content_entities/bundles/block_content/content_block.md) |
-| block_content | [ncids_mega_menu_content](../content_entities/bundles/block_content/ncids_mega_menu_content.md) |
-| block_content | [raw_html_block](../content_entities/bundles/block_content/raw_html_block.md) |
-| media | [cgov_contextual_image](../content_entities/bundles/media/cgov_contextual_image.md) |
-| media | [cgov_image](../content_entities/bundles/media/cgov_image.md) |
+| block_content | [cgov_external_link_block](cm_doc_entity_block_content_cgov_external_link_block) |
+| block_content | [cgov_image_carousel](cm_doc_entity_block_content_cgov_image_carousel) |
+| block_content | [cgov_video_carousel](cm_doc_entity_block_content_cgov_video_carousel) |
+| block_content | [content_block](cm_doc_entity_block_content_content_block) |
+| block_content | [ncids_mega_menu_content](cm_doc_entity_block_content_ncids_mega_menu_content) |
+| block_content | [raw_html_block](cm_doc_entity_block_content_raw_html_block) |
+| media | [cgov_contextual_image](cm_doc_entity_media_cgov_contextual_image) |
+| media | [cgov_image](cm_doc_entity_media_cgov_image) |
 
 ## Transitions
 
@@ -74,4 +74,4 @@ stateDiagram-v2
 
 ---
 
-*Generated on: 2025-07-10 09:37:38 EDT*
+*Generated on: 2025-07-10 10:02:40 EDT*

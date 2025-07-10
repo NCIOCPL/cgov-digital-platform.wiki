@@ -1,13 +1,12 @@
 # Contextual Image Bundle
 
-[Back to entity type](cm_doc_content_entity_media.md)
+[Back to entity type](cm_doc_content_entity_media)
 
 ## Basic Information
 
 * **Bundle ID:** `cgov_contextual_image`
 * **Label:** Contextual Image
 * **Description:** No description available
-* **Workflow:** [Simple Workflow](cm_doc_workflow_simple_workflow.md) (content_moderation, 2 states)
 
 ## Fields
 
@@ -79,4 +78,4 @@
 
 ---
 
-*Generated on: 2025-07-10 09:37:38 EDT*
+*Generated on: 2025-07-10 10:02:40 EDT*

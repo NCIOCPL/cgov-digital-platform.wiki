@@ -1,13 +1,12 @@
 # Home and Landing Bundle
 
-[Back to entity type](cm_doc_content_entity_node.md)
+[Back to entity type](cm_doc_content_entity_node)
 
 ## Basic Information
 
 * **Bundle ID:** `cgov_home_landing`
 * **Label:** Home and Landing
 * **Description:** No description available
-* **Workflow:** [Editorial Workflow](cm_doc_workflow_editorial_workflow.md) (content_moderation, 7 states)
 
 ## Fields
 
@@ -90,7 +89,7 @@
 
   * **Required:** No
   * **Allowed Paragraph Types:**
-    * [cgov_hero_banner](cm_doc_entity_paragraph_cgov_hero_banner.md)
+    * [cgov_hero_banner](cm_doc_entity_paragraph_cgov_hero_banner)
   * **Cardinality:** 1
   * **Translatable:** Yes
 
@@ -100,7 +99,7 @@
   * **Description:** Used for lists, cards, and social media sharing.
   * **Required:** No
   * **Allowed media Types:**
-    * [cgov_image](cm_doc_entity_media_cgov_image.md)
+    * [cgov_image](cm_doc_entity_media_cgov_image)
   * **Cardinality:** 1
   * **Translatable:** Yes
 
@@ -110,26 +109,26 @@
   * **Description:** Contents of the Landing Page.
   * **Required:** No
   * **Allowed Paragraph Types:**
-    * [cgov_primary_feature_row](cm_doc_entity_paragraph_cgov_primary_feature_row.md)
-    * [cgov_guide_row](cm_doc_entity_paragraph_cgov_guide_row.md)
-    * [cgov_secondary_feature_row](cm_doc_entity_paragraph_cgov_secondary_feature_row.md)
-    * [cgov_multimedia_row](cm_doc_entity_paragraph_cgov_multimedia_row.md)
-    * [cgov_list](cm_doc_entity_paragraph_cgov_list.md)
-    * [cgov_column_one](cm_doc_entity_paragraph_cgov_column_one.md)
-    * [cgov_column_two](cm_doc_entity_paragraph_cgov_column_two.md)
-    * [cgov_card_raw_html](cm_doc_entity_paragraph_cgov_card_raw_html.md)
-    * [cgov_content_block](cm_doc_entity_paragraph_cgov_content_block.md)
-    * [cgov_card_borderless](cm_doc_entity_paragraph_cgov_card_borderless.md)
-    * [cgov_title_first_feature_card_ro](cm_doc_entity_paragraph_cgov_title_first_feature_card_ro.md)
-    * [ncids_2_guide_card_row](cm_doc_entity_paragraph_ncids_2_guide_card_row.md)
-    * [ncids_3_feature_card_row](cm_doc_entity_paragraph_ncids_3_feature_card_row.md)
-    * [ncids_3_guide_card_row](cm_doc_entity_paragraph_ncids_3_guide_card_row.md)
-    * [ncids_inline_video](cm_doc_entity_paragraph_ncids_inline_video.md)
-    * [ncids_promo_block_external](cm_doc_entity_paragraph_ncids_promo_block_external.md)
-    * [ncids_promo_block_internal](cm_doc_entity_paragraph_ncids_promo_block_internal.md)
-    * [ncids_call_to_action_strip](cm_doc_entity_paragraph_ncids_call_to_action_strip.md)
-    * [ncids_two_column_container](cm_doc_entity_paragraph_ncids_two_column_container.md)
-    * [ncids_hero](cm_doc_entity_paragraph_ncids_hero.md)
+    * [cgov_primary_feature_row](cm_doc_entity_paragraph_cgov_primary_feature_row)
+    * [cgov_guide_row](cm_doc_entity_paragraph_cgov_guide_row)
+    * [cgov_secondary_feature_row](cm_doc_entity_paragraph_cgov_secondary_feature_row)
+    * [cgov_multimedia_row](cm_doc_entity_paragraph_cgov_multimedia_row)
+    * [cgov_list](cm_doc_entity_paragraph_cgov_list)
+    * [cgov_column_one](cm_doc_entity_paragraph_cgov_column_one)
+    * [cgov_column_two](cm_doc_entity_paragraph_cgov_column_two)
+    * [cgov_card_raw_html](cm_doc_entity_paragraph_cgov_card_raw_html)
+    * [cgov_content_block](cm_doc_entity_paragraph_cgov_content_block)
+    * [cgov_card_borderless](cm_doc_entity_paragraph_cgov_card_borderless)
+    * [cgov_title_first_feature_card_ro](cm_doc_entity_paragraph_cgov_title_first_feature_card_ro)
+    * [ncids_2_guide_card_row](cm_doc_entity_paragraph_ncids_2_guide_card_row)
+    * [ncids_3_feature_card_row](cm_doc_entity_paragraph_ncids_3_feature_card_row)
+    * [ncids_3_guide_card_row](cm_doc_entity_paragraph_ncids_3_guide_card_row)
+    * [ncids_inline_video](cm_doc_entity_paragraph_ncids_inline_video)
+    * [ncids_promo_block_external](cm_doc_entity_paragraph_ncids_promo_block_external)
+    * [ncids_promo_block_internal](cm_doc_entity_paragraph_ncids_promo_block_internal)
+    * [ncids_call_to_action_strip](cm_doc_entity_paragraph_ncids_call_to_action_strip)
+    * [ncids_two_column_container](cm_doc_entity_paragraph_ncids_two_column_container)
+    * [ncids_hero](cm_doc_entity_paragraph_ncids_hero)
   * **Cardinality:** Unlimited
   * **Translatable:** Yes
 
@@ -195,7 +194,7 @@
   * **Description:** The section of the site in which this content should live. This will inform the URL.
   * **Required:** Yes
   * **Allowed taxonomy_term Types:**
-    * [cgov_site_sections](cm_doc_entity_taxonomy_term_cgov_site_sections.md)
+    * [cgov_site_sections](cm_doc_entity_taxonomy_term_cgov_site_sections)
   * **Cardinality:** 1
   * **Translatable:** Yes
 
@@ -203,4 +202,4 @@
 
 ---
 
-*Generated on: 2025-07-10 09:37:38 EDT*
+*Generated on: 2025-07-10 10:02:40 EDT*

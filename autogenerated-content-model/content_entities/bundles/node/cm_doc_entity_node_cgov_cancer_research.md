@@ -1,13 +1,12 @@
 # Cancer Research List Page Bundle
 
-[Back to entity type](cm_doc_content_entity_node.md)
+[Back to entity type](cm_doc_content_entity_node)
 
 ## Basic Information
 
 * **Bundle ID:** `cgov_cancer_research`
 * **Label:** Cancer Research List Page
 * **Description:** No description available
-* **Workflow:** [Editorial Workflow](cm_doc_workflow_editorial_workflow.md) (content_moderation, 7 states)
 
 ## Fields
 
@@ -89,7 +88,7 @@
   * **Description:** Overrides Lead Image for promotional use cases (lists, cards, social media sharing)
   * **Required:** No
   * **Allowed media Types:**
-    * [cgov_image](cm_doc_entity_media_cgov_image.md)
+    * [cgov_image](cm_doc_entity_media_cgov_image)
   * **Cardinality:** 1
   * **Translatable:** Yes
 
@@ -139,9 +138,9 @@
   * **Description:** No description
   * **Required:** No
   * **Allowed Paragraph Types:**
-    * [cgov_internal_link](cm_doc_entity_paragraph_cgov_internal_link.md)
-    * [cgov_external_link](cm_doc_entity_paragraph_cgov_external_link.md)
-    * [cgov_media_link](cm_doc_entity_paragraph_cgov_media_link.md)
+    * [cgov_internal_link](cm_doc_entity_paragraph_cgov_internal_link)
+    * [cgov_external_link](cm_doc_entity_paragraph_cgov_external_link)
+    * [cgov_media_link](cm_doc_entity_paragraph_cgov_media_link)
   * **Cardinality:** Unlimited
   * **Translatable:** Yes
 
@@ -151,7 +150,7 @@
   * **Description:** The section of the site in which this content should live. 
   * **Required:** Yes
   * **Allowed taxonomy_term Types:**
-    * [cgov_site_sections](cm_doc_entity_taxonomy_term_cgov_site_sections.md)
+    * [cgov_site_sections](cm_doc_entity_taxonomy_term_cgov_site_sections)
   * **Cardinality:** 1
   * **Translatable:** Yes
 
@@ -159,4 +158,4 @@
 
 ---
 
-*Generated on: 2025-07-10 09:37:38 EDT*
+*Generated on: 2025-07-10 10:02:40 EDT*

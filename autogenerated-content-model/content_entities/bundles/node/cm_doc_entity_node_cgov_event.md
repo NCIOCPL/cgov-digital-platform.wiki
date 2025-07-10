@@ -1,13 +1,12 @@
 # Event Bundle
 
-[Back to entity type](cm_doc_content_entity_node.md)
+[Back to entity type](cm_doc_content_entity_node)
 
 ## Basic Information
 
 * **Bundle ID:** `cgov_event`
 * **Label:** Event
 * **Description:** No description available
-* **Workflow:** [Editorial Workflow](cm_doc_workflow_editorial_workflow.md) (content_moderation, 7 states)
 
 ## Fields
 
@@ -73,7 +72,7 @@
   * **Description:** Select the event group for which your event is associated.
   * **Required:** Yes
   * **Allowed taxonomy_term Types:**
-    * [cgov_event_group](cm_doc_entity_taxonomy_term_cgov_event_group.md)
+    * [cgov_event_group](cm_doc_entity_taxonomy_term_cgov_event_group)
   * **Cardinality:** 1
   * **Translatable:** Yes
 
@@ -83,7 +82,7 @@
   * **Description:** Begin typing event series and if applicable, select series from autosuggest dropdown.
   * **Required:** No
   * **Allowed taxonomy_term Types:**
-    * [cgov_event_series](cm_doc_entity_taxonomy_term_cgov_event_series.md)
+    * [cgov_event_series](cm_doc_entity_taxonomy_term_cgov_event_series)
   * **Cardinality:** 1
   * **Translatable:** Yes
 
@@ -109,7 +108,7 @@
   * **Description:** Displays in top right position on the page. Used for lists, cards, and social media sharing, unless Promotional Image is selected.
   * **Required:** No
   * **Allowed media Types:**
-    * [cgov_image](cm_doc_entity_media_cgov_image.md)
+    * [cgov_image](cm_doc_entity_media_cgov_image)
   * **Cardinality:** 1
   * **Translatable:** Yes
 
@@ -119,7 +118,7 @@
   * **Description:** Overrides Lead Image for promotional use cases (lists, cards, social media sharing)
   * **Required:** No
   * **Allowed media Types:**
-    * [cgov_image](cm_doc_entity_media_cgov_image.md)
+    * [cgov_image](cm_doc_entity_media_cgov_image)
   * **Cardinality:** 1
   * **Translatable:** Yes
 
@@ -161,9 +160,9 @@
   * **Description:** No description
   * **Required:** No
   * **Allowed Paragraph Types:**
-    * [cgov_external_link](cm_doc_entity_paragraph_cgov_external_link.md)
-    * [cgov_internal_link](cm_doc_entity_paragraph_cgov_internal_link.md)
-    * [cgov_media_link](cm_doc_entity_paragraph_cgov_media_link.md)
+    * [cgov_external_link](cm_doc_entity_paragraph_cgov_external_link)
+    * [cgov_internal_link](cm_doc_entity_paragraph_cgov_internal_link)
+    * [cgov_media_link](cm_doc_entity_paragraph_cgov_media_link)
   * **Cardinality:** Unlimited
   * **Translatable:** Yes
 
@@ -189,7 +188,7 @@
   * **Description:** The section of the site in which this content should live. This will inform the URL.
   * **Required:** Yes
   * **Allowed taxonomy_term Types:**
-    * [cgov_site_sections](cm_doc_entity_taxonomy_term_cgov_site_sections.md)
+    * [cgov_site_sections](cm_doc_entity_taxonomy_term_cgov_site_sections)
   * **Cardinality:** 1
   * **Translatable:** Yes
 
@@ -199,7 +198,7 @@
   * **Description:** Begin typing location of event and if applicable, select venue from autosuggest dropdown.
   * **Required:** No
   * **Allowed taxonomy_term Types:**
-    * [cgov_event_venues](cm_doc_entity_taxonomy_term_cgov_event_venues.md)
+    * [cgov_event_venues](cm_doc_entity_taxonomy_term_cgov_event_venues)
   * **Cardinality:** 1
   * **Translatable:** Yes
 
@@ -207,4 +206,4 @@
 
 ---
 
-*Generated on: 2025-07-10 09:37:38 EDT*
+*Generated on: 2025-07-10 10:02:40 EDT*

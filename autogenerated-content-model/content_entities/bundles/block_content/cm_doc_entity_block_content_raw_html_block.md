@@ -1,13 +1,12 @@
 # Raw HTML Block Bundle
 
-[Back to entity type](cm_doc_content_entity_block_content.md)
+[Back to entity type](cm_doc_content_entity_block_content)
 
 ## Basic Information
 
 * **Bundle ID:** `raw_html_block`
 * **Label:** Raw HTML Block
 * **Description:** No description available
-* **Workflow:** [Simple Workflow](cm_doc_workflow_simple_workflow.md) (content_moderation, 2 states)
 
 ## Fields
 
@@ -39,4 +38,4 @@
 
 ---
 
-*Generated on: 2025-07-10 09:37:38 EDT*
+*Generated on: 2025-07-10 10:02:40 EDT*

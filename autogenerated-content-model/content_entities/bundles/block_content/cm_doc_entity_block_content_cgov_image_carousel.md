@@ -1,13 +1,12 @@
 # Image Carousel Bundle
 
-[Back to entity type](cm_doc_content_entity_block_content.md)
+[Back to entity type](cm_doc_content_entity_block_content)
 
 ## Basic Information
 
 * **Bundle ID:** `cgov_image_carousel`
 * **Label:** Image Carousel
 * **Description:** No description available
-* **Workflow:** [Simple Workflow](cm_doc_workflow_simple_workflow.md) (content_moderation, 2 states)
 
 ## Fields
 
@@ -34,8 +33,8 @@
 
   * **Required:** Yes
   * **Allowed media Types:**
-    * [cgov_contextual_image](cm_doc_entity_media_cgov_contextual_image.md)
-    * [cgov_image](cm_doc_entity_media_cgov_image.md)
+    * [cgov_contextual_image](cm_doc_entity_media_cgov_contextual_image)
+    * [cgov_image](cm_doc_entity_media_cgov_image)
   * **Cardinality:** Unlimited
   * **Translatable:** Yes
 
@@ -51,4 +50,4 @@
 
 ---
 
-*Generated on: 2025-07-10 09:37:38 EDT*
+*Generated on: 2025-07-10 10:02:40 EDT*

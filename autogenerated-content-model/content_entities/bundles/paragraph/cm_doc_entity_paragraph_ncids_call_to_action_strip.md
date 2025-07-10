@@ -1,6 +1,6 @@
 # NCIDS Call to Action Strip Bundle
 
-[Back to entity type](cm_doc_content_entity_paragraph.md)
+[Back to entity type](cm_doc_content_entity_paragraph)
 
 ## Basic Information
 
@@ -48,8 +48,8 @@
   * **Description:** No description
   * **Required:** Yes
   * **Allowed Paragraph Types:**
-    * [ncids_link_button_internal](cm_doc_entity_paragraph_ncids_link_button_internal.md)
-    * [ncids_link_button_external](cm_doc_entity_paragraph_ncids_link_button_external.md)
+    * [ncids_link_button_internal](cm_doc_entity_paragraph_ncids_link_button_internal)
+    * [ncids_link_button_external](cm_doc_entity_paragraph_ncids_link_button_external)
   * **Cardinality:** 3
   * **Translatable:** No
 
@@ -57,4 +57,4 @@
 
 ---
 
-*Generated on: 2025-07-10 09:37:38 EDT*
+*Generated on: 2025-07-10 10:02:40 EDT*

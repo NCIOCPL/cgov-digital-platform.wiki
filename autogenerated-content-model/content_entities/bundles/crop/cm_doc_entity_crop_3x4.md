@@ -1,6 +1,6 @@
 # 3x4 Bundle
 
-[Back to entity type](cm_doc_content_entity_crop.md)
+[Back to entity type](cm_doc_content_entity_crop)
 
 ## Basic Information
 
@@ -70,4 +70,4 @@
 
 ---
 
-*Generated on: 2025-07-10 09:37:38 EDT*
+*Generated on: 2025-07-10 10:02:40 EDT*

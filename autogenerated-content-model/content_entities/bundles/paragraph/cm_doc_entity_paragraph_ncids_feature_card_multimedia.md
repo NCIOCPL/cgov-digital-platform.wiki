@@ -1,6 +1,6 @@
 # NCIDS Card Multimedia Bundle
 
-[Back to entity type](cm_doc_content_entity_paragraph.md)
+[Back to entity type](cm_doc_content_entity_paragraph)
 
 ## Basic Information
 
@@ -48,8 +48,8 @@
   * **Description:** No description
   * **Required:** Yes
   * **Allowed media Types:**
-    * [cgov_file](cm_doc_entity_media_cgov_file.md)
-    * [cgov_infographic](cm_doc_entity_media_cgov_infographic.md)
+    * [cgov_file](cm_doc_entity_media_cgov_file)
+    * [cgov_infographic](cm_doc_entity_media_cgov_infographic)
   * **Cardinality:** 1
   * **Translatable:** No
 
@@ -83,4 +83,4 @@
 
 ---
 
-*Generated on: 2025-07-10 09:37:38 EDT*
+*Generated on: 2025-07-10 10:02:40 EDT*

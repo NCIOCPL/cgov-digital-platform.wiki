@@ -1,6 +1,6 @@
 # NCIDS Optional Heading 3 Feature Card Row Bundle
 
-[Back to entity type](cm_doc_content_entity_paragraph.md)
+[Back to entity type](cm_doc_content_entity_paragraph)
 
 ## Basic Information
 
@@ -64,10 +64,10 @@
   * **Description:** No description
   * **Required:** No
   * **Allowed Paragraph Types:**
-    * [ncids_feature_card_internal](cm_doc_entity_paragraph_ncids_feature_card_internal.md)
-    * [ncids_feature_card_external](cm_doc_entity_paragraph_ncids_feature_card_external.md)
-    * [ncids_feature_card_multimedia](cm_doc_entity_paragraph_ncids_feature_card_multimedia.md)
-    * [cgov_card_raw_html](cm_doc_entity_paragraph_cgov_card_raw_html.md)
+    * [ncids_feature_card_internal](cm_doc_entity_paragraph_ncids_feature_card_internal)
+    * [ncids_feature_card_external](cm_doc_entity_paragraph_ncids_feature_card_external)
+    * [ncids_feature_card_multimedia](cm_doc_entity_paragraph_ncids_feature_card_multimedia)
+    * [cgov_card_raw_html](cm_doc_entity_paragraph_cgov_card_raw_html)
   * **Cardinality:** 3
   * **Translatable:** No
 
@@ -75,4 +75,4 @@
 
 ---
 
-*Generated on: 2025-07-10 09:37:38 EDT*
+*Generated on: 2025-07-10 10:02:40 EDT*

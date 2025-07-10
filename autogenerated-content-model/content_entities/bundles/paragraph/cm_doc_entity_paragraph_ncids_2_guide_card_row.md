@@ -1,6 +1,6 @@
 # NCIDS 2 Guide Card Row Bundle
 
-[Back to entity type](cm_doc_content_entity_paragraph.md)
+[Back to entity type](cm_doc_content_entity_paragraph)
 
 ## Basic Information
 
@@ -48,8 +48,8 @@
   * **Description:** No description
   * **Required:** No
   * **Allowed Paragraph Types:**
-    * [ncids_guide_card_img_desc](cm_doc_entity_paragraph_ncids_guide_card_img_desc.md)
-    * [cgov_card_raw_html](cm_doc_entity_paragraph_cgov_card_raw_html.md)
+    * [ncids_guide_card_img_desc](cm_doc_entity_paragraph_ncids_guide_card_img_desc)
+    * [cgov_card_raw_html](cm_doc_entity_paragraph_cgov_card_raw_html)
   * **Cardinality:** 2
   * **Translatable:** No
 
@@ -57,4 +57,4 @@
 
 ---
 
-*Generated on: 2025-07-10 09:37:38 EDT*
+*Generated on: 2025-07-10 10:02:40 EDT*

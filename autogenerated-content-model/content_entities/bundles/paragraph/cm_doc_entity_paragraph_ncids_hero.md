@@ -1,6 +1,6 @@
 # NCIDS Hero Bundle
 
-[Back to entity type](cm_doc_content_entity_paragraph.md)
+[Back to entity type](cm_doc_content_entity_paragraph)
 
 ## Basic Information
 
@@ -48,8 +48,8 @@
   * **Description:** Use when there is a need to display multiple CTAs at the top of the page. Must display minimum of 2 and no more than 3.
   * **Required:** No
   * **Allowed Paragraph Types:**
-    * [ncids_link_button_internal](cm_doc_entity_paragraph_ncids_link_button_internal.md)
-    * [ncids_link_button_external](cm_doc_entity_paragraph_ncids_link_button_external.md)
+    * [ncids_link_button_internal](cm_doc_entity_paragraph_ncids_link_button_internal)
+    * [ncids_link_button_external](cm_doc_entity_paragraph_ncids_link_button_external)
   * **Cardinality:** 3
   * **Translatable:** No
 
@@ -67,8 +67,8 @@
   * **Description:** Use when there's a primary call to action (CTA), or most important "next step" for users to take from the home or landing page.
   * **Required:** No
   * **Allowed Paragraph Types:**
-    * [ncids_link_button_internal](cm_doc_entity_paragraph_ncids_link_button_internal.md)
-    * [ncids_link_button_external](cm_doc_entity_paragraph_ncids_link_button_external.md)
+    * [ncids_link_button_internal](cm_doc_entity_paragraph_ncids_link_button_internal)
+    * [ncids_link_button_external](cm_doc_entity_paragraph_ncids_link_button_external)
   * **Cardinality:** 1
   * **Translatable:** No
 
@@ -132,4 +132,4 @@
 
 ---
 
-*Generated on: 2025-07-10 09:37:38 EDT*
+*Generated on: 2025-07-10 10:02:40 EDT*

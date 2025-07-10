@@ -1,6 +1,6 @@
 # Blog Topics Bundle
 
-[Back to entity type](cm_doc_content_entity_taxonomy_term.md)
+[Back to entity type](cm_doc_content_entity_taxonomy_term)
 
 ## Basic Information
 
@@ -40,7 +40,7 @@
   * **Description:** The parents of this term.
   * **Required:** No
   * **Allowed taxonomy_term Types:**
-    * [cgov_blog_topics](cm_doc_entity_taxonomy_term_cgov_blog_topics.md)
+    * [cgov_blog_topics](cm_doc_entity_taxonomy_term_cgov_blog_topics)
   * **Cardinality:** Unlimited
   * **Translatable:** No
 
@@ -50,7 +50,7 @@
   * **Description:** No description
   * **Required:** Yes
   * **Allowed node Types:**
-    * [cgov_blog_series](cm_doc_entity_node_cgov_blog_series.md)
+    * [cgov_blog_series](cm_doc_entity_node_cgov_blog_series)
   * **Cardinality:** 1
   * **Translatable:** Yes
 
@@ -66,4 +66,4 @@
 
 ---
 
-*Generated on: 2025-07-10 09:37:38 EDT*
+*Generated on: 2025-07-10 10:02:40 EDT*

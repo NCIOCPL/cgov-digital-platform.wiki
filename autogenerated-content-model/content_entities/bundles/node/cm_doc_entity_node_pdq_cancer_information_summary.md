@@ -1,13 +1,12 @@
 # PDQ Cancer Information Summary Bundle
 
-[Back to entity type](cm_doc_content_entity_node.md)
+[Back to entity type](cm_doc_content_entity_node)
 
 ## Basic Information
 
 * **Bundle ID:** `pdq_cancer_information_summary`
 * **Label:** PDQ Cancer Information Summary
 * **Description:** No description available
-* **Workflow:** [PDQ Workflow](cm_doc_workflow_pdq_workflow.md) (content_moderation, 2 states)
 
 ## Fields
 
@@ -145,7 +144,7 @@
   * **Description:** No description
   * **Required:** No
   * **Allowed Paragraph Types:**
-    * [pdq_summary_section](cm_doc_entity_paragraph_pdq_summary_section.md)
+    * [pdq_summary_section](cm_doc_entity_paragraph_pdq_summary_section)
   * **Cardinality:** Unlimited
   * **Translatable:** Yes
 
@@ -153,4 +152,4 @@
 
 ---
 
-*Generated on: 2025-07-10 09:37:38 EDT*
+*Generated on: 2025-07-10 10:02:40 EDT*

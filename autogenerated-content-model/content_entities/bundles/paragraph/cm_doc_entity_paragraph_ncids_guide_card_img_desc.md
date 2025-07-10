@@ -1,6 +1,6 @@
 # NCIDS Guide Card with Image and Description Bundle
 
-[Back to entity type](cm_doc_content_entity_paragraph.md)
+[Back to entity type](cm_doc_content_entity_paragraph)
 
 ## Basic Information
 
@@ -72,8 +72,8 @@
   * **Description:** The link buttons to display. Minimum of two, maximum of 6.
   * **Required:** Yes
   * **Allowed Paragraph Types:**
-    * [ncids_link_button_external](cm_doc_entity_paragraph_ncids_link_button_external.md)
-    * [ncids_link_button_internal](cm_doc_entity_paragraph_ncids_link_button_internal.md)
+    * [ncids_link_button_external](cm_doc_entity_paragraph_ncids_link_button_external)
+    * [ncids_link_button_internal](cm_doc_entity_paragraph_ncids_link_button_internal)
   * **Cardinality:** 6
   * **Translatable:** No
 
@@ -81,4 +81,4 @@
 
 ---
 
-*Generated on: 2025-07-10 09:37:38 EDT*
+*Generated on: 2025-07-10 10:02:40 EDT*

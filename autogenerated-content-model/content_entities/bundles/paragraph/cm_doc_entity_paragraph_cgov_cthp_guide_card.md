@@ -1,6 +1,6 @@
 # CTHP Guide Card Bundle
 
-[Back to entity type](cm_doc_content_entity_paragraph.md)
+[Back to entity type](cm_doc_content_entity_paragraph)
 
 ## Basic Information
 
@@ -72,7 +72,7 @@
   * **Description:** No description
   * **Required:** No
   * **Allowed node Types:**
-    * [pdq_cancer_information_summary](cm_doc_entity_node_pdq_cancer_information_summary.md)
+    * [pdq_cancer_information_summary](cm_doc_entity_node_pdq_cancer_information_summary)
   * **Cardinality:** Unlimited
   * **Translatable:** Yes
 
@@ -90,9 +90,9 @@
   * **Description:** No description
   * **Required:** No
   * **Allowed Paragraph Types:**
-    * [cgov_internal_link](cm_doc_entity_paragraph_cgov_internal_link.md)
-    * [cgov_external_link](cm_doc_entity_paragraph_cgov_external_link.md)
-    * [cgov_media_link](cm_doc_entity_paragraph_cgov_media_link.md)
+    * [cgov_internal_link](cm_doc_entity_paragraph_cgov_internal_link)
+    * [cgov_external_link](cm_doc_entity_paragraph_cgov_external_link)
+    * [cgov_media_link](cm_doc_entity_paragraph_cgov_media_link)
   * **Cardinality:** Unlimited
   * **Translatable:** Yes
 
@@ -100,4 +100,4 @@
 
 ---
 
-*Generated on: 2025-07-10 09:37:38 EDT*
+*Generated on: 2025-07-10 10:02:40 EDT*

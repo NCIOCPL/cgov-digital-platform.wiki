@@ -1,6 +1,6 @@
 # CTHP Research Card Bundle
 
-[Back to entity type](cm_doc_content_entity_paragraph.md)
+[Back to entity type](cm_doc_content_entity_paragraph)
 
 ## Basic Information
 
@@ -64,7 +64,7 @@
   * **Description:** No description
   * **Required:** No
   * **Allowed node Types:**
-    * [cgov_cancer_research](cm_doc_entity_node_cgov_cancer_research.md)
+    * [cgov_cancer_research](cm_doc_entity_node_cgov_cancer_research)
   * **Cardinality:** 1
   * **Translatable:** Yes
 
@@ -72,4 +72,4 @@
 
 ---
 
-*Generated on: 2025-07-10 09:37:38 EDT*
+*Generated on: 2025-07-10 10:02:40 EDT*

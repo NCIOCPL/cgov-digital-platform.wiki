@@ -1,6 +1,6 @@
 # Editorial Workflow Workflow
 
-[Back to index](cm_doc_workflows_index.md)
+[Back to index](cm_doc_workflows_index)
 
 * **ID:** editorial_workflow
 * **Type:** content_moderation
@@ -63,21 +63,21 @@ stateDiagram-v2
 
 | Entity Type | Bundle |
 |------------|--------|
-| node | [cgov_application_page](../content_entities/bundles/node/cgov_application_page.md) |
-| node | [cgov_article](../content_entities/bundles/node/cgov_article.md) |
-| node | [cgov_biography](../content_entities/bundles/node/cgov_biography.md) |
-| node | [cgov_blog_post](../content_entities/bundles/node/cgov_blog_post.md) |
-| node | [cgov_blog_series](../content_entities/bundles/node/cgov_blog_series.md) |
-| node | [cgov_cancer_center](../content_entities/bundles/node/cgov_cancer_center.md) |
-| node | [cgov_cancer_research](../content_entities/bundles/node/cgov_cancer_research.md) |
-| node | [cgov_cthp](../content_entities/bundles/node/cgov_cthp.md) |
-| node | [cgov_event](../content_entities/bundles/node/cgov_event.md) |
-| node | [cgov_home_landing](../content_entities/bundles/node/cgov_home_landing.md) |
-| node | [cgov_mini_landing](../content_entities/bundles/node/cgov_mini_landing.md) |
-| node | [cgov_press_release](../content_entities/bundles/node/cgov_press_release.md) |
-| media | [cgov_file](../content_entities/bundles/media/cgov_file.md) |
-| media | [cgov_infographic](../content_entities/bundles/media/cgov_infographic.md) |
-| media | [cgov_video](../content_entities/bundles/media/cgov_video.md) |
+| node | [cgov_application_page](cm_doc_entity_node_cgov_application_page) |
+| node | [cgov_article](cm_doc_entity_node_cgov_article) |
+| node | [cgov_biography](cm_doc_entity_node_cgov_biography) |
+| node | [cgov_blog_post](cm_doc_entity_node_cgov_blog_post) |
+| node | [cgov_blog_series](cm_doc_entity_node_cgov_blog_series) |
+| node | [cgov_cancer_center](cm_doc_entity_node_cgov_cancer_center) |
+| node | [cgov_cancer_research](cm_doc_entity_node_cgov_cancer_research) |
+| node | [cgov_cthp](cm_doc_entity_node_cgov_cthp) |
+| node | [cgov_event](cm_doc_entity_node_cgov_event) |
+| node | [cgov_home_landing](cm_doc_entity_node_cgov_home_landing) |
+| node | [cgov_mini_landing](cm_doc_entity_node_cgov_mini_landing) |
+| node | [cgov_press_release](cm_doc_entity_node_cgov_press_release) |
+| media | [cgov_file](cm_doc_entity_media_cgov_file) |
+| media | [cgov_infographic](cm_doc_entity_media_cgov_infographic) |
+| media | [cgov_video](cm_doc_entity_media_cgov_video) |
 
 ## Transitions
 
@@ -120,4 +120,4 @@ stateDiagram-v2
 
 ---
 
-*Generated on: 2025-07-10 09:37:38 EDT*
+*Generated on: 2025-07-10 10:02:40 EDT*

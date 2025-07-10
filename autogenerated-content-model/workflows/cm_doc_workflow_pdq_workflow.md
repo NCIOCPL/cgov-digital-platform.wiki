@@ -1,6 +1,6 @@
 # PDQ Workflow Workflow
 
-[Back to index](cm_doc_workflows_index.md)
+[Back to index](cm_doc_workflows_index)
 
 * **ID:** pdq_workflow
 * **Type:** content_moderation
@@ -46,8 +46,8 @@ stateDiagram-v2
 
 | Entity Type | Bundle |
 |------------|--------|
-| node | [pdq_cancer_information_summary](../content_entities/bundles/node/pdq_cancer_information_summary.md) |
-| node | [pdq_drug_information_summary](../content_entities/bundles/node/pdq_drug_information_summary.md) |
+| node | [pdq_cancer_information_summary](cm_doc_entity_node_pdq_cancer_information_summary) |
+| node | [pdq_drug_information_summary](cm_doc_entity_node_pdq_drug_information_summary) |
 
 ## Transitions
 
@@ -68,4 +68,4 @@ stateDiagram-v2
 
 ---
 
-*Generated on: 2025-07-10 09:37:38 EDT*
+*Generated on: 2025-07-10 10:02:40 EDT*

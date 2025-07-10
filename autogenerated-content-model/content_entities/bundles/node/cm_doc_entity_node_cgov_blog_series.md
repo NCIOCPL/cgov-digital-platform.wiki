@@ -1,13 +1,12 @@
 # Blog Series Bundle
 
-[Back to entity type](cm_doc_content_entity_node.md)
+[Back to entity type](cm_doc_content_entity_node)
 
 ## Basic Information
 
 * **Bundle ID:** `cgov_blog_series`
 * **Label:** Blog Series
 * **Description:** No description available
-* **Workflow:** [Editorial Workflow](cm_doc_workflow_editorial_workflow.md) (content_moderation, 7 states)
 
 ## Fields
 
@@ -89,7 +88,7 @@
   * **Description:** No description
   * **Required:** No
   * **Allowed node Types:**
-    * [cgov_blog_post](cm_doc_entity_node_cgov_blog_post.md)
+    * [cgov_blog_post](cm_doc_entity_node_cgov_blog_post)
   * **Cardinality:** 3
   * **Translatable:** Yes
 
@@ -115,7 +114,7 @@
   * **Description:** Used for lists, cards, and social media sharing.
   * **Required:** No
   * **Allowed media Types:**
-    * [cgov_image](cm_doc_entity_media_cgov_image.md)
+    * [cgov_image](cm_doc_entity_media_cgov_image)
   * **Cardinality:** 1
   * **Translatable:** Yes
 
@@ -197,7 +196,7 @@
   * **Description:** Used to indicate how a page should be handled by both internal (sitewide search) and external (Google) search engines.
   * **Required:** Yes
   * **Allowed taxonomy_term Types:**
-    * [cgov_site_sections](cm_doc_entity_taxonomy_term_cgov_site_sections.md)
+    * [cgov_site_sections](cm_doc_entity_taxonomy_term_cgov_site_sections)
   * **Cardinality:** 1
   * **Translatable:** Yes
 
@@ -205,4 +204,4 @@
 
 ---
 
-*Generated on: 2025-07-10 09:37:38 EDT*
+*Generated on: 2025-07-10 10:02:40 EDT*

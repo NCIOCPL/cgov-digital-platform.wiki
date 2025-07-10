@@ -4,10 +4,10 @@ This documentation was generated automatically to provide an overview of the Dru
 
 ## Documentation Sections
 
-* [Content Entity Types](cm_doc_content_entities_index.md)
-* [Workflows](cm_doc_workflows_index.md)
-* [Image Styles](cm_doc_image_styles_index.md)
-* [Installed Modules](cm_doc_modules_index.md)
+* [Content Entity Types](cm_doc_content_entities_index)
+* [Workflows](cm_doc_workflows_index)
+* [Image Styles](cm_doc_image_styles_index)
+* [Installed Modules](cm_doc_modules_index)
 
 ## About This Documentation
 
@@ -17,4 +17,4 @@ Each section provides detailed information about the configuration and relations
 
 ---
 
-*Generated on: 2025-07-10 09:37:38 EDT*
+*Generated on: 2025-07-10 10:02:40 EDT*

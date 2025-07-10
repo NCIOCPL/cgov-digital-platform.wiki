@@ -1,13 +1,12 @@
 # External Link Block Bundle
 
-[Back to entity type](cm_doc_content_entity_block_content.md)
+[Back to entity type](cm_doc_content_entity_block_content)
 
 ## Basic Information
 
 * **Bundle ID:** `cgov_external_link_block`
 * **Label:** External Link Block
 * **Description:** No description available
-* **Workflow:** [Simple Workflow](cm_doc_workflow_simple_workflow.md) (content_moderation, 2 states)
 
 ## Fields
 
@@ -57,7 +56,7 @@
   * **Description:** No description
   * **Required:** No
   * **Allowed media Types:**
-    * [cgov_image](cm_doc_entity_media_cgov_image.md)
+    * [cgov_image](cm_doc_entity_media_cgov_image)
   * **Cardinality:** 1
   * **Translatable:** Yes
 
@@ -65,4 +64,4 @@
 
 ---
 
-*Generated on: 2025-07-10 09:37:38 EDT*
+*Generated on: 2025-07-10 10:02:40 EDT*

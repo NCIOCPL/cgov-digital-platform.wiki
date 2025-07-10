@@ -1,6 +1,6 @@
 # NCIDS Imageless Card Group Bundle
 
-[Back to entity type](cm_doc_content_entity_paragraph.md)
+[Back to entity type](cm_doc_content_entity_paragraph)
 
 ## Basic Information
 
@@ -72,9 +72,9 @@
   * **Description:** There is no maximum number of Imageless Cards to be added to the Group.
   * **Required:** Yes
   * **Allowed Paragraph Types:**
-    * [ncids_imageless_card_internal](cm_doc_entity_paragraph_ncids_imageless_card_internal.md)
-    * [ncids_imageless_card_external](cm_doc_entity_paragraph_ncids_imageless_card_external.md)
-    * [ncids_imageless_card_multimedia](cm_doc_entity_paragraph_ncids_imageless_card_multimedia.md)
+    * [ncids_imageless_card_internal](cm_doc_entity_paragraph_ncids_imageless_card_internal)
+    * [ncids_imageless_card_external](cm_doc_entity_paragraph_ncids_imageless_card_external)
+    * [ncids_imageless_card_multimedia](cm_doc_entity_paragraph_ncids_imageless_card_multimedia)
   * **Cardinality:** Unlimited
   * **Translatable:** No
 
@@ -82,4 +82,4 @@
 
 ---
 
-*Generated on: 2025-07-10 09:37:38 EDT*
+*Generated on: 2025-07-10 10:02:40 EDT*

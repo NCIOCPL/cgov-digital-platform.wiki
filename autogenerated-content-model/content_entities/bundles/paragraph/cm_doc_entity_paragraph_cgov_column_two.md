@@ -1,6 +1,6 @@
 # Two Column Container Bundle
 
-[Back to entity type](cm_doc_content_entity_paragraph.md)
+[Back to entity type](cm_doc_content_entity_paragraph)
 
 ## Basic Information
 
@@ -48,10 +48,10 @@
   * **Description:** The main contents of this container.
   * **Required:** No
   * **Allowed Paragraph Types:**
-    * [cgov_card_raw_html](cm_doc_entity_paragraph_cgov_card_raw_html.md)
-    * [cgov_list](cm_doc_entity_paragraph_cgov_list.md)
-    * [cgov_content_block](cm_doc_entity_paragraph_cgov_content_block.md)
-    * [cgov_dynamic_list](cm_doc_entity_paragraph_cgov_dynamic_list.md)
+    * [cgov_card_raw_html](cm_doc_entity_paragraph_cgov_card_raw_html)
+    * [cgov_list](cm_doc_entity_paragraph_cgov_list)
+    * [cgov_content_block](cm_doc_entity_paragraph_cgov_content_block)
+    * [cgov_dynamic_list](cm_doc_entity_paragraph_cgov_dynamic_list)
   * **Cardinality:** Unlimited
   * **Translatable:** Yes
 
@@ -61,10 +61,10 @@
   * **Description:** The secondary contents of this container.
   * **Required:** No
   * **Allowed Paragraph Types:**
-    * [cgov_card_raw_html](cm_doc_entity_paragraph_cgov_card_raw_html.md)
-    * [cgov_list](cm_doc_entity_paragraph_cgov_list.md)
-    * [cgov_content_block](cm_doc_entity_paragraph_cgov_content_block.md)
-    * [cgov_dynamic_list](cm_doc_entity_paragraph_cgov_dynamic_list.md)
+    * [cgov_card_raw_html](cm_doc_entity_paragraph_cgov_card_raw_html)
+    * [cgov_list](cm_doc_entity_paragraph_cgov_list)
+    * [cgov_content_block](cm_doc_entity_paragraph_cgov_content_block)
+    * [cgov_dynamic_list](cm_doc_entity_paragraph_cgov_dynamic_list)
   * **Cardinality:** Unlimited
   * **Translatable:** No
 
@@ -72,4 +72,4 @@
 
 ---
 
-*Generated on: 2025-07-10 09:37:38 EDT*
+*Generated on: 2025-07-10 10:02:40 EDT*
