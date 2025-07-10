@@ -1,0 +1,67 @@
+# External Link Block Bundle
+
+[Back to entity type](cm-doc-content-entity-block_content)
+
+## Basic Information
+
+* **Bundle ID:** `cgov_external_link_block`
+* **Label:** External Link Block
+* **Description:** No description available
+
+## Fields
+
+* info
+  * **Display Label:** Block description
+  * **Type:** string
+  * **Description:** A brief description of your block.
+  * **Required:** Yes
+  * **Cardinality:** 1
+  * **Translatable:** Yes
+
+* reusable
+  * **Display Label:** Reusable
+  * **Type:** boolean
+  * **Description:** A boolean indicating whether this block is reusable.
+  * **Required:** No
+  * **Cardinality:** 1
+  * **Translatable:** No
+
+* field_featured_url
+  * **Display Label:** Featured Item Url
+  * **Type:** link
+  * **Description:** No description
+  * **Required:** Yes
+  * **Cardinality:** 1
+  * **Translatable:** Yes
+
+* field_override_card_description
+  * **Display Label:** Card Description
+  * **Type:** string
+  * **Description:** Used to override the page's card description. Leave blank if no need to override. [Displays on Feature Cards.]
+  * **Required:** No
+  * **Cardinality:** 1
+  * **Translatable:** Yes
+
+* field_override_card_title
+  * **Display Label:** Card Title
+  * **Type:** string
+  * **Description:** Used to override the page's card title. Leave blank if no need to override.
+  * **Required:** No
+  * **Cardinality:** 1
+  * **Translatable:** Yes
+
+* field_override_image_promotional
+  * **Display Label:** Promotional Image
+  * **Type:** entity_reference
+  * **Description:** No description
+  * **Required:** No
+  * **Allowed media Types:**
+    * [cgov_image](cm-doc-entity-media-cgov_image)
+  * **Cardinality:** 1
+  * **Translatable:** Yes
+
+
+
+---
+
+*Generated on: 2025-07-10 11:25:30 EDT*

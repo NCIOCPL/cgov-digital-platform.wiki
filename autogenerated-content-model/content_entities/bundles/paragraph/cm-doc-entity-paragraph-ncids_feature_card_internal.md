@@ -1,0 +1,85 @@
+# NCIDS Card Internal Bundle
+
+[Back to entity type](cm-doc-content-entity-paragraph)
+
+## Basic Information
+
+* **Bundle ID:** `ncids_feature_card_internal`
+* **Label:** NCIDS Card Internal
+* **Description:** No description available
+
+## Fields
+
+* parent_id
+  * **Display Label:** Parent ID
+  * **Type:** string
+  * **Description:** The ID of the parent entity of which this entity is referenced.
+  * **Required:** No
+  * **Cardinality:** 1
+  * **Translatable:** No
+
+* parent_type
+  * **Display Label:** Parent type
+  * **Type:** string
+  * **Description:** The entity parent type to which this entity is referenced.
+  * **Required:** No
+  * **Cardinality:** 1
+  * **Translatable:** No
+
+* parent_field_name
+  * **Display Label:** Parent field name
+  * **Type:** string
+  * **Description:** The entity parent field name to which this entity is referenced.
+  * **Required:** No
+  * **Cardinality:** 1
+  * **Translatable:** No
+
+* behavior_settings
+  * **Display Label:** Behavior settings
+  * **Type:** string_long
+  * **Description:** The behavior plugin settings
+  * **Required:** No
+  * **Cardinality:** 1
+  * **Translatable:** No
+
+* field_featured_item
+  * **Display Label:** Featured Item
+  * **Type:** entity_reference
+  * **Description:** No description
+  * **Required:** Yes
+  * **Allowed node Types:**
+    * All types allowed.
+  * **Cardinality:** 1
+  * **Translatable:** Yes
+
+* field_override_card_description
+  * **Display Label:** Card Description
+  * **Type:** string
+  * **Description:** Used to override the page's card description. Leave blank if no need to override.
+  * **Required:** No
+  * **Cardinality:** 1
+  * **Translatable:** Yes
+
+* field_override_card_title
+  * **Display Label:** Card Title
+  * **Type:** string
+  * **Description:** Used to override the page's card title. Leave blank if no need to override.
+  * **Required:** No
+  * **Cardinality:** 1
+  * **Translatable:** Yes
+
+* field_override_image_promotional
+  * **Display Label:** Promotional Image
+  * **Type:** entity_reference
+  * **Description:** No description
+  * **Required:** No
+  * **Allowed media Types:**
+    * [cgov_image](cm-doc-entity-media-cgov_image)
+  * **Cardinality:** 1
+  * **Translatable:** Yes
+
+
+
+---
+
+*Generated on: 2025-07-10 11:25:30 EDT*

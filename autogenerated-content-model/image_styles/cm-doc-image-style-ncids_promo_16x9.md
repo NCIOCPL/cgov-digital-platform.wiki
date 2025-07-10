@@ -1,0 +1,43 @@
+# NCIDS Promo Block 16:9 Image Style
+
+[Back to index](cm-doc-image-styles-index)
+
+* **ID:** ncids_promo_16x9
+* **Effects Count:** 2
+
+## Effects
+
+### Effect: crop_crop
+
+* **ID:** 014bd248-8fc6-4082-beb6-6f24e063c991
+* **Weight:** 1
+
+#### Configuration:
+
+```php
+array (
+  'crop_type' => '16x9',
+  'automatic_crop_provider' => NULL,
+)
+```
+
+### Effect: image_scale
+
+* **ID:** 600de0ad-1790-4d5d-81ce-5fb56e084270
+* **Weight:** 2
+
+#### Configuration:
+
+```php
+array (
+  'width' => 1280,
+  'height' => NULL,
+  'upscale' => false,
+)
+```
+
+
+
+---
+
+*Generated on: 2025-07-10 11:25:30 EDT*

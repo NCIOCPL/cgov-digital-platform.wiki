@@ -1,0 +1,68 @@
+# NCIDS Guide Card Bundle
+
+[Back to entity type](cm-doc-content-entity-paragraph)
+
+## Basic Information
+
+* **Bundle ID:** `ncids_guide_card`
+* **Label:** NCIDS Guide Card
+* **Description:** No description available
+
+## Fields
+
+* parent_id
+  * **Display Label:** Parent ID
+  * **Type:** string
+  * **Description:** The ID of the parent entity of which this entity is referenced.
+  * **Required:** No
+  * **Cardinality:** 1
+  * **Translatable:** No
+
+* parent_type
+  * **Display Label:** Parent type
+  * **Type:** string
+  * **Description:** The entity parent type to which this entity is referenced.
+  * **Required:** No
+  * **Cardinality:** 1
+  * **Translatable:** No
+
+* parent_field_name
+  * **Display Label:** Parent field name
+  * **Type:** string
+  * **Description:** The entity parent field name to which this entity is referenced.
+  * **Required:** No
+  * **Cardinality:** 1
+  * **Translatable:** No
+
+* behavior_settings
+  * **Display Label:** Behavior settings
+  * **Type:** string_long
+  * **Description:** The behavior plugin settings
+  * **Required:** No
+  * **Cardinality:** 1
+  * **Translatable:** No
+
+* field_container_heading
+  * **Display Label:** Heading
+  * **Type:** string
+  * **Description:** Displays above the guide card. Used to concisely describe the featured content.
+  * **Required:** Yes
+  * **Cardinality:** 1
+  * **Translatable:** Yes
+
+* field_link_buttons
+  * **Display Label:** Links for Guide Card Buttons
+  * **Type:** entity_reference_revisions
+  * **Description:** The link buttons to display. Minimum of two, maximum of 6.
+  * **Required:** Yes
+  * **Allowed Paragraph Types:**
+    * [ncids_link_button_internal](cm-doc-entity-paragraph-ncids_link_button_internal)
+    * [ncids_link_button_external](cm-doc-entity-paragraph-ncids_link_button_external)
+  * **Cardinality:** 6
+  * **Translatable:** Yes
+
+
+
+---
+
+*Generated on: 2025-07-10 11:25:30 EDT*

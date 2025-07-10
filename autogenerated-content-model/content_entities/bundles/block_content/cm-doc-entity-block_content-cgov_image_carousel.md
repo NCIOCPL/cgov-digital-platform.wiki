@@ -1,0 +1,53 @@
+# Image Carousel Bundle
+
+[Back to entity type](cm-doc-content-entity-block_content)
+
+## Basic Information
+
+* **Bundle ID:** `cgov_image_carousel`
+* **Label:** Image Carousel
+* **Description:** No description available
+
+## Fields
+
+* info
+  * **Display Label:** Block description
+  * **Type:** string
+  * **Description:** A brief description of your block.
+  * **Required:** Yes
+  * **Cardinality:** 1
+  * **Translatable:** Yes
+
+* reusable
+  * **Display Label:** Reusable
+  * **Type:** boolean
+  * **Description:** A boolean indicating whether this block is reusable.
+  * **Required:** No
+  * **Cardinality:** 1
+  * **Translatable:** No
+
+* field_carousel_images
+  * **Display Label:** Images
+  * **Type:** entity_reference
+  * **Description:** Select the images to include in the Image Carousel.
+
+  * **Required:** Yes
+  * **Allowed media Types:**
+    * [cgov_contextual_image](cm-doc-entity-media-cgov_contextual_image)
+    * [cgov_image](cm-doc-entity-media-cgov_image)
+  * **Cardinality:** Unlimited
+  * **Translatable:** Yes
+
+* field_carousel_image_title
+  * **Display Label:** Image Carousel Title
+  * **Type:** string
+  * **Description:** Optional title to display above the image carousel on the front end.
+  * **Required:** No
+  * **Cardinality:** 1
+  * **Translatable:** Yes
+
+
+
+---
+
+*Generated on: 2025-07-10 11:25:30 EDT*
