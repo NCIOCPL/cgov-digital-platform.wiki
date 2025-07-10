@@ -1,6 +1,6 @@
 # NCIDS Hero Bundle
 
-[Back to entity type](cm-doc-content-entity-paragraph)
+[Back to entity type](cm-doc-entity-paragraph)
 
 ## Basic Information
 
@@ -132,4 +132,4 @@
 
 ---
 
-*Generated on: 2025-07-10 11:25:30 EDT*
+*Generated on: 2025-07-10 12:33:46 EDT*

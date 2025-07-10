@@ -1,6 +1,6 @@
 # Bundles for block_content
 
-[Back to entity type](cm-doc-content-entity-block_content)
+[Back to entity type](cm-doc-entity-block_content)
 
 | Bundle ID | Label | Description |
 |----------|-------|-------------|
@@ -14,4 +14,4 @@
 
 ---
 
-*Generated on: 2025-07-10 11:25:30 EDT*
+*Generated on: 2025-07-10 12:33:45 EDT*
