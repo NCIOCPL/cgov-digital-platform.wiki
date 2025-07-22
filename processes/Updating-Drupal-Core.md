@@ -82,11 +82,11 @@ There are three packages which are meant to be in sync with each other:
 
 ## Step 5. Update CKEditor Dev Utils for Plugins
 1. Open the package.json file in the Drupal core root. (`docroot/core/package.json` in your local after a composer install)
-2. Look for the required version of `@ckeditor/ckeditor5-editor-classic` in the dev dependencies. (e.g. `"@ckeditor/ckeditor5-editor-classic": "~44.0.0"`
+2. Look for the required version of `ckeditor5` in the dev dependencies. (e.g. `"ckeditor5": "~44.0.0"`
 3. Enter your container
 4. `cd docroot/modules/custom/nci_definition`
-5. `npm install --save-dev "@ckeditor/ckeditor5-dev-utils@<the version from core>"`
-   * e.g., `"@ckeditor/ckeditor5-editor-classic": "~44.0.0",`
+5. `npm install --save-dev "ckeditor5@<version from drupal>" "@ckeditor/ckeditor5-dev-utils@<version from drupal>"`
+   * e.g., `npm install --save-dev "@ckeditor/ckeditor5-dev-utils@~44.0.0" "ckeditor@~44.0.0"`
    * Core sets the dependency with `~`, if this changes, then we should review how we can continue to use `~`.
 6. Test and make sure everything still works.
 
