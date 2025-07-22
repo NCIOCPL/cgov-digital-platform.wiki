@@ -90,7 +90,7 @@ There are three packages which are meant to be in sync with each other:
    * Core sets the dependency with `~`, if this changes, then we should review how we can continue to use `~`.
 6. Test and make sure everything still works.
 
-## Step 5. Local Testing
+## Step 6. Local Testing
 > [!TIP]
 > The laziest way is to push your current code to GitHub/PR and see if it passes the build. If it passes, happy, happy, joy, joy.
 > You are probably really lucky, go buy a lottery ticket. If this is a major upgrade, put everything on 00.
@@ -115,7 +115,7 @@ There are three packages which are meant to be in sync with each other:
 
 3. Test code regressions - by this point, you really should be able to push the code through the workflow. This is doing a `blt setup` and running cypress, the detailed instructions are TBD.
 
-## Step 6. Update Translations
+## Step 7. Update Translations
 >[!WARNING]
 > This step is a bit wonky because we need to work around a bug in Drupal as well as work around some other things that don't make sense.
 
@@ -133,7 +133,7 @@ There are three packages which are meant to be in sync with each other:
 8. Run `blt cgov:reinstall --no-interaction`
 9. Verify translations work as well as they are going to work in Spanish. (e.g., no worse than before)
 
-## Step 7. Real Testing
+## Step 8. Real Testing
 
 You can test on an ODE, but real testing must be on ACSF. It is SUPER important that you evaluate the admin interfaces of a new site against an upgraded site.
 
