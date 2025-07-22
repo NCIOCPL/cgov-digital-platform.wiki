@@ -80,6 +80,16 @@ There are three packages which are meant to be in sync with each other:
 > [!IMPORTANT]
 > At the end of this step all you have is the ability to (possibly) successfully run `blt drupal:update` to an existing site. You don't even know if the site code worked.
 
+## Step 5. Update CKEditor Dev Utils for Plugins
+1. Open the package.json file in the Drupal core root. (`docroot/core/package.json` in your local after a composer install)
+2. Look for the required version of `@ckeditor/ckeditor5-editor-classic` in the dev dependencies. (e.g. `"@ckeditor/ckeditor5-editor-classic": "~44.0.0"`
+3. Enter your container
+4. `cd docroot/modules/custom/nci_definition`
+5. `npm install --save-dev "@ckeditor/ckeditor5-dev-utils@<the version from core>"`
+   * e.g., `"@ckeditor/ckeditor5-editor-classic": "~44.0.0",`
+   * Core sets the dependency with `~`, if this changes, then we should review how we can continue to use `~`.
+6. Test and make sure everything still works.
+
 ## Step 5. Local Testing
 > [!TIP]
 > The laziest way is to push your current code to GitHub/PR and see if it passes the build. If it passes, happy, happy, joy, joy.
