@@ -88,7 +88,9 @@ There are three packages which are meant to be in sync with each other:
 5. `npm install --save-dev "ckeditor5@<version from drupal>" "@ckeditor/ckeditor5-dev-utils@<version from drupal>"`
    * e.g., `npm install --save-dev "@ckeditor/ckeditor5-dev-utils@~44.0.0" "ckeditor@~44.0.0"`
    * Core sets the dependency with `~`, if this changes, then we should review how we can continue to use `~`.
-6. Test and make sure everything still works.
+6. Run `npm run build` to build the glossifier. 
+7. Commit the built `js/build/glossifier.js` if it is different than what is already in source control.
+8. Test and make sure everything still works.
 
 ## Step 6. Local Testing
 > [!TIP]
