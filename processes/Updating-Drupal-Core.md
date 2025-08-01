@@ -107,7 +107,8 @@ There are three packages which are meant to be in sync with each other:
         * Add to an ignore list.
    3. Restore the `phpstan.neon` file.
 2. Run unit tests:
-   1. `blt test:phpunit` - This runs unit tests (in sequential order so you can see errors). 
+   1. Review Drupal's `phpunit.xml` (e.g. https://github.com/drupal/drupal/blob/10.4.6/core/phpunit.xml.dist) for changes that need to be reflected in ours.  (And potentially for changes needed to our code.)
+   2. `blt test:phpunit` - This runs unit tests (in sequential order so you can see errors). 
       * Errors here means something broke. You must fix and re-test.
       * You may see deprecations here as well that you saw in the validate step.
 3. Test installation
