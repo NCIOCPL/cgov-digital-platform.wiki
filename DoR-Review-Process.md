@@ -7,6 +7,10 @@ This page explains the standardized process for moving tickets from the 'In DoR'
 
 All other ticket types should not require the full DoR review process.
 
+
+***
+
+
 ### Required Ticket Components - Product Responsibility
 
 - Statement of intent. This can appear as a User Story statement or a Change Request Description.
@@ -22,6 +26,10 @@ All other ticket types should not require the full DoR review process.
 ```
 - Test Scenarios. The fidelity of these will vary based on the level of solutioning complete prior to development. Examples of this can include: "The tester will make a new Article Page, and will embed the component onto the page to test both the CMS and front-end result", or "Test on all browser options", or "Test at all breakpoints"
 - Acceptance Criteria. These are statements that allow for the verification of the requirements of the ticket. A tester should be able to use the combination of the Statement of Intent, the Test Scenarios, and the Acceptance Criteria to evaluate if the feature/update/change is correctly implemented.
+
+
+***
+
 
 ### Ticket Review Process
 1. The Product Owner will ensure that the required information is on the ticket
