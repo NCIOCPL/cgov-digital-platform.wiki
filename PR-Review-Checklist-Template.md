@@ -3,12 +3,12 @@ This page documents the standard template for the checklist for functional group
 ```
 ### Ticket and Description
 
-_Add description here and the ticket that this PR closes below_
+<_Add description here and the ticket that this PR closes below_>
 
 Closes #
 
 ### Author Checklist
-- [ ] Test Environment URLs (at least the trailing string) have been added to the PR for testing. _Insert Testing URLs here_
+- [ ] Test Environment URLs (at least the trailing string) have been added to the PR for testing. <_Insert Testing URLs here_>
 - [ ] I have reviewed the requirements, test scenarios (YAML), and acceptance criteria defined in the ticket and ensured the work has been completed.
 
 ***
