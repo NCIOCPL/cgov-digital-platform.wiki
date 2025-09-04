@@ -1,4 +1,4 @@
-This page documents the standard template for the checklist for functional groups outside of QA to complete testing to improve the quality and consistency of testing.
+This page documents the standard template for the checklist for functional groups outside of QA to complete testing to improve the quality and consistency of testing. Note for Product: When adding this to the PR, please also assign Reviewers at the same time.
 
 ```
 ### Ticket and Description
