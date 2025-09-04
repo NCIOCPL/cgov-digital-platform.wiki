@@ -12,7 +12,7 @@ Closes #
 - [ ] I have reviewed the requirements, test scenarios (YAML), and acceptance criteria defined in the ticket and ensured the work has been completed.
 
 
-- Note: The following steps shall not be initiated until the above step is complete and the checkbox is checked.
+- Note: The following steps shall not be initiated until the above steps are complete and the checkboxes are checked.
 
 ### Product Reviewer Checklist
 - [ ] The solution satisfies all requirements and passes all acceptance criteria
