@@ -73,3 +73,4 @@
   * [Writing Complete Stories](Writing-Complete-Stories)
   * [Reviewing Design Solutions](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Product-Review-of-Design-Solutions)
   * [DoR Review Process](DoR-Review-Process)
+  * [PR Review Checklist Template](PR-Review-Checklist-Template)
