@@ -84,13 +84,13 @@ There are three packages which are meant to be in sync with each other:
 1. Open the package.json file in the Drupal core root. (`docroot/core/package.json` in your local after a composer install)
 2. Look for the required version of `ckeditor5` in the dev dependencies. (e.g. `"ckeditor5": "~44.0.0"`
 3. Enter your container
-4. `cd docroot/modules/custom/nci_definition`
+4. `cd <repo_root>/docroot/modules/custom/nci_definition`
 5. `npm install --save-dev "ckeditor5@<version from drupal>" "@ckeditor/ckeditor5-dev-utils@<version from drupal>"`
    * e.g., `npm install --save-dev "@ckeditor/ckeditor5-dev-utils@~44.0.0" "ckeditor@~44.0.0"`
    * Core sets the dependency with `~`, if this changes, then we should review how we can continue to use `~`.
 6. Run `npm run build` to build the glossifier. 
 7. Commit the built `js/build/glossifier.js` if it is different than what is already in source control.
-8. `cd docroot/modules/custom/nci_ckeditor5_enhancements`
+8. `cd <repo_root>/docroot/modules/custom/nci_ckeditor5_enhancements`
 9. `npm install --save-dev "ckeditor5@<version from drupal>" "@ckeditor/ckeditor5-dev-utils@<version from drupal>"`
    * e.g., `npm install --save-dev "@ckeditor/ckeditor5-dev-utils@~44.0.0" "ckeditor@~44.0.0"`
    * Core sets the dependency with `~`, if this changes, then we should review how we can continue to use `~`.
