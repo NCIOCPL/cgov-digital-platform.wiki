@@ -97,6 +97,7 @@ There are three packages which are meant to be in sync with each other:
 10. Run `npm run build` to build the enhancements. 
 11. Commit the built `js/build/text_format_css_targeting.js` if it is different than what is already in source control.
 12. Test and make sure everything still works.
+13. Review `<repo_root>/scripts/blt/custom/frontend-assets.sh` and `<repo_root>/scripts/blt/custom/frontend-reqs.sh` and check for other ckeditor plugins.
 
 ## Step 6. Local Testing
 > [!TIP]
