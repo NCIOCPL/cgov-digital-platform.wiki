@@ -150,12 +150,7 @@ NOTES:
          ```
          <?php
 
-         $cgdp_license_keys =
-           [
-             'ckeditor_lts' => [
-             'default' => '<SEE #digital_platform_dev channel comment>',
-           ],
-         ];
+         $cgdp_license_keys = [];
 
          ```
       2. `composer install`
