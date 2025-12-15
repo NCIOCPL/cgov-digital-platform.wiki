@@ -175,6 +175,12 @@ NOTES:
    3. Outside of container
       1. Open a web browser and view http://www.devbox to see your web site.
 
+## 4. Developing
+1. Inside of your container, 
+```cd docroot/profiles/custom/cgov_site/themes/custom/ncids_trans/front-end/```
+2. `npm run watch`
+
+
 ### Start Developing
 Important Links:
 1. [Our Git Process, i.e. how commits and PRs should be done](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Project-Git-Process)
