@@ -21,6 +21,11 @@ composer install
 
 # Within the web container
 
+## Cache reload
+
+First stop shop to fix most things:
+`drush cr`
+
 ## Create a one-use login link
 `drush uli`
 
