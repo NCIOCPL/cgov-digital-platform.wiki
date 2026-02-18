@@ -11,6 +11,7 @@
 
 
 ## Summary Boxes
+Summary boxes (formerly known as callout boxes) are used within Article pages to highlight important information or to provide users with supplementary information that is related to main content your page. Summary boxes can be added through the source code option within a content block using the code snippets below.  
 
 ### Summary box - full, 100% width of container
 
