@@ -179,7 +179,7 @@ NCIDS uses USWDS' flexible layout grid system. The grid is mobile-first, powered
 
 ```html
 <div class="grid-row">
-<div class="tablet:grid-col">
+<div class="tablet:grid-col usa-prose">
 <p><strong>Ruth C. Carlos, M.D.</strong><br />
 University of Michigan<br />
 Ann Arbor, MI</p>
@@ -197,7 +197,7 @@ Dana-Farber Cancer Institute<br />
 Boston, MA</p>
 </div>
 
-<div class="tablet:grid-col">
+<div class="tablet:grid-col usa-prose">
 <p><strong>Heather B. Neuman, M.D., M.S., FACS</strong><br />
 University of Wisconsin<br />
 Madison, WI</p>
