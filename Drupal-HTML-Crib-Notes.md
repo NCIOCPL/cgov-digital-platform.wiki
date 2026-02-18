@@ -49,7 +49,7 @@ A `summary-box--full` will extend the full width of the page. Use this type of s
 
 </div> 
 ```
-####Example
+**Example**
 <img width="914" height="587" alt="Screenshot 2026-02-12 at 9 20 44 AM" src="https://github.com/user-attachments/assets/3f7a7703-ea12-429d-8d71-95503d703e30" />
 
 
@@ -94,7 +94,7 @@ A small summary box will align to the right or left of the text. Use this type o
 
 </div> 
 ```
-####Example
+**Example**
 <img width="789" height="578" alt="Screenshot 2026-02-12 at 9 18 52 AM" src="https://github.com/user-attachments/assets/25c0cedb-f3a2-4447-b110-c1fc785a79dd" />
 
 
