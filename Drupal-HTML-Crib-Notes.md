@@ -18,35 +18,24 @@ A `summary-box--full` will extend the full width of the page. Use this type of s
 
 ```html
 <div class="cgdp-embed-media-wrapper"> 
-
     <div class="align-right embedded-entity cgdp-embed-summary-box cgdp-embed-summary-box--full"> 
-
         <div class="usa-summary-box"> 
-
             <div class="usa-summary-box__body"> 
-
                 <div class="usa-summary-box__heading"> 
 
                    [OPTIONAL: ADD TITLE HERE] 
 
                 </div> 
-
                 <div class="usa-prose usa-summary-box__text"> 
-
                     <p> 
 
                    [ADD TEXT HERE] 
 
                     </p> 
-
                 </div> 
-
             </div> 
-
         </div> 
-
     </div> 
-
 </div> 
 ```
 **Example:**
