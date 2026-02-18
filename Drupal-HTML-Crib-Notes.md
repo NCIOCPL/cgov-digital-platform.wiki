@@ -170,7 +170,7 @@ A small summary box will align to the right or left of the text. Use this type o
 
 ## Columns
 
-Columns are built on a 12-column grid. These 12 can be split between any number of columns - 6 and 6, for two even, 2 and 10 for one narrow and one wide, etc. 
+To account for measure on article pages, columns should be built on a 10-column grid. These 10 can be split between any number of columns - 5 and 5, for two even, 3 and 7 for one narrow and one wide, etc. 
 
 NCIDS uses USWDS' flexible layout grid system. The grid is mobile-first, powered by flexbox, and based on a 12-column system. See how it works, including code examples: https://designsystem.cancer.gov/foundations/layout-positioning/layout-grid
 
@@ -179,7 +179,7 @@ NCIDS uses USWDS' flexible layout grid system. The grid is mobile-first, powered
 
 ```html
 <div class="grid-row">
-<div class="tablet:grid-col usa-prose">
+<div class="tablet:grid-col-5 usa-prose">
 <p><strong>Ruth C. Carlos, M.D.</strong><br />
 University of Michigan<br />
 Ann Arbor, MI</p>
@@ -197,7 +197,7 @@ Dana-Farber Cancer Institute<br />
 Boston, MA</p>
 </div>
 
-<div class="tablet:grid-col usa-prose">
+<div class="tablet:grid-col-5 usa-prose">
 <p><strong>Heather B. Neuman, M.D., M.S., FACS</strong><br />
 University of Wisconsin<br />
 Madison, WI</p>
