@@ -15,7 +15,7 @@ Summary boxes (formerly known as callout boxes) are used within Article pages to
 
 ### Summary box - full, 100% width of container
 
-A `summary-box--full` will extend the full width of the page. Use this type of summary box to highlight key information for users.  
+A `summary-box--full` will extend the full width of your content. Use this type of summary box to highlight key information for users.  
 
 ```html
 <div class="cgdp-embed-media-wrapper"> 
