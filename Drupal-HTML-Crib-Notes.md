@@ -101,53 +101,50 @@ A small summary box will align to the right or left of the text. Use this type o
 
 ## Pull Quotes
 
-### Pull quote, 100% width of content
+### Pull quote - full, 100% width of content
 
-`pullquote`
-
-```html
-<div class="pullquote">
-   <p class="pullquote-text">QUOTE TEXT HERE</p>
-   <p class="author">AUTHOR HERE (optional)</p>
-</div>
-```
-
-### Pull quote, 40% width of content, floated to right of content 
-
-`pullquote pullquote-right`
+`pullquote--full`
 
 ```html
-<div class="pullquote pullquote-right">
-   <p class="pullquote-text">QUOTE TEXT HERE</p>
-   <p class="author">AUTHOR HERE (optional)</p>
-</div>
+<div class="cgdp-embed-media-wrapper"> 
+    <div class="embedded-entity cgdp-embed-pullquote cgdp-embed-pullquote--full"> 
+        <div class="cgdp-pullquote"> 
+            <div class="cgdp-pullquote__container"> 
+                <p class="cgdp-pullquote__body">PDQ provides the finest source of evidence-based knowledge about childhood cancers and our group strives to continually improve it. 
+                </p> 
+                <p class="cgdp-pullquote__author">Louis S. Constine MD, FASTRO, FACR - PDQ Pediatric Treatment Editorial Board Member - James P. Wilmot Cancer Center at University of Rochester Medical Center 
+                </p> 
+            </div> 
+        </div> 
+    </div> 
+</div> 
 ```
+**Example:**
+<img width="816" height="458" alt="Screenshot 2026-02-12 at 9 32 37 AM" src="https://github.com/user-attachments/assets/dd1e48f0-2464-4065-b8d6-fcc7a1263ff2" />
 
-![Pull quote right example](https://github.com/NCIOCPL/cgov-digital-platform/wiki/images/examples/pullquote/pc.png)
 
+### Pull quote - small, floated to right or left of content 
 
-
-### Pullquote, 40% width of content, floated to left of content
-
-`pullquote pullquote-left`
+`pullquote--small align-right` `pullquote--small align-left`
 
 ```html
-<div class="pullquote pullquote-left">
-   <p class="pullquote-text">QUOTEHERE</p>
-   <p class="author">AUTHOR HERE (optional)</p>
-</div>
+<div class="cgdp-embed-media-wrapper"> 
+    <div class="embedded-entity cgdp-embed-pullquote cgdp-embed-pullquote--small align-right "> 
+        <div class="cgdp-pullquote"> 
+            <div class="cgdp-pullquote__container"> 
+                <p class="cgdp-pullquote__body">PDQ provides the finest source of evidence-based knowledge about childhood cancers and our group strives to continually improve it. 
+                </p> 
+                <p class="cgdp-pullquote__author">Louis S. Constine MD, FASTRO, FACR - PDQ Pediatric Treatment Editorial Board Member - James P. Wilmot Cancer Center at University of Rochester Medical Center 
+                </p> 
+            </div> 
+        </div> 
+    </div> 
+</div> 
 ```
+**Example:**
+<img width="826" height="524" alt="Screenshot 2026-02-12 at 9 33 35 AM" src="https://github.com/user-attachments/assets/01fd0244-84f2-49f3-9611-737cd8ee7158" />
 
 
-
-### Pull Quote with an image
-
-```html
-<div class="pullquote">
-   <!--INSERT IMAGE HERE AS A LEFT MEDIUM IMAGE TEMPLATE -->    
-   <p class="pullquote-text">QUOTEHERE</p>
-</div>
-```
 
 ## Columns
 
