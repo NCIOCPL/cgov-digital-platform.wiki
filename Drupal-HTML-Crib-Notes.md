@@ -39,13 +39,13 @@ A `summary-box--full` will extend the full width of your content. Use this type 
 <img width="914" height="587" alt="Screenshot 2026-02-12 at 9 20 44 AM" src="https://github.com/user-attachments/assets/3f7a7703-ea12-429d-8d71-95503d703e30" />
 
 
-
 ###  Summary box - small, floated to the right or left
-
 
 Use a `summary-box--small` for shorter pieces of content or call-to-actions.  
 
 A small summary box will align to the right or left of the text. Use this type of summary box to present users with supplementary information that is related to main content of the page. 
+
+**Right-aligned Summary Box**
 
 ```html
 <div class="cgdp-embed-media-wrapper"> 
@@ -69,7 +69,26 @@ A small summary box will align to the right or left of the text. Use this type o
 
 <img width="789" height="578" alt="Screenshot 2026-02-12 at 9 18 52 AM" src="https://github.com/user-attachments/assets/25c0cedb-f3a2-4447-b110-c1fc785a79dd" />
 
+**Left-aligned Summary Box**
 
+```html
+<div class="cgdp-embed-media-wrapper"> 
+    <div class="align-left embedded-entity cgdp-embed-summary-box cgdp-embed-summary-box--small"> 
+        <div class="usa-summary-box"> 
+            <div class="usa-summary-box__body"> 
+               <div class="usa-summary-box__heading"> 
+                   [OPTIONAL: ADD TITLE HERE] 
+                </div> 
+                <div class="usa-prose usa-summary-box__text"> 
+                    <p> 
+                   [ADD TEXT HERE] 
+                    </p> 
+                </div> 
+            </div> 
+        </div> 
+    </div> 
+</div> 
+```
 
 ## Pull Quotes
 
