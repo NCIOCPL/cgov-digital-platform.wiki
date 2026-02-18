@@ -103,9 +103,11 @@ A small summary box will align to the right or left of the text. Use this type o
     <div class="embedded-entity cgdp-embed-pullquote cgdp-embed-pullquote--full"> 
         <div class="cgdp-pullquote"> 
             <div class="cgdp-pullquote__container"> 
-                <p class="cgdp-pullquote__body">PDQ provides the finest source of evidence-based knowledge about childhood cancers and our group strives to continually improve it. 
+                <p class="cgdp-pullquote__body">
+                 [ADD TEXT HERE] 
                 </p> 
-                <p class="cgdp-pullquote__author">Louis S. Constine MD, FASTRO, FACR - PDQ Pediatric Treatment Editorial Board Member - James P. Wilmot Cancer Center at University of Rochester Medical Center 
+                <p class="cgdp-pullquote__author">
+                 [ADD TEXT HERE]
                 </p> 
             </div> 
         </div> 
