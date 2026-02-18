@@ -91,6 +91,7 @@ A small summary box will align to the right or left of the text. Use this type o
     </div> 
 </div> 
 ```
+
 **Example:**
 
 <img width="816" height="458" alt="Screenshot 2026-02-12 at 9 32 37 AM" src="https://github.com/user-attachments/assets/dd1e48f0-2464-4065-b8d6-fcc7a1263ff2" />
@@ -114,6 +115,7 @@ A small summary box will align to the right or left of the text. Use this type o
     </div> 
 </div> 
 ```
+
 **Example:**
 
 <img width="826" height="524" alt="Screenshot 2026-02-12 at 9 33 35 AM" src="https://github.com/user-attachments/assets/01fd0244-84f2-49f3-9611-737cd8ee7158" />
