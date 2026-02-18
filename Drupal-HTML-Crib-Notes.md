@@ -65,9 +65,6 @@ A small summary box will align to the right or left of the text. Use this type o
     </div> 
 </div> 
 ```
-**Example:**
-
-<img width="789" height="578" alt="Screenshot 2026-02-12 at 9 18 52 AM" src="https://github.com/user-attachments/assets/25c0cedb-f3a2-4447-b110-c1fc785a79dd" />
 
 **Left-aligned Summary Box**
 
@@ -89,6 +86,11 @@ A small summary box will align to the right or left of the text. Use this type o
     </div> 
 </div> 
 ```
+
+**Example:**
+
+<img width="789" height="578" alt="Screenshot 2026-02-12 at 9 18 52 AM" src="https://github.com/user-attachments/assets/25c0cedb-f3a2-4447-b110-c1fc785a79dd" />
+
 
 ## Pull Quotes
 
@@ -120,9 +122,28 @@ A small summary box will align to the right or left of the text. Use this type o
 
 `pullquote--small align-right` `pullquote--small align-left`
 
+**Right-aligned Pull Quote**
+
 ```html
 <div class="cgdp-embed-media-wrapper"> 
     <div class="embedded-entity cgdp-embed-pullquote cgdp-embed-pullquote--small align-right "> 
+        <div class="cgdp-pullquote"> 
+            <div class="cgdp-pullquote__container"> 
+                <p class="cgdp-pullquote__body">PDQ provides the finest source of evidence-based knowledge about childhood cancers and our group strives to continually improve it. 
+                </p> 
+                <p class="cgdp-pullquote__author">Louis S. Constine MD, FASTRO, FACR - PDQ Pediatric Treatment Editorial Board Member - James P. Wilmot Cancer Center at University of Rochester Medical Center 
+                </p> 
+            </div> 
+        </div> 
+    </div> 
+</div> 
+```
+
+**Left-aligned Pull Quote**
+
+```html
+<div class="cgdp-embed-media-wrapper"> 
+    <div class="embedded-entity cgdp-embed-pullquote cgdp-embed-pullquote--small align-left "> 
         <div class="cgdp-pullquote"> 
             <div class="cgdp-pullquote__container"> 
                 <p class="cgdp-pullquote__body">PDQ provides the finest source of evidence-based knowledge about childhood cancers and our group strives to continually improve it. 
