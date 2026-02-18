@@ -66,6 +66,7 @@ A small summary box will align to the right or left of the text. Use this type o
 </div> 
 ```
 **Example:**
+
 <img width="789" height="578" alt="Screenshot 2026-02-12 at 9 18 52 AM" src="https://github.com/user-attachments/assets/25c0cedb-f3a2-4447-b110-c1fc785a79dd" />
 
 
