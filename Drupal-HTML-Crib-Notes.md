@@ -1,6 +1,6 @@
 ### On This Page
 
-- [Callout Boxes](#callout-boxes)
+- [Summary boxes (formerly known as callout boxes)](#summary-boxes)
 - [Pull Quotes](#pull-quotes)
 - [Columns](#columns)
 - [Tables](#tables)
@@ -10,45 +10,90 @@
 
 
 
-## Callout Boxes
+## Summary Boxes
 
-### Callout box, 100% width of container
+### Summary box - full, 100% width of container
 
-`callout-box-full`
+`summary-box--full`
+A summary box full will extend the full width of the page. Use this type of summary box to highlight key information for users.  
 
 ```html
-<div class="callout-box-full"> [optional heading tag] <p>TEXTGOESHERE</p> </div>
+<div class="cgdp-embed-media-wrapper"> 
+
+    <div class="align-right embedded-entity cgdp-embed-summary-box cgdp-embed-summary-box--full"> 
+
+        <div class="usa-summary-box"> 
+
+            <div class="usa-summary-box__body"> 
+
+                <div class="usa-summary-box__heading"> 
+
+                   [OPTIONAL: ADD TITLE HERE] 
+
+                </div> 
+
+                <div class="usa-prose usa-summary-box__text"> 
+
+                    <p> 
+
+                   [ADD TEXT HERE] 
+
+                    </p> 
+
+                </div> 
+
+            </div> 
+
+        </div> 
+
+    </div> 
+
+</div> 
 ```
 
 
 
-###  Callout box, 80% width of container
+###  Summary box - small, floated to the right or left
 
-`callout-box`
+`summary-box--small`
+Use a smaller summary box for shorter pieces of content or call-to-actions.  
 
-```html
-<div class="callout-box"> [optional heading tag] <p>Text goes here. Use managed links when appropriate.</p> </div>
-```
-
-
-
-### Callout box, 40% width of container, floated to right of content
-
-`callout-box-right`
+A small summary box will align to the right or left of the text. Use this type of summary box to present users with supplementary information that is related to main content of the page. 
 
 ```html
-<div class="callout-box-right"> [optional heading tag] <p>Text goes here. Use managed links when appropriate.</p> </div>
+<div class="cgdp-embed-media-wrapper"> 
+
+    <div class="align-right embedded-entity cgdp-embed-summary-box cgdp-embed-summary-box--small"> 
+
+        <div class="usa-summary-box"> 
+
+            <div class="usa-summary-box__body"> 
+
+               <div class="usa-summary-box__heading"> 
+
+                   [OPTIONAL: ADD TITLE HERE] 
+
+                </div> 
+
+                <div class="usa-prose usa-summary-box__text"> 
+
+                    <p> 
+
+                   [ADD TEXT HERE] 
+
+                    </p> 
+
+                </div> 
+
+            </div> 
+
+        </div> 
+
+    </div> 
+
+</div> 
 ```
 
-
-
-### Callout box, 40% width of container, floated to left of content
-
-`callout-box-left`
-
-```html
-<div class="callout-box-left"> [optional heading tag] <p>Text goes here. Use managed links when appropriate.</p> </div>
-```
 
 
 
