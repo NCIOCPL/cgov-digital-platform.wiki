@@ -2,17 +2,22 @@
 
 >**Please also be aware of the [Project Git Process](Project-Git-Process).**
 
-```diff
-- DO NOT INSTALL ANY WEB SERVERS OR MYSQL INSTANCES ON YOUR MACHINE.
-- IF ANY ARE RUNNING STOP THEM NOW. 
-- THE DOCKER CONTAINER BINDS TO PORT 80 and 3306!!!
-
-- ONLY RUN BLT, DRUSH, AND NPM IN THE CONTAINER
-- ONLY RUN COMPOSER AND GIT OUTSIDE OF THE CONTAINER
-```
+> [!CAUTION]
+> DO NOT INSTALL ANY WEB SERVERS OR MYSQL INSTANCES ON YOUR MACHINE.
+> IF ANY ARE RUNNING STOP THEM NOW. 
+> THE DDEV DOCKER CONTAINER BINDS TO PORT 80, 443 and 3306!!!
+>
+> ONLY RUN BLT, COMPOSER DRUSH, AND NPM USING DDEV (i.e. inside your container)
+> ONLY RUN GIT OUTSIDE OF THE CONTAINER
 
 ## 1. Install Software
 Here's where to start when you get your Mac. (Right now, that is all we support...)
+
+## Prerequisites
+1. Create a Personal Access Token in GitHub for composer and npm authentication. Save this for later.
+   * Generate a Personal Access Token(PAT) for use as your password for logging in.  Follow github's documentation for [creating a personal access token](https://docs.github.com/en/enterprise-server@3.4/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token).  
+   * Create your PAT with the **repo** scope checked. (If you work on other projects you may need other permissions which you should add at this time, such as  **write:packages** + **read:packages** if you will be publishing packages)
+   * You **MUST** Authenticate token with SSO for NCIOCPL
 
 ### Mac Software
 1. Change your terminal to run bash instead of sh:
@@ -31,15 +36,7 @@ Here's where to start when you get your Mac. (Right now, that is all we support.
       /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
       ```
    2. Be certain to execute the two "follow up" commands the script presents.  These are necessary in order to put brew on your file path. (You may need to open a new terminal window in order for it to become available.)
-4. Install dnsmasq. This will allow http://*.devbox to resolve to your docker container.
-   1. `brew install dnsmasq`
-   2. `sudo echo 'address=/devbox/127.0.0.1' >> /usr/local/etc/dnsmasq.conf`
-       For Macs with the Apple Silicon (M1 chip) `sudo echo 'address=/devbox/127.0.0.1' >> /opt/homebrew/etc/dnsmasq.conf`
-   3. `sudo mkdir -p /etc/resolver`
-   4. `echo 'nameserver 127.0.0.1' | sudo tee /etc/resolver/devbox` to setup DNS for the sites
-   5. `sudo brew services restart dnsmasq`
-   6. When prompted, you do **not** want to allow dnsmasq to accept incoming network connections. (This would allow your laptop to be used as a DNS server by other computers.)
-5. Install Docker for Mac
+4. Install Docker for Mac
    1. Go to https://docs.docker.com/desktop/mac/install/
    2. Select the right binary for your Mac's architecture.
    3. Follow the instructions to install. (You may need to create an account. As of 10/2021, you know, just do that)
@@ -54,21 +51,23 @@ Here's where to start when you get your Mac. (Right now, that is all we support.
          * **SWAP:** Leave it at 2 GB. I have not tried to increase it, but I also did not see a need.
          * **Disk image size:** Personally I have ramped up my Disk image size to 128GB just to be on the safe side. Some CGDP site backups are large. Additionally the VM also holds all the Docker images, which can start taking up space as well. Currently I am only using 68GB of 128GB, but that is more than what the default is. 
            * NOTE: The CGDP with the default content **will fit** in the default image size with a few other docker images.
-6. Install PHP
+5. Install DDev and setup DDev cert
+   1. `brew install ddev/ddev/ddev`
+   2. `brew install mkcert nss`
+   3. Install self-signed cert with `mkcert -install` -- you WILL be prompted for sudo access multiple times
+5. Install PHP
    1. Run `brew install php@8.3` (note had to use `brew upgrade php` to make it work.
    2. Follow any additional instructions on the screen. One of this set is adding PHP to your path. Make sure you do that.
    3. Edit `/opt/homebrew/etc/php/8.3/php.ini` or `/usr/local/etc/php/8.3/php.ini` and set `memory_limit = -1`
       * This removes any memory limits, which `composer install` usually hits.
       * `/opt/homebrew` seems to be the location for newer home brew installs.
-7. Install Composer
+6. Install Composer
    1. Run `curl -sS https://getcomposer.org/installer | php -- --install-dir=/usr/local/bin --filename=composer --2`
       * You should have write access to `/usr/local/bin` if you can do brew.
-8. Authenticate Composer to NCIOCPL Github
-   1. Create a classic token with "no-scope". (Don't check any checkboxes)
-   2. Authenticate token with SSO for NCIOCPL
+7. Authenticate Composer to NCIOCPL Github
    3. Make sure that `~/.composer` is owned by your user. (Mine was owned by `root`)
       * If not `sudo chown -R <your_user> ~/.composer` should fix it
-   2. Run `composer config --global github-oauth.github.com <TOKEN>`
+   2. Run `composer config --global github-oauth.github.com <TOKEN>` where TOKEN is your PAT.
 8. Install Visual Studio Code (the suggested IDE): https://code.visualstudio.com/download
    1. Install the necessary VS Code plugins for development as well:
       * PHP Debug (felixfbecker.php-pack)
@@ -109,78 +108,45 @@ Here's where to start when you get your Mac. (Right now, that is all we support.
       * Live Share (ms-vsliveshare.vsliveshare)
       * EditorConfig (editorconfig.editorconfig)
       * YAML (redhat.vscode-yaml)
-
-## 2. Setup Node and .npmrc
-### Setup Node
-1. [Install NVM](https://github.com/nvm-sh/nvm) --TBD
-2. Check and see if the following works at the command line: `python --version`. Python is used by `node-gyp` and newer MacOS does not include a default python. If it returns file not found then do:
-   1. `brew install pyenv`
-   2. `pyenv install 3.9.6`
-      * This will probably be out of date by the time you see this
-   3. `pyenv global 3.9.6`
-      * The version should match the version you installed.
-   4. Add the following to your login script (.e.g, `~/.profile`)
+9. [Install NVM](https://github.com/nvm-sh/nvm) by following the instructions at https://github.com/nvm-sh/nvm. Roughly this should be:
+   1. `curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.3/install.sh | bash`
+   2. Add the following to the end of your ~/.bashrc file:
       ```
-      if command -v pyenv 1>/dev/null 2>&1; then
-         eval "$(pyenv init -)"
-      fi
+      export NVM_DIR="$([ -z "${XDG_CONFIG_HOME-}" ] && printf %s "${HOME}/.nvm" || printf %s "${XDG_CONFIG_HOME}/nvm")"
+      [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh" # This loads nvm
       ```
-   5. Reopen your terminal
+   3. Create a `.npmrc` file directly in your $HOME directory with the following contents: (Where AUTH_TOKEN_HERE is your PAT)
+      ```
+      @nciocpl:registry=https://npm.pkg.github.com/
+      //npm.pkg.github.com/:_authToken=<AUTH_TOKEN_HERE>
+      @NCIOCPL:registry=https://npm.pkg.github.com/
+      ```
 
-### Setup up your npmrc auth token
-1. Certain packages are scoped to the @nciocpl organization so we need to inform npm where those packages reside. Create .npmrc directly under your $HOME directory with the following contents:
-   ```
-   @nciocpl:registry=https://npm.pkg.github.com
-   ```
-2. You will also need to `npm login` 
-   1. Generate a Personal Access Token(PAT) for use as your password for logging in.  Follow github's documentation for [creating a personal access token](https://docs.github.com/en/enterprise-server@3.4/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token).  Create your PAT with the **repo** scope checked. (If you work on other projects you may need other permissions which you should add at this time, such as  **write:packages** + **read:packages** if you will be publishing packages)
-   2. Login using `npm login --scope=@NCIOCPL --registry=https://npm.pkg.github.com/`.  Use your PAT as the password and enter the email associated with your github account to complete login.
-
-NOTES:
-1. You build with node inside the container only. Installing it is only to get a .npmrc
-2. You only need a token that can read packages. However, `npm login` requires more than that. So either document the token creation for just read and how to edit the .npmrc directly, OR, document the token for login. This is the local machine's .npmrc, so if you work on other projects you will need the read-write one.
-
-## 3. Get your Drupal Site Up and Running
+## 2. Get your Drupal Site Up and Running
+> [!NOTE]
+> `ddev <command>` is used to run commands INSIDE your docker container. They are run inside with the same folder path as they are outside. (e.g. running a ddev command in `<repo_root>/docroot/profiles/custom/cgov_site` will run it inside the container as `/var/www/html/docroot/profiles/custom/cgov_site`)
+> This includes:
+> * `ddev npm`
+> * `ddev composer`
+> * `ddev drush`
+> * `ddev blt`
+> * `ddev php`
+> 
+> You may find it best to just `ddev ssh` to get a terminal within the docker container so you do not have to remember to always use `ddev` 
 1. Clone this repo
-4. Open a command prompt
-   1. Outside the container run the following commands:
-      1. `composer cgov-init`
-         * This sets up some commit hooks and some other things for Docker
-      2. Create a `<repo_root>/docker/web/runtime/licenses/licenses.php` file with:
-         ```
-         <?php
-
-         $cgdp_license_keys = [];
-
-         ```
-      2. `composer install`
-         * If you have a slow internet connection (e.g. satellite) you may need to run this as:
-           ```
-           COMPOSER_PROCESS_TIMEOUT=600 composer install
-           ```
-      3. **IF ON NIH VPN LOG OFF!**
-         * Some of the packages in our Dockerfile are blocked by the NIH network.
-      3. `docker compose -f ./docker/docker-compose.yml up -d`
-         * **DO NOT HAVE ANYTHING RUNNING ON PORT 80 or 3306!!!!!**
-         * This starts your container
-      4. `docker compose -f ./docker/docker-compose.yml exec web bash`
-         * This enters your container.        
-   2. Inside the container run the following commands
-      1. `blt setup --no-interaction`
-         * This installs Drupal and builds the front end. Really we just need the couple of setup commands but have yet to find time to make them so that we don't need to do the setup first.
-      2. This will fail. Now go to `docroot /sites/default/settings/local.settings.php and` and change line 26 `'host' => 'localhost'` to `'host' => 'db'` 
-      3. Save. and run `blt setup --no-interaction` again.
-      3. `blt cgov:reinstall --no-interaction`
-         * This installs Drupal (again) along with our default content and translation packages and a bunch of other things needed to make our site work. THIS is the command you will use on a frequent basis to install Drupal.
-   3. Outside of container
-      1. Open a web browser and view http://www.devbox to see your web site.
-
-## 4. Developing
-1. Inside of your container, 
-```cd docroot/profiles/custom/cgov_site/themes/custom/ncids_trans/front-end/```
-2. `npm run watch`
-
-
+2. Start the container and setup for Drupal work. Anytime you make a new clone of this repo you must do these steps.
+   1. `cd <repo_root>`
+   2. Run `ddev start` to start the containers.
+   3. Run `ddev composer install` to install php packages.
+       * If you have a slow internet connection (e.g. satellite) you may need to run this as:
+          ```
+          COMPOSER_PROCESS_TIMEOUT=600 ddev composer install
+          ```
+   4. Run `ddev blt blt:init:settings` to setup db connection information for Drupal
+   5. Run `ddev blt blt:init:git-hooks` to install the pre-commit git hook.
+   6. Run `ddev blt cgov:reinstall --no-interaction` to install the site and its dev content.
+   7. Run `ddev blt cgov:rebuild-feq` to build all of our front-end packages.
+   8. Run `ddev launch` to launch a browser with the project's unique domain and see the installed site.
 ### Start Developing
 Important Links:
 1. [Our Git Process, i.e. how commits and PRs should be done](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Project-Git-Process)
