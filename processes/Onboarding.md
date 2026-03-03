@@ -143,6 +143,8 @@ Here's where to start when you get your Mac. (Right now, that is all we support.
           COMPOSER_PROCESS_TIMEOUT=600 ddev composer install
           ```
    4. Run `ddev blt blt:init:settings` to setup db connection information for Drupal
+   5. Copy `<repo_root>/docroot/sites/default/settings/default.local.settings.php` to `<repo_root>/docroot/sites/default/settings/local.settings.php`
+      * We thought BLT used Drupal Recommended Settings files from the settings directory, but it seems it has its own outdated version it throws in.
    5. Run `ddev blt blt:init:git-hooks` to install the pre-commit git hook.
    6. Run `ddev blt cgov:reinstall --no-interaction` to install the site and its dev content.
    7. Run `ddev blt cgov:rebuild-feq` to build all of our front-end packages.
