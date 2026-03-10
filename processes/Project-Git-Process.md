@@ -1,6 +1,13 @@
 # High-level overview of our git process
 * One Git Issue per commit - no multi-fixes in the same commit.
-* The commit message should follow the format of `(#<ISSUENUM>) Descriptive Message`.
+* The commit message should follow the format of:
+  ```
+  (#<ISSUENUM>) Descriptive Message`.
+  _BLANK_LINE_HERE_
+  Additional Comments
+  _BLANK_LINE_HERE_
+  Closes #<ISSUENUM>
+  ```
   * Descriptive multiline comments are appreciated as well.
 * Unless otherwise APPROVED IN ADVANCE, one commit per PR.
   * Sometimes we will allow two or three cleanup tickets to be rolled into a single PR to reduce build overhead
