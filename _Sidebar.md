@@ -59,17 +59,17 @@
   * [Custom BLT & Drush Commands](Custom-BLT-and-Drush-Commands)
   * [Command Line Cheat Sheet](Command-Line-Cheat-Sheet)
   * [Okta Development](Okta-Development)
-* QA
+### QA
   * [Manual Test Scenarios](Manual-Test-Scenarios)
   * [Section Navigation Cache Clearing Test Cases](Section-Navigation-Cache-Clearing-Test-Cases)
-* Project Management
+### Project Management
   * [Sprint Planning](Sprint-Planning)
-* IA Guidance
+### IA Guidance
   * [Updating Navigation](Updating-Content-that-Impacts-Navigation) 
   * [Drupal HTML Crib Notes](Drupal-HTML-Crib-Notes)
   * [Redirects](Redirects)
   * [Setting up a Microsite](Setting-up-a-Microsite---IA-and-Content-Tasks)  
-* Product
+### Product
   * [Writing Complete Stories](Writing-Complete-Stories)
   * [Reviewing Design Solutions](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Product-Review-of-Design-Solutions)
   * [DoR Review Process](DoR-Review-Process)
