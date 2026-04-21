@@ -22,4 +22,4 @@ Below are links to the various content model types
 * Custom link 
   * We are considering replacing these with a local field - how would migration work?
 * External Link
-  * We are considering replacing these with a local field - how would migration work?
+  * We are considering replacing these with a local field or the contrib External Links- how would migration work?
