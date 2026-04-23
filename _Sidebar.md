@@ -70,6 +70,7 @@
   * [Redirects](Redirects)
   * [Setting up a Microsite](Setting-up-a-Microsite---IA-and-Content-Tasks)  
 ### Product
+  * [Product Getting Started](Product-Getting-Started)
   * [Writing Complete Stories](Writing-Complete-Stories)
   * [Reviewing Design Solutions](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Product-Review-of-Design-Solutions)
   * [DoR Review Process](DoR-Review-Process)
