@@ -18,5 +18,5 @@ The Product section of the wiki is being built out as the central conduit of the
 
 ## Table of Contents
 - Definitions
-- Standard Operating Procedures (SOPs)
+- [Standard Operating Procedures (SOPs)](Product-SOPs)
 - Important Links & Tools
