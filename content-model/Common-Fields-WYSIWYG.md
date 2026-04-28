@@ -1,13 +1,33 @@
 ## WYSIWYG Fields
 
-### Simple (Used in captions, Body Section Headings)
-* WYSIWYG Features
-  * Bold
-  * Italicize
-* Allowed elements:
+### Simple 
+**Features**
+* Bold
+* Italicize
+
+**Allowed elements:**
   * \<strong>
   * \<em>
   * \<p>
+
+**Entity Types Used On:**
+* Content Type: [Article](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Content-Type-Article)
+  * Content Type Unique Field: [Body Section Heading](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Content-Type-Article#heading)
+* Content Type: [Mini Landing Page](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Content-Type-Mini-Landing-Page)
+  * Paragraph: [NCIDS Summary Box Heading](https://github.com/NCIOCPL/cgov-digital-platform/wiki/paragraph-type-ncids-summary-box#heading)
+  * Paragraph: [NCIDS Wide Guide Card Description](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-NCIDS-Wide-Guide-Card#card-description)
+* Media Type: [Contextual Image](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Media-Type-Images#cgov_context_image)
+  * Common Field: [Caption](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Media-Type-Images#caption)
+* Media Type: [CGov Image](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Media-Type-Images#cgov_image)
+  * Common Field: [Caption](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Media-Type-Images#caption-1)
+* Media Type: [Infographic](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Media-Type-Infographic)
+  * Common Field: [Caption](needs standalone Page, and to update the above two links/consolidate)
+* Media Type: [Video](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Media-Type-Video)
+  * Common Field: [Caption](Needs standalone Page, and to update the above links/consolidate)
+* Entity Type: Taxonomy Terms
+
+
+***
 
 ### Streamlined (Used for intro text on blog posts, About Blog field on blog series, articles, and citations)
 * WYSIWYG Features
@@ -21,6 +41,8 @@
 * Allowed elements:
   * `<a href hreflang> <em> <strong> <cite>  <code> <ul type> <li> <dl> <dt> <dd> <h2 id> <h3 id> <h4 id> <h5 id> <h6 id> <p>`
 
+***
+
 ### NCIDS Streamlined without Headings (Used on Mini Landing Page's NCIDS Summary Box Body field)
 * WYSIWYG Features
   * Bold
@@ -31,6 +53,8 @@
   * Ordered List
   * Unordered List
   * Links (internal and external)
+
+***
 
 ### NCIDS Streamlined with Headings (Used on Mini Landing Page's NCIDS Content Block)
 * WYSIWYG Features
@@ -43,6 +67,8 @@
   * Ordered List
   * Unordered List
   * Links (internal and external)
+
+***
 
 ### Full HTML (Used for body content)
 * WYSIWYG Features (Formatting)
@@ -111,9 +137,13 @@
   * Form tags
   * Style tags (Style elements, not style attributes)
 
+***
+
 ### Raw HTML 
 * Allows everything (no WYSIWYG)
 * No changes to what the user has entered
+
+***
 
 ### Ideas to Deprecate ?
   * Pull quotes
@@ -125,10 +155,14 @@
     * Left-aligned without author/attribute
   * Tweet This
 
+***
+
 ### Notes for Translations
   * When a piece of content is translated, the wysiwyg content is automatically pulling in the html from the original language (e.g. the English content will appear in the Spanish translation). 
   * Users will typically just clear out the wysiwyg and add in the Spanish content. 
   * Noting here that we should not expect that any managed links or embedded content would automatically pulled in the spanish version of that link or embedded content (even if it exists).
+
+***
 
 ### Copying from Word Docs
 #### Streamlined WYSIWYG
