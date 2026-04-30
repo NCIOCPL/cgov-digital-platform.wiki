@@ -10,20 +10,13 @@
   * \<em>
   * \<p>
 
-**Entity Types Used On:**
-* Content Type: [Article](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Content-Type-Article)
-  * Content Type Unique Field: [Body Section Heading](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Content-Type-Article#heading)
-* Content Type: [Mini Landing Page](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Content-Type-Mini-Landing-Page)
-  * Paragraph: [NCIDS Summary Box Heading](https://github.com/NCIOCPL/cgov-digital-platform/wiki/paragraph-type-ncids-summary-box#heading)
-  * Paragraph: [NCIDS Wide Guide Card Description](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-NCIDS-Wide-Guide-Card#card-description)
-* Media Type: [Contextual Image](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Media-Type-Images#cgov_context_image)
-  * Common Field: [Caption](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Media-Type-Images#caption)
-* Media Type: [CGov Image](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Media-Type-Images#cgov_image)
-  * Common Field: [Caption](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Media-Type-Images#caption-1)
-* Media Type: [Infographic](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Media-Type-Infographic)
-  * Common Field: [Caption](needs standalone Page, and to update the above two links/consolidate)
-* Media Type: [Video](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Media-Type-Video)
-  * Common Field: [Caption](Needs standalone Page, and to update the above links/consolidate)
+**Linked Fields:**
+* Unique Field: [Body Section Heading](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Content-Type-Article#heading) used on [Content Type: Article](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Content-Type-Article)
+* Unique Field: [NCIDS Summary Box Heading](https://github.com/NCIOCPL/cgov-digital-platform/wiki/paragraph-type-ncids-summary-box#heading) used on the [NCIDS Summary Box Paragraph](https://github.com/NCIOCPL/cgov-digital-platform/wiki/paragraph-type-ncids-summary-box) available on the [Mini Landing Page Content Type](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Content-Type-Mini-Landing-Page)
+* Common Field: [Guide Card Description](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-NCIDS-Wide-Guide-Card#card-description) used on the:
+  * [NCIDS Wide Guide Card Paragraph](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-NCIDS-Wide-Guide-Card) available on the [Mini Landing Page Content Type](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Content-Type-Mini-Landing-Page)
+  * [NCIDS Guide Card with Image and Description Paragraph](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-NCIDS-Guide-Card-with-Image-and-Description) available on the [Home & Landing Page Content Type](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Content-Type-Home-&-Landing-Page)
+* Common Field: [Caption](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Common-Fields#captions) used on Media Types: [Contextual Image](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Media-Type-Images#cgov_context_image), [CGov Image](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Media-Type-Images#cgov_image), [Infographic](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Media-Type-Infographic), [Video](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Media-Type-Video)
 * Entity Type: Taxonomy Terms
 
 
