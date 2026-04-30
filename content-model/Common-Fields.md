@@ -95,7 +95,7 @@ Used for feature cards, and compact lists
 * **Translatable:** Yes
 
 ### Guide Card Description
-Used on Guide Cards with Image and Description and Wide Guide Cards
+Used on [Guide Cards with Image and Description](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-NCIDS-Guide-Card) and [Wide Guide Cards](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-NCIDS-Wide-Guide-Card#card-description)
 * **Field Name:** field_guide_card_description (reuse from Guide Cards)
 * **Label:** Description
 * **Type:** Simple WYSIWYG (text input with bold and italics)
@@ -437,7 +437,7 @@ Used to display whether the information on the page is considered to be for publ
 
 
 ### Captions
-Used on CGov Images, Contextual Images, Infographics, and Videos
+Used on [CGov Images](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Media-Type-Images#cgov_image), [Contextual Images](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Media-Type-Images#cgov_context_image), [Infographics](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Media-Type-Infographic), and [Videos](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Media-Type-Video)
 * Field Name: field_caption
 * Label: Caption
 * Type: [Simple WYSIWYG](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Common-Fields-WYSIWYG#simple)
