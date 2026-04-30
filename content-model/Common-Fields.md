@@ -9,6 +9,7 @@ When we define display fallback rules below, ensure that you review the specific
 - [Containers](#containers)
 - [Override Fields](#override-fields)
 - [NCIDS Fields](#ncids-fields)
+- [Captions](#captions)
 - [Other Common Fields](#other-common-fields)
 
 
@@ -423,3 +424,13 @@ Used to display whether the information on the page is considered to be for publ
 * **Tooltip Text:** "The external link icon automatically displays for a hyperlink that isn't a .gov. Use this option to override the external link icon display rules."
 * **Cardinality:** 1
 * **Translatable:** No
+
+
+### Captions
+* Field Name: field_caption
+* Label: Caption
+* Type: [Simple WYSIWYG](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Common-Fields-WYSIWYG#simple)
+* Not required
+* Tooltip Text: Enter image caption [Displays below image]
+* Cardinality: 1
+* Translatable: Yes
