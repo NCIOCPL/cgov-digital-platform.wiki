@@ -9,7 +9,6 @@ When we define display fallback rules below, ensure that you review the specific
 - [Containers](#containers)
 - [Override Fields](#override-fields)
 - [NCIDS Fields](#ncids-fields)
-- [Captions](#captions)
 - [Other Common Fields](#other-common-fields)
 
 
