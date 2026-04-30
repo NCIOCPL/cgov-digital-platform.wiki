@@ -94,6 +94,17 @@ Used for feature cards, and compact lists
 * **Cardinality:** 1
 * **Translatable:** Yes
 
+### Guide Card Description
+Used on Guide Cards with Image and Description and Wide Guide Cards
+* **Field Name:** field_guide_card_description (reuse from Guide Cards)
+* **Label:** Description
+* **Type:** Simple WYSIWYG (text input with bold and italics)
+* **Required:** Yes
+* **Character Limit:** N/A
+* **Tooltip Text:** Displays in the box to the left of the image. Should provide context for the card's call-to-action buttons.
+* **Cardinality:** 1
+* **Translatable:** No
+
 ## Content Dates
 Content dates are the dates which are displayed on the front-end. These differ from system dates, as content owners do not usually set/modify the update date unless there were significant changes to the content. (e.g. information from new publications change treatment options)
 
