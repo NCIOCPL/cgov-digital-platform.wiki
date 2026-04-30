@@ -11,8 +11,8 @@
   * \<p>
 
 **Linked Fields:**
-* Unique Field: [Body Section Heading](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Content-Type-Article#heading) used on [Content Type: Article](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Content-Type-Article)
-* Unique Field: [NCIDS Summary Box Heading](https://github.com/NCIOCPL/cgov-digital-platform/wiki/paragraph-type-ncids-summary-box#heading) used on the [NCIDS Summary Box Paragraph](https://github.com/NCIOCPL/cgov-digital-platform/wiki/paragraph-type-ncids-summary-box) available on the [Mini Landing Page Content Type](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Content-Type-Mini-Landing-Page)
+* Unique Field: [Body Section Heading](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Content-Type-Article#heading)
+* Unique Field: [NCIDS Summary Box Heading](https://github.com/NCIOCPL/cgov-digital-platform/wiki/paragraph-type-ncids-summary-box#heading)
 * Common Field: [Guide Card Description](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-NCIDS-Wide-Guide-Card#card-description) used on the:
   * [NCIDS Wide Guide Card Paragraph](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-NCIDS-Wide-Guide-Card) available on the [Mini Landing Page Content Type](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Content-Type-Mini-Landing-Page)
   * [NCIDS Guide Card with Image and Description Paragraph](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-NCIDS-Guide-Card-with-Image-and-Description) available on the [Home & Landing Page Content Type](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Content-Type-Home-&-Landing-Page)
