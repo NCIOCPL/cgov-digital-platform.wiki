@@ -14,7 +14,7 @@
 * Unique Field: [Body Section Heading](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Content-Type-Article#heading)
 * Unique Field: [NCIDS Summary Box Heading](https://github.com/NCIOCPL/cgov-digital-platform/wiki/paragraph-type-ncids-summary-box#heading)
 * Common Field: [Guide Card Description](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Common-Fields#guide-card-description)
-* Common Field: [Caption](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Common-Fields#captions) used on Media Types: [Contextual Image](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Media-Type-Images#cgov_context_image), [CGov Image](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Media-Type-Images#cgov_image), [Infographic](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Media-Type-Infographic), [Video](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Media-Type-Video)
+* Common Field: [Caption](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Common-Fields#captions) 
 * Entity Type: Taxonomy Terms
 
 
