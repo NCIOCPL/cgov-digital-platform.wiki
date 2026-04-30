@@ -437,6 +437,7 @@ Used to display whether the information on the page is considered to be for publ
 
 
 ### Captions
+Used on CGov Images, Contextual Images, Infographics, and Videos
 * Field Name: field_caption
 * Label: Caption
 * Type: [Simple WYSIWYG](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Common-Fields-WYSIWYG#simple)
