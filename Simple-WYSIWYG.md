@@ -16,3 +16,4 @@ Related to: [Common Fields WYSIWYG](https://github.com/NCIOCPL/cgov-digital-plat
 * Common Field: [Caption](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Common-Fields#captions) 
 * Entity Type: Taxonomy Terms
 
+### User Needs
