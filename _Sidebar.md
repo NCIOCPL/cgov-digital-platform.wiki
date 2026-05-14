@@ -6,6 +6,7 @@
     * [Updating Drupal Core](Updating-Drupal-Core)
     * [Updating BLT](Updating-BLT)
   * [Applying Patches](Applying-Patches)
+  * [Removing a Composer Package](Removing-a-Composer-Package)
   * [Source Control](Project-Git-Process)
   * [Module Development](Drupal-Design-Module-Development)
   * [Pipelines](Pipelines-Configuration)
