@@ -36,6 +36,12 @@ The reason multiple deployments are required is that removing the package from C
             },
     ```
 2. Edit `blt.yml`. In the `modules` key, add the package(s) to be removed to the `uninstall` array for all environments.
-3. `composer cgov-clean && composer install`
-4. `blt cgov:reinstall --no-interaction`
-5. Use `drush pm:list` to be certain the packages are disabled.
+3. Commit your changes and test.
+   1. `git checkout develop`
+   2. `composer cgov-clean && composer install`
+   2. `blt cgov:reinstall --no-interaction`
+   2. `git checkout your_branch`
+   2. `composer cgov-clean && composer install`
+   4. `blt drupal:toggle:modules` (Here?)
+   4. `drush updb --no-interaction`
+   3. Use `drush pm:list` to be certain the packages are disabled.
