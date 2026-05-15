@@ -9,7 +9,7 @@ Removing a composer package is a multi-step process across multiple deployments.
 
 The reason multiple deployments are required is that removing the package from Composer also removes the code needed to remove the package from the Drupal database.
 
-## Uninstalling a package from Drupal
+## 1. Uninstalling a package from Drupal
 
 1. Examine the `composer.lock` file to find any modules the package requires. Look for the `"name": "PACKAGE_NAME"` property, and then find the `"require"` property.  In this example, the `drupal/acsf` package requires `drupal/acsf_theme`, `drupal/acsf_variables`, `drupal/core`, `ext-json`, and `symfony/process`.  The `drupal/acsf_theme` and `drupal/acsf_variables` packages are used only by `drupal/acsf` and must be removed at the same time. (The other packages are referenced by many other modules. You will almost certainly never remove `drupal/core`!)
    ```json
@@ -39,3 +39,16 @@ The reason multiple deployments are required is that removing the package from C
 3. `composer cgov-clean && composer install`
 4. `blt cgov:reinstall --no-interaction`
 5. Use `drush pm:list` to be certain the packages are disabled.
+
+## 2. Deploy Drupal with the uninstall
+
+## 3. Remove the package from Composer
+
+1. `composer cgov-clean && composer install`
+2. `composer remove LIST_OF_MODULES_TO_REMOVE`
+3. `git diff composer.lock`
+   - Examine the list of modules which have been removed.
+   - If any modules were removed which were not included in the list to be uninstalled, use `drush pm:list` to discover whether they are still enbled.
+     - ⚠️⚠️⚠️ If a module was removed by composer but is still enabled, then **STOP: Something was missed** and this package must also be uninstalled.
+
+## 4. Deploy Drupal again
