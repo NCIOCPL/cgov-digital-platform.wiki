@@ -2,9 +2,9 @@ This page documents the User Needs identified through investigative and validati
 
 ## R3 Mini Landing Pages
 Research Sources: [MLP User Testing](https://nih.sharepoint.com/:p:/r/sites/NCI-OCPLNewCgovUXDesignSystem/_layouts/15/Doc.aspx?sourcedoc=%7BF32ED0D3-0DD3-47B5-9238-8E428401E4DA%7D&file=MLP%20User%20Testing.pptx&action=edit&mobileredirect=true), [MLP Stakeholder Testing](https://nih.sharepoint.com/:p:/r/sites/NCI-OCPLNewCgovUXDesignSystem/_layouts/15/Doc.aspx?sourcedoc=%7BF97E2086-E763-49C2-A3B3-0D71AE9E2C00%7D&file=MLP%20Stakeholder%20Interviews.pptx&action=edit&mobileredirect=true), [R3 Validation Stakeholder and User Research](https://nih.sharepoint.com/:p:/r/sites/NCI-OCPLNewCgovUXDesignSystem/_layouts/15/Doc.aspx?sourcedoc=%7BE7F09AF1-5C45-4F83-B2DB-BA1E6AA83AC3%7D&file=R3%20Validation%20Stakeholder%20and%20User%20Research.pptx&action=edit&mobileredirect=true)
-| ID No. | Description | Linked Stories/Issues | Linked Components/Features |
-| ------ | ----------- | --------------------- | -------------------------- |
-| UN3.1.1 | As a visitor to an MLP, I need the page to be structured so I can locate key information. | | <ul><li>List</li><li>CTAs</li><li>2 Column Layout</li><li>Wide Guide Card</li><li>Search</li><li>Side Nav</li></ul> |
+| ID No. | Description | Linked Personas |  Linked Stories/Issues | Linked Components/Features |
+| ------ | ----------- | --------------- | ------------------------ | -------------------------- |
+| UN3.1.1 | As a visitor to an MLP, I need the page to be structured so I can locate key information. | Persona 1 <add link> |  | <ul><li>List</li><li>CTAs</li><li>2 Column Layout</li><li>Wide Guide Card</li><li>Search</li><li>Side Nav</li></ul> |
 | UN3.1.2 | As a visitor to an MLP, I need standardized organization of content. | | <ul><li>List</li></ul> |
 | UN3.1.3 | As a visitor to an MLP, I need relevant descriptions for navigational components so I know where I'm going. | | <ul><li>List</li><li>Feature Cards</li><li>Flag Cards</li><li>Imageless Cards</li><li>Wide Guide Card</li></ul> |
 | UN3.1.4 | As a visitor to an MLP, I need contextual images for navigational components so I have a better understanding of where I will go. | | <ul><li>List with Media</li><li>Feature Cards</li><li>Flag Cards</li><li>Wide Guide Card</li></ul> |
@@ -37,9 +37,9 @@ Research Sources: [MLP User Testing](https://nih.sharepoint.com/:p:/r/sites/NCI-
 ## R4 Inner Pages
 Linked Research Sources: [R4 Inner Page Discovery Research Stakeholder Interviews and User Testing](https://nih.sharepoint.com/:p:/r/sites/NCI-OCPLNewCgovUXDesignSystem/_layouts/15/Doc.aspx?sourcedoc=%7B72A8C6B2-D660-44BD-908C-B8A36CB70BF2%7D&file=R4%20Inner%20Page%20Discovery%20Research%20-%20Stakeholder%20Interviews%20and%20User%20Tests.pptx&action=edit&mobileredirect=true), [R4 Inner Page Discovery Research​
 Article + Blog Competitive Analysis](https://nih.sharepoint.com/:p:/r/sites/NCI-OCPLNewCgovUXDesignSystem/_layouts/15/Doc.aspx?sourcedoc=%7B33B7B337-5635-40ED-A83D-48E00033E971%7D&file=Competitive%20Analysis%20-%20Article%20and%20Blogs.pptx&action=edit&mobileredirect=true)
-| ID No. | Description | Applicable Content Type | Linked Stories/Issues | Linked Components/Features |
-| ------ | ----------- | ----------------------- | --------------------- | -------------------------- |
-| UN4.1.1 | As a visitor to an Inner Page, I need to find historical content relevant to my specific interests. | Blog Posts/Series | |
+| ID No. | Description | Applicable Content Type | Linked Personas | Linked Stories/Issues | Linked Components/Features |
+| ------ | ----------- | ----------------------- | --------------- | -------------------------- | --------------------- |
+| UN4.1.1 | As a visitor to an Inner Page, I need to find historical content relevant to my specific interests. | Blog Posts/Series | Persona 1 | [#5137](https://github.com/NCIOCPL/cgov-digital-platform/issues/5137) | Recommended Content |
 | UN4.1.2 | As a visitor to an Inner Page, I want to see clear navigation that will direct me to additional information. | <ul><li>Article</li><li>Blog Posts/Series</li></ul> | | |
 | UN4.1.3 | As a visitor to an Inner Page, I need content and presentation to look polished and professional so that I can feel like I trust the information being given to me. | Blog Posts/Series | | |
 | UN4.1.4 | As a visitor to an Inner Page, I need the page and its components to be organized so that I can consume content from the page. | <ul><li>Article</li><li>Blog Posts/Series</li></ul> | | |
