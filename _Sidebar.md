@@ -12,6 +12,7 @@
   * [Pipelines](Pipelines-Configuration)
   * [Drupal Coding Standards](Drupal-Coding-Standards)
   * [Drupal Naming Conventions](Drupal-Naming-Conventions)
+  * Pull Request Checklist for Authors
 * [Content Model](Content-Model-Overview)
   * _Types_
     * [Content Types (Node)](Content-Types)
