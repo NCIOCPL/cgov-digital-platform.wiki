@@ -19,7 +19,7 @@ A `summary-box--full` will extend the full width of your content. Use this type 
 
 ```html
 <div class="cgdp-embed-media-wrapper"> 
-    <div class="align-right embedded-entity cgdp-embed-summary-box cgdp-embed-summary-box--full"> 
+    <div class="embedded-entity cgdp-embed-summary-box cgdp-embed-summary-box--full"> 
         <div class="usa-summary-box"> 
             <div class="usa-summary-box__body"> 
                 <div class="usa-summary-box__heading"> 
