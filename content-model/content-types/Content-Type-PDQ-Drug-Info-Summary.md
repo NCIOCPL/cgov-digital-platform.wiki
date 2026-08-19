@@ -1,3 +1,5 @@
+# OLD
+
 ## Naming
 * **Display Name:** PDQ Drug Info Summary
 * **Machine-readable Name:** pdq_drug_information_summary
@@ -48,3 +50,61 @@ TBD
 * Updated Date
 * Syndicate (set to do not syndicate)
 * Syndication Keywords
+
+# NEW FOR NCIDS MIGRATION 19AUG2026 - In Progress
+
+PDQ Drug Information Summary (DIS) pages host a summary of information for both individual and combinations of FDA-approved cancer drugs. These pages are meant to deliver a summary of information to visitors, and to direct them to resources for more information on the drug/drug combo.
+
+## Properties
+* **Display Name:** PDQ Drug Info Summary
+* **Machine-readable Name:** pdq_drug_information_summary
+* **Description:** Information summary for individual FDA-approved cancer drugs and drug combinations. 
+
+## Fields
+
+### Common Fields
+- Page Title
+- Pronunciation Key (may only be a PDQ common field, but should be common now that it's in NCIDS)
+- Pronunciation Audio (may only be a PDQ common field, but should be common now that it's in NCIDS)
+- 
+
+### Unique Fields
+- **Body**
+  - **Field Name:** field_article_body (reuse from Articles and make this a common field? https://github.com/NCIOCPL/cgov-digital-platform/wiki/Content-Type-Article#article-body)
+  - **Label:** Body
+  - **Type:** Paragraphs
+    - **Allowed Types:** Body Section
+  - **Required:** No
+  - **Max Characters:** N/A
+  - **Tooltip Text:** None
+  - **Cardinality:** Multiple
+  - **Translatable:** Yes (should need to be if reusing the field, but there are no Spanish DIS pages, so confirm)
+- **Body Section** (paragraph type)
+  - **Heading**
+    - **Field Name:** field_body_section_heading
+    - **Label:** Heading
+    - **Type:** Text (plain)
+    - **Required:** No
+    - **Max characters:** 255
+    - **Tooltip Text:** TBD
+    - **Cardinality:** 1
+    - **Translatable:** Yes
+  - **Content**
+    - **Field Name:** field_body_section_content
+    - **Label:** Content
+    - **Type:** NCIDS Full WYSIWYG
+    - **Required:** No
+    - **Max characters:** N/A
+    - **Tooltip Text:** TBD
+    - **Cardinality:** 1
+    - **Translatable:** Yes
+- **FDA Approval for Solo/Combo**
+  - **Field Name:** field_fda_approval
+  - **Label:** FDA Approval for Solo/Combo
+  - **Type:** Dropdown
+    - **Dropdown Options:** "Solo Drug" [Default], "Drug Combo"
+  - **Required:** Yes
+  - **Max characters:** N/A
+  - **Tooltip Text:** Choose Solo Drug for an individual drug summary or Drug Combo for a combination of drugs.
+  - **Cardinality:** ?
+  - **Translatable:** No
