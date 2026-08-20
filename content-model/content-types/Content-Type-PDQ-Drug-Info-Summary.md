@@ -66,38 +66,18 @@ PDQ Drug Information Summary (DIS) pages host a summary of information for both 
 - Page Title
 - Pronunciation Key (may only be a PDQ common field, but should be common now that it's in NCIDS)
 - Pronunciation Audio (may only be a PDQ common field, but should be common now that it's in NCIDS)
-- 
+- [Related Resources](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Common-Fields#related-resources) 
 
 ### Unique Fields
 - **Body**
-  - **Field Name:** field_article_body (reuse from Articles and make this a common field? https://github.com/NCIOCPL/cgov-digital-platform/wiki/Content-Type-Article#article-body)
-  - **Label:** Body
-  - **Type:** Paragraphs
-    - **Allowed Types:** Body Section
+  - **Field Name:** field_body (reuse from inner pages that are not Articles - e.g., Bios/Blogs/CCs)
+  - **Label:** First Body
+  - **Type:** NCIDS Full WYSIWYG
   - **Required:** No
-  - **Max Characters:** N/A
+  - **Max characters:** N/A
   - **Tooltip Text:** None
-  - **Cardinality:** Multiple
-  - **Translatable:** Yes (should need to be if reusing the field, but there are no Spanish DIS pages, so confirm)
-- **Body Section** (paragraph type)
-  - **Heading**
-    - **Field Name:** field_body_section_heading
-    - **Label:** Heading
-    - **Type:** Text (plain)
-    - **Required:** No
-    - **Max characters:** 255
-    - **Tooltip Text:** TBD
-    - **Cardinality:** 1
-    - **Translatable:** Yes
-  - **Content**
-    - **Field Name:** field_body_section_content
-    - **Label:** Content
-    - **Type:** NCIDS Full WYSIWYG
-    - **Required:** No
-    - **Max characters:** N/A
-    - **Tooltip Text:** TBD
-    - **Cardinality:** 1
-    - **Translatable:** Yes
+  - **Cardinality:** 1
+  - **Translatable:** Yes
 - **FDA Approval for Solo/Combo**
   - **Field Name:** field_fda_approval
   - **Label:** FDA Approval for Solo/Combo
@@ -108,3 +88,43 @@ PDQ Drug Information Summary (DIS) pages host a summary of information for both 
   - **Tooltip Text:** Choose Solo Drug for an individual drug summary or Drug Combo for a combination of drugs.
   - **Cardinality:** ?
   - **Translatable:** No
+- **FDA External Reference**
+  - **Field Name:** field_fda_ext_ref
+  - **Label:** FDA External Reference
+  - **Type:** Text Field
+  - **Required:** No
+  - **Tooltip Text:** Enter the full URL starting with https://
+  - **Cardinality:** 1
+  - **Translatable:** No?
+  - **Conditionality:** This field only appears when the option for FDA Approval for Solo/Combo is set to "Solo Drug"
+- **Article Body**
+  - **Field Name:** field_article_body (reuse from Articles and make this a common field? https://github.com/NCIOCPL/cgov-digital-platform/wiki/Content-Type-Article#article-body)
+  - **Label:** Body
+  - **Type:** Paragraphs
+    - **Allowed Types:** Body Section
+  - **Required:** No
+  - **Max characters:** N/A
+  - **Tooltip Text:** None
+  - **Cardinality:** Multiple
+  - **Translatable:** Yes (should need to be if reusing the field, but there are no Spanish DIS pages, so confirm)
+  - Uses paragraphs_asymmetric_translation_widgets for edit widget. (Important in order to allow translatable)
+- **Body Section* (paragraph type)
+  - **Heading**
+  - **Field Name:** field_body_section_heading
+  - **Label:** Heading
+  - **Type:** Text (plain)
+  - **Required:** No
+  - **Max characters:** 255
+  - **Tooltip Text:** None
+  - **Cardinality:** 1
+  - **Translatable:** Yes
+- **Content**
+  - **Field Name:** field_body_section_content
+  - **Label:** Content
+  - **Type:** Text (Formatted, Long)
+  - Required: No
+  - Max characters: N/A
+  - Tooltip Text: None
+  - **Cardinality:** 1
+  - **Translatable:** Yes
+  - **Should use basic HTML format, when it becomes selectable**
