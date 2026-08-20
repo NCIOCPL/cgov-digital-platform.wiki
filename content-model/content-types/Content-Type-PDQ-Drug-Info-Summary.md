@@ -64,20 +64,29 @@ PDQ Drug Information Summary (DIS) pages host a summary of information for both 
 
 ### Common Fields
 - Page Title
+- Browser Title
+- Language
+- Site Section
+- Pretty URL
+- Card Title
+- Meta Description
+- List Description
+- Feature Card Description
+- CDR ID???
 - Pronunciation Key (may only be a PDQ common field, but should be common now that it's in NCIDS)
 - Pronunciation Audio (may only be a PDQ common field, but should be common now that it's in NCIDS)
+- [Body](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Common-Fields#body) (NCIDS Full WYSIWYG)
+- Promotional Image???
 - [Related Resources](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Common-Fields#related-resources) 
+- Public Use
+- Search Engine Restrictions
+- Posted Date
+- Updated Date
+- Revised Date
+- Date Display
 
 ### Unique Fields
-- **Body**
-  - **Field Name:** field_body (reuse from inner pages that are not Articles - e.g., Bios/Blogs/CCs)
-  - **Label:** First Body
-  - **Type:** NCIDS Full WYSIWYG
-  - **Required:** No
-  - **Max characters:** N/A
-  - **Tooltip Text:** None
-  - **Cardinality:** 1
-  - **Translatable:** Yes
+
 - **FDA Approval for Solo/Combo**
   - **Field Name:** field_fda_approval
   - **Label:** FDA Approval for Solo/Combo
@@ -89,7 +98,7 @@ PDQ Drug Information Summary (DIS) pages host a summary of information for both 
   - **Cardinality:** ?
   - **Translatable:** No
 - **FDA External Reference**
-  - **Field Name:** field_fda_ext_ref
+  - **Field Name:** field_fda_ext_ref (Or can we reuse link with different label and tooltip?)
   - **Label:** FDA External Reference
   - **Type:** Text Field
   - **Required:** No
@@ -108,7 +117,10 @@ PDQ Drug Information Summary (DIS) pages host a summary of information for both 
   - **Cardinality:** Multiple
   - **Translatable:** Yes (should need to be if reusing the field, but there are no Spanish DIS pages, so confirm)
   - Uses paragraphs_asymmetric_translation_widgets for edit widget. (Important in order to allow translatable)
-- **Body Section* (paragraph type)
+
+
+### Paragraph Types
+- **Body Section** (paragraph type)
   - **Heading**
   - **Field Name:** field_body_section_heading
   - **Label:** Heading
@@ -128,3 +140,5 @@ PDQ Drug Information Summary (DIS) pages host a summary of information for both 
   - **Cardinality:** 1
   - **Translatable:** Yes
   - **Should use basic HTML format, when it becomes selectable**
+
+### Form Display Order
