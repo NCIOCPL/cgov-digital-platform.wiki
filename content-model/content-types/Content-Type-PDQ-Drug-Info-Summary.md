@@ -139,6 +139,39 @@ PDQ Drug Information Summary (DIS) pages host a summary of information for both 
   - Tooltip Text: None
   - **Cardinality:** 1
   - **Translatable:** Yes
-  - **Should use basic HTML format, when it becomes selectable**
+  - **NCIDS Full WYSIWYG**
 
 ### Form Display Order
+The order of fields displaying on this Content Type.
+- Language
+- Site Section
+- Pretty URL
+- Page Title
+- Browser Title
+- Card Title
+- Meta Description
+- List Description
+- Feature Card Description
+- Pronunciation Key
+- Pronunciation Audio
+- First Body
+- FDA Approval for Solo/Combo
+- FDA External Reference (Conditional on selection from FDA Approval for Solo/Combo)
+- Article Body
+- Promotional Image???
+- Related Resources
+- Public Use
+- Search Engine Restrictions
+- Posted Date
+- Updated Date
+- Revised Date
+- Date Display
+
+### Open Questions
+- What is the CDR ID for, and do we need to keep it?
+- What is the PDQ Summary URL and do we need to keep it?
+- Do we want a Promotional Image for these pages?
+- How should we handle fields being translatable, especially new fields?
+- Can the FDA External Resource field be the External Link field reused with a different title and tooltip?
+- What should the cardinality be for new fields?
+- 
