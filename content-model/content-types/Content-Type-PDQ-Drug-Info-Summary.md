@@ -63,20 +63,17 @@ PDQ Drug Information Summary (DIS) pages host a summary of information for both 
 ## Fields
 
 ### Common Fields
-- Page Title
-- Browser Title
-- Language
 - Site Section
 - Pretty URL
+- Page Title
+- Browser Title
 - Card Title
 - Meta Description
 - List Description
 - Feature Card Description
 - CDR ID???
-- Pronunciation Key (may only be a PDQ common field, but should be common now that it's in NCIDS)
-- Pronunciation Audio (may only be a PDQ common field, but should be common now that it's in NCIDS)
-- [Body](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Common-Fields#body) (NCIDS Full WYSIWYG)
-- Promotional Image???
+- Intro Text (streamlined WYSIWYG without headings)
+- Article Body (uses Body Section paragraphs detailed below)
 - [Related Resources](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Common-Fields#related-resources) 
 - Public Use
 - Search Engine Restrictions
@@ -87,6 +84,22 @@ PDQ Drug Information Summary (DIS) pages host a summary of information for both 
 
 ### Unique Fields
 
+- **Pronunciation Audio ID** (will be unique when created here, but needs to move to Common Fields once it's added to PDQ CIS pages)
+  - **Field Name:** field_pdq_audio-id-0-value (this field exists currently, use the same name, but update it)
+  - **Label:** Pronunciation Audio ID
+  - **Type:** Text Field
+  - **Required:** No
+  - **Tooltip Text:** CDR ID of the audio field for the drug's pronunciation.
+  - **Cardinality:** 1
+  - **Translatable:** No
+- **Pronunciation Key** (will be unique when created here, but needs to move to Common Fields once it's added to PDQ CIS pages)
+  - **Field Name:** field_pdq_audio-id-0-value (this field exists currently, use the same name, but change it)
+  - **Label:** Pronunciation Key
+  - **Type:** Text Field
+  - **Required:** No
+  - **Tooltip Text:** The drug's pronunciation key in the current language.
+  - **Cardinality:** 1
+  - **Translatable:** No
 - **FDA Approval for Solo/Combo**
   - **Field Name:** field_fda_approval
   - **Label:** FDA Approval for Solo/Combo
@@ -95,7 +108,7 @@ PDQ Drug Information Summary (DIS) pages host a summary of information for both 
   - **Required:** Yes
   - **Max characters:** N/A
   - **Tooltip Text:** Choose Solo Drug for an individual drug summary or Drug Combo for a combination of drugs.
-  - **Cardinality:** ?
+  - **Cardinality:** 1
   - **Translatable:** No
 - **FDA External Reference**
   - **Field Name:** field_fda_ext_ref (Or can we reuse link with different label and tooltip?)
@@ -106,17 +119,6 @@ PDQ Drug Information Summary (DIS) pages host a summary of information for both 
   - **Cardinality:** 1
   - **Translatable:** No?
   - **Conditionality:** This field only appears when the option for FDA Approval for Solo/Combo is set to "Solo Drug"
-- **Article Body**
-  - **Field Name:** field_article_body (reuse from Articles and make this a common field? https://github.com/NCIOCPL/cgov-digital-platform/wiki/Content-Type-Article#article-body)
-  - **Label:** Body
-  - **Type:** Paragraphs
-    - **Allowed Types:** Body Section
-  - **Required:** No
-  - **Max characters:** N/A
-  - **Tooltip Text:** None
-  - **Cardinality:** Multiple
-  - **Translatable:** Yes (should need to be if reusing the field, but there are no Spanish DIS pages, so confirm)
-  - Uses paragraphs_asymmetric_translation_widgets for edit widget. (Important in order to allow translatable)
 
 
 ### Paragraph Types
@@ -133,7 +135,7 @@ PDQ Drug Information Summary (DIS) pages host a summary of information for both 
 - **Content**
   - **Field Name:** field_body_section_content
   - **Label:** Content
-  - **Type:** Text (Formatted, Long)
+  - **Type:** NCIDS Full WYSIWYG
   - Required: No
   - Max characters: N/A
   - Tooltip Text: None
@@ -143,22 +145,22 @@ PDQ Drug Information Summary (DIS) pages host a summary of information for both 
 
 ### Form Display Order
 The order of fields displaying on this Content Type.
-- Language
-- Site Section
-- Pretty URL
-- Page Title
-- Browser Title
+- Site Section 
+- Pretty URL 
+- Page Title *Reuse from current Content Type 
+- Browser Title *Reuse from current Content Type
 - Card Title
 - Meta Description
 - List Description
 - Feature Card Description
-- Pronunciation Key
-- Pronunciation Audio
-- First Body
+- Pronunciation Key +will be unique to start with only DIS pages, and then will be reused on CIS
+- Pronunciation Audio +will be unique to start with only DIS pages, and then will be reused on CIS
+- Intro Text -Reuse from the Article
 - FDA Approval for Solo/Combo
 - FDA External Reference (Conditional on selection from FDA Approval for Solo/Combo)
-- Article Body
-- Promotional Image???
+- Article Body (this becomes a common field with this being the second implementation)
+- *Lead Image* (this is a new field that will be added after the migration is done)
+- *Promotional Image* (this is a a new field that will be added after the migration is done)
 - Related Resources
 - Public Use
 - Search Engine Restrictions
@@ -167,11 +169,8 @@ The order of fields displaying on this Content Type.
 - Revised Date
 - Date Display
 
-### Open Questions
-- What is the CDR ID for, and do we need to keep it?
-- What is the PDQ Summary URL and do we need to keep it?
-- Do we want a Promotional Image for these pages?
-- How should we handle fields being translatable, especially new fields?
-- Can the FDA External Resource field be the External Link field reused with a different title and tooltip?
-- What should the cardinality be for new fields?
-- 
+### Open Questions/Migration Notes
+- What is the CDR ID for, and do we need to keep it? A: Figure out if we need to keep/remove due to dependency with the pronunciation audio CDR ID
+- Remove the PDQ Summary URL field
+- Lead and Promotional Images will not be added during the migration. They should be added later for consistency with other content types
+- There are no Spanish pages, so there's no need for translation of fields or having a language toggle
