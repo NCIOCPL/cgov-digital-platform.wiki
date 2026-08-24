@@ -153,14 +153,12 @@ The order of fields displaying on this Content Type.
 - Meta Description
 - List Description
 - Feature Card Description
-- Pronunciation Key +will be unique to start with only DIS pages, and then will be reused on CIS
-- Pronunciation Audio +will be unique to start with only DIS pages, and then will be reused on CIS
-- Intro Text -Reuse from the Article
+- Pronunciation Key
+- Pronunciation Audio
+- Intro Text
 - FDA Approval for Solo/Combo
 - FDA External Reference (Conditional on selection from FDA Approval for Solo/Combo)
 - Article Body (this becomes a common field with this being the second implementation)
-- *Lead Image* (this is a new field that will be added after the migration is done)
-- *Promotional Image* (this is a a new field that will be added after the migration is done)
 - Related Resources
 - Public Use
 - Search Engine Restrictions
