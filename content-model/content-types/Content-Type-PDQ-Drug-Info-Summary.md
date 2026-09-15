@@ -145,30 +145,28 @@ PDQ Drug Information Summary (DIS) pages host a summary of information for both 
 
 ### Form Display Order
 The order of fields displaying on this Content Type.
-- Site Section 
-- Pretty URL 
-- Page Title *Reuse from current Content Type 
+- Site Section
+- Pretty URL
+- Page Title *Reuse from current Content Type
 - Browser Title *Reuse from current Content Type
-- Card Title
 - Meta Description
-- List Description
-- Feature Card Description
+- CDR ID
 - Pronunciation Key
 - Pronunciation Audio
 - Intro Text
-- FDA Approval for Solo/Combo
-- FDA External Reference (Conditional on selection from FDA Approval for Solo/Combo)
+- FDA Approval for Solo/Combo *
+- FDA External Reference (Conditional on selection from FDA Approval for Solo/Combo) *
 - Article Body (this becomes a common field with this being the second implementation)
-- Related Resources
-- Public Use
-- Search Engine Restrictions
 - Posted Date
 - Updated Date
-- Revised Date
+- Reviewed Date
 - Date Display
+- Related Resources
+- Public Use
 
 ### Open Questions/Migration Notes
 - What is the CDR ID for, and do we need to keep it? A: Figure out if we need to keep/remove due to dependency with the pronunciation audio CDR ID
 - Remove the PDQ Summary URL field
 - Lead and Promotional Images will not be added during the migration. They should be added later for consistency with other content types
 - There are no Spanish pages, so there's no need for translation of fields or having a language toggle
+- We will add Card Title, List Description, Feature Card Description, and Search Engine Restrictions in a later ticket to allow PDQ DIS pages for feature cards
