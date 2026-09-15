@@ -28,6 +28,7 @@
   * Ordered List
   * Unordered List
   * Links (internal and external)
+  * Glossification
 
 ***
 
@@ -42,6 +43,7 @@
   * Ordered List
   * Unordered List
   * Links (internal and external)
+  * Glossification
 
 ***
 
