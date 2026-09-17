@@ -87,7 +87,7 @@ PDQ Drug Information Summary (DIS) pages host a summary of information for both 
 - **Pronunciation Audio ID** (will be unique when created here, but needs to move to Common Fields once it's added to PDQ CIS pages)
   - **Field Name:** field_pdq_audio-id-0-value (this field exists currently, use the same name, but update it)
   - **Label:** Pronunciation Audio ID
-  - **Type:** Text Field
+  - **Type:** Numerical Field
   - **Required:** No
   - **Tooltip Text:** CDR ID of the audio field for the drug's pronunciation.
   - **Cardinality:** 1
