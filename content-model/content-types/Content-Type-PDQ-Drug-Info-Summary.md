@@ -17,8 +17,8 @@ The order of fields displaying on this Content Type.
 - Pronunciation Key
 - Pronunciation Audio
 - Intro Text
-- FDA Approval for Solo/Combo *
-- FDA External Reference (Conditional on selection from FDA Approval for Solo/Combo) *
+- Drug Info Type
+- FDA Drug Label URL (Conditional on selection from FDA Approval for Solo/Combo) *
 - Article Body (this becomes a common field with this being the second implementation)
 - Posted Date
 - Updated Date
