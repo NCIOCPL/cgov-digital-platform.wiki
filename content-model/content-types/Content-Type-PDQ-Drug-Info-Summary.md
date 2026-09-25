@@ -41,7 +41,7 @@ The order of fields displaying on this Content Type.
 - List Description
 - Feature Card Description
 - CDR ID???
-- Intro Text (streamlined WYSIWYG without headings)
+- Intro Text (Simple WYSIWYG)
 - Article Body (uses Body Section paragraphs detailed below)
 - [Related Resources](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Common-Fields#related-resources) 
 - Public Use
@@ -99,6 +99,7 @@ The order of fields displaying on this Content Type.
 - **Drugs in Combination**
   - **Field Name:** field_drugs_in_combination
   - **Label:** Drugs in Combination
+  - **Type:** NCIDS Streamlined WYSIWYG without Headings
   - **Required:** No
   - **Tooltip Text:** N/A
   - **Cardinality:** 1
