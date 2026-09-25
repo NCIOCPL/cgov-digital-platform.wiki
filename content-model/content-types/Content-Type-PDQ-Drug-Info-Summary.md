@@ -18,7 +18,9 @@ The order of fields displaying on this Content Type.
 - Pronunciation Audio
 - Intro Text
 - Drug Info Type
-- FDA Drug Label URL (Conditional on selection from FDA Approval for Solo/Combo) *
+- US Brand Name(s) (Conditional on selection from Drug Info Type [**Single**])
+- FDA Drug Label URL (Conditional on selection from Drug Info Type [**Single**])
+- Drugs in the Combination (Conditional on selection from Drug Info Type [**Combo**])
 - Article Body (this becomes a common field with this being the second implementation)
 - Posted Date
 - Updated Date
