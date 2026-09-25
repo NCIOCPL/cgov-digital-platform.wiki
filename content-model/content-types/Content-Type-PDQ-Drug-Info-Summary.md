@@ -79,6 +79,14 @@ The order of fields displaying on this Content Type.
   - **Tooltip Text:** Select the type of drug information for this page. Choose Single Drug for information about one drug, or Drug Combination for information about a combination of drugs.
   - **Cardinality:** 1
   - **Translatable:** No
+- **US Brand Name(s)**
+  - **Field Name:** field_us_brand_name
+  - **Label:** US Brand Name(s)
+  - **Type:** Text Field
+  - **Required:** No
+  - **Tooltip:** Enter the US Brand Names for the Single Drug
+  - **Cardinality:** -1
+  - **Translatable:** No
 - **FDA Drug Label URL**
   - **Field Name:** field_fda_drug_label_url
   - **Label:** FDA Drug Label URL
@@ -88,6 +96,14 @@ The order of fields displaying on this Content Type.
   - **Cardinality:** 1
   - **Translatable:** No
   - **Conditionality:** This field only appears when the option for Drug Info Type is set to "Single Drug"
+- **Drugs in Combination**
+  - **Field Name:** field_drugs_in_combination
+  - **Label:** Drugs in Combination
+  - **Required:** No
+  - **Tooltip Text:** N/A
+  - **Cardinality:** 1
+  - **Translatable:** No
+  - **Conditionality:** This field only appears when the option for Drug Info Type is set to "Drug Combo"
 
 ### Open Questions/Migration Notes
 - The CDR ID will be kept for traceability, but it has no function
