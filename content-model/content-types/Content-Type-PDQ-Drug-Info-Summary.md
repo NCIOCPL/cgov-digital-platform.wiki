@@ -40,7 +40,7 @@ The order of fields displaying on this Content Type.
 - Meta Description
 - List Description
 - Feature Card Description
-- CDR ID???
+- CDR ID
 - Intro Text (Simple WYSIWYG)
 - Article Body (uses Body Section paragraphs detailed below)
 - [Related Resources](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Common-Fields#related-resources) 
