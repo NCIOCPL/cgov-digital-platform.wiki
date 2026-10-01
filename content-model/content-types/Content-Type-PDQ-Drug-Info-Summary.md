@@ -54,7 +54,7 @@ The order of fields displaying on this Content Type.
 ### Unique Fields
 
 - **Pronunciation Audio ID** (will be unique when created here, but needs to move to Common Fields once it's added to PDQ CIS pages)
-  - **Field Name:** field_pdq_audio_id[0][value] (this field exists currently, use the same name, but update it)
+  - **Field Name:** field_pdq_audio_id (this field exists currently, use the same name, but update it)
   - **Label:** Pronunciation Audio ID
   - **Type:** Numerical Field
   - **Required:** No
@@ -62,7 +62,7 @@ The order of fields displaying on this Content Type.
   - **Cardinality:** 1
   - **Translatable:** No
 - **Pronunciation Key** (will be unique when created here, but needs to move to Common Fields once it's added to PDQ CIS pages)
-  - **Field Name:** field_pdq_pronunciation_key[0][value] (this field exists currently, use the same name, but change it)
+  - **Field Name:** field_pdq_pronunciation_key (this field exists currently, use the same name, but change it)
   - **Label:** Pronunciation Key
   - **Type:** Text Field
   - **Required:** No
