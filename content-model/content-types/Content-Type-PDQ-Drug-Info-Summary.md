@@ -84,7 +84,7 @@ The order of fields displaying on this Content Type.
   - **Label:** US Brand Name(s)
   - **Type:** Text Field
   - **Required:** No
-  - **Tooltip:** Enter the US Brand Names for the Single Drug
+  - **Tooltip:** Enter the US Brand Names for the Single Drug.
   - **Cardinality:** -1
   - **Translatable:** No
 - **FDA Drug Label URL**
