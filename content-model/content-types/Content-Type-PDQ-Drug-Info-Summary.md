@@ -92,7 +92,7 @@ The order of fields displaying on this Content Type.
   - **Label:** FDA Drug Label URL
   - **Type:** Text Field
   - **Required:** No
-  - **Tooltip Text:** Enter the full URL for the FDA drug label, starting with https://
+  - **Tooltip Text:** Enter the full URL starting with https://
   - **Cardinality:** 1
   - **Translatable:** No
   - **Conditionality:** This field only appears when the option for Drug Info Type is set to "Single Drug"
