@@ -1,6 +1,9 @@
 ## WYSIWYG Fields
 
 - [Simple WYSIWYG](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Simple-WYSIWYG)
+- NCIDS Streamlined WYSIWYG without Headings
+- NCIDS Streamlined WYSIWYG with Headings
+- NCIDS Full WYSIWYG
 
 ***
 
