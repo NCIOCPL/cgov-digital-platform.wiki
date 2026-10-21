@@ -29,7 +29,7 @@ NCIDS Summary Boxes are placed inside the Contents field of Mini Landing Pages w
 ### Body (HTML Content)
 - **Field Name**: field_summary_box_content
 - **Label**: Body
-- **Type**: Text (Streamlined WYSIWYG)
+- **Type**: Text (NCIDS Streamlined WYSIWYG without Headings)
 - **Required**: Yes
 - **Max Characters**: N/A
 - **Tooltip Text**: N/A
