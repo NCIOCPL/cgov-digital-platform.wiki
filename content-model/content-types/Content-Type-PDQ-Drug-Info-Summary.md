@@ -53,7 +53,7 @@ The order of fields displaying on this Content Type.
 
 ### Unique Fields
 
-- **Pronunciation Audio ID** (will be unique when created here, but needs to move to Common Fields once it's added to PDQ CIS pages)
+#### Pronunciation Audio ID (will be unique when created here, but needs to move to Common Fields once it's added to PDQ CIS pages)
   - **Field Name:** field_pdq_audio_id (this field exists currently, use the same name, but update it)
   - **Label:** Pronunciation Audio ID
   - **Type:** Numerical Field
@@ -61,7 +61,7 @@ The order of fields displaying on this Content Type.
   - **Tooltip Text:** CDR ID of the audio file for the drug's pronunciation.
   - **Cardinality:** 1
   - **Translatable:** No
-- **Pronunciation Key** (will be unique when created here, but needs to move to Common Fields once it's added to PDQ CIS pages)
+#### Pronunciation Key (will be unique when created here, but needs to move to Common Fields once it's added to PDQ CIS pages)
   - **Field Name:** field_pdq_pronunciation_key (this field exists currently, use the same name, but change it)
   - **Label:** Pronunciation Key
   - **Type:** Text Field
@@ -69,7 +69,7 @@ The order of fields displaying on this Content Type.
   - **Tooltip Text:** The drug's pronunciation key in the current language.
   - **Cardinality:** 1
   - **Translatable:** No
-- **Drug Info Type**
+#### Drug Info Type
   - **Field Name:** field_drug_info_type
   - **Label:** Drug Info Type
   - **Type:** Dropdown
@@ -79,7 +79,7 @@ The order of fields displaying on this Content Type.
   - **Tooltip Text:** Select the type of drug information for this page. Choose Single Drug for information about one drug, or Drug Combination for information about a combination of drugs.
   - **Cardinality:** 1
   - **Translatable:** No
-- **US Brand Name(s)**
+#### US Brand Name(s)
   - **Field Name:** field_us_brand_name
   - **Label:** US Brand Name(s)
   - **Type:** Text Field
@@ -87,7 +87,7 @@ The order of fields displaying on this Content Type.
   - **Tooltip:** Enter the US Brand Names for the Single Drug.
   - **Cardinality:** -1
   - **Translatable:** No
-- **FDA Drug Label URL**
+#### FDA Drug Label URL
   - **Field Name:** field_fda_drug_label_url
   - **Label:** FDA Drug Label URL
   - **Type:** Text Field
@@ -96,7 +96,7 @@ The order of fields displaying on this Content Type.
   - **Cardinality:** 1
   - **Translatable:** No
   - **Conditionality:** This field only appears when the option for Drug Info Type is set to "Single Drug"
-- **Drugs in Combination**
+#### Drugs in Combination
   - **Field Name:** field_drugs_in_combination
   - **Label:** Drugs in Combination
   - **Type:** NCIDS Streamlined WYSIWYG without Headings
