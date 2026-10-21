@@ -29,8 +29,8 @@ Related to: [Common Fields WYSIWYG](https://github.com/NCIOCPL/cgov-digital-plat
 * `<usa-list usa-list--unstyled>`
 
 **Linked Fields**
-- Intro Text on Articles and Blog Posts
-- About Blog field on Blog Series
-- Citations on Articles, Blog Posts, and Press Releases
-- NCIDS Summary Box on Mini Landing Pages
-- Drugs in Combination field on PDQ Drug Information Summaries (not yet released)
+- Common Field: [Intro Text](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Common-Fields#intro-text)
+- Unique Field: [About Blog](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Content-Type-Blog-Series#about-blog)
+- Common Field: [Citations](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Common-Fields#Citations)
+- Unique Field: [NCIDS Summary Box](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Paragraph-Type-NCIDS-Summary-Box#body-html-content)
+- Unique Field: [Drugs in Combination](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Content-Type-PDQ-Drug-Info-Summary#drugs-in-combination) (not yet released)
