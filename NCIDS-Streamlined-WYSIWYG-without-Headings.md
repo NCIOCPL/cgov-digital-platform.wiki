@@ -10,23 +10,23 @@ Related to: [Common Fields WYSIWYG](https://github.com/NCIOCPL/cgov-digital-plat
 * Glossification
 
 **Allowed Elements:**
-* <a href hreflang>
-* <em>
-* <strong>
-* <cite>
-* <code>
-* <ul type>
-* <li>
-* <dl>
-* <dt>
-* <dd>
-* <h2 id>
-* <h3 id>
-* <h4 id>
-* <h5 id>
-* <h6 id>
-* <p>
-* <usa-list usa-list--unstyled>
+* `<a href hreflang>`
+* `<em>`
+* `<strong>`
+* `<cite>`
+* `<code>`
+* `<ul type>`
+* `<li>`
+* `<dl>`
+* `<dt>`
+* `<dd>`
+* `<h2 id>`
+* `<h3 id>`
+* `<h4 id>`
+* `<h5 id>`
+* `<h6 id>`
+* `<p>`
+* `<usa-list usa-list--unstyled>`
 
 **Linked Fields**
 - Intro Text on Articles and Blog Posts
