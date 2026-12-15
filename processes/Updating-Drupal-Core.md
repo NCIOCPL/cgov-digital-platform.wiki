@@ -118,12 +118,19 @@ There are three packages which are meant to be in sync with each other:
    2. `blt test:phpunit` - This runs unit tests (in sequential order so you can see errors). 
       * Errors here means something broke. You must fix and re-test.
       * You may see deprecations here as well that you saw in the validate step.
+   3. `blt tests:drupal:run` - This runs the tests the same way CI does (core's `run-tests.sh`, in parallel).
+      > [!TIP]
+      > If this fails oddly after a major version upgrade (or after switching between branches on different Drupal majors), back up the test results DB first. The test runner reuses `tmp/test.sqlite` if it exists, and the schema differs between Drupal majors:
+      > ```
+      > ddev exec mv /var/www/html/tmp/test.sqlite "/var/www/html/tmp/test.sqlite.$(date +%Y%m%d-%H%M%S).bak"
+      > ```
 3. Test installation
    1. `blt cgov:reinstall --no-interaction`
       * This will break in a myriad of ways. Configs, bad permissions, etc. You will need to address these.
    2. Look at the local site.
 
 3. Test code regressions - by this point, you really should be able to push the code through the workflow. This is doing a `blt setup` and running cypress, the detailed instructions are TBD.
+
 
 ## Step 7. Update Translations
 >[!WARNING]
